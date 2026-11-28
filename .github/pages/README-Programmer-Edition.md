@@ -16,6 +16,11 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 11 月 29 号添加
+
+#### 上线搭子 - [GitHub](https://github.com/mclamee)
+* :white_check_mark: [上线搭子 Lite](https://github.com/mclamee/ship-buddy)：本地运行的 App 提审预检工具，给出权限、订阅等常见问题的代码位置；另可定位国区 AI 声明需要核对的模型和分享入口。两个 Python 脚本免费开源，无需注册或上传项目，可装进编程 Agent - [国区与海外模型同时出现时的可运行示例](https://github.com/mclamee/ship-buddy/tree/master/examples/china-filing)
+
 ### 2026 年 11 月 28 号添加
 
 #### Exam Cram Coach 团队 - [GitHub](https://github.com/ZeKaiNie/universal-examprep-skill)
