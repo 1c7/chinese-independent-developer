@@ -26,6 +26,9 @@
 
 ### 2026 年 11 月 29 号添加
 
+#### Leise 团队（柏林） - [网站](https://leiseapp.com/zh/)
+* :white_check_mark: [Leise](https://leiseapp.com/zh/)：Mac 语音输入，按右 Option 键开口说（点一下开始、再点一下结束，或按住说、松手停），字边说边写进光标处，任何 App 都能用；识别在 Mac 本机完成，录音不出 Mac，装好后断网也能用；中文夹英文直接说，不用切换；支持 10 种语言，界面有简体中文；目前个人使用免费，工作场合使用需要商业授权，无需注册；不开源（Apple 芯片，macOS 14.4 及以上）
+
 #### Awes0meE - [GitHub](https://github.com/Awes0meE)
 * :white_check_mark: [全局软件计时器](https://github.com/Awes0meE/Global-Software-Timer)：Windows 版「屏幕使用时间」，托盘常驻自动记录每个软件开了多久、真正用了多久，分清挂机和在用，数据只存本机、无账号无遥测，开源免费 - [安装包下载](https://github.com/Awes0meE/Global-Software-Timer/releases/latest)
 
