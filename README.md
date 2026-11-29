@@ -26,6 +26,12 @@
 
 ### 2026 年 11 月 29 号添加
 
+#### tokeny-ai - [GitHub](https://github.com/tokeny-ai)
+* :white_check_mark: [TokenyTab](https://github.com/tokeny-ai/TokenyTab)：AI 原生 Chrome/Edge 新标签页与侧边栏扩展，内置 58 个免额外 API Key 的网站工具，直接复用浏览器登录态搜索资讯，或驱动 Photopea 修图、iLoveIMG 去背景，跑通陌生网站后还能沉淀为可复用工具；支持卡片网格、实时天气动态壁纸、一句话生成小组件、本地知识库与文件夹挂载，纯本地运行、自带模型 Key，MIT 开源免费 - [安装包下载](https://github.com/tokeny-ai/TokenyTab/releases/latest)
+
+#### z4none - [GitHub](https://github.com/z4none)
+* :white_check_mark: [Vivida](https://vivida.fynxlab.com/)：面向普通用户的 Windows 图片浏览器，支持文件夹缩略图浏览、多格式预览和照片地图
+
 #### Leise 团队（柏林） - [网站](https://leiseapp.com/zh/)
 * :white_check_mark: [Leise](https://leiseapp.com/zh/)：Mac 语音输入，按右 Option 键开口说（点一下开始、再点一下结束，或按住说、松手停），字边说边写进光标处，任何 App 都能用；识别在 Mac 本机完成，录音不出 Mac，装好后断网也能用；中文夹英文直接说，不用切换；支持 10 种语言，界面有简体中文；目前个人使用免费，工作场合使用需要商业授权，无需注册；不开源（Apple 芯片，macOS 14.4 及以上）
 
@@ -47,6 +53,8 @@
 
 #### Tomsabay - [GitHub](https://github.com/Tomsabay)
 * :white_check_mark: [租房合同避坑体检助手](https://stylefuse.top/rent-guard/)：面向租客与应届生，签字打款前粘贴租房合同文本（无需填真实姓名身份证，不存储合同隐私），20ms 自动标红 15 类高频霸王条款（押金不退、提前退租高额违约金、水电违规加价、二房东无书面授权、甲醛免责、租金贷等），逐条给出《民法典》法条依据与可直接复制发给房东的修改话术；免登录免费查出高危红线并展示前 3 条完整法条与谈判话术，¥9.90 解锁全部 15 项完整报告与退房防扣押金留证清单
+* :white_check_mark: [裁员赔偿精算 LaborGuard](https://stylefuse.top/labor-guard/)：签字前避坑工具，输入月均薪、司龄、离职情形、未休年假与公司报价，按《劳动合同法》算清 N/N+1/2N 应拿总额和公司少算的差额，支持当地 3 倍社平封顶换算；可直接上传 Word、PDF 协议或粘贴文本，在本地内存标红 15 类陷阱并附法条依据与 HR 沟通话术。赔偿精算与前 3 条陷阱免费，完整报告 ¥9.90 解锁
+* :white_check_mark: [消费维权 RefundShield](https://stylefuse.top/refund-shield/)：消费维权文书工具，按《食安法》《消法》算清退一赔三、退一赔十的法定赔付，覆盖外卖异物、网购假货、预付卡拒退、快递丢件等 7 类纠纷，并按消费渠道定位对应市场监管局与 12315 / 12326 / 12305 通道；赔付测算、监管路由与第 1 轮话术前 3 步取证要点免费，完整投诉举报书与第 2、3 轮话术 ¥9.90 解锁
 
 #### Canoe - [GitHub](https://github.com/hiETsang)
 * :white_check_mark: [TRELLIS 2](https://trellis2.com/)：在线图生 3D 工具，上传一张参考图即可生成带纹理的模型，在浏览器预览并下载 GLB。提供可直接查看的样例和有使用限制的免费演示，云端生成按积分计费

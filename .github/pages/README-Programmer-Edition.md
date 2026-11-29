@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 11 月 29 号添加
 
+#### Anagnoraxis
+* :white_check_mark: [会话凭据转换器](https://anagnoraxis.com/tools/session-cookie/)：浏览器会话格式整理工具，把本人已授权且有效的 ChatGPT 会话 JSON 整理为 Cookie-Editor 可导入格式；按项目说明在本地处理，无需额外注册，不会恢复失效会话，跨设备、跨网络登录未验证 - [更多介绍](https://anagnoraxis.com/builds/session-cookie-converter/)
+
 #### Tomsabay - [GitHub](https://github.com/Tomsabay)
 * :white_check_mark: [DIALECTIC Agent Kit](https://github.com/Tomsabay/dialectic-agent-kit)：零依赖 Python 的多 Agent 防幻觉护栏，逐字核对 ±4 行源码真引文，多位侦察 Agent 收敛时跳过冗余辩论，另带 Git 祖先防泄露与 Prompt 规则 CI 体检 — 免费开源 - [在线自测](https://stylefuse.top/agent-audit/)
 * :white_check_mark: [Vibe Security Guard](https://stylefuse.top/vibe-guard/)：面向用 Cursor、Bolt、Lovable、Replit、Claude Code 快速做产品的独立开发者，把代码片段贴进网页，20ms 静态排查 14 类高频上线安全事故（明文 API 密钥泄露、SQL 注入、SSRF、通配 CORS + Cookie、缺失 Supabase RLS/JWT 鉴权、危险 eval 等），逐条给出修复代码；网页版免费免登录，离线 CLI/Agent 技能包 ¥19.90 买断
