@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 11 月 29 号添加
 
+#### ZZray - [GitHub](https://github.com/ZZray)
+* :white_check_mark: [Windows CMake 缓存检查工具包](https://github.com/ZZray/windows-cmake-cache-toolkit)：本地检查 CMake 缓存里的源码目录、生成器和目标平台，用于排查移动源码或切换工具链后复用旧构建目录的报错。PowerShell 版 ¥49 一次购买，输出 JSON，不修改工程文件；另有免费的单文件 HTML 检查源码目录
+
 #### Anagnoraxis
 * :white_check_mark: [会话凭据转换器](https://anagnoraxis.com/tools/session-cookie/)：浏览器会话格式整理工具，把本人已授权且有效的 ChatGPT 会话 JSON 整理为 Cookie-Editor 可导入格式；按项目说明在本地处理，无需额外注册，不会恢复失效会话，跨设备、跨网络登录未验证 - [更多介绍](https://anagnoraxis.com/builds/session-cookie-converter/)
 
