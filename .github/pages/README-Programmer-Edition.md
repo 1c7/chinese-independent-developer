@@ -20,6 +20,10 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 #### Tomsabay - [GitHub](https://github.com/Tomsabay)
 * :white_check_mark: [DIALECTIC Agent Kit](https://github.com/Tomsabay/dialectic-agent-kit)：零依赖 Python 的多 Agent 防幻觉护栏，逐字核对 ±4 行源码真引文，多位侦察 Agent 收敛时跳过冗余辩论，另带 Git 祖先防泄露与 Prompt 规则 CI 体检 — 免费开源 - [在线自测](https://stylefuse.top/agent-audit/)
+* :white_check_mark: [Vibe Security Guard](https://stylefuse.top/vibe-guard/)：面向用 Cursor、Bolt、Lovable、Replit、Claude Code 快速做产品的独立开发者，把代码片段贴进网页，20ms 静态排查 14 类高频上线安全事故（明文 API 密钥泄露、SQL 注入、SSRF、通配 CORS + Cookie、缺失 Supabase RLS/JWT 鉴权、危险 eval 等），逐条给出修复代码；网页版免费免登录，离线 CLI/Agent 技能包 ¥19.90 买断
+* :white_check_mark: [QuantGuard](https://stylefuse.top/quant-guard/)：面向个人量化交易者，把 Python 策略或回测脚本贴进网页，20ms 静态 AST 扫描 10 类「回测年化 80%、实盘就亏钱」的隐蔽陷阱（shift(-k) 未来函数、bfill 前向填充、全样本归一化泄露、缺 A 股 T+1 与涨跌停校验、零滑点手续费等）；在线体检免费免登录，离线 CLI/Agent 买断包 ¥19.90
+* :white_check_mark: [Abaqus Agent Pro](https://stylefuse.top/abaqus-pro/)：面向机械、力学工程师与硕博研究生，把 Abaqus .inp 或 .msg/.dat 日志贴进浏览器，20ms 自动定位 12 类高频不收敛、零体积、接触穿透与单位制错配错误，并支持零安装在线查看 3D Von Mises 应力云图；网页体检与 3D Playground 免费，离线体检包 ¥9.90 - [3D 演示](https://tomsabay.github.io/abaqus_agent/)
+* :white_check_mark: [iOS Preflight](https://stylefuse.top/ios-preflight/)：面向中国独立 iOS 开发者，把 Info.plist 或 Swift 源码粘贴进网页，50ms 自动排查 12 类高频 Apple 审核红线（PrivacyInfo.xcprivacy 隐私清单、StoreKit 恢复购买、账号删除入口、iPad 适配、硬编码密钥等），逐条给出修复代码；网页版免费免登录，离线 CLI/Agent 技能包 ¥19.90 买断
 
 #### 上线搭子 - [GitHub](https://github.com/mclamee)
 * :white_check_mark: [上线搭子 Lite](https://github.com/mclamee/ship-buddy)：本地运行的 App 提审预检工具，给出权限、订阅等常见问题的代码位置；另可定位国区 AI 声明需要核对的模型和分享入口。两个 Python 脚本免费开源，无需注册或上传项目，可装进编程 Agent - [国区与海外模型同时出现时的可运行示例](https://github.com/mclamee/ship-buddy/tree/master/examples/china-filing)

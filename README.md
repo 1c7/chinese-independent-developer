@@ -26,6 +26,28 @@
 
 ### 2026 年 11 月 29 号添加
 
+#### Awes0meE - [GitHub](https://github.com/Awes0meE)
+* :white_check_mark: [全局软件计时器](https://github.com/Awes0meE/Global-Software-Timer)：Windows 版「屏幕使用时间」，托盘常驻自动记录每个软件开了多久、真正用了多久，分清挂机和在用，数据只存本机、无账号无遥测，开源免费 - [安装包下载](https://github.com/Awes0meE/Global-Software-Timer/releases/latest)
+
+#### baizhiren - [GitHub](https://github.com/baizhiren)
+* :white_check_mark: [清休 Qingxiu](https://qingxiu-home.pages.dev/?utm_source=github&utm_campaign=indie_projects)：Windows x64 休息提醒软件，可以用番茄钟或其他预置节奏安排工作和休息。到点可轻提醒或显示全屏遮罩，夜间可预设收尾提醒，并能回看电脑使用与休息记录。基础功能长期免费，进阶功能可买断 - [设置指南](https://qingxiu-home.pages.dev/break-reminder)
+
+#### Chao Zhang（ALink Team） - [GitHub](https://github.com/alinkgram)
+* :white_check_mark: [ALink RDP](https://alinkgram.com/rdp/)：Windows 10/11 x64 免费便携远程桌面客户端，将 Windows RDP 与 Mac 屏幕共享放在同一窗口的标签页中，连接资料和密码用本地主密码加密；公开 build 32 的 Mac 会话仅支持画面，EXE 尚未代码签名
+* :white_check_mark: [ALink Pro](https://alinkgram.com/pro/)：TrollStore 兼容 iPhone 上的远程控制目标端，可由 ALink Remote 或受邀 HTTPS 浏览器查看与操作，支持多查看者、同一时刻一个输入控制者；需要适配设备和联网激活，不是普通 iPhone 的 App Store 版
+
+#### IPSEE 开发者 - [GitHub](https://github.com/tudou8808)
+* :white_check_mark: [IPSEE](https://ipsee.cc/)：免费 IP 查询与网络环境检测平台，支持 IP 纯净度检测、IP 风险评分、住宅 IP 识别、代理及 VPN 检测、ASN 查询，提供中英文界面
+
+#### sulmz - [GitHub](https://github.com/sulmz)
+* :white_check_mark: [选图汪本机搜图](https://assist.mingzhouyun.com/)：Windows 和 Mac 本地 AI 搜图软件。支持以图搜图、语义搜图、人脸搜索、OCR 和去重；可检索 Excel 报价表内嵌图片并查看对应型号、规格、单价，企业一台主机建库即可供员工通过电脑或手机共享检索。支持 7 天免费试用
+
+#### Tomsabay - [GitHub](https://github.com/Tomsabay)
+* :white_check_mark: [租房合同避坑体检助手](https://stylefuse.top/rent-guard/)：面向租客与应届生，签字打款前粘贴租房合同文本（无需填真实姓名身份证，不存储合同隐私），20ms 自动标红 15 类高频霸王条款（押金不退、提前退租高额违约金、水电违规加价、二房东无书面授权、甲醛免责、租金贷等），逐条给出《民法典》法条依据与可直接复制发给房东的修改话术；免登录免费查出高危红线并展示前 3 条完整法条与谈判话术，¥9.90 解锁全部 15 项完整报告与退房防扣押金留证清单
+
+#### Canoe - [GitHub](https://github.com/hiETsang)
+* :white_check_mark: [TRELLIS 2](https://trellis2.com/)：在线图生 3D 工具，上传一张参考图即可生成带纹理的模型，在浏览器预览并下载 GLB。提供可直接查看的样例和有使用限制的免费演示，云端生成按积分计费
+
 #### 千流 API - [GitHub](https://github.com/xiaodilj-dev)
 * :white_check_mark: [千流短剧生成预算](https://qianliu-api-tools.deed.page/)：填入封面张数、镜头时长、生成次数和最终采用数，按千流费率估算整批开支和重拍后每个采用镜头的视频费用，免注册，可打印预算
 
@@ -4639,76 +4661,6 @@
 
 #### wo-zx - [Github](https://github.com/wo-zx)
 * :white_check_mark: [上码 (Upma)](https://upma.cn/)：静态网站托管平台，专为国内开发者打造，支持 React / Vue / Next.js 一键部署与 CDN 全球加速
-
-### 2026 年 1 月 8 号添加
-
-#### BC - [Github](https://github.com/cwingho)
-* :white_check_mark: [UV Index Today](https://uvindex.cc/)：实时显示所在地紫外线指数的工具
-
-#### allen2peace - [Github](https://github.com/allen2peace)
-* :white_check_mark: [ChatFlowchart](https://chatflowchart.com/)：通过语言描述生成图表，可编辑文案，可导出 PDF 或图片
-
-#### xbaicai0 - [Github](https://github.com/xbaicai0)
-* :white_check_mark: [zimageturbo](https://zimageturbo.com/)：通过语言描述生成图片
-
-#### Jack
-* :white_check_mark: [YourRizzAI](https://yourizzai.com)：AI 聊天分析工具，一键生成自然的约会对话和回复建议
-
-### 2026 年 1 月 7 号添加
-#### yzqzy - [Github](https://github.com/yzqzy)
-* :white_check_mark: [TradeSignal](https://tradersignal.org/)：AI 股票分析 + 专业盘后复盘工具｜价值为基、趋势为策
-
-#### Mr-ZhangBo - [Github](https://github.com/Mr-ZhangBo)
-* :white_check_mark: [Easydown](https://www.easydown.org/en)：下载 TikTok、YouTube、Twitter 视频
-
-#### pillow(重庆市)
-* :white_check_mark: [grok images](https://grokimages.org/)：AI 图片平台，将想法变成视觉作品
-
-### 2026 年 01 月 05 号添加
-
-#### Brian Chan - [Github](https://github.com/cwingho)
-* :x: [Collage87](https://collage87.com/)：创建精美网格照片
-
-#### WtecHtec(深圳) - [Github](https://github.com/WtecHtec), [博客](github.com/WtecHtec)
-* :white_check_mark: [SnapWrite](https://snapwrite.xujingyichang.top/)：专注微信公众号的 AI 自动排版工具。一键将文本转化为精美移动端布局，支持实时手机预览与富文本一键复制。
-
-#### lizhichao  - [Github](https://github.com/lizhichao)
-* :white_check_mark: [时间转换为工具](https://gorm.vicsdf.com/time.html)：支持批量转换、填写备注、切换时区
-
-### 2026 年 01 月 04 号添加
-
-#### JentleTao - [Github](https://github.com/Hipepper)
-* :x: [SecTech Vis 安全能力可视化](https://tipfactory.jentletao.top/)：可视化安全对抗技术平台 - [开源地址](https://github.com/Hipepper/SecTech-Vis)
-
-### 2026 年 01 月 03 号添加
-
-#### Space Time - [Github](https://github.com/SpaceTimee), [博客](https://blog.spacetimee.xyz)
-* :white_check_mark: [Sheas Frameg](https://frameg.spacetimee.xyz)：开源光流法在线视频插帧工具 - [更多介绍](https://github.com/SpaceTimee/Sheas-Frameg)
-
-#### WtecHtec(深圳)
-* :white_check_mark: [WordMoment](https://wordmoment.xujingyichang.top/)：专注于背单词的纯前端 Web 应用 - [开源地址](https://github.com/WtecHtec/WordMoment)
-
-#### hackun666 - [Github](https://github.com/hackun666)
-* :white_check_mark: [软著 Pro](https://ruanzhu.pro)：AI 软著生成器，帮助用户生成软件著作权申请文档
-
-### 2026 年 01 月 01 号添加
-
-#### Flicker(成都)
-* :white_check_mark: [VoiceAILabs](https://voiceailabs.com/)：专业AI声音克隆平台，创建您的语音克隆角色
-
-#### zhouzhili - [Github](https://github.com/zhouzhili)
-* :x: [QQ相册下载器](https://blog.aitoolwang.com/qq/)：三步完成QQ空间、QQ群相册照片批量下载到电脑，原图原视频下载，保留拍摄时间。
-
-### 2025 年 12 月 31 号添加
-
-#### wangxiaosu - [Github](https://github.com/wangxiaosu)
-* :white_check_mark: [Text Behind Image](https://text-behind-image.org/)：实现“字在人后”视觉深度，制作高级感海报
-
-#### xiaolige 长沙
-* :white_check_mark: [nano-banana中文站](https://www.nano-banana.cn/zh)：提供提示词模板，帮助用户快速生成图片
-
-#### lingglee(武汉) - [Github](https://github.com/lingglee)
-* :white_check_mark: [authletter.com](https://www.authletter.com)：委托信模板站，提供各种场景委托信模板，支持 AI 一句话生成委托信、编辑和下载
 
 ## 👉 2018 ~ 2025 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 
