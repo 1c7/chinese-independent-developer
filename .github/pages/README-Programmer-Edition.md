@@ -492,7 +492,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2026 年 9 月 29 号添加
 
 #### Evan - [Github](https://github.com/EdwinjJ1)
-* :white_check_mark: [回声 echo agent](https://echoagent.dev/zh/)：Mac 上的语音 AI Agent，任何应用里按 Fn+Space 说一句话，交给本机的 Claude Code 或 Codex 在后台执行，语音在本机识别
+* :white_check_mark: [回声 EchoAgent](https://echoagent.dev/zh/)：Mac 和 Windows（公测）上的 AI Agent 社交与全局操控管理应用（手机 App 可遥控），支持自建 Bot 并把本机 Claude Code、Codex 等拉进端到端加密群聊、邀请朋友带着各自的 Agent 一起协作，以及任意应用快捷键/本机中英文语音全局派活与截屏问答
 
 ### 2026 年 9 月 28 号添加
 
