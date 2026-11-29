@@ -38,6 +38,10 @@
 * :white_check_mark: [NeoPan 网盘批量管理工具](https://neopan.cn)：夸克/百度/迅雷/UC 网盘的批量转存、批量重命名、批量分享、链接转换、自动同步，Windows/macOS 桌面应用，免费下载试用
 
 ### 2026 年 11 月 28 号添加
+
+#### mooska - [GitHub](https://github.com/banshilinghun)
+* :white_check_mark: [会员比比](https://vip.quova.me/)：免费免登录的国内会员与海外 AI 订阅比价小站，按到手月价排序，附续费刺客雷达、联合卡计算器与到期日历（.ics）
+
 #### my19940202 - [GitHub](https://github.com/my19940202)
 * :white_check_mark: [Vibe Dance AI](https://vibedanceai.com/zh)：AI 跳舞视频生成站。上传一张照片，选择参考舞蹈，就能生成由你出演、跟随原片动作的视频
 
