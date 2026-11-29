@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 11 月 29 号添加
 
+#### Tomsabay - [GitHub](https://github.com/Tomsabay)
+* :white_check_mark: [DIALECTIC Agent Kit](https://github.com/Tomsabay/dialectic-agent-kit)：零依赖 Python 的多 Agent 防幻觉护栏，逐字核对 ±4 行源码真引文，多位侦察 Agent 收敛时跳过冗余辩论，另带 Git 祖先防泄露与 Prompt 规则 CI 体检 — 免费开源 - [在线自测](https://stylefuse.top/agent-audit/)
+
 #### 上线搭子 - [GitHub](https://github.com/mclamee)
 * :white_check_mark: [上线搭子 Lite](https://github.com/mclamee/ship-buddy)：本地运行的 App 提审预检工具，给出权限、订阅等常见问题的代码位置；另可定位国区 AI 声明需要核对的模型和分享入口。两个 Python 脚本免费开源，无需注册或上传项目，可装进编程 Agent - [国区与海外模型同时出现时的可运行示例](https://github.com/mclamee/ship-buddy/tree/master/examples/china-filing)
 

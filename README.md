@@ -25,6 +25,16 @@
 ## 3. 项目列表
 
 ### 2026 年 11 月 29 号添加
+
+#### 千流 API - [GitHub](https://github.com/xiaodilj-dev)
+* :white_check_mark: [千流短剧生成预算](https://qianliu-api-tools.deed.page/)：填入封面张数、镜头时长、生成次数和最终采用数，按千流费率估算整批开支和重拍后每个采用镜头的视频费用，免注册，可打印预算
+
+#### mooska - [GitHub](https://github.com/banshilinghun)
+* :white_check_mark: [会员比比](https://vip.quova.me/)：免费免登录的国内会员与海外 AI 订阅比价小站，按到手月价排序，附续费刺客雷达、联合卡计算器与到期日历（.ics）
+
+#### 离线程序君
+* :white_check_mark: [轻档PDF](https://pdfpackage.cn/)：纯浏览器本地处理的免费 PDF 工具，不上传文件，支持发票拼版、证件水印、合同对比、脱敏、中文 OCR、压缩与 Office 互转 - [更多介绍](https://pdfpackage.cn/story)
+
 #### leehkui - [GitHub](https://github.com/leehkui)
 * :white_check_mark: [CSV 两表对账样例](https://csv-reconcile-preview.pages.dev/)：给需要核对订单与支付结算的门店使用。网页免登录，可用虚构数据筛出金额差、重复编号和只在一侧的记录，点开即可查看原表行号。处理自己的表格可选 ¥39 的 Windows 离线工具（Python 3.10+ 图形界面版，人工交付），文件在本机处理
 
@@ -38,9 +48,6 @@
 * :white_check_mark: [NeoPan 网盘批量管理工具](https://neopan.cn)：夸克/百度/迅雷/UC 网盘的批量转存、批量重命名、批量分享、链接转换、自动同步，Windows/macOS 桌面应用，免费下载试用
 
 ### 2026 年 11 月 28 号添加
-
-#### mooska - [GitHub](https://github.com/banshilinghun)
-* :white_check_mark: [会员比比](https://vip.quova.me/)：免费免登录的国内会员与海外 AI 订阅比价小站，按到手月价排序，附续费刺客雷达、联合卡计算器与到期日历（.ics）
 
 #### my19940202 - [GitHub](https://github.com/my19940202)
 * :white_check_mark: [Vibe Dance AI](https://vibedanceai.com/zh)：AI 跳舞视频生成站。上传一张照片，选择参考舞蹈，就能生成由你出演、跟随原片动作的视频
@@ -4703,38 +4710,6 @@
 #### lingglee(武汉) - [Github](https://github.com/lingglee)
 * :white_check_mark: [authletter.com](https://www.authletter.com)：委托信模板站，提供各种场景委托信模板，支持 AI 一句话生成委托信、编辑和下载
 
-### 2025 年 12 月 29 号添加
-
-#### jiyifeng(重庆) -
-* :white_check_mark: [Upscale image](https://upscale-image.org/)：增强和放大图像
-
-### 2025 年 12 月 28 号添加
-
-#### StarCityBro(长沙)
-* :white_check_mark: [FeiHub](https://feihub.top)：公开的飞书文档搜索，已收录包括：垂直小店、Gemini、AI产品、Claude Code、CPS、Sora、AI工作流、AI视频、AI短剧、AI漫剧、AI漫画、YouTube、小红书电商、电商选品、AI自媒体、n8n、私域运营、B站好物、外卖推客、RPA等 6000+的知识文档。
-
-#### Albert-Weasker - [Github](https://github.com/Albert-Weasker)
-* :white_check_mark: [fuckpua](https://www.saynopua.com)：用 AI 帮助识别和抵抗情感操控与PUA套路、提供分析和练习工具的心理防护平台
-
-### 2025 年 12 月 26 号添加
-
-#### LeeYuze - [Github](https://github.com/LeeYuze)
-* :white_check_mark: [WhatsMyName](https://www.whatsmyname.cc/)：OSINT 用户名搜索与可用性检查工具，可实时扫描 700+ 平台，验证账号存在与数字足迹（匿名、不记录搜索历史）。
-
-#### 菩提尘埃(厦门) - [Github](https://github.com/waterlines)
-* :white_check_mark: [外链管理系统](https://backlink.dreamthere.cn)：SEO外链管理系统
-
-### picaro - [Github](https://github.com/2002pipi)
-* :white_check_mark: [FlowSpeech](https://flowspeech.io)：文本转语音，声音接近人类
-
-### 2025 年 12 月 24 号添加
-
-#### nanobanana-co - [Github](https://github.com/nanobanana-co)
-* :white_check_mark: [Nano Banana Pro](https://nanobanana.co/zh)：AI 图像与视频生成平台，支持精准区域编辑、照片修复、风格转换、多图融合、角色一致性保持及视频生成
-
-#### Rock(上海)
-* :white_check_mark: [Graffiti generator](https://www.graffitigenerators.com/)：AI 街头涂鸦艺术生成器（基于 Nano Banana Pro）
-
 ## 👉 2018 ~ 2025 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 
 
@@ -4781,5 +4756,3 @@
 1. [remoteintech/remote-jobs](https://github.com/remoteintech/remote-jobs)
 1. [RemoteOK](https://remoteok.io/)
 
-#### 离线程序君
-* :white_check_mark: [轻档PDF](https://pdfpackage.cn/)：纯浏览器本地处理的免费 PDF 工具，不上传文件，支持发票拼版、证件水印、合同对比、脱敏、中文 OCR、压缩与 Office 互转 - [更多介绍](https://pdfpackage.cn/story)
