@@ -26,6 +26,10 @@
 
 ### 2026 年 11 月 30 号添加
 
+#### 气泡AI - [GitHub](https://github.com/heyu17625-glitch)
+* :white_check_mark: [气泡AI音乐工作台](https://music.qipaoai.com)：在线 AI 写歌与音频后期工作台，输入一句话或贴入歌词生成完整双版本歌曲，内置中文多音字发音检查、去高频铁皮音母带精修和两轨/四轨人声伴奏分离 - [场景指南](https://music.qipaoai.com/guides)
+* :white_check_mark: [气泡排版](https://paiban.qipaoai.com)：GB/T 9704 国标公文自动排版工具，拖入 10MB 内 TXT 或 Word 初稿自动识别四级标题，按 37/35/28/28mm 边距与标准字号实时分页预览并导出 DOCX/PDF
+
 #### jiusi1-cpu - [GitHub](https://github.com/jiusi1-cpu)
 * :white_check_mark: [轻录 QingLu](https://github.com/jiusi1-cpu/QingLu/releases/tag/v1.1.0)：约 271 KiB 的离线安卓录屏工具，用硬件编码录制手机或平板画面，悬浮胶囊可查看时长和两步确认停录，录像保存在本机 - [源码（MIT）](https://github.com/jiusi1-cpu/QingLu)
 
