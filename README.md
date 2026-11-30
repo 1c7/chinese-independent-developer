@@ -26,6 +26,12 @@
 
 ### 2026 年 11 月 30 号添加
 
+#### zenoven(杭州) - [GitHub](https://github.com/zenoven)
+* :white_check_mark: [PDF Fan](https://pdf.fan/)：免注册在线 PDF 工具箱，可合并、拆分、压缩 PDF，也能预览缩略图，在指定位置插入漏扫的页面，再检查页序后下载；插页和排序在浏览器处理原 PDF
+
+#### zzcode(北京) - [GitHub](https://github.com/zzcode)
+* :white_check_mark: [轻点工具箱](https://qdcto.com/?utm_source=indie_list&utm_medium=referral&utm_campaign=tool_directory)：在浏览器里把报名照片压到指定 KB、转换图片格式或制作二维码；压图时可以先对照原图，核对字节数和像素尺寸，再下载
+
 #### Bill Chan(香港) - [Github](https://github.com/billpwchan)
 * :white_check_mark: [命书](https://mingshu.billpwchan.art/?ref=1c7)：八字命理网站。填生日先出一张命帖：一幅公有领域的古画、四句判词、每多少人里有一个和你同一页、哪些名人和你同一幅画；再说几件你过去某一年的事，对不对由你自己点。可以把链接发到群里「开一桌」，每人填生辰入席，看谁是这一桌的贵人、谁和谁最较劲；还有 2027 年签和两个人的合盘
 
