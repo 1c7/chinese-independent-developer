@@ -924,7 +924,7 @@
 #### ixiehao - [Github](https://github.com/ixiehao)
 * :white_check_mark: [ShotMap](https://ixiehao.github.io/ShotMap/zh/)：macOS 视频拼图工具，自动或手动选帧，批量导出带时间码的分镜图，视频在本机处理；免费、MIT 开源，macOS 13+ - [源码与下载](https://github.com/ixiehao/ShotMap)
 * :white_check_mark: [MP4Flow](https://ixiehao.github.io/MP4Flow/)：macOS 视频处理工具，批量转 MP4、截取片段、裁切画面、旋转和合并；免费、MIT 开源，macOS 13+，需另装 FFmpeg 和 ffprobe - [源码与安装说明](https://github.com/ixiehao/MP4Flow)
-* :white_check_mark: [LumaView](https://ixiehao.github.io/LumaView/)：macOS 轻量看图工具，直接浏览文件夹、缩放旋转、查看 EXIF 和多页 PDF；免费、MIT 开源，macOS 12+，通用版 DMG 约 2.5 MB - [源码与下载](https://github.com/ixiehao/LumaView)
+* :white_check_mark: [LumaView](https://ixiehao.github.io/LumaView/)：macOS 轻量看图工具，直接浏览文件夹、缩放旋转、查看 EXIF 和多页 PDF；免费、MIT 开源，macOS 12+，提供 Apple 芯片和 Intel 两种 DMG - [源码与下载](https://github.com/ixiehao/LumaView)
 
 #### Hsiao-Yi Yang - [网站](https://www.nihongotojapan.com/zh-cn)
 * :white_check_mark: [Nihongo to Japan](https://www.nihongotojapan.com/zh-cn)：日语自学网站，从五十音到 JLPT N1，650+ 篇文法解说、191 课自学教材、程度测验与动词变化表，支持简体中文等 9 种界面；核心内容免费无需注册，另有可选支持方案（额外练习与 PDF），网站含广告
