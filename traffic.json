@@ -1,7 +1,7 @@
 {
   "repository": "1c7/chinese-independent-developer",
   "timezone": "UTC",
-  "updated_at": "2026-11-23T01:26:06.427088+00:00",
+  "updated_at": "2026-11-30T01:27:12.008902+00:00",
   "daily": [
     {
       "date": "2026-09-30",
@@ -373,6 +373,55 @@
       "views_uniques": 306,
       "clones": 147,
       "clones_uniques": 83
+    },
+    {
+      "date": "2026-11-22",
+      "views": 621,
+      "views_uniques": 280,
+      "clones": 116,
+      "clones_uniques": 73
+    },
+    {
+      "date": "2026-11-23",
+      "views": 826,
+      "views_uniques": 418,
+      "clones": 164,
+      "clones_uniques": 89
+    },
+    {
+      "date": "2026-11-24",
+      "views": 636,
+      "views_uniques": 350,
+      "clones": 196,
+      "clones_uniques": 121
+    },
+    {
+      "date": "2026-11-25",
+      "views": 950,
+      "views_uniques": 443,
+      "clones": 159,
+      "clones_uniques": 110
+    },
+    {
+      "date": "2026-11-26",
+      "views": 605,
+      "views_uniques": 313,
+      "clones": 194,
+      "clones_uniques": 119
+    },
+    {
+      "date": "2026-11-27",
+      "views": 631,
+      "views_uniques": 375,
+      "clones": 180,
+      "clones_uniques": 100
+    },
+    {
+      "date": "2026-11-28",
+      "views": 775,
+      "views_uniques": 375,
+      "clones": 220,
+      "clones_uniques": 120
     }
   ],
   "snapshots": {
@@ -2256,6 +2305,275 @@
           "title": "/blob/master/.github/CONTRIBUTING.md",
           "count": 44,
           "uniques": 37
+        }
+      ]
+    },
+    "2026-11-30": {
+      "collected_at": "2026-11-30T01:27:12.008902+00:00",
+      "views": {
+        "count": 9568,
+        "uniques": 3722,
+        "views": [
+          {
+            "timestamp": "2026-11-15T00:00:00Z",
+            "count": 521,
+            "uniques": 251
+          },
+          {
+            "timestamp": "2026-11-16T00:00:00Z",
+            "count": 668,
+            "uniques": 355
+          },
+          {
+            "timestamp": "2026-11-17T00:00:00Z",
+            "count": 580,
+            "uniques": 321
+          },
+          {
+            "timestamp": "2026-11-18T00:00:00Z",
+            "count": 642,
+            "uniques": 348
+          },
+          {
+            "timestamp": "2026-11-19T00:00:00Z",
+            "count": 678,
+            "uniques": 368
+          },
+          {
+            "timestamp": "2026-11-20T00:00:00Z",
+            "count": 849,
+            "uniques": 430
+          },
+          {
+            "timestamp": "2026-11-21T00:00:00Z",
+            "count": 586,
+            "uniques": 306
+          },
+          {
+            "timestamp": "2026-11-22T00:00:00Z",
+            "count": 621,
+            "uniques": 280
+          },
+          {
+            "timestamp": "2026-11-23T00:00:00Z",
+            "count": 826,
+            "uniques": 418
+          },
+          {
+            "timestamp": "2026-11-24T00:00:00Z",
+            "count": 636,
+            "uniques": 350
+          },
+          {
+            "timestamp": "2026-11-25T00:00:00Z",
+            "count": 950,
+            "uniques": 443
+          },
+          {
+            "timestamp": "2026-11-26T00:00:00Z",
+            "count": 605,
+            "uniques": 313
+          },
+          {
+            "timestamp": "2026-11-27T00:00:00Z",
+            "count": 631,
+            "uniques": 375
+          },
+          {
+            "timestamp": "2026-11-28T00:00:00Z",
+            "count": 775,
+            "uniques": 375
+          }
+        ]
+      },
+      "clones": {
+        "count": 2684,
+        "uniques": 1003,
+        "clones": [
+          {
+            "timestamp": "2026-11-15T00:00:00Z",
+            "count": 262,
+            "uniques": 90
+          },
+          {
+            "timestamp": "2026-11-16T00:00:00Z",
+            "count": 257,
+            "uniques": 118
+          },
+          {
+            "timestamp": "2026-11-17T00:00:00Z",
+            "count": 184,
+            "uniques": 106
+          },
+          {
+            "timestamp": "2026-11-18T00:00:00Z",
+            "count": 213,
+            "uniques": 104
+          },
+          {
+            "timestamp": "2026-11-19T00:00:00Z",
+            "count": 192,
+            "uniques": 100
+          },
+          {
+            "timestamp": "2026-11-20T00:00:00Z",
+            "count": 200,
+            "uniques": 82
+          },
+          {
+            "timestamp": "2026-11-21T00:00:00Z",
+            "count": 147,
+            "uniques": 83
+          },
+          {
+            "timestamp": "2026-11-22T00:00:00Z",
+            "count": 116,
+            "uniques": 73
+          },
+          {
+            "timestamp": "2026-11-23T00:00:00Z",
+            "count": 164,
+            "uniques": 89
+          },
+          {
+            "timestamp": "2026-11-24T00:00:00Z",
+            "count": 196,
+            "uniques": 121
+          },
+          {
+            "timestamp": "2026-11-25T00:00:00Z",
+            "count": 159,
+            "uniques": 110
+          },
+          {
+            "timestamp": "2026-11-26T00:00:00Z",
+            "count": 194,
+            "uniques": 119
+          },
+          {
+            "timestamp": "2026-11-27T00:00:00Z",
+            "count": 180,
+            "uniques": 100
+          },
+          {
+            "timestamp": "2026-11-28T00:00:00Z",
+            "count": 220,
+            "uniques": 120
+          }
+        ]
+      },
+      "referrers": [
+        {
+          "referrer": "github.com",
+          "count": 2600,
+          "uniques": 1396
+        },
+        {
+          "referrer": "t.co",
+          "count": 279,
+          "uniques": 220
+        },
+        {
+          "referrer": "Google",
+          "count": 159,
+          "uniques": 103
+        },
+        {
+          "referrer": "link.zhihu.com",
+          "count": 136,
+          "uniques": 81
+        },
+        {
+          "referrer": "Baidu",
+          "count": 32,
+          "uniques": 27
+        },
+        {
+          "referrer": "gitcn.org",
+          "count": 24,
+          "uniques": 21
+        },
+        {
+          "referrer": "Bing",
+          "count": 23,
+          "uniques": 20
+        },
+        {
+          "referrer": "my.feishu.cn",
+          "count": 15,
+          "uniques": 7
+        },
+        {
+          "referrer": "trendshift.io",
+          "count": 14,
+          "uniques": 9
+        },
+        {
+          "referrer": "star-history.com",
+          "count": 13,
+          "uniques": 13
+        }
+      ],
+      "paths": [
+        {
+          "path": "/1c7/chinese-independent-developer",
+          "title": "Overview",
+          "count": 6020,
+          "uniques": 2956
+        },
+        {
+          "path": "/1c7/chinese-independent-developer/blob/master/.github/pages/README-Game.md",
+          "title": "/blob/master/.github/pages/README-Game.md",
+          "count": 450,
+          "uniques": 247
+        },
+        {
+          "path": "/1c7/chinese-independent-developer/blob/master/.github/pages/README-Programmer-Edition.md",
+          "title": "/blob/master/.github/pages/README-Programmer-Edition.md",
+          "count": 336,
+          "uniques": 215
+        },
+        {
+          "path": "/1c7/chinese-independent-developer/issues/160",
+          "title": "/issues/160",
+          "count": 290,
+          "uniques": 139
+        },
+        {
+          "path": "/1c7/chinese-independent-developer/issues",
+          "title": "/issues",
+          "count": 216,
+          "uniques": 104
+        },
+        {
+          "path": "/1c7/chinese-independent-developer/tree/master",
+          "title": "/tree/master",
+          "count": 165,
+          "uniques": 50
+        },
+        {
+          "path": "/1c7/chinese-independent-developer/blob/master/.github/pages/README-Earlier-Projects.md",
+          "title": "/blob/master/.github/pages/README-Earlier-Projects.md",
+          "count": 164,
+          "uniques": 122
+        },
+        {
+          "path": "/1c7/chinese-independent-developer/pulls",
+          "title": "/pulls",
+          "count": 136,
+          "uniques": 48
+        },
+        {
+          "path": "/1c7/chinese-independent-developer/blob/master/README.md",
+          "title": "/blob/master/README.md",
+          "count": 131,
+          "uniques": 60
+        },
+        {
+          "path": "/1c7/chinese-independent-developer/issues/new",
+          "title": "/issues/new",
+          "count": 56,
+          "uniques": 36
         }
       ]
     }
