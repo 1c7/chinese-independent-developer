@@ -29,6 +29,9 @@
 #### 内在星球项目组 - [GitHub](https://github.com/yunming021-bot)
 * :white_check_mark: [内在星球](https://innerplanet.top/?from=creator&utm_source=indie_list&utm_campaign=first50)：中文趣味性格测试，做 24 个情境选择，生成自己的星球和星格卡；朋友之间可以交换星号、互访和留言。答题与生成免费，星球临时保留一小时，长期保存和收藏内容可选付费（19.9 元）
 
+#### Wujie Li - [Github](https://github.com/wujieli0207)
+* :white_check_mark: [Dere Quiz](https://dere-quiz.com)：免费的动漫 dere 类型测试，16 个情境选择两分钟出结果，给出 10 种 dere 类型的透明百分比、可保存分享的 PNG 卡片，以及每种类型的动漫指南
+
 ### 2026 年 11 月 29 号添加
 
 #### tokeny-ai - [GitHub](https://github.com/tokeny-ai)
