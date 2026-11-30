@@ -26,6 +26,9 @@
 
 ### 2026 年 11 月 30 号添加
 
+#### yongzhang525433 - [GitHub](https://github.com/yongzhang525433)
+* :white_check_mark: [SearchVitals](https://searchvitals.com/)：面向站长与独立开发者的免费网站性能与技术 SEO 诊断工具箱，免登录一键检测 Core Web Vitals (INP/LCP/CLS)、验证 robots.txt 对 AI 爬虫的拦截规则并生成 llms.txt 标准文件
+
 #### jiusi1-cpu - [GitHub](https://github.com/jiusi1-cpu)
 * :white_check_mark: [轻录 QingLu](https://github.com/jiusi1-cpu/QingLu/releases/tag/v1.1.0)：约 271 KiB 的离线安卓录屏工具，用硬件编码录制手机或平板画面，悬浮胶囊可查看时长和两步确认停录，录像保存在本机 - [源码（MIT）](https://github.com/jiusi1-cpu/QingLu)
 
