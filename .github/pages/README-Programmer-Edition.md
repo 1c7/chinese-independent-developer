@@ -16,6 +16,11 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 11 月 30 号添加
+
+#### cuihuan - [GitHub](https://github.com/cuihuan)
+* :white_check_mark: [llm-gateway-bench](https://github.com/cuihuan/llm-gateway-bench)：OpenAI 兼容 LLM 网关的黑盒评测命令行工具，测首字延迟、吞吐、成功率和相对官方价的价格倍数，并探测假流式、用量虚报、上下文截断，Node.js 实现、零依赖，MIT 开源 - [更多介绍](https://cuihuan.github.io/llm-gateway-bench/)
+
 ### 2026 年 11 月 29 号添加
 
 #### ZZray - [GitHub](https://github.com/ZZray)
