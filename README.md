@@ -56,6 +56,9 @@
 #### 内在星球项目组 - [GitHub](https://github.com/yunming021-bot)
 * :white_check_mark: [内在星球](https://innerplanet.top/?from=creator&utm_source=indie_list&utm_campaign=first50)：中文趣味性格测试，做 24 个情境选择，生成自己的星球和星格卡；朋友之间可以交换星号、互访和留言。答题与生成免费，星球临时保留一小时，长期保存和收藏内容可选付费（19.9 元）
 
+#### Face Rating Test Team
+* :white_check_mark: [Face Rating Test](https://faceratingtest.com/)：AI 颜值测试网页（英文界面），传一张正脸自拍，免费看满分 100 的总分和对称、三庭、五眼、比例、眼部五项分数，测量线直接画在照片上；按离参考脸常见范围的远近打分，不套黄金比例；免费测试在浏览器本地计算，照片不上传、无需注册；完整文字报告一次性 $14.99，不订阅 - [打分方法](https://faceratingtest.com/methodology/)
+
 ### 2026 年 11 月 29 号添加
 
 #### tokeny-ai - [GitHub](https://github.com/tokeny-ai)
