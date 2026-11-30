@@ -26,6 +26,10 @@
 
 ### 2026 年 11 月 30 号添加
 
+#### JJ - [GitHub](https://github.com/JJsAIhub)
+* :white_check_mark: [Find Remote Jobs](https://findremote.online/)：全球纯远程职位聚合与降噪平台。整合国内外数十个招聘渠道与数百家企业官网信源，前置剔除伪远程、中介代招及限制海外属地的无效职位，提供英文职位中文精译与重点速览，免注册直达雇主官方投递入口
+
+
 #### zenoven(杭州) - [GitHub](https://github.com/zenoven)
 * :white_check_mark: [PDF Fan](https://pdf.fan/)：免注册在线 PDF 工具箱，可合并、拆分、压缩 PDF，也能预览缩略图，在指定位置插入漏扫的页面，再检查页序后下载；插页和排序在浏览器处理原 PDF
 
