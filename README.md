@@ -26,6 +26,12 @@
 
 ### 2026 年 11 月 30 号添加
 
+#### Bill Chan(香港) - [Github](https://github.com/billpwchan)
+* :white_check_mark: [命书](https://mingshu.billpwchan.art/?ref=1c7)：八字命理网站。填生日先出一张命帖：一幅公有领域的古画、四句判词、每多少人里有一个和你同一页、哪些名人和你同一幅画；再说几件你过去某一年的事，对不对由你自己点。可以把链接发到群里「开一桌」，每人填生辰入席，看谁是这一桌的贵人、谁和谁最较劲；还有 2027 年签和两个人的合盘
+
+#### wqe1212(杭州) - [Github](https://github.com/wqe1212)
+* :white_check_mark: [公益影像档案馆](https://psa-archive.pages.dev/?utm_source=indie_list)：纯公益中外经典公益广告在线存档库，收录 1986–2026 年 175 部（中国 55 / 世界 120）短片与 124 部中文字幕，提供 12·2 交通安全日和中小学全官方班会片单及映后讨论题，免费、免注册、无广告 - [12·2 交通安全专题](https://psa-archive.pages.dev/topics/jiaotong-anquan?utm_source=indie_list)
+
 #### 内在星球项目组 - [GitHub](https://github.com/yunming021-bot)
 * :white_check_mark: [内在星球](https://innerplanet.top/?from=creator&utm_source=indie_list&utm_campaign=first50)：中文趣味性格测试，做 24 个情境选择，生成自己的星球和星格卡；朋友之间可以交换星号、互访和留言。答题与生成免费，星球临时保留一小时，长期保存和收藏内容可选付费（19.9 元）
 
