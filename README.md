@@ -62,6 +62,9 @@
 #### Face Rating Test Team - [GitHub](https://github.com/yining365)
 * :white_check_mark: [Face Rating Test](https://faceratingtest.com/)：AI 颜值测试网页（英文界面），传一张正脸自拍，免费看满分 100 的总分和对称、三庭、五眼、比例、眼部五项分数，测量线直接画在照片上；按离参考脸常见范围的远近打分，不套黄金比例；免费测试在浏览器本地计算，照片不上传、无需注册；完整文字报告一次性 $14.99，不订阅 - [打分方法](https://faceratingtest.com/methodology/)
 
+#### Hannes Wan
+* :white_check_mark: [Story Loom](https://hannes-software.com/story-loom/)：离线剧本写作和围读工具，可给角色分配 12 种英美英语声音，听对白时逐行跟读，修改后再试听。
+
 ### 2026 年 11 月 30 号添加
 
 #### jiusi1-cpu - [GitHub](https://github.com/jiusi1-cpu)
