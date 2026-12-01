@@ -31,6 +31,9 @@
 
 ### 2026 年 11 月 30 号添加
 
+#### yongzhang525433 - [GitHub](https://github.com/yongzhang525433)
+* :white_check_mark: [SearchVitals](https://searchvitals.com/)：面向站长与独立开发者的免费网站性能与技术 SEO 诊断工具箱，免登录一键检测 Core Web Vitals (INP/LCP/CLS)、验证 robots.txt 对 AI 爬虫的拦截规则并生成 llms.txt 标准文件
+
 #### jimmysenior
 * :white_check_mark: [FreeAI Go](https://www.freeaigo.com/)：免费 AI 工具导航与比较网站，按任务和免费使用方式筛选 30 款工具，覆盖 10 类任务；最多同时比较 3 款并下载候选清单，基础浏览和比较无需注册
 
