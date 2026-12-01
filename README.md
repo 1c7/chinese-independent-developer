@@ -27,7 +27,6 @@
 ### 2026 年 12 月 1 号添加
 
 #### saralaaga - [GitHub](https://github.com/saralaaga)
-* :white_check_mark: [OpenMac](https://openmac.dev/zh/)：精选 Mac 应用目录，每一款都人工实测后才上榜，没有付费墙也没有竞价排名，只有真正在用的工具；覆盖剪贴板、窗口管理、文件传输、截图录屏、开发者工具、设计工具、系统工具与备份同步等类目，星标、发布与下载信息每日自动刷新；中英文界面，可自行提交工具收录 - [关于与收录说明](https://openmac.dev/about/)
 * :white_check_mark: [Taskstick](https://taskstick.com)：Mac 原生待办清单应用，直接读你自己 Markdown 笔记里的 `- [ ]` 勾选行变成可勾选任务清单，在 App 里打勾会把 `- [ ]` 写回原文件；不需要另开一个待办应用，也不用迁移数据；macOS 13 及以上，Apple 芯片与 Intel 通用；本地功能永久免费，无需注册账号（界面为英文） - [下载与说明](https://taskstick.com/download)
 
 #### Yu - [GitHub](https://github.com/IdealistYu)
