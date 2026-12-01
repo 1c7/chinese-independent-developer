@@ -24,6 +24,11 @@
 
 ## 3. 项目列表
 
+### 2026 年 12 月 1 号添加
+
+#### jimmysenior - [GitHub](https://github.com/jimmysenior)
+* :white_check_mark: [LobbyClip](https://www.lobbyclip.com/)：双人 AI 短视频工具，上传两张照片生成 Hotel Lobby 主题视频；每日开放时段内提供终身一次的 3 秒 480p 免费预览，付费积分包 4.99 美元起，无需订阅
+
 ### 2026 年 11 月 30 号添加
 
 #### jiusi1-cpu - [GitHub](https://github.com/jiusi1-cpu)
