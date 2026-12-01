@@ -24,10 +24,18 @@
 
 ## 3. 项目列表
 
+### 2026 年 12 月 1 号添加
+
+#### jimmysenior - [GitHub](https://github.com/jimmysenior)
+* :white_check_mark: [LobbyClip](https://www.lobbyclip.com/)：双人 AI 短视频工具，上传两张照片生成 Hotel Lobby 主题视频；每日开放时段内提供终身一次的 3 秒 480p 免费预览，付费积分包 4.99 美元起，无需订阅
+
 ### 2026 年 11 月 30 号添加
 
 #### yongzhang525433 - [GitHub](https://github.com/yongzhang525433)
 * :white_check_mark: [SearchVitals](https://searchvitals.com/)：面向站长与独立开发者的免费网站性能与技术 SEO 诊断工具箱，免登录一键检测 Core Web Vitals (INP/LCP/CLS)、验证 robots.txt 对 AI 爬虫的拦截规则并生成 llms.txt 标准文件
+
+#### jimmysenior
+* :white_check_mark: [FreeAI Go](https://www.freeaigo.com/)：免费 AI 工具导航与比较网站，按任务和免费使用方式筛选 30 款工具，覆盖 10 类任务；最多同时比较 3 款并下载候选清单，基础浏览和比较无需注册
 
 #### jiusi1-cpu - [GitHub](https://github.com/jiusi1-cpu)
 * :white_check_mark: [轻录 QingLu](https://github.com/jiusi1-cpu/QingLu/releases/tag/v1.1.0)：约 271 KiB 的离线安卓录屏工具，用硬件编码录制手机或平板画面，悬浮胶囊可查看时长和两步确认停录，录像保存在本机 - [源码（MIT）](https://github.com/jiusi1-cpu/QingLu)
@@ -58,6 +66,9 @@
 
 #### 内在星球项目组 - [GitHub](https://github.com/yunming021-bot)
 * :white_check_mark: [内在星球](https://innerplanet.top/?from=creator&utm_source=indie_list&utm_campaign=first50)：中文趣味性格测试，做 24 个情境选择，生成自己的星球和星格卡；朋友之间可以交换星号、互访和留言。答题与生成免费，星球临时保留一小时，长期保存和收藏内容可选付费（19.9 元）
+
+#### Face Rating Test Team
+* :white_check_mark: [Face Rating Test](https://faceratingtest.com/)：AI 颜值测试网页（英文界面），传一张正脸自拍，免费看满分 100 的总分和对称、三庭、五眼、比例、眼部五项分数，测量线直接画在照片上；按离参考脸常见范围的远近打分，不套黄金比例；免费测试在浏览器本地计算，照片不上传、无需注册；完整文字报告一次性 $14.99，不订阅 - [打分方法](https://faceratingtest.com/methodology/)
 
 ### 2026 年 11 月 29 号添加
 
