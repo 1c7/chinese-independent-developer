@@ -31,6 +31,9 @@
 
 ### 2026 年 11 月 30 号添加
 
+#### jimmysenior
+* :white_check_mark: [FreeAI Go](https://www.freeaigo.com/)：免费 AI 工具导航与比较网站，按任务和免费使用方式筛选 30 款工具，覆盖 10 类任务；最多同时比较 3 款并下载候选清单，基础浏览和比较无需注册
+
 #### jiusi1-cpu - [GitHub](https://github.com/jiusi1-cpu)
 * :white_check_mark: [轻录 QingLu](https://github.com/jiusi1-cpu/QingLu/releases/tag/v1.1.0)：约 271 KiB 的离线安卓录屏工具，用硬件编码录制手机或平板画面，悬浮胶囊可查看时长和两步确认停录，录像保存在本机 - [源码（MIT）](https://github.com/jiusi1-cpu/QingLu)
 
