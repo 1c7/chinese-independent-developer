@@ -24,6 +24,11 @@
 
 ## 3. 项目列表
 
+### 2026 年 12 月 2 号添加
+
+#### 铁板神数研究社区 - [GitHub](https://github.com/tiebanshenshuapp-bot/tiebanshenshu)
+* :white_check_mark: [铁板神数公开研究知识库](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/)：传统术数考证型知识库，四语（简/港/台/英）各 13 页，每个说法都标注证据层级——哪些是古籍原文、哪些只是师传、哪些至今无解。另附 7 个浏览器内小工具（干支换算、六十甲子、术语查询、条文编号格式校验、文献引用生成、繁简对照、干支关系），打开即用，不注册、不上传数据
+
 ### 2026 年 12 月 1 号添加
 
 #### Yu - [GitHub](https://github.com/IdealistYu)
