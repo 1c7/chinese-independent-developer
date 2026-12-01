@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 1 号添加
 
+#### TalkWIthKeyboard - [GitHub](https://github.com/TalkWIthKeyboard)
+* :white_check_mark: [arc-next](https://talkwithkeyboard.github.io/arc-next/)：Arc 要停运了，装上这个 Chrome 扩展，就能在 Chrome 原生垂直标签页上继续用 Favorites、Spaces 和 ⌘T 命令栏，还能导入 Arc 侧边栏，免费无需注册 - [源码（MIT）](https://github.com/TalkWIthKeyboard/arc-next)
+
 #### Yu - [GitHub](https://github.com/IdealistYu)
 * :white_check_mark: [城市制霸](https://china.loveyou.moe)：中国城市足迹地图，标记去过的 370 座城市，生成可分享的「制霸图」和链接 - [源码（MIT）](https://github.com/IdealistYu/china-ex-city)
 
