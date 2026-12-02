@@ -6,6 +6,49 @@
 
 ---
 
+### 2026 年 2 月 13 号添加
+
+#### Lucian(广州) - [Github](https://github.com/lucianLY)
+* :white_check_mark: [steamvai](https://steamvai.com/)：专注文案转视频，根据文案内容生产处优质的视频资源，叙事镜头、1080P视频音频视频效果都不错。
+
+#### Yuzu-Peel(上海) - [Github](https://github.com/Yuzu-Peel)
+* :white_check_mark: [CookLLM](https://cookllm.com/)：中文大模型训练课程，带你从零训练一个 3.07 亿参数的中英双语小模型（会员付费）；另有免费的 AI 岗位看板，收录 1,400 多家 AI 公司官网上的岗位
+
+### 2026 年 2 月 12 号添加
+####  托马(杭州)
+* :white_check_mark: [Seedance 2.0 Video](https://seedance2.video)：基于 Seedance 2.0 的 AI 视频生成和编辑平台
+
+### 2026 年 2 月 10 号添加
+#### Toolina(成都)
+* :white_check_mark: [ImageDescriber](https://imagedescriber.dev/?utm_source=github)：使用 AI 图像描述工具在几秒钟内描述图像内容。生成描述、提示词和 Alt 文本。免费试用——无需登录。
+
+### 2026 年 2 月 9 号添加
+
+#### yoga666996 - [Github](https://github.com/yoga666996)
+* :white_check_mark: [Seedance 2.0](https://www.seedance2-video.com)：创作电影级 AI 视频，Seedance 2.0 是字节跳动推出的革命性 AI 视频生成器（常见拼写 seeddance 2.0），支持多镜头叙事、1080p 电影级画质与音画同步
+
+#### waiwaixzz - [Github](https://github.com/waiwaixzz)
+* :white_check_mark: [visionchat.app](https://visionchat.app/)：聊天辅助器，聊天时将对话文本转换成动态的表情和气泡，让聊天更精彩！
+
+#### JohnsonZou(武汉) - [Github](https://github.com/coodersio)
+* :x: [Print PDF Tool](https://print-for-figma.com)：Figma 打印插件，Figma 中导出的PDF本身不适合印刷场景，色彩空间是RGB的，这个工具主要是导出能够直接用于印刷CMYK颜色格式的PDF - [更多介绍](https://print-for-figma.com/features/pdf-print)
+
+### 2026 年 2 月 8 号添加
+
+#### JohnsonZou(武汉)
+* :white_check_mark: [Storyship](https://storyship.app/)：将屏幕录像转为专业演示视频
+* :x: [Video watermark remover](https://videowatermarkremover.co/)：视频水印移除工具
+
+#### hwlvipone - [Github](https://github.com/hwlvipone)
+* :white_check_mark: [Create a Caricature of Me](http://create-a-caricature-of-me.com/)：上传图片，生成GPT风格动漫头像
+
+#### xbaicai0 - [Github](https://github.com/xbaicai0)
+* :white_check_mark: [seedance2.0](https://seedance2.so)：seedance 2.0 AI 视频生成工具
+ * 参考图像可精准还原画面构图、角色细节
+ * 参考视频支持镜头语言、复杂的动作节奏、创意特效的复刻
+ * 视频支持平滑延长与衔接，可按用户提示生成连续镜头，不止生成，还能“接着拍”
+ * 编辑能力同步增强，支持对已有视频进行角色更替、删减、增加
+
 ### 2026 年 2 月 7 号添加
 
 #### 我是欧阳 - [Github](https://github.com/iamouyang21)
