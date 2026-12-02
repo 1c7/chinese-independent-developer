@@ -2,6 +2,11 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 2 号添加
+
+#### Jacky - [GitHub](https://github.com/wujieli0207)
+* :white_check_mark: [Sky Stack Climb](https://skystackclimb.com)：浏览器堆方块游戏，方块左右滑动时点一下（手机点屏幕、电脑点鼠标）就放下，对齐得越准塔身越不会变窄，看能堆多高；打开网页就能玩，免费、无需注册，一局不到一分钟，可以随时重开
+
 ### 2026 年 11 月 28 号添加
 
 #### anoxia
