@@ -77,6 +77,7 @@
 #### 周伟源 - [Github](https://github.com/ayithub)
 * :white_check_mark: [imov.dev](https://imov.dev/)：AI 创作平台，几秒内生成视频、图片和音乐，支持文生图、图生图、文生视频、图生视频和 AI 音乐，提供商用授权，按量付费无需月订阅
 * :white_check_mark: [vynyo.com](https://vynyo.com/)：浏览器端 AI 创意工作台，支持虚拟发型与发色预览、AI 人像、图像生成与编辑、商品摄影、图片翻译，以及文生视频和图生视频；注册可获免费试用积分，另有付费积分包与月付/年付订阅
+* :white_check_mark: [Uyo](https://uyo.io/)：浏览器里的 AI 图像与视频创作工作室，支持文生图、图片编辑、高清放大、去背景，以及文生视频和图生视频；生成前显示预估积分消耗，按一次性积分包付费（$9 起）
 
 #### SinMirror
 * :white_check_mark: [SinMirror](https://sinmirror.com/)：免费网页情境测验，在 14 或 21 道日常两难题中作出选择，用得分最高的两项倾向生成一张可保存的角色卡。共 42 种组合，支持中文，无需注册
