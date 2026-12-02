@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 2 号添加
 
+#### 铁板神数研究社区 - [GitHub](https://github.com/tiebanshenshuapp-bot/tiebanshenshu)
+* :white_check_mark: [铁板神数公开研究知识库](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/)：传统术数考证型知识库，四语（简/港/台/英）各 13 页，每个说法都标注证据层级——哪些是古籍原文、哪些只是师传、哪些至今无解。另附 7 个浏览器内小工具（干支换算、六十甲子、术语查询、条文编号格式校验、文献引用生成、繁简对照、干支关系），打开即用，不注册、不上传数据
+
 #### Daniel Gross
 * :white_check_mark: [AmzDL](https://amzdl.com/)：浏览器扩展，一键下载亚马逊商品视频、高清图片和评论，视频为原始画质MP4，图片最高3000px，评论可导出Excel
 * :white_check_mark: [Save Gmail Emails as PDF in Bulk](https://save-email-as-pdf.com/)：Chrome和Edge浏览器扩展，在Gmail工具栏添加PDF和打印按钮，可批量将邮件保存为独立PDF并保留附件，或将最多50封邮件合并为一个PDF，全程在浏览器本地生成，不上传任何邮件
