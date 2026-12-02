@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 2 号添加
 
+#### fendouai - [GitHub](https://github.com/fendouai)
+* :white_check_mark: [BotsTest](https://botstest.com/)：机器人与具身智能资源网站，浏览人形、四足和机械臂的机型及带来源链接的规格，也可按任务查找模型、数据集和评测基准。浏览目录无需注册
+
 #### AI有两下子
 * :white_check_mark: [小豆实战蓝皮书](https://xiaodouji.com/)：豆包小豆的非官方图解教程，照着手机截图发出第一条消息，再练习设提醒、盯商品价格或整理周报。在线免费阅读，无需注册
 
