@@ -24,7 +24,45 @@
 
 ## 3. 项目列表
 
+### 2026 年 12 月 2 号添加
+
+#### 铁板神数研究社区 - [GitHub](https://github.com/tiebanshenshuapp-bot/tiebanshenshu)
+* :white_check_mark: [铁板神数公开研究知识库](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/)：传统术数考证型知识库，四语（简/港/台/英）各 13 页，每个说法都标注证据层级——哪些是古籍原文、哪些只是师传、哪些至今无解。另附 7 个浏览器内小工具（干支换算、六十甲子、术语查询、条文编号格式校验、文献引用生成、繁简对照、干支关系），打开即用，不注册、不上传数据
+
+#### Daniel Gross
+* :white_check_mark: [AmzDL](https://amzdl.com/)：浏览器扩展，一键下载亚马逊商品视频、高清图片和评论，视频为原始画质MP4，图片最高3000px，评论可导出Excel
+* :white_check_mark: [Save Gmail Emails as PDF in Bulk](https://save-email-as-pdf.com/)：Chrome和Edge浏览器扩展，在Gmail工具栏添加PDF和打印按钮，可批量将邮件保存为独立PDF并保留附件，或将最多50封邮件合并为一个PDF，全程在浏览器本地生成，不上传任何邮件
+* :white_check_mark: [ShopEDown](https://shopedown.com/)：Chrome扩展，一键保存Shopee商品视频、全部图片和评论到按商品分好的文件夹，视频无水印、图片原尺寸、评论可导出Excel并带AI情感标签
+* :white_check_mark: [Traductor Total](https://traductortotal.com/)：免费在线AI翻译工具，无需注册即可把图片、PDF、音频和视频翻译成西班牙语，图片翻译保留原设计，PDF保留排版，音视频可转文字并生成字幕
+
+#### hzy2009999 - [GitHub](https://github.com/hzy2009999)
+* :white_check_mark: [年迹 YearBento](https://yearbento.pages.dev/)：无需注册与上传云端，10 秒把零散工作日志生成 Apple Bento 风 16:9 三页述职幻灯片与 3:4 年度战报长图，支持高清 PNG 与离线 HTML5 演示包导出 - [源码（MIT）](https://github.com/hzy2009999/yearbento)
+
+#### 小码
+* :white_check_mark: [批量 Word 通知单](https://xmbu.net/shop/resource/2127521255148544001)：给需要反复发通知或确认单的行政和运营用。把名单导成 UTF-8 CSV，选一份 DOCX 模板，每行生成一份可编辑 Word，并用生成清单把文件名对应回原始记录
+
+#### wqe1212(杭州) - [Github](https://github.com/wqe1212)
+* :white_check_mark: [造物 ZaoWu](https://github.com/wqe1212/zaowu)：开源本地桌面端 AI 视频与内容工作台（Windows x64 · Apache-2.0 · BYOK/Ollama），默认极简对话开工并可展开为明文 .sop.json 节点画布（支持人工审校驳回）、3D 机位预演与本机 FFmpeg 直出 1080P；当前 v0.0.04 早期公测捉虫中，诚邀体验与提 Issue 挑刺 - [早鸟测试与问题反馈区](https://github.com/wqe1212/zaowu/discussions/1)
+
+#### MakermingOne - [GitHub](https://github.com/MakermingOne)
+* :white_check_mark: [Santa Drawer](https://santadrawer.com/)：Secret Santa 礼物交换抽签工具，支持 2–100 人、单向或双向排除规则，并为每位参与者生成单独的分配链接；组织者可跟踪邀请发送状态、保存抽签备份。免费，无需账号或收集参与者邮箱
+
+#### Ryan
+* :white_check_mark: [Minimax H3 Image](https://minimaxh3image.dev/)：主打 MiniMax H3 Image 模型生成的 AI 图片站
+
+#### InsFonts 开发团队
+* :white_check_mark: [InsFonts](https://insfonts.com/)：面向普通用户的免费网页工具，可为 Instagram 简介、显示名称和文案预览并复制 Unicode 文字样式，也可自行替换字符并分享配置，无需注册
+
 ### 2026 年 12 月 1 号添加
+
+#### 小明 - [Github](https://github.com/xiaomingio)
+* :white_check_mark: [Ego Space Switcher](https://github.com/xiaomingio/ego-space-switcher/releases/latest)：免费开源的 macOS 菜单栏工具，在 Ego Lite 浏览器左侧按 Profile 分组展示 Space，支持一键切换、新建和批量关闭；需安装 Ego Lite 浏览器，支持 macOS 14 及以上版本 - [GitHub 仓库](https://github.com/xiaomingio/ego-space-switcher)
+
+#### TalkWIthKeyboard - [GitHub](https://github.com/TalkWIthKeyboard)
+* :white_check_mark: [arc-next](https://talkwithkeyboard.github.io/arc-next/)：Arc 要停运了，装上这个 Chrome 扩展，就能在 Chrome 原生垂直标签页上继续用 Favorites、Spaces 和 ⌘T 命令栏，还能导入 Arc 侧边栏，免费无需注册 - [源码（MIT）](https://github.com/TalkWIthKeyboard/arc-next)
+
+#### saralaaga - [GitHub](https://github.com/saralaaga)
+* :white_check_mark: [Taskstick](https://taskstick.com)：Mac 原生待办清单应用，直接读你自己 Markdown 笔记里的 `- [ ]` 勾选行变成可勾选任务清单，在 App 里打勾会把 `- [ ]` 写回原文件；不需要另开一个待办应用，也不用迁移数据；macOS 13 及以上，Apple 芯片与 Intel 通用；本地功能永久免费，无需注册账号（界面为英文） - [下载与说明](https://taskstick.com/download)
 
 #### Yu - [GitHub](https://github.com/IdealistYu)
 * :white_check_mark: [城市制霸](https://china.loveyou.moe)：中国城市足迹地图，标记去过的 370 座城市，生成可分享的「制霸图」和链接 - [源码（MIT）](https://github.com/IdealistYu/china-ex-city)
@@ -42,6 +80,7 @@
 #### 周伟源 - [Github](https://github.com/ayithub)
 * :white_check_mark: [imov.dev](https://imov.dev/)：AI 创作平台，几秒内生成视频、图片和音乐，支持文生图、图生图、文生视频、图生视频和 AI 音乐，提供商用授权，按量付费无需月订阅
 * :white_check_mark: [vynyo.com](https://vynyo.com/)：浏览器端 AI 创意工作台，支持虚拟发型与发色预览、AI 人像、图像生成与编辑、商品摄影、图片翻译，以及文生视频和图生视频；注册可获免费试用积分，另有付费积分包与月付/年付订阅
+* :white_check_mark: [Uyo](https://uyo.io/)：浏览器里的 AI 图像与视频创作工作室，支持文生图、图片编辑、高清放大、去背景，以及文生视频和图生视频；生成前显示预估积分消耗，按一次性积分包付费（$9 起）
 
 #### SinMirror
 * :white_check_mark: [SinMirror](https://sinmirror.com/)：免费网页情境测验，在 14 或 21 道日常两难题中作出选择，用得分最高的两项倾向生成一张可保存的角色卡。共 42 种组合，支持中文，无需注册
@@ -61,6 +100,9 @@
 
 #### Face Rating Test Team - [GitHub](https://github.com/yining365)
 * :white_check_mark: [Face Rating Test](https://faceratingtest.com/)：AI 颜值测试网页（英文界面），传一张正脸自拍，免费看满分 100 的总分和对称、三庭、五眼、比例、眼部五项分数，测量线直接画在照片上；按离参考脸常见范围的远近打分，不套黄金比例；免费测试在浏览器本地计算，照片不上传、无需注册；完整文字报告一次性 $14.99，不订阅 - [打分方法](https://faceratingtest.com/methodology/)
+
+#### Wujie Li - [Github](https://github.com/wujieli0207)
+* :white_check_mark: [My Photo Slide Puzzle](https://myphotoslidepuzzle.com)：上传一张照片就生成保证有解的 3x3/4x4/5x5 滑块拼图，在浏览器里直接玩或下载 PNG 打印，无需注册、免费
 
 #### deanjo - [GitHub](https://github.com/deanjo)
 * :white_check_mark: [Settlement Split](https://settlement-split.netlify.app/)：给两位合伙人用的离线分账工具，导入已核实的结算流水，将退款和费用计入净额，再按约定比例分账并导出明细。网页可用虚构数据试算，离线完整版一次性 12 美元
@@ -142,7 +184,7 @@
 * :white_check_mark: [轻档PDF](https://pdfpackage.cn/)：纯浏览器本地处理的免费 PDF 工具，不上传文件，支持发票拼版、证件水印、合同对比、脱敏、中文 OCR、压缩与 Office 互转 - [更多介绍](https://pdfpackage.cn/story)
 
 #### leehkui - [GitHub](https://github.com/leehkui)
-* :white_check_mark: [CSV 两表对账样例](https://csv-reconcile-preview.pages.dev/)：给需要核对订单与支付结算的门店使用。网页免登录，可用虚构数据筛出金额差、重复编号和只在一侧的记录，点开即可查看原表行号。处理自己的表格可选 ¥39 的 Windows 离线工具（Python 3.10+ 图形界面版，人工交付），文件在本机处理
+* :white_check_mark: [CSV 两表对账样例](https://csv-reconcile-preview.pages.dev/)：给需要核对订单与支付结算的门店使用。网页免登录，可用虚构数据筛出金额差、重复编号和只在一侧的记录，点开即可查看原表行号。处理自己的表格可选 Windows 便携版（解压即可使用）或 Python 3.10+ 版，两版均为 ¥39 一次性授权，购买入口见演示页，文件在本机处理
 
 #### koltluo - [网站](https://tradehubkit.com)
 * :white_check_mark: [出海汇](https://tradehubkit.com)：找外贸工具就来出海汇：B2B客户开发、跨境电商建站、物流报关、汇率换算、HS编码查询、外贸单证生成等实用工具与网站一站式汇总，按分类免费查询
@@ -4547,47 +4589,6 @@
  * 参考视频支持镜头语言、复杂的动作节奏、创意特效的复刻
  * 视频支持平滑延长与衔接，可按用户提示生成连续镜头，不止生成，还能“接着拍”
  * 编辑能力同步增强，支持对已有视频进行角色更替、删减、增加
-
-
-
-### 2026 年 2 月 7 号添加
-
-#### 我是欧阳 - [Github](https://github.com/iamouyang21)
-* :white_check_mark: [OpenClaw Skills](https://openclawskills.co/)：OpenClaw 官方注册表目前托管了 3000+ 个社区构建的智能体技能（Skills），但内容较为杂乱。OpenClaw Skills 是一个经过精选和分类的第三方目录，旨在为开发者提供更干净、高效的检索体验。基于数据清洗从原始注册表中保留了 1705+ 个技能，主要特点包括：精选收录：剔除了加密货币/Web3/DeFi 内容、批量生成的垃圾条目以及重复项。安全筛选：尽可能过滤了涉及滥用、欺诈等潜在有害的技能（我们仍建议安装前审查代码）。专注质量：移除了非英语描述的条目，确保信息的可用性。对于正在寻找 OpenClaw 技能的开发者来说，这里是一个更易于发现和比较工具的入口。
-
-#### xphoenix(山西) - [Github](https://github.com/hell0w0rld-litx)
-* :x: [HEIC转JPG](http://www.heic2img.top)：注重隐私的 HEIC 转换器。将 iPhone 照片转换为 JPG 格式。所有处理都在浏览器本地进行
-
-### 2026 年 2 月 5 号添加
-
-#### gellmoonly - [Twitter](https://x.com/gell_moon)
-* :white_check_mark: [Hide Reader (微软商店链接)](https://apps.microsoft.com/detail/9NWGDGRFKGG1?hl=zh-cn&gl=CN&ocid=pdpshare)：可以隐藏和仿真翻页的小说阅读器，支持txt, pdf, epub, mobi, azw, azw3, cbz等格式。也上架了 [苹果商店](https://apps.apple.com/cn/app/hide-reader/id6757635630?mt=12)
-
-#### xphoenix(山西) - [Github](https://github.com/hell0w0rld-litx)
-* :white_check_mark: [YT2Sub - YouTube 字幕提取下载工具](https://chromewebstore.google.com/detail/yt2sub-youtube-%E5%AD%97%E5%B9%95%E6%8F%90%E5%8F%96%E4%B8%8B%E8%BD%BD%E5%B7%A5%E5%85%B7/ekhefpommdifipkhbnjjegpimckjbami?hl=zh-CN&utm_source=ext_sidebar)：下载 YouTube 视频字幕（支持 TXT/SRT/VTT）
-
-#### 韩数 - [Github](https://github.com/hanshuaikang)
-* :white_check_mark: [Owl 猫头鹰](https://owl.hanshutx.com/)：小红书公众号在线敏感词检测工具。我做了半年自媒体之后才发现需要规避平台敏感词，但是之前用的工具停服了，市面上其他的需要登录或者关注他们的公众号才可以使用，于是我 vibe coding 了一个敏感词检测工具，词库是根据网上找的，精简下来有 6 万多个。用了 cloudflare 的开发者穷鬼套餐，所以每人每天限制 10 次，主要是防止第三方调接口把额度耗完大家都没得用，应该对于大多数创作者都是足够使用的了
-
-#### wang1309 - [Github](https://github.com/wang1309)
-* :white_check_mark: [fluxchat](https://fluxchat.org/)：AI 功能聚合网站，包含 AI Image、AI Music、AI Video、AI chatbot 等功能
-
-#### FrankLiBao - [Github](https://github.com/FrankLiBao)
-* :white_check_mark: [AI人生系统](https://life-system-lyart.vercel.app)：受网文"系统流"启发的 AI 游戏化个人成长平台，AI 自动派任务、经验值等级体系、六维属性雷达图 - [更多介绍](https://github.com/FrankLiBao/life-system)
-
-
-### 2026 年 2 月 3 号添加
-
-#### WRCoding - [Github](https://github.com/WRCoding)
-* :white_check_mark: [NNG](https://nicknamegeneratorforgames.top/)：输入想法，AI 生成各种类型昵称
-
-### 2026 年 2 月 2 号添加
-
-#### Ricky Lee(深圳) 
-* :white_check_mark: [AppIconKitchen](https://www.appiconkitchen.com/?utm_source=github)：最好用的免费 AI 应用图标生成器，专为开发者设计。一键导出 iOS、Android（支持自适应图标）和 Web/PWA 全平台资源，完美符合 App Store 和 Google Play 规范。
-
-#### wangerblog - [Github](https://github.com/wangerblog)
-* :white_check_mark: [家电耗电量计算器](https://www.energycalculator.online/)：帮助用户分析家庭电器耗电情况，并使用 AI 给出省电建议
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 
