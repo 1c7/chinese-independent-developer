@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 2 号添加
 
+#### Jacky - [GitHub](https://github.com/wujieli0207)
+* :white_check_mark: [Sky Stack Climb](https://skystackclimb.com)：浏览器堆方块游戏，方块左右滑动时点一下（手机点屏幕、电脑点鼠标）就放下，对齐得越准塔身越不会变窄，看能堆多高；打开网页就能玩，免费、无需注册，一局不到一分钟，可以随时重开
+
 #### 泡泡茶壶 - [GitHub](https://github.com/proproteapot)
 * :white_check_mark: [遗迹深处](https://craft.qq.com/game?id=zxwm579xzg)：像素地牢肉鸽游戏，手机和电脑双端互通，支持双人联机
 
