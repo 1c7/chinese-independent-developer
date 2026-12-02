@@ -16,6 +16,14 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 2 号添加
+
+#### WAMO 万模汇团队
+* :white_check_mark: [WAMO 万模汇](https://aiwmh.com/)：面向开发者的 AI API 中转站。已有 OpenAI 兼容 SDK 的项目，可把 Base URL 设为 https://aiwmh.com/v1，并用自己的 WAMO API Key 通过 GET /v1/models 查看账号可用模型 - [接入文档](https://aiwmh.com/docs) · [模型价格](https://aiwmh.com/pricing)
+
+#### yv1ing - [Github](https://github.com/yv1ing)
+* :white_check_mark: [SafeAgent](https://github.com/yv1ing/SafeAgent)：面向 Agent 行为管控、可自主托管的安全网关 - [更多介绍](https://github.com/yv1ing/SafeAgent/blob/main/README_zh.md)
+
 ### 2026 年 12 月 1 号添加
 
 #### hanzili - [GitHub](https://github.com/hanzili)
