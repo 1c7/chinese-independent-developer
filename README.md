@@ -101,6 +101,9 @@
 #### Face Rating Test Team - [GitHub](https://github.com/yining365)
 * :white_check_mark: [Face Rating Test](https://faceratingtest.com/)：AI 颜值测试网页（英文界面），传一张正脸自拍，免费看满分 100 的总分和对称、三庭、五眼、比例、眼部五项分数，测量线直接画在照片上；按离参考脸常见范围的远近打分，不套黄金比例；免费测试在浏览器本地计算，照片不上传、无需注册；完整文字报告一次性 $14.99，不订阅 - [打分方法](https://faceratingtest.com/methodology/)
 
+#### Wujie Li - [Github](https://github.com/wujieli0207)
+* :white_check_mark: [My Photo Slide Puzzle](https://myphotoslidepuzzle.com)：上传一张照片就生成保证有解的 3x3/4x4/5x5 滑块拼图，在浏览器里直接玩或下载 PNG 打印，无需注册、免费
+
 ### 2026 年 11 月 30 号添加
 
 #### jiusi1-cpu - [GitHub](https://github.com/jiusi1-cpu)
