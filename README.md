@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 2 号添加
 
+#### AI有两下子
+* :white_check_mark: [小豆实战蓝皮书](https://xiaodouji.com/)：豆包小豆的非官方图解教程，照着手机截图发出第一条消息，再练习设提醒、盯商品价格或整理周报。在线免费阅读，无需注册
+
 #### 气泡AI - [GitHub](https://github.com/heyu17625-glitch)
 * :white_check_mark: [气泡AI音乐工作台](https://music.qipaoai.com)：在线 AI 写歌与音频后期工作台，输入一句话或贴入歌词生成完整双版本歌曲，内置中文多音字发音检查、去高频铁皮音母带精修和两轨/四轨人声伴奏分离 - [场景指南](https://music.qipaoai.com/guides)
 * :white_check_mark: [气泡排版](https://paiban.qipaoai.com)：GB/T 9704 国标公文自动排版工具，拖入 10MB 内 TXT 或 Word 初稿自动识别四级标题，按 37/35/28/28mm 边距与标准字号实时分页预览并导出 DOCX/PDF
