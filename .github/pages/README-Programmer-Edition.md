@@ -26,6 +26,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 #### l0K1ngg - [GitHub](https://github.com/l0K1ngg)
 * :white_check_mark: [How to Train Your GPT 中文版](https://github.com/l0K1ngg/how-to-train-your-gpt-zh)：大模型入门教程，用 PyTorch 从零手写并训练一个 GPT，每行代码都有中文注释，含 LoRA/QLoRA/DPO 微调
+* :white_check_mark: [no-more-ai](https://github.com/l0K1ngg/no-more-ai)：给 Claude Code 和 Codex 用的中文界面去 AI 味技能，先修中文排版（字重、字距、中英混排、全角标点），再改「赋能」「开启新时代」这类文案、紫色渐变和 emoji 图标，附一个不靠 AI 的检测脚本给页面打分 - [在线演示](https://l0k1ngg.github.io/no-more-ai/)
 
 #### XTikAPI 团队 - [GitHub](https://github.com/xtikapi)
 * :white_check_mark: [XTikAPI](https://xtikapi.com)：面向开发者与 AI Agent 的只读社媒公开数据 API 与托管 MCP 服务，一个 API Key 统一接入抖音、小红书、TikTok、B 站、微博、快手、微信公众号/视频号、YouTube、X、Instagram、Reddit 等 19 个平台共 229 个标准化接口，免 Cookie、免自建风控，按次计费无月费、失败不扣费；配套开源 CLI、TypeScript/Python SDK、MCP Server、n8n 节点、Dify 插件与 Agent Skill（MIT） - [开源生态](https://github.com/xtikapi/xtikapi)
