@@ -7,9 +7,6 @@
 #### Jacky - [GitHub](https://github.com/wujieli0207)
 * :white_check_mark: [Sky Stack Climb](https://skystackclimb.com)：浏览器堆方块游戏，方块左右滑动时点一下（手机点屏幕、电脑点鼠标）就放下，对齐得越准塔身越不会变窄，看能堆多高；打开网页就能玩，免费、无需注册，一局不到一分钟，可以随时重开
 
-#### 泡泡茶壶 - [GitHub](https://github.com/proproteapot)
-* :white_check_mark: [遗迹深处](https://craft.qq.com/game?id=zxwm579xzg)：像素地牢肉鸽游戏，手机和电脑双端互通，支持双人联机
-
 #### hehehai - [GitHub](https://github.com/hehehai)
 * :white_check_mark: [纸上谈兵 Paper Generals](https://papergenerals.com/zh)：在笔记本纸上下中国象棋和国际象棋，免注册：和电脑（四档难度）或用链接约朋友对弈，跟着配音课程从零学，每天一道题，能打印纸棋盘，还能自己画棋子；中英双语 - [源码（Apache-2.0）](https://github.com/hehehai/papergenerals)
 
