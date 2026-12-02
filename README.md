@@ -62,6 +62,9 @@
 #### Face Rating Test Team - [GitHub](https://github.com/yining365)
 * :white_check_mark: [Face Rating Test](https://faceratingtest.com/)：AI 颜值测试网页（英文界面），传一张正脸自拍，免费看满分 100 的总分和对称、三庭、五眼、比例、眼部五项分数，测量线直接画在照片上；按离参考脸常见范围的远近打分，不套黄金比例；免费测试在浏览器本地计算，照片不上传、无需注册；完整文字报告一次性 $14.99，不订阅 - [打分方法](https://faceratingtest.com/methodology/)
 
+#### deanjo - [GitHub](https://github.com/deanjo)
+* :white_check_mark: [Settlement Split](https://settlement-split.netlify.app/)：给两位合伙人用的离线分账工具，导入已核实的结算流水，将退款和费用计入净额，再按约定比例分账并导出明细。网页可用虚构数据试算，离线完整版一次性 12 美元
+
 ### 2026 年 11 月 30 号添加
 
 #### jiusi1-cpu - [GitHub](https://github.com/jiusi1-cpu)
