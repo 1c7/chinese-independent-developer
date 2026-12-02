@@ -29,6 +29,9 @@
 #### aiXis - [GitHub](https://github.com/aixisstudio)
 * :white_check_mark: [Wiretap](https://github.com/aixisstudio/Wiretap)：开源跨平台防火墙与实时网络监控工具，独特之处是将出站流量与你是否在电脑前关联：你在打字时上传 5MB 是 IDE 行为，你离开 6 小时后同样的 5MB 就是别的东西在以你的名义行动。含进程流量 DNA 漂移检测、GeoIP 全离线、零遥测，界面支持简体中文
 
+#### fendouai - [GitHub](https://github.com/fendouai)
+* :white_check_mark: [BotsTest](https://botstest.com/)：机器人与具身智能资源网站，浏览人形、四足和机械臂的机型及带来源链接的规格，也可按任务查找模型、数据集和评测基准。浏览目录无需注册
+
 #### AI有两下子
 * :white_check_mark: [小豆实战蓝皮书](https://xiaodouji.com/)：豆包小豆的非官方图解教程，照着手机截图发出第一条消息，再练习设提醒、盯商品价格或整理周报。在线免费阅读，无需注册
 
