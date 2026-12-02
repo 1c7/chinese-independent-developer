@@ -26,8 +26,14 @@
 
 ### 2026 年 12 月 2 号添加
 
-#### aiXis - [GitHub](https://github.com/aixisstudio)
-* :white_check_mark: [Wiretap](https://github.com/aixisstudio/Wiretap)：开源跨平台防火墙与实时网络监控工具，独特之处是将出站流量与你是否在电脑前关联：你在打字时上传 5MB 是 IDE 行为，你离开 6 小时后同样的 5MB 就是别的东西在以你的名义行动。含进程流量 DNA 漂移检测、GeoIP 全离线、零遥测，界面支持简体中文
+#### Ryan
+* :white_check_mark: [magi-2](https://magi-2.to/)：主打 Magi-2 模型的 AI 视频生成网站
+
+#### Equalang 团队 - [Github](https://github.com/equalang-ai)
+* :white_check_mark: [意扣 Equalang](https://equalang.com/zh-CN)：多模态双语对照翻译工具，保留原版表格、公式与多栏排版翻译 PDF/Word/PPT/Excel/EPUB 文档，支持网页与 YouTube/B站等 36 个视频平台双语字幕、Zotero 7/8 文献翻译插件及会议通话实时同传；注册赠 200 积分免费体验，按一次性积分包付费永不过期 - [Zotero 插件（开源）](https://github.com/equalang/equalang-zotero-plugin)
+
+#### guyun - [Github](https://github.com/guyunsay)
+* :white_check_mark: [youres.im](https://youres.im/)：中文 eSIM 选购导航，按用途、网络出口和号码归属筛选流量卡和号码卡，收录一百多张，价格和接码情况注明出处，免费无需注册
 
 #### fendouai - [GitHub](https://github.com/fendouai)
 * :white_check_mark: [BotsTest](https://botstest.com/)：机器人与具身智能资源网站，浏览人形、四足和机械臂的机型及带来源链接的规格，也可按任务查找模型、数据集和评测基准。浏览目录无需注册
@@ -77,6 +83,7 @@
 
 #### MakermingOne - [GitHub](https://github.com/MakermingOne)
 * :white_check_mark: [Santa Drawer](https://santadrawer.com/)：Secret Santa 礼物交换抽签工具，支持 2–100 人、单向或双向排除规则，并为每位参与者生成单独的分配链接；组织者可跟踪邀请发送状态、保存抽签备份。免费，无需账号或收集参与者邮箱
+* :white_check_mark: [Advent Calendar for Friends](https://adventcalendarforfriends.app/)：免费的朋友圣诞倒数日历，创建 24 格线上日历并分享链接，让朋友留下节日短笺，12 月 1 日至 24 日按日期打开；无需注册或安装
 
 #### Ryan
 * :white_check_mark: [Minimax H3 Image](https://minimaxh3image.dev/)：主打 MiniMax H3 Image 模型生成的 AI 图片站

@@ -18,6 +18,12 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 2 号添加
 
+#### aiXis - [GitHub](https://github.com/aixisstudio)
+* :white_check_mark: [Wiretap](https://github.com/aixisstudio/Wiretap)：开源跨平台防火墙与实时网络监控工具，独特之处是将出站流量与你是否在电脑前关联：你在打字时上传 5MB 是 IDE 行为，你离开 6 小时后同样的 5MB 就是别的东西在以你的名义行动。含进程流量 DNA 漂移检测、GeoIP 全离线、零遥测，界面支持简体中文
+
+#### WorldRouter 团队
+* :white_check_mark: [WorldRouter](https://www.worldrouter.ai)：多模型 AI API 网关，一个 Key 调用 GPT、Claude、Gemini、DeepSeek、GLM 等文本模型以及图片和视频模型；兼容 OpenAI 和 Anthropic 两种接口格式，Claude Code 等工具改 base_url 和 key 即可使用，按量计费，支持微信支付和支付宝充值 - [接入文档](https://www.worldrouter.ai/docs)
+
 #### l0K1ngg - [GitHub](https://github.com/l0K1ngg)
 * :white_check_mark: [How to Train Your GPT 中文版](https://github.com/l0K1ngg/how-to-train-your-gpt-zh)：大模型入门教程，用 PyTorch 从零手写并训练一个 GPT，每行代码都有中文注释，含 LoRA/QLoRA/DPO 微调
 
@@ -31,9 +37,6 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 * :white_check_mark: [SafeAgent](https://github.com/yv1ing/SafeAgent)：面向 Agent 行为管控、可自主托管的安全网关 - [更多介绍](https://github.com/yv1ing/SafeAgent/blob/main/README_zh.md)
 
 ### 2026 年 12 月 1 号添加
-
-#### WorldRouter 团队
-* :white_check_mark: [WorldRouter](https://www.worldrouter.ai)：多模型 AI API 网关，一个 Key 调用 GPT、Claude、Gemini、DeepSeek、GLM 等文本模型以及图片和视频模型；兼容 OpenAI 和 Anthropic 两种接口格式，Claude Code 等工具改 base_url 和 key 即可使用，按量计费，支持微信支付和支付宝充值 - [接入文档](https://www.worldrouter.ai/docs)
 
 #### hanzili - [GitHub](https://github.com/hanzili)
 * :white_check_mark: [ca-cra-gst34-hst-qst-quick-method-cli](https://github.com/hanzili/ca-cra-gst34-hst-qst-quick-method-cli)：加拿大 CRA GST34 / HST（含新斯科舍省 14%）与魁北克 QST FPZ-500-V 命令行计算与核对工具，支持 50% 餐饮及 $37K 乘用车 ITC 上限、RC4058 Quick Method 对比、$30K 小供应商阈值监控、BN Luhn 校验与 $0.00 借贷平衡总账分录；Node.js 零依赖、43 项自动化测试、MIT 开源 - [在线工作台](https://canadagst.hanzilla.co)
