@@ -26,6 +26,28 @@
 
 ### 2026 年 12 月 2 号添加
 
+#### 气泡AI - [GitHub](https://github.com/heyu17625-glitch)
+* :white_check_mark: [气泡AI音乐工作台](https://music.qipaoai.com)：在线 AI 写歌与音频后期工作台，输入一句话或贴入歌词生成完整双版本歌曲，内置中文多音字发音检查、去高频铁皮音母带精修和两轨/四轨人声伴奏分离 - [场景指南](https://music.qipaoai.com/guides)
+* :white_check_mark: [气泡排版](https://paiban.qipaoai.com)：GB/T 9704 国标公文自动排版工具，拖入 10MB 内 TXT 或 Word 初稿自动识别四级标题，按 37/35/28/28mm 边距与标准字号实时分页预览并导出 DOCX/PDF
+
+#### deanjo - [GitHub](https://github.com/deanjo)
+* :white_check_mark: [Settlement Split](https://settlement-split.netlify.app/)：给两位合伙人用的离线分账工具，导入已核实的结算流水，将退款和费用计入净额，再按约定比例分账并导出明细。网页可用虚构数据试算，离线完整版一次性 12 美元
+
+#### Wujie Li - [Github](https://github.com/wujieli0207)
+* :white_check_mark: [My Photo Slide Puzzle](https://myphotoslidepuzzle.com)：上传一张照片就生成保证有解的 3x3/4x4/5x5 滑块拼图，在浏览器里直接玩或下载 PNG 打印，无需注册、免费
+
+#### saralaaga - [GitHub](https://github.com/saralaaga)
+* :white_check_mark: [Taskstick](https://taskstick.com)：Mac 原生待办清单应用，直接读你自己 Markdown 笔记里的 `- [ ]` 勾选行变成可勾选任务清单，在 App 里打勾会把 `- [ ]` 写回原文件；不需要另开一个待办应用，也不用迁移数据；macOS 13 及以上，Apple 芯片与 Intel 通用；本地功能永久免费，无需注册账号（界面为英文） - [下载与说明](https://taskstick.com/download)
+
+#### 周伟源 - [Github](https://github.com/ayithub)
+* :white_check_mark: [Uyo](https://uyo.io/)：浏览器里的 AI 图像与视频创作工作室，支持文生图、图片编辑、高清放大、去背景，以及文生视频和图生视频；生成前显示预估积分消耗，按一次性积分包付费（$9 起）
+
+#### TalkWIthKeyboard - [GitHub](https://github.com/TalkWIthKeyboard)
+* :white_check_mark: [arc-next](https://talkwithkeyboard.github.io/arc-next/)：Arc 要停运了，装上这个 Chrome 扩展，就能在 Chrome 原生垂直标签页上继续用 Favorites、Spaces 和 ⌘T 命令栏，还能导入 Arc 侧边栏，免费无需注册 - [源码（MIT）](https://github.com/TalkWIthKeyboard/arc-next)
+
+#### 小明 - [Github](https://github.com/xiaomingio)
+* :white_check_mark: [Ego Space Switcher](https://github.com/xiaomingio/ego-space-switcher/releases/latest)：免费开源的 macOS 菜单栏工具，在 Ego Lite 浏览器左侧按 Profile 分组展示 Space，支持一键切换、新建和批量关闭；需安装 Ego Lite 浏览器，支持 macOS 14 及以上版本 - [GitHub 仓库](https://github.com/xiaomingio/ego-space-switcher)
+
 #### 铁板神数研究社区 - [GitHub](https://github.com/tiebanshenshuapp-bot/tiebanshenshu)
 * :white_check_mark: [铁板神数公开研究知识库](https://tiebanshenshuapp-bot.github.io/tiebanshenshu/)：传统术数考证型知识库，四语（简/港/台/英）各 13 页，每个说法都标注证据层级——哪些是古籍原文、哪些只是师传、哪些至今无解。另附 7 个浏览器内小工具（干支换算、六十甲子、术语查询、条文编号格式校验、文献引用生成、繁简对照、干支关系），打开即用，不注册、不上传数据
 
@@ -55,15 +77,6 @@
 
 ### 2026 年 12 月 1 号添加
 
-#### 小明 - [Github](https://github.com/xiaomingio)
-* :white_check_mark: [Ego Space Switcher](https://github.com/xiaomingio/ego-space-switcher/releases/latest)：免费开源的 macOS 菜单栏工具，在 Ego Lite 浏览器左侧按 Profile 分组展示 Space，支持一键切换、新建和批量关闭；需安装 Ego Lite 浏览器，支持 macOS 14 及以上版本 - [GitHub 仓库](https://github.com/xiaomingio/ego-space-switcher)
-
-#### TalkWIthKeyboard - [GitHub](https://github.com/TalkWIthKeyboard)
-* :white_check_mark: [arc-next](https://talkwithkeyboard.github.io/arc-next/)：Arc 要停运了，装上这个 Chrome 扩展，就能在 Chrome 原生垂直标签页上继续用 Favorites、Spaces 和 ⌘T 命令栏，还能导入 Arc 侧边栏，免费无需注册 - [源码（MIT）](https://github.com/TalkWIthKeyboard/arc-next)
-
-#### saralaaga - [GitHub](https://github.com/saralaaga)
-* :white_check_mark: [Taskstick](https://taskstick.com)：Mac 原生待办清单应用，直接读你自己 Markdown 笔记里的 `- [ ]` 勾选行变成可勾选任务清单，在 App 里打勾会把 `- [ ]` 写回原文件；不需要另开一个待办应用，也不用迁移数据；macOS 13 及以上，Apple 芯片与 Intel 通用；本地功能永久免费，无需注册账号（界面为英文） - [下载与说明](https://taskstick.com/download)
-
 #### Yu - [GitHub](https://github.com/IdealistYu)
 * :white_check_mark: [城市制霸](https://china.loveyou.moe)：中国城市足迹地图，标记去过的 370 座城市，生成可分享的「制霸图」和链接 - [源码（MIT）](https://github.com/IdealistYu/china-ex-city)
 
@@ -80,7 +93,6 @@
 #### 周伟源 - [Github](https://github.com/ayithub)
 * :white_check_mark: [imov.dev](https://imov.dev/)：AI 创作平台，几秒内生成视频、图片和音乐，支持文生图、图生图、文生视频、图生视频和 AI 音乐，提供商用授权，按量付费无需月订阅
 * :white_check_mark: [vynyo.com](https://vynyo.com/)：浏览器端 AI 创意工作台，支持虚拟发型与发色预览、AI 人像、图像生成与编辑、商品摄影、图片翻译，以及文生视频和图生视频；注册可获免费试用积分，另有付费积分包与月付/年付订阅
-* :white_check_mark: [Uyo](https://uyo.io/)：浏览器里的 AI 图像与视频创作工作室，支持文生图、图片编辑、高清放大、去背景，以及文生视频和图生视频；生成前显示预估积分消耗，按一次性积分包付费（$9 起）
 
 #### SinMirror
 * :white_check_mark: [SinMirror](https://sinmirror.com/)：免费网页情境测验，在 14 或 21 道日常两难题中作出选择，用得分最高的两项倾向生成一张可保存的角色卡。共 42 种组合，支持中文，无需注册
@@ -101,17 +113,7 @@
 #### Face Rating Test Team - [GitHub](https://github.com/yining365)
 * :white_check_mark: [Face Rating Test](https://faceratingtest.com/)：AI 颜值测试网页（英文界面），传一张正脸自拍，免费看满分 100 的总分和对称、三庭、五眼、比例、眼部五项分数，测量线直接画在照片上；按离参考脸常见范围的远近打分，不套黄金比例；免费测试在浏览器本地计算，照片不上传、无需注册；完整文字报告一次性 $14.99，不订阅 - [打分方法](https://faceratingtest.com/methodology/)
 
-#### Wujie Li - [Github](https://github.com/wujieli0207)
-* :white_check_mark: [My Photo Slide Puzzle](https://myphotoslidepuzzle.com)：上传一张照片就生成保证有解的 3x3/4x4/5x5 滑块拼图，在浏览器里直接玩或下载 PNG 打印，无需注册、免费
-
-#### deanjo - [GitHub](https://github.com/deanjo)
-* :white_check_mark: [Settlement Split](https://settlement-split.netlify.app/)：给两位合伙人用的离线分账工具，导入已核实的结算流水，将退款和费用计入净额，再按约定比例分账并导出明细。网页可用虚构数据试算，离线完整版一次性 12 美元
-
 ### 2026 年 11 月 30 号添加
-
-#### 气泡AI - [GitHub](https://github.com/heyu17625-glitch)
-* :white_check_mark: [气泡AI音乐工作台](https://music.qipaoai.com)：在线 AI 写歌与音频后期工作台，输入一句话或贴入歌词生成完整双版本歌曲，内置中文多音字发音检查、去高频铁皮音母带精修和两轨/四轨人声伴奏分离 - [场景指南](https://music.qipaoai.com/guides)
-* :white_check_mark: [气泡排版](https://paiban.qipaoai.com)：GB/T 9704 国标公文自动排版工具，拖入 10MB 内 TXT 或 Word 初稿自动识别四级标题，按 37/35/28/28mm 边距与标准字号实时分页预览并导出 DOCX/PDF
 
 #### jiusi1-cpu - [GitHub](https://github.com/jiusi1-cpu)
 * :white_check_mark: [轻录 QingLu](https://github.com/jiusi1-cpu/QingLu/releases/tag/v1.1.0)：约 271 KiB 的离线安卓录屏工具，用硬件编码录制手机或平板画面，悬浮胶囊可查看时长和两步确认停录，录像保存在本机 - [源码（MIT）](https://github.com/jiusi1-cpu/QingLu)
