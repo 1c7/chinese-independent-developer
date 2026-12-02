@@ -577,7 +577,7 @@
 ### 2026 年 11 月 18 号添加
 
 #### 红鸦团队
-* :white_check_mark: [红鸦 AI](https://hy.ithinkai.cn/)：给小红书运营和电商商家使用的网页版图文工具，输入主题或上传商品实拍图，先核对标题、正文与每页配图大纲，再批量生成图片；生成按账号积分计费
+* :white_check_mark: [红鸦 AI](https://hy.ithinkai.cn/)：给小红书运营和电商商家使用的网页版图文工具，支持用主题或商品实拍图批量生成标题、正文和配图，按积分计费。静态图文做好后可生成手机发布码，扫码将图文带入小红书 App 编辑页，由用户确认发布，发布码 7 天有效。[手机码教程](https://hy.ithinkai.cn/guides/mobile-publish)
 
 #### Ldmts
 * :white_check_mark: [AI Pet Meme](https://aipetmeme.org/)：宠物梗视频工具，一张猫或狗的照片即可生成跳舞、唱歌、说话或反应类的带声音短视频
