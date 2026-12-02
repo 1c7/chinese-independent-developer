@@ -104,6 +104,9 @@
 #### Wujie Li - [Github](https://github.com/wujieli0207)
 * :white_check_mark: [My Photo Slide Puzzle](https://myphotoslidepuzzle.com)：上传一张照片就生成保证有解的 3x3/4x4/5x5 滑块拼图，在浏览器里直接玩或下载 PNG 打印，无需注册、免费
 
+#### deanjo - [GitHub](https://github.com/deanjo)
+* :white_check_mark: [Settlement Split](https://settlement-split.netlify.app/)：给两位合伙人用的离线分账工具，导入已核实的结算流水，将退款和费用计入净额，再按约定比例分账并导出明细。网页可用虚构数据试算，离线完整版一次性 12 美元
+
 ### 2026 年 11 月 30 号添加
 
 #### 气泡AI - [GitHub](https://github.com/heyu17625-glitch)
