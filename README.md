@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 3 号添加
 
+#### xiaohou31549 - [GitHub](https://github.com/xiaohou31549)
+* :white_check_mark: [Bible Buzzer](https://biblebuzzer.com/zh?utm_source=github&utm_medium=referral&utm_campaign=backlink)：圣经问答游戏，打开就玩、每题附经文出处与经文原文，收录 560+ 道题，支持按难度/主题筛选、每日挑战和题单打印；支持英文与简繁中文，免费无需注册
+
 #### momu - [GitHub](https://github.com/momu-2016)
 * :white_check_mark: [翻盘吧](https://fanpanba.com)：多网盘公开学习资料检索站，按考研、公考、考证、编程、AI、电子书和办公模板 8 个专题聚合夸克、UC、百度、迅雷分享，支持单盘筛选与链接巡检验活，搜索浏览免注册，获取链接需经配套纯本地离线微信小程序「轻效文本工具箱」核验（验一次管 7 天） - [专题目录](https://fanpanba.com/topics)
 
