@@ -24,6 +24,11 @@
 
 ## 3. 项目列表
 
+### 2026 年 12 月 3 号添加
+
+#### xiaohou31549 - [GitHub](https://github.com/xiaohou31549)
+* :white_check_mark: [Bible Buzzer](https://biblebuzzer.com/zh?utm_source=github&utm_medium=referral&utm_campaign=backlink)：圣经问答游戏，打开就玩、每题附经文出处与经文原文，收录 560+ 道题，支持按难度/主题筛选、每日挑战和题单打印；支持英文与简繁中文，免费无需注册
+
 ### 2026 年 12 月 2 号添加
 
 #### Ryan
