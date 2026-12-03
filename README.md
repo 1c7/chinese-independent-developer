@@ -26,8 +26,38 @@
 
 ### 2026 年 12 月 3 号添加
 
-#### xiaohou31549 - [GitHub](https://github.com/xiaohou31549)
-* :white_check_mark: [Bible Buzzer](https://biblebuzzer.com/zh?utm_source=github&utm_medium=referral&utm_campaign=backlink)：圣经问答游戏，打开就玩、每题附经文出处与经文原文，收录 560+ 道题，支持按难度/主题筛选、每日挑战和题单打印；支持英文与简繁中文，免费无需注册
+#### yasuperstar8 - [GitHub](https://github.com/yasuperstar8)
+* :white_check_mark: [青龙知序](https://guanjiradar.cn/)：中文访谈观点库，从长访谈里提炼有出处的观点、原因与未来判断，可按人物、专题和访谈检索，嘉宾观点与 AI 分析分开标注
+
+#### 阿姨字典（上海） - [官网](https://ayizidian.com) / [GitHub 开源数据](https://github.com/malaodeng/china-homecare-open-index)
+* :white_check_mark: [阿姨字典（Ayizidian）](https://ayizidian.com)：面向普通家庭的家政信息与免费工具站，非中介、不抽佣、不卖排名：可查脱敏在岗阿姨简历与服务历史、重点城市报价、家政工资计算器（含 2026 年法定 13 天三薪与请假扣薪）、四工种面试题库和合同自查清单
+
+#### Hongpeng Chen - [GitHub](https://github.com/yuukiLike)
+* :white_check_mark: [Violin Fingering: Sheet Music](https://a442.org/)：在 iPhone 或 iPad 上读小提琴谱，音符旁会显示建议用哪根弦、第几指，能放慢速度练同一句；仅美国、日本 App Store 上架，美区 US$4.99、日区免费下载，导入自己的乐谱和使用完整曲库需另购 - [两小节原创教师练习](https://a442.org/teachers)
+
+#### Jonathon Lee - [Github](https://github.com/YaokunLee)
+* :white_check_mark: [Map Animation Studio](https://map-animation.com/)：浏览器里的地图动画编辑器，在地图上画出旅行路线，在时间轴上调整线路和镜头，导出视频，可用中文操作 - [伦敦到巴黎的图文教程](https://map-animation.com/zh/guides/animate-a-route)
+
+#### Simon Zhao - [GitHub](https://github.com/zty5678)
+* :white_check_mark: [MiniMax H3 Image](https://minimaxh3img.com/)：在线 MiniMax H3 Image 图像生成站，可用文字提示词或最多 16 张参考图在浏览器里出图和改图，新账号赠送 10 积分
+* :white_check_mark: [Imgstyler](https://imgstyler.com/)：AI 图像生成和编辑工作室，用提示词、参考图和可复用风格出图，支持 GPT Image 2.6 和 Nano Banana
+
+#### Jiguang - [Github](https://github.com/indielucas)
+* :white_check_mark: [December Postroom](https://decomyadvent.me/)：和朋友一起填的在线圣诞日历，分享一条链接后朋友在 24 扇门后留言，到对应日期才能打开读那封密信；免费无需注册
+* :white_check_mark: [NYC Parade Guide](https://nycparadeguide.com/)：梅西感恩节游行路线的可打印地图，按九段标注开放的街边人行道与每段的地铁走法；2027 年路线未公布，页面按 2026 年路线整理
+
+#### ikunjun - [GitHub](https://github.com/ikunjun)
+* :white_check_mark: [SlideFromPDF](https://slidefrompdf.top/)：在线把 PDF 转成 PPTX，适合只有 PDF 时修改演示文稿；可预览和下载转换结果，无需注册，公测期间免费下载，公开了源文件和复测步骤，能检查标题、表格和图表数字能否编辑，也展示了纯图片页的转换限制 - [中文实测](https://slidefrompdf.top/guides/pdf-to-powerpoint-converter-test/zh-cn)
+
+#### xiaogongju68 - [Github](https://github.com/xiaogongju68)
+* :white_check_mark: [pdf极速转换工具](https://github.com/xiaogongju68/pdf-speed-converter)：在自己电脑上处理 PDF 的 Windows 工具，转换、合并、压缩全部本地完成，文件不上传；试用版处理每文件前 3 页，永久版 68 元一次买断，24 小时版 10 元
+* :white_check_mark: [音频转文字](https://github.com/xiaogongju68/audio-to-text)：在自己电脑上把录音、会议和课程音频转成文字的 Windows 工具，音频不上传，歌曲可生成带时间的 SRT 歌词；试用版转写每文件前 2 分钟，永久版 68 元一次买断，24 小时版 10 元
+
+#### 小码
+* :white_check_mark: [销售日报月报｜Power Query 一键刷新](https://xmbu.net/shop/resource/2128327306244579330)：桌面 Excel 销售报表模板，把七列订单明细贴入后一次刷新更新日报、月报、客单价和每月热销商品前十；9.90 元买断，商品页可免费下载两条虚构订单的刷新自检样张，已在 Windows 桌面 Excel 验证
+
+#### SylarLong - [GitHub](https://github.com/SylarLong)
+* :white_check_mark: [ziwei.pub](https://ziwei.pub)：基于 iztro 引擎的紫微斗数在线排盘与分析应用，提供星盘交互、飞星连线与运限推演
 
 #### momu - [GitHub](https://github.com/momu-2016)
 * :white_check_mark: [翻盘吧](https://fanpanba.com)：多网盘公开学习资料检索站，按考研、公考、考证、编程、AI、电子书和办公模板 8 个专题聚合夸克、UC、百度、迅雷分享，支持单盘筛选与链接巡检验活，搜索浏览免注册，获取链接需经配套纯本地离线微信小程序「轻效文本工具箱」核验（验一次管 7 天） - [专题目录](https://fanpanba.com/topics)
@@ -4492,64 +4522,6 @@
 
 #### sonicker(上海) - [GitHub](https://github.com/cursorzephyr002-lgtm)
 * :white_check_mark: [Sonicker](https://www.sonicker.com)：AI 语音克隆平台，3 秒克隆任何声音，完美保留情感和口音。支持中英日韩等 10 种语言的语音合成，提供 50+ 预设声音库和 AI 声音设计功能，免费开始使用。
-
-### 2026 年 2 月 26 号添加
-
-#### Cyan (北京) - [Github](https://github.com/ShaodongDev)
-* :white_check_mark: [UN招聘网](https://unzhaopin.com/)：🇺🇳 联合国招聘信息聚合网站，给大家**出海**多提供一条路径。我改进了官方的 UI 、做了岗位职称等翻译、嵌入了 AI 驱动的 JD 详情页、支持中英双语，方便中文母语者申请联合国相关的工作
-
-#### lkunxyz - [Github](https://github.com/lkunxyz)
-* :white_check_mark: [Seadance 2.0 AI](https://seedance2.so)：由 Seedance 2.0 驱动的创作平台，整合全球顶尖模型，通过统一积分系统为创作者、营销人员和机构提供影院级 1080p 视频制作（含同步音频）、导演级逐帧剪辑和高保真图像生成服务。
-
-#### sherlockouo(成都)
-*  :white_check_mark: [LeafResume](https://leaf-resume.com/)：LeafResume 极简·高效·性价比之王，专注于简历编写导出，考研复试、校招、社招跳槽找工作必备！Leaf-Resume 专注极简高效，内置 AI 深度润色与分享、评论Review 功能，助你精准击中 HR 痛点。免费版支持无水印导出，随时随地开启专业排版。🔥 宠粉福利：仅需 9.9 元即可上手 Pro 全功能，解锁 AI 深度优化，这一波性价比真绝了！
-
-### 2026 年 2 月 25 号添加
-
-#### elng12(柳州)
-*  :white_check_mark: [Pinpoint Answer Today](https://pinpointanswertoday.app/)：Pinpoint Answer Today 是你每日快速了解 LinkedIn Pinpoint 的指南。我们会发布经过核实的今日 Pinpoint 答案，并提供简短清晰的解析，让你几秒钟就能拿到答案、保持连胜——就算今天的 Pinpoint 有点难也不怕
-
-#### Reake(上海)
-* :white_check_mark: [SVGView](https://svgview.com/?utm_source=github)：SVG 查看、压缩、格式转换工具，全程浏览器本地处理，不上传文件  
-
-#### Cyan(北京) - [Github](https://github.com/ShaodongDev)
-* :white_check_mark: [NewTool.site](https://newtool.site/)：AI 驱动的工具导航站和收录平台，帮助初创工具增加 DR、被看到 - [更多介绍](https://newtool.site/about)
-
-### 2026 年 2 月 24 号添加
-#### mickey(杭州) - [github](https://github.com/mymickey/kidblocker)
-* :white_check_mark: [KidBlocker](https://kidblocker.com)：我家孩子看 YouTube 的时间太长了，所以我想找个浏览器扩展（browser extension）来屏蔽它。在 Chrome 网上应用店没找到满意的，我就自己做了一个——在这里分享出来，看看能不能帮到其他人。
-
-### 2026 年 2 月 23 号添加
-#### jjleng(美国) - [Github](https://github.com/jjleng)
-* :white_check_mark: [Gliss](https://gliss.pro)：AI Music Agent，用于歌曲生成、翻唱、MIDI 编辑、母带处理与封面艺术；可生成免版税人声与伴奏，并支持精确分轨/元素提取。
-
-#### my19940202(上海) - [Github](https://github.com/my19940202)
-* :white_check_mark: [Download Pilot - 自动整理下载 + 智能命名插件](https://www.downloadpilot.top/zh)：Chrome 扩展：按文件类型自动把下载整理进文件夹，并支持按照网页上下文 乱码/哈希文件名变成可读名称，让下载夹整洁、好找、可搜索
-
-
-### 2026 年 2 月 21 号添加
-
-#### Remember(HangZhou) - [Github](https://github.com/wuqinqiang)
-* :white_check_mark: [Reloop - AI 转录英语，日语，韩语，法语，德语等(iOS)](https://apps.apple.com/cn/app/reloop-ai%E8%BD%AC%E5%BD%95%E4%B8%8E%E9%87%8D%E5%A4%8D/id6752853818)：多语言听力 App，支持导入 Podcast，YouTube 的链接，提供双语字幕，跟读练习，深入解析句子结构等功能。支持把文本材料合成音频听力材料，同时用户可以用自然语言描述的方式快速导入相关的 YouTube 视频
-
-### 2026 年 2 月 20 号添加
-
-#### HuzefaUsama25 - [Github](https://github.com/HuzefaUsama25)
-* :x: [FaceFinder](https://facefinder.id/)：AI 人脸搜索和反向图像搜索工具
-
-#### nanobanana-co - [Github](https://github.com/nanobanana-co)
-* :white_check_mark: [Seadance AI](https://seadanceai.net)：视频与图像生成平台（由 Seedance 2.0 驱动），整合全球领先 AI 模型到统一工作流程，通过专为创作者、营销人员和机构设计的单一积分系统，可生成影院级 1080p 视频（自带同步音频），用导演级剪辑逐帧优化画面，并创作高保真图像。
-
-### 2026 年 2 月 19 号添加
-
-#### BC - [Github](https://github.com/cwingho)
-* :white_check_mark: [粵語拼音網](https://cantonesepinyin.com/)：專業粵語拼音轉換工具，即時將中文轉換為標準粵拼
-
-#### yaowei - [GitHub](https://github.com/lumian2015)
-* :white_check_mark: [MotionSeed](https://seedance-2.video)：AI 视频生成平台，聚合 Sora 2、Veo 3.1、Seedance 2.0 等多个主流 AI 视频模型，支持文字生成视频、图片生成视频，无需分别注册各平台账号，注册即送免费额度。
-
-#### iamouyang21
-* :white_check_mark: [Graffiti Generator](https://graffitigenerator.io)：生成涂鸦艺术，旨在降低涂鸦创作的门槛。它结合了 AI 绘画生成与传统的字体设计功能，让用户无需任何绘画基础，也能在几秒钟内创造出专业级的涂鸦作品。
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 

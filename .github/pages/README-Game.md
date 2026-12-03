@@ -2,6 +2,23 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 3 号添加
+
+#### Jiguang - [Github](https://github.com/indielucas)
+* :white_check_mark: [Spike Evolved Codes](https://spikeevolvedcodes.com/)：Volleyball Spike Evolved 的 Roblox 兑换码整理页，对照创作者页面核对代码拼写，按日期对比奖励记录与代码变更并标注来源
+* :white_check_mark: [Play Loop Fence](https://playloopfence.com/)：浏览器里的闭环连线谜题，在 5×5、7×7、10×10 棋盘上把深色线索连成一个闭环，可发链接让朋友挑战同一道题，免费
+* :white_check_mark: [Heavenly Virtues Test](https://heavenlyvirtuesquiz.com/)：英文七美德测验，七个日常情境各选一个回答，约两分钟测出你偏向哪种美德；免费无需注册
+* :white_check_mark: [Minecraft Unblocked](https://minecraft-unblocked.com/)：免下载的 Minecraft 网页版入口，汇总可在线游玩的浏览器版本与网页多人服务器
+* :white_check_mark: [Slotbound Guide](https://slotbound.online/)：Slotbound 攻略站，对比五个初始单位、印记与进阶路线，整理 Hard 模式构筑和版本改动，可按手头单位查询
+* :white_check_mark: [One More Lawn Guide](https://onemorelawn.online/)：One More Lawn 攻略站，讲怎么开局修剪草坪、六人联机和地图编辑器用法，整理 Steam 创意工坊上的自定义地图
+* :white_check_mark: [DPS: Desktop Pension Squad Wiki](https://dpswiki.com/)：DPS: Desktop Pension Squad 非官方 wiki，整理优先培养的英雄、Engraving 节点里程碑、卡关点、Steam 市场规则与成就条件
+* :white_check_mark: [Cork7](https://cork7.lol/)：浏览器里的滑雪与单板游戏，可免费免登录玩单人模式，在 The Yard 选线路或在 Big Air 练大跳，结束后回放最佳一局
+* :white_check_mark: [PicklePine](https://picklepine.com/)：3D 圣诞树上的寻物游戏，转动圣诞树找出藏起来的挂饰，再把新的藏点或祝福发给朋友接力；免费免注册
+* :white_check_mark: [Folk Valley Wiki](https://folkvalley.wiki/)：Folk Valley / Huss Valley 梗与 Roblox 游戏的资料站，梗背景、游玩攻略和兑换码分页整理，每页标注最后核对日期
+
+#### xiaohou31549 - [GitHub](https://github.com/xiaohou31549)
+* :white_check_mark: [Bible Buzzer](https://biblebuzzer.com/zh?utm_source=github&utm_medium=referral&utm_campaign=backlink)：圣经问答游戏，打开就玩、每题附经文出处与经文原文，收录 560+ 道题，支持按难度/主题筛选、每日挑战和题单打印；支持英文与简繁中文，免费无需注册
+
 ### 2026 年 12 月 2 号添加
 
 #### Jacky - [GitHub](https://github.com/wujieli0207)

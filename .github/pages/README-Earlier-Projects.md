@@ -6,6 +6,63 @@
 
 ---
 
+### 2026 年 2 月 26 号添加
+
+#### Cyan (北京) - [Github](https://github.com/ShaodongDev)
+* :white_check_mark: [UN招聘网](https://unzhaopin.com/)：🇺🇳 联合国招聘信息聚合网站，给大家**出海**多提供一条路径。我改进了官方的 UI 、做了岗位职称等翻译、嵌入了 AI 驱动的 JD 详情页、支持中英双语，方便中文母语者申请联合国相关的工作
+
+#### lkunxyz - [Github](https://github.com/lkunxyz)
+* :white_check_mark: [Seadance 2.0 AI](https://seedance2.so)：由 Seedance 2.0 驱动的创作平台，整合全球顶尖模型，通过统一积分系统为创作者、营销人员和机构提供影院级 1080p 视频制作（含同步音频）、导演级逐帧剪辑和高保真图像生成服务。
+
+#### sherlockouo(成都)
+*  :white_check_mark: [LeafResume](https://leaf-resume.com/)：LeafResume 极简·高效·性价比之王，专注于简历编写导出，考研复试、校招、社招跳槽找工作必备！Leaf-Resume 专注极简高效，内置 AI 深度润色与分享、评论Review 功能，助你精准击中 HR 痛点。免费版支持无水印导出，随时随地开启专业排版。🔥 宠粉福利：仅需 9.9 元即可上手 Pro 全功能，解锁 AI 深度优化，这一波性价比真绝了！
+
+### 2026 年 2 月 25 号添加
+
+#### elng12(柳州)
+*  :white_check_mark: [Pinpoint Answer Today](https://pinpointanswertoday.app/)：Pinpoint Answer Today 是你每日快速了解 LinkedIn Pinpoint 的指南。我们会发布经过核实的今日 Pinpoint 答案，并提供简短清晰的解析，让你几秒钟就能拿到答案、保持连胜——就算今天的 Pinpoint 有点难也不怕
+
+#### Reake(上海)
+* :white_check_mark: [SVGView](https://svgview.com/?utm_source=github)：SVG 查看、压缩、格式转换工具，全程浏览器本地处理，不上传文件  
+
+#### Cyan(北京) - [Github](https://github.com/ShaodongDev)
+* :white_check_mark: [NewTool.site](https://newtool.site/)：AI 驱动的工具导航站和收录平台，帮助初创工具增加 DR、被看到 - [更多介绍](https://newtool.site/about)
+
+### 2026 年 2 月 24 号添加
+#### mickey(杭州) - [github](https://github.com/mymickey/kidblocker)
+* :white_check_mark: [KidBlocker](https://kidblocker.com)：我家孩子看 YouTube 的时间太长了，所以我想找个浏览器扩展（browser extension）来屏蔽它。在 Chrome 网上应用店没找到满意的，我就自己做了一个——在这里分享出来，看看能不能帮到其他人。
+
+### 2026 年 2 月 23 号添加
+#### jjleng(美国) - [Github](https://github.com/jjleng)
+* :white_check_mark: [Gliss](https://gliss.pro)：AI Music Agent，用于歌曲生成、翻唱、MIDI 编辑、母带处理与封面艺术；可生成免版税人声与伴奏，并支持精确分轨/元素提取。
+
+#### my19940202(上海) - [Github](https://github.com/my19940202)
+* :white_check_mark: [Download Pilot - 自动整理下载 + 智能命名插件](https://www.downloadpilot.top/zh)：Chrome 扩展：按文件类型自动把下载整理进文件夹，并支持按照网页上下文 乱码/哈希文件名变成可读名称，让下载夹整洁、好找、可搜索
+
+### 2026 年 2 月 21 号添加
+
+#### Remember(HangZhou) - [Github](https://github.com/wuqinqiang)
+* :white_check_mark: [Reloop - AI 转录英语，日语，韩语，法语，德语等(iOS)](https://apps.apple.com/cn/app/reloop-ai%E8%BD%AC%E5%BD%95%E4%B8%8E%E9%87%8D%E5%A4%8D/id6752853818)：多语言听力 App，支持导入 Podcast，YouTube 的链接，提供双语字幕，跟读练习，深入解析句子结构等功能。支持把文本材料合成音频听力材料，同时用户可以用自然语言描述的方式快速导入相关的 YouTube 视频
+
+### 2026 年 2 月 20 号添加
+
+#### HuzefaUsama25 - [Github](https://github.com/HuzefaUsama25)
+* :x: [FaceFinder](https://facefinder.id/)：AI 人脸搜索和反向图像搜索工具
+
+#### nanobanana-co - [Github](https://github.com/nanobanana-co)
+* :white_check_mark: [Seadance AI](https://seadanceai.net)：视频与图像生成平台（由 Seedance 2.0 驱动），整合全球领先 AI 模型到统一工作流程，通过专为创作者、营销人员和机构设计的单一积分系统，可生成影院级 1080p 视频（自带同步音频），用导演级剪辑逐帧优化画面，并创作高保真图像。
+
+### 2026 年 2 月 19 号添加
+
+#### BC - [Github](https://github.com/cwingho)
+* :white_check_mark: [粵語拼音網](https://cantonesepinyin.com/)：專業粵語拼音轉換工具，即時將中文轉換為標準粵拼
+
+#### yaowei - [GitHub](https://github.com/lumian2015)
+* :white_check_mark: [MotionSeed](https://seedance-2.video)：AI 视频生成平台，聚合 Sora 2、Veo 3.1、Seedance 2.0 等多个主流 AI 视频模型，支持文字生成视频、图片生成视频，无需分别注册各平台账号，注册即送免费额度。
+
+#### iamouyang21
+* :white_check_mark: [Graffiti Generator](https://graffitigenerator.io)：生成涂鸦艺术，旨在降低涂鸦创作的门槛。它结合了 AI 绘画生成与传统的字体设计功能，让用户无需任何绘画基础，也能在几秒钟内创造出专业级的涂鸦作品。
+
 ### 2026 年 2 月 17 号添加
 
 #### Leochens - [Github](https://github.com/Leochens)
