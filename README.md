@@ -29,6 +29,9 @@
 #### xiaohou31549 - [GitHub](https://github.com/xiaohou31549)
 * :white_check_mark: [Bible Buzzer](https://biblebuzzer.com/zh?utm_source=github&utm_medium=referral&utm_campaign=backlink)：圣经问答游戏，打开就玩、每题附经文出处与经文原文，收录 560+ 道题，支持按难度/主题筛选、每日挑战和题单打印；支持英文与简繁中文，免费无需注册
 
+#### momu - [GitHub](https://github.com/momu-2016)
+* :white_check_mark: [翻盘吧](https://fanpanba.com)：多网盘公开学习资料检索站，按考研、公考、考证、编程、AI、电子书和办公模板 8 个专题聚合夸克、UC、百度、迅雷分享，支持单盘筛选与链接巡检验活，搜索浏览免注册，获取链接需经配套纯本地离线微信小程序「轻效文本工具箱」核验（验一次管 7 天） - [专题目录](https://fanpanba.com/topics)
+
 ### 2026 年 12 月 2 号添加
 
 #### Ryan
@@ -69,7 +72,7 @@
 * :white_check_mark: [Ego Space Switcher](https://github.com/xiaomingio/ego-space-switcher/releases/latest)：免费开源的 macOS 菜单栏工具，在 Ego Lite 浏览器左侧按 Profile 分组展示 Space，支持一键切换、新建和批量关闭；需安装 Ego Lite 浏览器，支持 macOS 14 及以上版本 - [GitHub 仓库](https://github.com/xiaomingio/ego-space-switcher)
 
 #### 铁板神数研究社区 - [GitHub](https://github.com/tiebanshenshuapp-bot/tiebanshenshu)
-* :white_check_mark: [铁板神数公开研究知识库](https://docs.tiebanshenshuapp.com/)：传统术数考证型知识库，四语（简/港/台/英）共 61 篇页面，每个说法都标注证据层级——哪些是古籍原文、哪些只是师传、哪些至今无解。另附 7 个浏览器内小工具（干支换算、六十甲子、术语查询、条文编号格式校验、文献引用生成、繁简对照、干支关系），打开即用，不注册、不上传数据
+* :white_check_mark: [铁板神数公开研究知识库](https://docs.tiebanshenshuapp.com/?utm_source=chinese-independent-developer&utm_medium=list&utm_campaign=tieban_research)：铁板神数考据与教学站，四语（简/港/台/英）共 65 页，逐条标注证据来源——哪句出自古籍原文、哪句属师传、各本何处互异。另附四柱排盘（含真太阳时校正）与 7 个浏览器内小工具（干支换算、六十甲子、术语查询、条文编号格式校验、文献引用生成、繁简对照、干支关系），打开即用，不注册、不上传数据
 
 #### Daniel Gross
 * :white_check_mark: [AmzDL](https://amzdl.com/)：浏览器扩展，一键下载亚马逊商品视频、高清图片和评论，视频为原始画质MP4，图片最高3000px，评论可导出Excel
@@ -137,7 +140,7 @@
 ### 2026 年 11 月 30 号添加
 
 #### jiusi1-cpu - [GitHub](https://github.com/jiusi1-cpu)
-* :white_check_mark: [轻录 QingLu](https://github.com/jiusi1-cpu/QingLu/releases/tag/v1.1.0)：约 271 KiB 的离线安卓录屏工具，用硬件编码录制手机或平板画面，悬浮胶囊可查看时长和两步确认停录，录像保存在本机 - [源码（MIT）](https://github.com/jiusi1-cpu/QingLu)
+* :white_check_mark: [轻录 QingLu](https://github.com/jiusi1-cpu/QingLu/releases/latest)：约 276 KiB 的离线安卓录屏工具，用硬件编码录制手机或平板画面，悬浮胶囊可查看时长和两步确认停录，录像保存在本机 - [源码（MIT）](https://github.com/jiusi1-cpu/QingLu)
 
 #### Common Room 团队（香港） - [GitHub](https://github.com/yingyeung575)
 * :white_check_mark: [Common Room 預約平台](https://www.common-room.hk)：在香港搜索派对房、活动场地、酒店、游船和私人餐饮空间，可在线预订支持即时确认的酒店或联系场地经营者
@@ -582,7 +585,7 @@
 ### 2026 年 11 月 18 号添加
 
 #### 红鸦团队
-* :white_check_mark: [红鸦 AI](https://hy.ithinkai.cn/)：给小红书运营和电商商家使用的网页版图文工具，输入主题或上传商品实拍图，先核对标题、正文与每页配图大纲，再批量生成图片；生成按账号积分计费
+* :white_check_mark: [红鸦 AI](https://hy.ithinkai.cn/)：给小红书运营和电商商家使用的网页版图文工具，支持用主题或商品实拍图批量生成标题、正文和配图，按积分计费。静态图文做好后可生成手机发布码，扫码将图文带入小红书 App 编辑页，由用户确认发布，发布码 7 天有效。[手机码教程](https://hy.ithinkai.cn/guides/mobile-publish)
 
 #### Ldmts
 * :white_check_mark: [AI Pet Meme](https://aipetmeme.org/)：宠物梗视频工具，一张猫或狗的照片即可生成跳舞、唱歌、说话或反应类的带声音短视频
@@ -994,7 +997,7 @@
 #### fan3cn - [Github](https://github.com/fan3cn)
 * :white_check_mark: [BayesChat](https://bayeschat.xyz)：iPhone / iPad 上的 AI 聊天客户端，自带 API Key 接任意 OpenAI / Anthropic 兼容模型（含本机 Ollama），可挂远程 MCP 服务器调用工具；对话和 Key 只存本机、无需注册，MCP 工具属一次性买断
 
-#### Lucius Miao - [Github](https://github.com/suicuLsi)
+#### luciusmiao - [Github](https://github.com/suicuLsi)
 * :white_check_mark: [Linger](https://withlinger.com/zh/)：macOS 本地优先私人灵感库，保存图片、网页出处与自己的笔记，用关键词和筛选找回参考；支持搭载 Apple Silicon 的 macOS 14+，提供 7 天完整试用，之后可一次性买断 - [在线体验](https://withlinger.com/demo/)
 
 #### Wen - [Github](https://github.com/coderWenzi)
