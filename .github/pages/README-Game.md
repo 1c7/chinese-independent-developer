@@ -2,6 +2,14 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 3 号添加
+
+#### Ant Games 蚂蚁游戏 - [GitHub](https://github.com/newblockorg)
+* :white_check_mark: [Warship Workshop 战舰工坊](https://antgames.ai/play/warship-workshop/)：3D 模块化太空战舰拼装与 1000 名排位自动对战游戏（Three.js / WebGL2），内置 289 种零件与 30 款船体，打开网页即可免费游玩、无需注册或下载，支持浏览器与 Android - [预告片](https://youtu.be/tVZazpR6cUA)
+* :white_check_mark: [Bridge Stress Test 桥梁压力测试](https://antgames.ai/play/bridge-stress-test/)：3D 铁路桥梁结构物理与列车载重测试解谜游戏，含 55 个关卡、自定义桥梁编辑器与每日关卡，实时模拟桥梁受力与断裂；浏览器免费即玩、无需注册 - [预告片](https://youtu.be/zS5S8DIAf80)
+* :white_check_mark: [Scarecrow Smasher 稻草人粉碎者](https://antgames.ai/play/scarecrow-smasher/)：3D 铁球竞技场割草生存动作游戏，操控铁球撞飞成群涌来的稻草人敌潮，打开网页即可免费畅玩、无需注册下载 - [预告片](https://youtu.be/PKz33HRhq2Q)
+* :white_check_mark: [Star Against The Dark 星火抗暗](https://antgames.ai/play/star-against-the-dark/)：3D 太空幸存者肉鸽自动射击游戏，浏览器打开即玩、免费无需注册，同时已上架 Google Play（海外区） - [Google Play](https://play.google.com/store/apps/details?id=ai.antgames.staragainstthedark)
+
 ### 2026 年 12 月 2 号添加
 
 #### Jacky - [GitHub](https://github.com/wujieli0207)
