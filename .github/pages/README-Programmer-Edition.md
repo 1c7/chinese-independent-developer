@@ -30,6 +30,11 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 #### 0xTaoZ - [GitHub](https://github.com/0xTaoZ), [博客](https://tzheng.dev)
 * :white_check_mark: [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms)：Mac 原生多编程 Agent 协作工作台（Rust + Tauri），把本机已登录的 Claude Code、Codex、Gemini CLI 拉进同一个群聊跨厂商互相审查代码，共享一份本地 Git 追踪的 Markdown 记忆（兼容 `AGENTS.md`）并为每个 Agent 单独记录已读游标，100 轮实测减少 80.9% 输入 Token；沿用现有会员订阅无需购买 API Key，零遥测纯本地运行，Apache-2.0 开源 - [项目介绍](https://tzheng.dev/projects/onebrain/)
 
+#### Tsonglew(杭州) - [GitHub](https://github.com/tsonglew)
+* :white_check_mark: [dutis](https://github.com/tsonglew/dutis)：macOS 默认打开方式管理器，在终端里扫描已装应用，按扩展名 / UTI / URL Scheme 批量修改默认应用，支持计划-应用-校验、快照回滚和只读 MCP 服务 - [官网](https://tsonglew.github.io/dutis/zh-cn/)
+* :white_check_mark: [adhd-md](https://github.com/tsonglew/adhd-md)：Markdown 可读性改造工具，把长文档重排成结论前置、段落切碎的 ADHD 友好版式，只重排信息不删内容，自带审计打分与原文校验，Claude Code / Codex / Cursor 等 agent 通用 - [官网](https://tsonglew.github.io/adhd-md/)
+* :white_check_mark: [git-repo-chronicle](https://github.com/tsonglew/git-repo-chronicle)：把 Git 提交历史写成《项目开发编年史》的 Agent 技能，结合 release、issue、论坛讨论和时代背景按年成书，每条提交可溯源，可导出 EPUB 或网页版书
+
 ### 2026 年 12 月 2 号添加
 
 #### aiXis - [GitHub](https://github.com/aixisstudio)
