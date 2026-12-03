@@ -84,6 +84,16 @@ python3 .github/scripts/pending_submissions.py /tmp/c160.json; echo "EXIT=$?"
 - **禁止用「提交者 - 已致谢」的用户名差集来查重**。撞过两次：huangy7（2026-10-10）、stimQQ（2026-10-21，LayerGrab 已收，又投 Flux3Max）。按人去重会把老作者的新投稿整批遮掉（→ 判例：F）。
 - 用户名差集只剩一个用途：交叉核对有没有**漏发致谢**。不参与「该不该收」的判断。
 
+### 0.4 大批量运行节奏（open issue + PR 超过 15 项时）
+
+按 5 段走，别一项一项来回：
+
+1. 一次性拉全部 issue / PR 正文（`gh api ... --jq` 批量输出到 /tmp）再统一看。
+2. 去重一次做完：所有提交 URL 抽成清单，一条 `grep -rFi` 循环打三个 README + 分册。
+3. 链接一次查完：先 `export https_proxy=http://127.0.0.1:7897`（脚本走环境代理），再用一条 `check_links.py` 跑全部 URL；直连失败会大量误报「无法连接」。
+4. 身份只查可疑的：中文自然留言直接收（A1），只对英文留言 / 外文名 / 空 profile 查 `gh api users/<u>` 和仓库描述。
+5. 一次插入 → 迁移 → 单次 commit+push；再跑致谢脚本批量评论、批量关闭（§7）。
+
 ---
 
 ## 1. 检查一：#160 的新评论
@@ -164,6 +174,8 @@ gh api "repos/1c7/chinese-independent-developer/issues?state=open&per_page=50" \
 - **内容不清、信息缺漏** → 不是关闭理由，尽力提取收录；确属纯广告无任何可定位产品才关。
 - **确凿是老外** → 按第 4 步拒绝流程。
 - 明显是维护者自己的公告 / 征集 / 置顶帖 → 不关闭，**把这个 issue 编号记进 automation memory 的「已知保留 issue」清单**，下次运行直接跳过，不要每次都重新判断一遍。
+- **同一作者一次开多个 issue**（2026-12-03 indielucas 一天 12 个）：逐个收录、逐个在**各自 issue** 致谢并关闭；README 里当天并成一条作者行，条目按版面分文件。量大不抽稀（判例 M）。
+- **合集 / 门户首页**（2026-12-03 微言 WyanHub 型）：组成部分已分别收录时按重复处理——在该 issue 回复说明并关闭，**不发致谢**（→ 判例：F）。
 
 检查二的提交者已在各自 issue 收到致谢，不需要在第 7 步再 @。
 
@@ -207,6 +219,8 @@ git push origin master && gh pr close <number>
 ```
 
 6. 合并后：跑 `wc -c README.md` 容量检查；格式硬伤单独发整理 commit；当天区块顺序不对另发排序 commit。
+7. **更新类 PR**（改已有条目而不是新增）：先核对原收录 issue 的作者与 PR 作者是同一账号 / 同团队 bot（PR body 一般带原收录号，`gh api issues/<n> --jq .user.login`）。对不上不合并，按红线 2 处理（2026-12-03 #2090/#2091/#2096/#2108 均核对通过）。
+8. 多个 PR 都新建「当天区块」→ 先合并的建块，后面的必然同锚点冲突；解决时保留双方条目，最后在同一轮里把条目并进同一个当天区块再统一排序。
 
 - 多个 PR 必须**串行**，每处理完一个立即 `git fetch origin master`。禁止「手动誊抄 + 批量关闭」。
 - PR 写错版面 → 照常合并，再单独 commit 搬到正确文件。
@@ -288,6 +302,9 @@ POST → 捕获 ID → PATCH 覆写 → GET 验证正文。拒绝后的动作同
 
 必须有：制作者名字（没写用 GitHub 用户名）、产品名、可访问 URL、一句话描述。拿不到 URL 时从仓库或正文里找，只有纯广告无任何可定位产品才算垃圾。
 
+- **提交的是深链（具体文章/详情页）时，收录用产品首页**：`/interviews/<id>/points/<id>` 这类内容页会失效，换成域名首页；描述才引用深链里的具体内容（2026-12-03 guanjiradar.cn）。
+- **署名与已有条目不符但其实是同一人**：先去已有作者行里找同款写法（拼音/英文名/大小写变体），能对上就沿用**已有作者行的名字和 GitHub 链接**，不新起一行、不并列两个名字（2026-12-03 新提交署名 Guang Ji，列表里已有 Jiguang 行）。
+
 ### 6.1b 链接必须能打开（唯一硬性要求）
 
 **数量不设上限。** 同一个作者一次投 19 个也照收，不按人头、按次数、按品牌设卡（2026-11-04 维护者定调：「长的收就收吧，我也不喜欢弄太多限制」→ 判例：M）。
@@ -301,6 +318,7 @@ python3 .github/scripts/check_links.py <url1> <url2> ...
 - 输出 `OK` → 正常收录。
 - 输出 `CN 区查不到这个 App（US / HK / TW 区在售）` → 提交的 `apps.apple.com/cn/...` 是死链（HTTP 404），**不收录**。
 - 输出 `HTTP 404` / `无法连接` 等 → 先不收录。`无法连接` 必须按判例 C 换 `WebFetch` 复核一次再定性，别只信脚本。
+- 脚本走 `urllib`，认 `http_proxy`/`https_proxy` 环境变量：批量查之前先 `export https_proxy=http://127.0.0.1:7897`。**一次出现多条 `无法连接`，先怀疑代理没开，而不是这批站全挂了**（2026-12-03 直连误报 map-animation.com）。
 - App Store 链接判定的是「国内区能不能下载」，等价于 `curl "https://itunes.apple.com/lookup?id=<数字id>&country=cn"` 看 `results` 是否为空。
 
 打不开时的处理：
@@ -319,6 +337,7 @@ python3 .github/scripts/check_links.py <url1> <url2> ...
 
 **格式规范**
 - **描述一律写中文**。提交者用英文写（或 PR 由英文 AI 代笔）→ 照原文意思译成中文再入列表；技术名词（KJV、CSV、API、CLI、SDK、型号等）保留原文，产品名可保留英文原名。**不许把英文描述原样抄进 README**——整张列表是中文的，混一条英文就是硬伤（2026-11-01 维护者当面指出：TrustBible、imgmov 两条英文描述被要求改回中文）。
+- 批量英文站（一次 >3 条，常见于同一账号的模板站群）逐条译，但只保留可核实事实：做什么、免费/收费、限制条件，一行写完，不搬营销词。模板化排版、多目录站群都不构成拒绝理由（→ 判例：F）。
 - 条目分隔符用全角「：」，不是半角 `:`。
 - 提交者明确说「不要改我的简介」→ 一字不动照用，跳过下面所有清理规则。
 - 提交者已写好 README 格式的条目 → 那是定稿，逐字保留，只改半角全角、句尾句号、缺失空格、`[更多介绍]` 前缺的「 - 」，以及按上一条把英文描述译成中文。
@@ -395,10 +414,21 @@ python3 .github/scripts/migrate_archive.py --write
 
 - 批量发时必须**一条命令只对应一个目标号**，别在循环里拼号；发完把每条评论 id 反查回它所属的编号：`gh api repos/1c7/chinese-independent-developer/issues/comments/<id> --jq .issue_url`。
 - **只按 id GET 正文验证是不够的**——正文对、位置错照样是事故。位置错了就 `-X DELETE` 删掉自己那条（删自己的不算违反红线 2），再往正确的号重发。
+- 批量就绪后用仓库自带脚本，一次发完并逐条校验归属：准备 TSV（`编号<TAB>close 或 keep<TAB>正文`，换行写 `\n`），
+
+```bash
+python3 .claude/skills/chinese-indie-dev/scripts/reply.py /tmp/replies.tsv --close
+```
+
+  脚本对每条 POST → PATCH 覆写 → GET 校验正文相等且 `issue_url` 尾号等于目标号，`close` 行再置 state=closed（issue/PR 通用）；任何一条 MISMATCH 立即报错退出。只发帖不关就省掉 `--close`。
 
 ---
 
 ## 8. 收尾扫描（每次都做，含空跑）
+
+**先重查一遍 open issue / PR**：运行期间随时可能有新提交冒出来（2026-12-03 #2121 就是收尾时才出现）。`gh issue list --state open` 与 `gh pr list --state open` 里除 #160 外还有东西 → 按 §2 / §3 处理完、补致谢和入库，再写汇报。
+
+签名扫描：
 
 ```bash
 for p in 1 2 3 4 5; do
