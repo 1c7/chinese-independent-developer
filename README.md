@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 3 号添加
 
+#### Zane - [Github](https://github.com/madebyzan)
+* :white_check_mark: [Knovum](https://github.com/madebyzan/knovum)：以本地数据为核心的 AI 知识工作空间桌面 App，把笔记、网页、文档、视频和录音收进一个视觉空间，AI 回答注明来自第几页、哪一段或哪个时间点，资料改动后引用会标为失效；免费开源无需注册，支持 macOS 和 Windows，暂不支持 Linux
+
 #### yasuperstar8 - [GitHub](https://github.com/yasuperstar8)
 * :white_check_mark: [青龙知序](https://guanjiradar.cn/)：中文访谈观点库，从长访谈里提炼有出处的观点、原因与未来判断，可按人物、专题和访谈检索，嘉宾观点与 AI 分析分开标注
 
