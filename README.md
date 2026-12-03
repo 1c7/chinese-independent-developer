@@ -64,7 +64,7 @@
 * :white_check_mark: [Ego Space Switcher](https://github.com/xiaomingio/ego-space-switcher/releases/latest)：免费开源的 macOS 菜单栏工具，在 Ego Lite 浏览器左侧按 Profile 分组展示 Space，支持一键切换、新建和批量关闭；需安装 Ego Lite 浏览器，支持 macOS 14 及以上版本 - [GitHub 仓库](https://github.com/xiaomingio/ego-space-switcher)
 
 #### 铁板神数研究社区 - [GitHub](https://github.com/tiebanshenshuapp-bot/tiebanshenshu)
-* :white_check_mark: [铁板神数公开研究知识库](https://docs.tiebanshenshuapp.com/)：传统术数考证型知识库，四语（简/港/台/英）共 61 篇页面，每个说法都标注证据层级——哪些是古籍原文、哪些只是师传、哪些至今无解。另附 7 个浏览器内小工具（干支换算、六十甲子、术语查询、条文编号格式校验、文献引用生成、繁简对照、干支关系），打开即用，不注册、不上传数据
+* :white_check_mark: [铁板神数公开研究知识库](https://docs.tiebanshenshuapp.com/?utm_source=chinese-independent-developer&utm_medium=list&utm_campaign=tieban_research)：铁板神数考据与教学站，四语（简/港/台/英）共 65 页，逐条标注证据来源——哪句出自古籍原文、哪句属师传、各本何处互异。另附四柱排盘（含真太阳时校正）与 7 个浏览器内小工具（干支换算、六十甲子、术语查询、条文编号格式校验、文献引用生成、繁简对照、干支关系），打开即用，不注册、不上传数据
 
 #### Daniel Gross
 * :white_check_mark: [AmzDL](https://amzdl.com/)：浏览器扩展，一键下载亚马逊商品视频、高清图片和评论，视频为原始画质MP4，图片最高3000px，评论可导出Excel
