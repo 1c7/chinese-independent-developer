@@ -5,6 +5,7 @@
 ### 2026 年 12 月 3 号添加
 
 #### Jiguang - [Github](https://github.com/indielucas)
+* :white_check_mark: [Krillion Rares](https://krillionrares.com/)：Krillion 稀有答案问答的免费练习版，七道题各 25 秒、可无限重玩，用自建的 18 题题库和五档稀有度即时评分，无需注册
 * :white_check_mark: [Spike Evolved Codes](https://spikeevolvedcodes.com/)：Volleyball Spike Evolved 的 Roblox 兑换码整理页，对照创作者页面核对代码拼写，按日期对比奖励记录与代码变更并标注来源
 * :white_check_mark: [Play Loop Fence](https://playloopfence.com/)：浏览器里的闭环连线谜题，在 5×5、7×7、10×10 棋盘上把深色线索连成一个闭环，可发链接让朋友挑战同一道题，免费
 * :white_check_mark: [Heavenly Virtues Test](https://heavenlyvirtuesquiz.com/)：英文七美德测验，七个日常情境各选一个回答，约两分钟测出你偏向哪种美德；免费无需注册
