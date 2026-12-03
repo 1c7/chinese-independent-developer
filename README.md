@@ -26,6 +26,12 @@
 
 ### 2026 年 12 月 3 号添加
 
+#### Aster110 - [GitHub](https://github.com/Aster110)
+* :white_check_mark: [Personalized Songs](https://personalizedsongs.app/)：写下对方名字和你们的故事，生成一首原创定制歌曲当礼物；歌词免费可改、不填邮箱，90 秒试听通常免费，满意再一次性 $5.99 下载两版完整歌曲
+* :white_check_mark: [Santa Call](https://santacall.app/)：给孩子做一段会叫出名字的圣诞老人语音祝福，免注册约 20 秒出免费试听，满意再一次性 $5.99 起下载 WAV；不打电话、不装 App，支持英语和西班牙语
+* :white_check_mark: [ChatExhibit](https://chatexhibit.app/)：把 WhatsApp、iMessage、Telegram、Instagram、Messenger 导出的聊天记录转成带编号的 PDF，语音消息原位转写，附附件索引和原文件 SHA-256，方便交给律师、房东或 HR；预览和前 3 条语音免费，完整导出每个聊天 $4.99
+* :white_check_mark: [GPT Watermark Remover](https://gptwatermarkremover.app/)：在浏览器里找出并删除 AI 文本里的隐形 Unicode 字符（零宽空格、窄不换行空格等），逐个列出删了什么、标出原位置，不改写正文；单次 3,000 字符内免费
+
 #### yasuperstar8 - [GitHub](https://github.com/yasuperstar8)
 * :white_check_mark: [青龙知序](https://guanjiradar.cn/)：中文访谈观点库，从长访谈里提炼有出处的观点、原因与未来判断，可按人物、专题和访谈检索，嘉宾观点与 AI 分析分开标注
 
