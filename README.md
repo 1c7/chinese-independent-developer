@@ -24,6 +24,11 @@
 
 ## 3. 项目列表
 
+### 2026 年 12 月 4 号添加
+
+#### zhanghucheng - [GitHub](https://github.com/zhanghucheng)
+* :white_check_mark: [StepCast](https://stepcast.meloza.app)：交互式操作教程与问题复现步骤录制工具，点击操作 15 秒自动生成带 2 倍局部放大镜的交互指南、1280px 步骤长图与矢量 PDF，支持敏感信息本机打码，数据不上传云端；提供 macOS、Windows 客户端及 Chrome / Firefox 扩展，基础版免费免注册，Pro 版 $9/月或 $69/年 - [开源仓库](https://github.com/zhanghucheng/stepcast)
+
 ### 2026 年 12 月 3 号添加
 
 #### yasuperstar8 - [GitHub](https://github.com/yasuperstar8)
