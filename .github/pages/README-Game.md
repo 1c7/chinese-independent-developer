@@ -2,6 +2,13 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 5 号添加
+
+#### blowxian - [Github](https://github.com/blowxian)
+* :white_check_mark: [灯火之路 Lantern Road](https://idlegameonline.com/zh/)：浏览器里的像素放置 RPG，切到后台标签页也会继续挂机，可转生重来；免费、无广告、无内购、无需下载，支持中文等 8 种语言
+* :white_check_mark: [霓虹销赃铺 Neon Fence](https://pawnshopgame.com/zh/)：赛博朋克当铺模拟经营游戏，鉴别假货、核查赃物、和顾客讨价还价，电脑和手机浏览器都能玩；免费无需注册，支持中文等 8 种语言
+* :white_check_mark: [Word Ladder](https://wordladder.games/)：英文单词阶梯谜题，每次只改一个字母、每一步都要是真单词，把起始词变成目标词；每天 3、4、5 字母三道新题，另有无限模式、自定义挑战、求解器和可打印练习纸，免费、无广告、无需注册（英文、俄文界面）
+
 ### 2026 年 12 月 4 号添加
 
 #### Jiguang - [Github](https://github.com/indielucas)
