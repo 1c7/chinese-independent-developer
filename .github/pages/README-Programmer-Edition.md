@@ -21,10 +21,15 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 #### GHSaiMo - [GitHub](https://github.com/GHSaiMo)
 * :white_check_mark: [Multigravity](https://multigravity.app/zh.html)：Google Antigravity 开源原生移动伴侣，电脑端运行单文件 Go 网关 `mgy` 经本地 ConnectRPC 直连与零知识端到端加密中继，手机端支持 iOS 灵动岛一键审批、APNs 推送、Swarm 蜂群拓扑与 5h/每周配额看板，内置免配对离线演示模式（iOS 仅海外区 App Store，另有 TestFlight 与 Android Releases APK） - [GitHub](https://github.com/GHSaiMo/antigravity-mobile)
 
-### 2026 年 12 月 3 号添加
-
 #### Horace Maxwell - [GitHub](https://github.com/Horace-Maxwell)
 * :white_check_mark: [FactPack](https://github.com/Horace-Maxwell/factpack)：自托管的每日新闻简报 Agent，每晚读约 400 个信息来源，由大模型筛选并写成一份短简报，发送前用 Python 代码逐条核对数字和引语、删掉没有依据的内容；可推送到飞书、企业微信、钉钉、Telegram、Discord，也能用 GitHub Actions 免服务器每天运行，Apache-2.0 开源 - [在线演示](https://horace-maxwell.github.io/factpack/)
+
+#### Tsonglew(杭州) - [GitHub](https://github.com/tsonglew)
+* :white_check_mark: [dutis](https://github.com/tsonglew/dutis)：macOS 默认打开方式管理器，在终端里扫描已装应用，按扩展名 / UTI / URL Scheme 批量修改默认应用，支持计划-应用-校验、快照回滚和只读 MCP 服务 - [官网](https://tsonglew.github.io/dutis/zh-cn/)
+* :white_check_mark: [adhd-md](https://github.com/tsonglew/adhd-md)：Markdown 可读性改造工具，把长文档重排成结论前置、段落切碎的 ADHD 友好版式，只重排信息不删内容，自带审计打分与原文校验，Claude Code / Codex / Cursor 等 agent 通用 - [官网](https://tsonglew.github.io/adhd-md/)
+* :white_check_mark: [git-repo-chronicle](https://github.com/tsonglew/git-repo-chronicle)：把 Git 提交历史写成《项目开发编年史》的 Agent 技能，结合 release、issue、论坛讨论和时代背景按年成书，每条提交可溯源，可导出 EPUB 或网页版书
+
+### 2026 年 12 月 3 号添加
 
 #### lixiaoyao8088 - [GitHub](https://github.com/lixiaoyao8088)
 * :white_check_mark: [API.CC 短信超时记录工具](https://lixiaoyao8088.github.io/api-cc-sms-examples/)：在浏览器里记录短信到达延迟，输入等待上限和首次观察到短信的时间，区分按时到达、等待超时和迟到秒数，不上传号码或短信 - [源码](https://github.com/lixiaoyao8088/api-cc-sms-examples/blob/main/docs/index.html)
@@ -37,11 +42,6 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 #### 0xTaoZ - [GitHub](https://github.com/0xTaoZ), [博客](https://tzheng.dev)
 * :white_check_mark: [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms)：Mac 原生多编程 Agent 协作工作台（Rust + Tauri），把本机已登录的 Claude Code、Codex、Gemini CLI 拉进同一个群聊跨厂商互相审查代码，共享一份本地 Git 追踪的 Markdown 记忆（兼容 `AGENTS.md`）并为每个 Agent 单独记录已读游标，100 轮实测减少 80.9% 输入 Token；沿用现有会员订阅无需购买 API Key，零遥测纯本地运行，Apache-2.0 开源 - [项目介绍](https://tzheng.dev/projects/onebrain/)
-
-#### Tsonglew(杭州) - [GitHub](https://github.com/tsonglew)
-* :white_check_mark: [dutis](https://github.com/tsonglew/dutis)：macOS 默认打开方式管理器，在终端里扫描已装应用，按扩展名 / UTI / URL Scheme 批量修改默认应用，支持计划-应用-校验、快照回滚和只读 MCP 服务 - [官网](https://tsonglew.github.io/dutis/zh-cn/)
-* :white_check_mark: [adhd-md](https://github.com/tsonglew/adhd-md)：Markdown 可读性改造工具，把长文档重排成结论前置、段落切碎的 ADHD 友好版式，只重排信息不删内容，自带审计打分与原文校验，Claude Code / Codex / Cursor 等 agent 通用 - [官网](https://tsonglew.github.io/adhd-md/)
-* :white_check_mark: [git-repo-chronicle](https://github.com/tsonglew/git-repo-chronicle)：把 Git 提交历史写成《项目开发编年史》的 Agent 技能，结合 release、issue、论坛讨论和时代背景按年成书，每条提交可溯源，可导出 EPUB 或网页版书
 
 ### 2026 年 12 月 2 号添加
 

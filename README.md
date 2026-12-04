@@ -29,8 +29,6 @@
 #### zhanghucheng - [GitHub](https://github.com/zhanghucheng)
 * :white_check_mark: [StepCast](https://stepcast.meloza.app)：交互式操作教程与问题复现步骤录制工具，点击操作 15 秒自动生成带 2 倍局部放大镜的交互指南、1280px 步骤长图与矢量 PDF，支持敏感信息本机打码，数据不上传云端；提供 macOS、Windows 客户端及 Chrome / Firefox 扩展，基础版免费免注册，Pro 版 $9/月或 $69/年 - [开源仓库](https://github.com/zhanghucheng/stepcast)
 
-### 2026 年 12 月 3 号添加
-
 #### Zane - [Github](https://github.com/madebyzan)
 * :white_check_mark: [Knovum](https://github.com/madebyzan/knovum)：以本地数据为核心的 AI 知识工作空间桌面 App，把笔记、网页、文档、视频和录音收进一个视觉空间，AI 回答注明来自第几页、哪一段或哪个时间点，资料改动后引用会标为失效，免费开源无需注册，支持 macOS 和 Windows，暂不支持 Linux
 
@@ -39,6 +37,8 @@
 * :white_check_mark: [Santa Call](https://santacall.app/)：给孩子做一段会叫出名字的圣诞老人语音祝福，免注册约 20 秒出免费试听，满意再一次性 $5.99 起下载 WAV；不打电话、不装 App，支持英语和西班牙语
 * :white_check_mark: [ChatExhibit](https://chatexhibit.app/)：把 WhatsApp、iMessage、Telegram、Instagram、Messenger 导出的聊天记录转成带编号的 PDF，语音消息原位转写，附附件索引和原文件 SHA-256，方便交给律师、房东或 HR；预览和前 3 条语音免费，完整导出每个聊天 $4.99
 * :white_check_mark: [GPT Watermark Remover](https://gptwatermarkremover.app/)：在浏览器里找出并删除 AI 文本里的隐形 Unicode 字符（零宽空格、窄不换行空格等），逐个列出删了什么、标出原位置，不改写正文；单次 3,000 字符内免费
+
+### 2026 年 12 月 3 号添加
 
 #### yasuperstar8 - [GitHub](https://github.com/yasuperstar8)
 * :white_check_mark: [青龙知序](https://guanjiradar.cn/)：中文访谈观点库，从长访谈里提炼有出处的观点、原因与未来判断，可按人物、专题和访谈检索，嘉宾观点与 AI 分析分开标注
