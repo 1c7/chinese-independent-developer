@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 3 号添加
 
+#### Horace Maxwell - [GitHub](https://github.com/Horace-Maxwell)
+* :white_check_mark: [FactPack](https://github.com/Horace-Maxwell/factpack)：自托管的每日新闻简报 Agent，每晚读约 400 个信息来源，由大模型筛选并写成一份短简报，发送前用 Python 代码逐条核对数字和引语、删掉没有依据的内容；可推送到飞书、企业微信、钉钉、Telegram、Discord，也能用 GitHub Actions 免服务器每天运行，Apache-2.0 开源 - [在线演示](https://horace-maxwell.github.io/factpack/)
+
 #### lixiaoyao8088 - [GitHub](https://github.com/lixiaoyao8088)
 * :white_check_mark: [API.CC 短信超时记录工具](https://lixiaoyao8088.github.io/api-cc-sms-examples/)：在浏览器里记录短信到达延迟，输入等待上限和首次观察到短信的时间，区分按时到达、等待超时和迟到秒数，不上传号码或短信 - [源码](https://github.com/lixiaoyao8088/api-cc-sms-examples/blob/main/docs/index.html)
 
