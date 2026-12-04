@@ -26,6 +26,21 @@
 
 ### 2026 年 12 月 4 号添加
 
+#### frank(上海) - [GitHub](https://github.com/fxxqq)
+* :white_check_mark: [袋码刷题](https://v5pc.com)：程序员面试刷题工具，覆盖前端、后端，leetcode等面试知识点，支持顺序/随机/专项练习、个人题库收录真题、AI 解析讲解与码豆打卡激励，网页打开即用，免费无需注册
+
+#### willump- - [Github](https://github.com/2017303100)
+* :white_check_mark: [帧灵 FrameSprite](https://cn.framesprite.com/)：面向 2D 独立游戏开发者与美术的 AI 序列帧动画与透明精灵图生成器，上传单张角色图即可生成走/跑/攻击等 14 种动作序列并自动色键抠图，导出 Unity/Godot/Cocos 可用的透明 PNG 序列、GIF 与 Sprite Sheet（注册送 30 免费积分，内置免费切图与 2D Tilemap 工具） - [国际站](https://www.framesprite.com/)
+
+#### hehehai - [Github](https://github.com/hehehai)
+* :white_check_mark: [JLPT Read](https://jlptread.com/zh)：日语 JLPT N5–N1 分级阅读网站与移动 App，每篇故事提供两个难度级别、可选振假名、朗读音频、多语译文与点词查义，附免费假名/汉字笔顺动画、振假名转换器和 PDF 练习纸生成器；每日免费读 5 篇，Pro 可选订阅
+
+#### ryan - [Github](https://github.com/Nanshanelectrician)
+* :white_check_mark: [MarkTruth](https://marktruth.com/)：在浏览器里清除自己图片的 SynthID 隐形水印，七阶段 GPU 重绘，约一分钟一张，保留九成以上画质，可用 Google 官方工具自行验证
+
+#### Chris - [Github](https://github.com/zqfgyshj1992-web)
+* :white_check_mark: [EarDub](https://www.eardub.com/zh)：YouTube 配音插件，把外语视频实时配成中文等 75+ 种语言，300+ 种自然 AI 声音跟着原说话人同步；也支持 Udemy、Coursera、B 站等大多数视频网站，Chrome / Edge / Firefox 可用，安卓可通过 Firefox 或 Edge 使用，有免费版
+
 #### zhanghucheng - [GitHub](https://github.com/zhanghucheng)
 * :white_check_mark: [StepCast](https://stepcast.meloza.app)：交互式操作教程与问题复现步骤录制工具，点击操作 15 秒自动生成带 2 倍局部放大镜的交互指南、1280px 步骤长图与矢量 PDF，支持敏感信息本机打码，数据不上传云端；提供 macOS、Windows 客户端及 Chrome / Firefox 扩展，基础版免费免注册，Pro 版 $9/月或 $69/年 - [开源仓库](https://github.com/zhanghucheng/stepcast)
 
@@ -432,7 +447,6 @@
 * :white_check_mark: [AlphaSift 公开选股与胜率看板](https://alphasift.zhulinsen.tech/?lang=zh)：打开即看的 7 市场量化选股与公开 T+N 胜率验证站；每天盘后自动筛选 A股/美/港/日/韩/台/印多策略共识候选、展示 250 日经典 K 线实证打假并按次日开盘价公开记账，支持暗/亮主题与可打印盘后研报，免费开源 - [开源代码](https://github.com/ZhuLinsen/alphasift)
 
 #### hehehai - [Github](https://github.com/hehehai)
-* :white_check_mark: [JLPT Read](https://jlptread.com/zh)：日语 JLPT N5–N1 分级阅读网站与移动 App，每篇故事提供两个难度级别、可选振假名、朗读音频、多语译文与点词查义，附免费假名/汉字笔顺动画、振假名转换器和 PDF 练习纸生成器；每日免费读 5 篇，Pro 可选订阅
 * :white_check_mark: [Pik](https://actnow.dev/zh/pik)：Mac 菜单栏取色器，取屏幕上任意一点的颜色存进调色板，一键复制成 CSS、SwiftUI 等 28 种代码格式（Tailwind、OKLCH 等可另外开启），还能从屏幕区域生成调色板、检查对比度；支持 Apple 芯片和 Intel，15 天免费试用，之后一次买断
 
 ### 2026 年 11 月 24 号添加
