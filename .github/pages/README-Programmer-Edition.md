@@ -16,6 +16,11 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 4 号添加
+
+#### GHSaiMo - [GitHub](https://github.com/GHSaiMo)
+* :white_check_mark: [Multigravity](https://multigravity.app/zh.html)：Google Antigravity 开源原生移动伴侣，电脑端运行单文件 Go 网关 `mgy` 经本地 ConnectRPC 直连与零知识端到端加密中继，手机端支持 iOS 灵动岛一键审批、APNs 推送、Swarm 蜂群拓扑与 5h/每周配额看板，内置免配对离线演示模式（iOS 仅海外区 App Store，另有 TestFlight 与 Android Releases APK） - [GitHub](https://github.com/GHSaiMo/antigravity-mobile)
+
 ### 2026 年 12 月 3 号添加
 
 #### lixiaoyao8088 - [GitHub](https://github.com/lixiaoyao8088)
