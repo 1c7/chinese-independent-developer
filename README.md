@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 3 号添加
 
+#### Zane - [Github](https://github.com/madebyzan)
+* :white_check_mark: [Knovum](https://github.com/madebyzan/knovum)：以本地数据为核心的 AI 知识工作空间桌面 App，把笔记、网页、文档、视频和录音收进一个视觉空间，AI 回答注明来自第几页、哪一段或哪个时间点，资料改动后引用会标为失效，免费开源无需注册，支持 macOS 和 Windows，暂不支持 Linux
+
 #### Aster110 - [GitHub](https://github.com/Aster110)
 * :white_check_mark: [Personalized Songs](https://personalizedsongs.app/)：写下对方名字和你们的故事，生成一首原创定制歌曲当礼物；歌词免费可改、不填邮箱，90 秒试听通常免费，满意再一次性 $5.99 下载两版完整歌曲
 * :white_check_mark: [Santa Call](https://santacall.app/)：给孩子做一段会叫出名字的圣诞老人语音祝福，免注册约 20 秒出免费试听，满意再一次性 $5.99 起下载 WAV；不打电话、不装 App，支持英语和西班牙语
