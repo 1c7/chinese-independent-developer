@@ -20,6 +20,9 @@
 #### xiaohou31549 - [GitHub](https://github.com/xiaohou31549)
 * :white_check_mark: [Bible Buzzer](https://biblebuzzer.com/zh?utm_source=github&utm_medium=referral&utm_campaign=backlink)：圣经问答游戏，打开就玩、每题附经文出处与经文原文，收录 560+ 道题，支持按难度/主题筛选、每日挑战和题单打印；支持英文与简繁中文，免费无需注册
 
+#### Tsonglew(杭州) - [GitHub](https://github.com/tsonglew)
+* :white_check_mark: [楚河漢界 · 3D 中国象棋](https://tsonglew.github.io/chess-cn/)：Three.js 做的 3D 中国象棋，拟人化棋子各有专属攻击演出，完整实现蹩马腿、塞象眼、飞将等规则，浏览器打开就能对弈，免费无需注册 - [源码](https://github.com/tsonglew/chess-cn)
+
 ### 2026 年 12 月 2 号添加
 
 #### Jacky - [GitHub](https://github.com/wujieli0207)
