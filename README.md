@@ -26,9 +26,6 @@
 
 ### 2026 年 12 月 5 号添加
 
-#### Titanicccc - [GitHub](https://github.com/Titanicccc)
-* :white_check_mark: [EmoteMaker](https://emotemaker.app/)：面向 Twitch 与 Discord 主播的表情裁切、动图压缩与 AI 生成工具。拖入一张 PNG/GIF 即可在浏览器本地一键导出 Twitch 112/56/28 px、订阅徽章 72/36/18 px、Discord 128 px 与 320 px 贴纸全套规格并逐项校验体积上限（动图逐帧重编码、不上传图片、免注册免费使用）；内置 AI Emote Maker 支持文字生成直接下载整包 ZIP（注册送 10 积分，后续按次积分包无订阅）
-
 #### fcwenmingxing - [Github](https://github.com/fcwenmingxing)
 * :white_check_mark: [FloatLens 浮镜](https://fcwenmingxing.github.io/floatlens/info.html)：macOS 窗口置顶与画中画工具，把窗口或框选区域变成持续更新的实时浮窗，而非静态截图。切换应用后，仍能看到视频播放、任务进度和图表变化；支持跨桌面查看与内容缩放，适用于 macOS 15.2+ - [更多介绍](https://github.com/fcwenmingxing/floatlens)
 
@@ -871,7 +868,7 @@
 * :white_check_mark: [Tutti](https://tutti-studio.com)：乐谱 PDF 转 MusicXML 工具，直接读取 Sibelius 等打谱软件导出 PDF 里的音符数据，而不是靠图像识别，转完可在 MuseScore、Dorico、Sibelius 里继续编辑，每周 5 页免费
 
 #### AutoResearch
-* :white_check_mark: [AutoResearch](https://autoresearch.me/zh/)：浏览器端 AI 科研系统，将文献探索、科研想法、模型实现、GPU 实验与论文写作连在同一流程。完整系统目前为内测：需在官网提交申请，经管理员审核通过后，按邮件引导设置密码并登录；获批成员获赠 5,000 初始 credits。官方说明内测期间免费，但这是有限额度，不是无限免费；后续方案已在价格页预览，具体价格尚未公布
+* :white_check_mark: [AutoResearch](https://autoresearch.me/en/)：浏览器端 AI 科研系统，将文献调研、代码、实验与论文初稿连成同一流程，覆盖 10+ 研究领域、40+ 子方向与 50+ 精选基准数据集。目前为内测：需在官网申请并经管理员审核；获批成员获得 5,000 初始 credits（有限额度）。价格尚未公布。。官方说明内测期间免费，但这是有限额度，不是无限免费；后续方案已在价格页预览，具体价格尚未公布
 
 #### aiyo407(广州)
 * :white_check_mark: [SeekPhoto](https://www.seekphoto.cn)：Windows 本地 AI 搜图工具，用一句中文描述（如「海滩日落」「孩子笑脸」）就能在几万张照片里找到那张，还能以图搜图、搜照片上的文字；照片和 AI 都在自己电脑上跑、不上传云端，直接在原有文件夹建索引，免费版永久可用，Pro 一次性买断
