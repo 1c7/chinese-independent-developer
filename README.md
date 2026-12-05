@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 5 号添加
 
+#### Monica Hall - [Github](https://github.com/monica-1988)
+* :white_check_mark: [Wizmade](https://wizmade.si/?ref=chinese-independent-developer)：一站式多模态 AI 创作工作台，整合 GPT Image、Nano Banana、Seedream、FLUX 生图与 Seedance、Kling、Veo、Suno 音视频模型；支持免登录免费图片反推提示词，生成前透明报价、失败自动退点，导出无水印，支持免订阅买断永久点数包与可选月度订阅
+
 #### blowxian - [Github](https://github.com/blowxian)
 * :white_check_mark: [PausePace](https://pausepace.com/zh-hans/)：Mac 菜单栏休息提醒 App，会等你打完电话、讲完幻灯片或打字停顿时再提醒休息；判断是否在通话只读系统「麦克风/摄像头是否在使用」的是否信号，从不请求麦克风、摄像头、屏幕录制权限，同时支持 iPhone 和 Apple Watch；免费下载，可选 Pro（App Store 仅海外区）
 * :white_check_mark: [Improve My Serve](https://improvemyserve.com/zh)：网球发球动作分析工具，上传一段发球视频，在骨架叠加图上看奖杯姿势、落拍、击球点高度和节奏，列出最该先改的 1～3 处和对应练习；网页版免费免注册，另有 iOS App（App Store 仅海外区）
