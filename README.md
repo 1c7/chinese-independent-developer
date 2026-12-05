@@ -26,11 +26,38 @@
 
 ### 2026 年 12 月 5 号添加
 
+#### fuzk105-web - [GitHub](https://github.com/fuzk105-web)
+* :white_check_mark: [POSEGUIDE](https://poseguide-support.singledisco16.chatgpt.site/)：给朋友拍照用的 iPhone 构图引导 App，取景器支持「记住画面」在递给朋友后透过参照对回构图，也可套用姿势模板摆好动作，拍完可单独保留原片或动态装饰，免费版含 20 个基础构图（中文/英文）
+
+#### singkitlee(吉隆坡) - [Github](https://github.com/singkitlee)
+* :white_check_mark: [ClaraDraft](https://claradraft.com)：英文学术润色工具，上传 .docx 稿件，把生硬的机器味句子改顺，引用、数字、格式和原意一个不动，改完还是 .docx 下来；免费试测 300 词不用注册，文件 7 天自动删，一次性按词付费 $12 起，无订阅
+
+#### 林深 - [GitHub](https://github.com/zidliu11-ops), [主页](https://zidliu11-ops.github.io/)
+* :white_check_mark: [票汇 Pro](https://zidliu11-ops.github.io/piaohui/)：纯本地电子发票批量汇总 Excel 与 A4 双拼打印工作台，浏览器本地解析数电票 PDF / OFD / XML、自动查重标红，导出财务三表 Excel 与带裁剪虚线的 A4 双拼/四拼打印 PDF，自带 8 张样例免登录试用，免费 - [源码](https://github.com/zidliu11-ops/piaohui)
+* :white_check_mark: [红薯卡 CardCraft](https://zidliu11-ops.github.io/cardcraft/)：纯本地 Markdown 转 3:4 高清小红书与知识卡片 PNG 生成器，41KB 零外部依赖，HTML5 2D Canvas 渲染 1080×1440 卡片，支持 6 套杂志风主题、中英混排智能分页，免费无水印免登录 - [源码](https://github.com/zidliu11-ops/cardcraft)
+
+#### Gatheon - [GitHub](https://github.com/depthsky2016/freshen)
+* :white_check_mark: [常新](https://freshen.gatheon.com)：开源的 Mac App 更新工具，App 自己的更新地址、Homebrew、GitHub、App Store 一起查，点一下装好；安装前核对校验值和开发者签名，旧版本留 3 天可还原；附 95 个核对过签名的常用 App 目录，免费（macOS 14 或更新）
+
+#### Wujie Li - [Github](https://github.com/wujieli0207)
+* :white_check_mark: [Days Until Valentine's Day](https://daysuntilvalentinesday.com)：按本地时区实时显示离情人节还有多少天，带实时倒计时、剩余周末数、每年 .ics 日历提醒和 4 周准备清单，打开网页免注册
+
 #### zhanghucheng - [GitHub](https://github.com/zhanghucheng)
 * :white_check_mark: [PatentGrow](https://patentgrow.meloza.app)：研发专利挖掘与七章技术交底书桌面工作台，本地只读解析代码、PDF 与设计文档，自动提取候选发明点、执行免 Key 公开专利查新与特征对比矩阵，导出代理师交接级 Word 交底书及可编辑 Draw.io / SVG 黑白专利附图；支持 macOS 与 Windows，兼容本机离线 Ollama 与自选大模型，基础版免费免注册，Pro 版 $19/月或 $149/年 - [下载与在线体验](https://github.com/zhanghucheng/patentgrow)
 
+#### zhangxingmao - [GitHub](https://github.com/zhangxingmao)
+* :white_check_mark: [BeardStyles](https://beardstyles.org/)：在修剪或留胡须前比较不同胡型。提供胡型指南、无需上传照片的筛选工具，以及登录后使用照片的 AI 试戴预览
+
+#### 蓝天 BlueSky - [Github](https://github.com/359392475-blue-sky), [作品集](https://lowpower.me/)
+* :white_check_mark: [鸡蛋科学](https://apps.apple.com/cn/app/id6824356900)：iPhone 煮蛋计时与鸡蛋菜谱 App，7 档水煮蛋口感跟着提示计时、锁屏能看剩余时间，41 道食谱可离线看，免费、无需登录（需 iOS 26+） - [更多介绍](https://lowpower.me/egg-science/)
+* :white_check_mark: [松鼠截图 F6](https://f6.lowpower.me/)：Mac 截图工具，按 F6 截图后可标注、用六款花纹遮挡隐私，截图历史横向排开、多选一起复制，免费、不用登录（Apple 芯片、macOS 26+）
+* :white_check_mark: [鼠标在哪里](https://mouse.lowpower.me/)：Mac 菜单栏鼠标定位工具，多屏找不到指针时快速一甩出现卡通拖尾、用力摇晃会放大，15 种效果可选，免费、无需注册
+* :white_check_mark: [气球待办](https://balloon.lowpower.me/)：Mac 桌面待办，每件事是一只飘在桌面上的热气球，越接近截止时间飞得越近越大，长期任务交给飞艇，离线保存在本机、无需账号
+* :white_check_mark: [小米许愿棒](https://wand.lowpower.me/)：让小米蓝牙遥控器 2 Pro 控制 Mac，按住语音键说话、配合输入法打字，音量键滚动长页面，按键可自定义切换应用（Apple 芯片、macOS 14+，非小米官方）
+* :white_check_mark: [会客](https://huike.lowpower.me/)：家庭聚会电视氛围背景网页，约 20 个爵士壁炉、雨夜咖啡馆、水族馆、Lofi 场景，全屏播放或投屏到电视
+
 #### Monica Hall - [Github](https://github.com/monica-1988)
-* :white_check_mark: [Wizmade](https://wizmade.si/?ref=chinese-independent-developer)：一站式多模态 AI 创作工作台，整合 GPT Image、Nano Banana、Seedream、FLUX 生图与 Seedance、Kling、Veo、Suno 音视频模型；支持免登录免费图片反推提示词，生成前透明报价、失败自动退点，导出无水印，支持免订阅买断永久点数包与可选月度订阅
+* :white_check_mark: [Wizmade](https://wizmade.si/?ref=chinese-independent-developer)：多模态 AI 创作工作台，整合 GPT Image、Nano Banana、Seedream、FLUX 生图与 Seedance、Kling、Veo、Suno 音视频模型；支持免登录免费图片反推提示词，生成前透明报价、失败自动退点，导出无水印，支持免订阅买断永久点数包与可选月度订阅
 
 #### blowxian - [Github](https://github.com/blowxian)
 * :white_check_mark: [PausePace](https://pausepace.com/zh-hans/)：Mac 菜单栏休息提醒 App，会等你打完电话、讲完幻灯片或打字停顿时再提醒休息；判断是否在通话只读系统「麦克风/摄像头是否在使用」的是否信号，从不请求麦克风、摄像头、屏幕录制权限，同时支持 iPhone 和 Apple Watch；免费下载，可选 Pro（App Store 仅海外区）
@@ -54,17 +81,6 @@
 
 #### 海拔供应链团队 - [Github](https://github.com/KJAI123)
 * :white_check_mark: [众筹发货成本计算器](https://hbgsc.com/guides/kickstarter-us-fulfillment/)：给准备向美国支持者发货的众筹团队用，同一批订单下输入两条路线的固定费用、每单费用和可发单量，比较中国直发与美国仓派送的总成本和每单均摊，打开网页免费试算、无需注册
-
-#### 蓝天 BlueSky - [Github](https://github.com/359392475-blue-sky), [作品集](https://lowpower.me/)
-* :white_check_mark: [鸡蛋科学](https://apps.apple.com/cn/app/id6824356900)：iPhone 煮蛋计时与鸡蛋菜谱 App，7 档水煮蛋口感跟着提示计时、锁屏能看剩余时间，41 道食谱可离线看，免费、无需登录（需 iOS 26+） - [更多介绍](https://lowpower.me/egg-science/)
-* :white_check_mark: [松鼠截图 F6](https://f6.lowpower.me/)：Mac 截图工具，按 F6 截图后可标注、用六款花纹遮挡隐私，截图历史横向排开、多选一起复制，免费、不用登录（Apple 芯片、macOS 26+）
-* :white_check_mark: [鼠标在哪里](https://mouse.lowpower.me/)：Mac 菜单栏鼠标定位工具，多屏找不到指针时快速一甩出现卡通拖尾、用力摇晃会放大，15 种效果可选，免费、无需注册
-* :white_check_mark: [气球待办](https://balloon.lowpower.me/)：Mac 桌面待办，每件事是一只飘在桌面上的热气球，越接近截止时间飞得越近越大，长期任务交给飞艇，离线保存在本机、无需账号
-* :white_check_mark: [小米许愿棒](https://wand.lowpower.me/)：让小米蓝牙遥控器 2 Pro 控制 Mac，按住语音键说话、配合输入法打字，音量键滚动长页面，按键可自定义切换应用（Apple 芯片、macOS 14+，非小米官方）
-* :white_check_mark: [会客](https://huike.lowpower.me/)：家庭聚会电视氛围背景网页，约 20 个爵士壁炉、雨夜咖啡馆、水族馆、Lofi 场景，全屏播放或投屏到电视
-
-#### Wujie Li - [Github](https://github.com/wujieli0207)
-* :white_check_mark: [Days Until Valentine's Day](https://daysuntilvalentinesday.com)：按本地时区实时显示离情人节还有多少天，带实时倒计时、剩余周末数、每年 .ics 日历提醒和 4 周准备清单，打开网页免注册
 
 ### 2026 年 12 月 4 号添加
 

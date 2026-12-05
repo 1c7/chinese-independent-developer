@@ -18,6 +18,10 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 5 号添加
 
+#### Hirasawa_Yui - [GitHub](https://github.com/CyberYui)
+* :white_check_mark: [Ulanzi-YuiWeather](https://github.com/CyberYui/Ulanzi-YuiWeather)：Ulanzi Deck 键面天气插件 —— 键面两行显示「天气 · 城市」和温度，设置页给完整预报；用 Open-Meteo，不需要 API key，内置 352 城市离线表（支持中文/拼音/首字母搜索），断网也能定位
+* :white_check_mark: [dsh-workspace-isolate](https://github.com/CyberYui/dsh-workspace-isolate)：给 DeepSeek Harness 的插件开关加上「工作区」这一级 —— 侧边栏面板列出每个工作区实际在用的插件与技能，勾掉就只在这个工作区关掉，实时生效、不写配置、不用重启
+
 #### XingLingQAQ - [Github](https://github.com/XingLingQAQ)
 * :white_check_mark: [Uptime Polaris](https://github.com/XingLingQAQ/UptimePolaris)：开源的多合一监控面板与状态页，把网站/服务监控（15+ 协议、多节点共识）、主机探针（CPU/GPU/Docker/月度流量账单）、AI 接口流式测速和公开状态页订阅整合在一个面板里，可 Docker 或 Go 单文件自建，也能部署到 Cloudflare Workers + D1 免费托管，MIT 开源 - [在线演示](https://xinglingqaq.github.io/UptimePolaris/)
 
