@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 5 号添加
 
+#### Titanicccc - [GitHub](https://github.com/Titanicccc)
+* :white_check_mark: [EmoteMaker](https://emotemaker.app/)：面向 Twitch 与 Discord 主播的表情裁切、动图压缩与 AI 生成工具。拖入一张 PNG/GIF 即可在浏览器本地一键导出 Twitch 112/56/28 px、订阅徽章 72/36/18 px、Discord 128 px 与 320 px 贴纸全套规格并逐项校验体积上限（动图逐帧重编码、不上传图片、免注册免费使用）；内置 AI Emote Maker 支持文字生成直接下载整包 ZIP（注册送 10 积分，后续按次积分包无订阅）
+
 #### fcwenmingxing - [Github](https://github.com/fcwenmingxing)
 * :white_check_mark: [FloatLens 浮镜](https://fcwenmingxing.github.io/floatlens/info.html)：macOS 窗口置顶与画中画工具，把窗口或框选区域变成持续更新的实时浮窗，而非静态截图。切换应用后，仍能看到视频播放、任务进度和图表变化；支持跨桌面查看与内容缩放，适用于 macOS 15.2+ - [更多介绍](https://github.com/fcwenmingxing/floatlens)
 
