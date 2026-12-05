@@ -27,7 +27,7 @@
 ### 2026 年 12 月 5 号添加
 
 #### fcwenmingxing - [Github](https://github.com/fcwenmingxing)
-* :white_check_mark: [FloatLens 浮镜](https://fcwenmingxing.github.io/floatlens/info.html)：macOS 窗口置顶与画中画工具，把窗口或框选区域变成持续更新的实时浮窗，而非静态截图。切换应用后，仍能看到视频播放、任务进度和图表变化；支持跨桌面查看与内容缩放，适用于 macOS 15.2+。 - [更多介绍](https://github.com/fcwenmingxing/floatlens)
+* :white_check_mark: [FloatLens 浮镜](https://fcwenmingxing.github.io/floatlens/info.html)：macOS 窗口置顶与画中画工具，把窗口或框选区域变成持续更新的实时浮窗，而非静态截图。切换应用后，仍能看到视频播放、任务进度和图表变化；支持跨桌面查看与内容缩放，适用于 macOS 15.2+ - [更多介绍](https://github.com/fcwenmingxing/floatlens)
 
 #### fuzk105-web - [GitHub](https://github.com/fuzk105-web)
 * :white_check_mark: [POSEGUIDE](https://poseguide-support.singledisco16.chatgpt.site/)：给朋友拍照用的 iPhone 构图引导 App，取景器支持「记住画面」在递给朋友后透过参照对回构图，也可套用姿势模板摆好动作，拍完可单独保留原片或动态装饰，免费版含 20 个基础构图（中文/英文）
