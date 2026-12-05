@@ -30,6 +30,25 @@
 * :white_check_mark: [PausePace](https://pausepace.com/zh-hans/)：Mac 菜单栏休息提醒 App，会等你打完电话、讲完幻灯片或打字停顿时再提醒休息；判断是否在通话只读系统「麦克风/摄像头是否在使用」的是否信号，从不请求麦克风、摄像头、屏幕录制权限，同时支持 iPhone 和 Apple Watch；免费下载，可选 Pro（App Store 仅海外区）
 * :white_check_mark: [Improve My Serve](https://improvemyserve.com/zh)：网球发球动作分析工具，上传一段发球视频，在骨架叠加图上看奖杯姿势、落拍、击球点高度和节奏，列出最该先改的 1～3 处和对应练习；网页版免费免注册，另有 iOS App（App Store 仅海外区）
 
+#### Anoxia Liu(上海) - [Github](https://github.com/bobkingdom)
+* :white_check_mark: [Stickers con Sonido](https://stickersconsonido.net/)：试听墨西哥西班牙语的 WhatsApp 声音表情，可下载带声音的 MP4，或分别保存 PNG 图片与 MP3 音频，含 Risas、Drama、Fiesta 等主题包，部分免费
+* :white_check_mark: [Advent Post Club](https://adventwithfriends.zone/)：朋友一起写的圣诞倒数日历，把邀请链接发给朋友，他们各选一扇门留下一封私信，十二月每天开门读一封；基础版免费、无需注册，支持中文
+
+#### hanxiaochi - [Github](https://github.com/hanxiaochi)
+* :white_check_mark: [FlowLens](https://hanxiaochi.github.io/FlowLens/)：给业务人员和实施顾问用的流程演练工具，在浏览器里试办一笔采购，把「分批到货时谁追余量」这类待确认问题记进方案，带去和同事一起评审，无需注册 - [更多介绍](https://github.com/hanxiaochi/FlowLens)
+
+#### alisen39 - [Github](https://github.com/alisen39)
+* :white_check_mark: [什么火了 WhatsHot](https://whatshot.top/)：中文热榜聚合网站，微博、知乎、抖音、B 站等 400 多个网站的热搜和快讯一页看全，能看一件事在哪些平台上榜、热了多久，另有各家金店金价对比，任何榜单都能用 RSS 订阅
+
+#### fdgogogo - [GitHub](https://github.com/fdgogogo)
+* :white_check_mark: [梗图网](https://gengtu.net/)：输入记得的半句台词，或上传一张聊天截图，就能找中文梗图、查角色和作品出处，也能用模板给表情包换台词 - [开发者介绍](https://www.v2ex.com/t/1158368)
+
+#### Yangjia23 - [Github](https://github.com/Yangjia23)
+* :white_check_mark: [duostem](https://duostem.app/)：人声分离工具，上传歌曲或视频约一分钟分出人声与伴奏两条音轨，支持 MP3/WAV/M4A/FLAC 与 MP4/MOV（单文件 500MB 以内），免注册免安装、手机浏览器直接跑，文件 24 小时内自动删除
+
+#### 海拔供应链团队 - [Github](https://github.com/KJAI123)
+* :white_check_mark: [众筹发货成本计算器](https://hbgsc.com/guides/kickstarter-us-fulfillment/)：给准备向美国支持者发货的众筹团队用，同一批订单下输入两条路线的固定费用、每单费用和可发单量，比较中国直发与美国仓派送的总成本和每单均摊，打开网页免费试算、无需注册
+
 ### 2026 年 12 月 4 号添加
 
 #### frank(上海) - [GitHub](https://github.com/fxxqq)
