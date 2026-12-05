@@ -963,7 +963,7 @@
 * :white_check_mark: [Sharptooth](https://apps.apple.com/app/sharptooth-bluetooth-hotkeys/id6748440814)：快捷键开关 Mac 蓝牙设备，脚本触发，低电量提醒。
 * :white_check_mark: [cmd+x](https://apps.apple.com/app/cmd-x/id6754665762)：为 Mac 提供 command+x, command+v 剪切文件的功能。
 * :white_check_mark: [LiveExtractor](https://apps.apple.com/app/liveextractor/id6746672642)：导出实况照片里的照片和视频的小工具。
-* :white_check_mark: [RegEx+](https://apps.apple.com/app/regex/id1511763524)：调试正则表达试的 app。
+* :white_check_mark: [RegEx+](https://apps.apple.com/app/regex/id1511763524)：调试正则表达试的 app（仅美区/港区/台区上架）。
 
 ### 2025 年 11 月 1 号添加
 #### Yif(上海)
@@ -2112,7 +2112,7 @@
 
 ### 2025 年 4 月 29 号添加
 #### dodid - [Github](https://github.com/dodid) 
-* :white_check_mark: [CFA Essentials](https://apps.apple.com/us/app/cfa-essentials-l1-3-exam-prep/id6745157137)：高效复习 CFA 考试的手机 App，可以随时随地学习的笔记内容
+* :white_check_mark: [CFA Essentials](https://apps.apple.com/us/app/cfa-essentials-l1-3-exam-prep/id6745157137)：高效复习 CFA 考试的手机 App，可以随时随地学习的笔记内容（仅美区/港区/台区上架）
 
 #### vzt7 - [Github](https://github.com/vzt7/canvave)
 * :white_check_mark: [Canvave](https://canvave.com)：简单图形设计和动画制作平台。无须专业技能也能做出任意尺寸的精美设计；最高支持图片 3x 或动画 240 FPS 导出；内置基于 Flux 的 AI 文生图、图生图；适合电商卖家、广告设计、社媒运营、独立开发等有设计需求的群体
@@ -2304,7 +2304,7 @@
 
 ### 2025 年 3 月 13 号添加
 #### Go7hic - [Github](https://github.com/Go7hic)
-* :white_check_mark: [涂色乐园](https://apps.apple.com/us/app/coloringland/id6742505878?platform=ipad)：通过 AI 生成涂画的涂色应用 - [更多介绍](https://www.dyy.im/coloring-land)
+* :white_check_mark: [涂色乐园](https://apps.apple.com/us/app/coloringland/id6742505878?platform=ipad)：通过 AI 生成涂画的涂色应用（仅美区/港区/台区上架） - [更多介绍](https://www.dyy.im/coloring-land)
 
 #### 7SaiWen(成都)
 * :white_check_mark: [SSH Monitor: SSH终端与服务器监控](https://apps.apple.com/cn/app/id6479361680)：SSH 远程云服务器/容器监控管理终端
@@ -2380,7 +2380,7 @@
 
 ### 2025 年 2 月 20 号添加
 #### Ryan(北京) - [Github](https://github.com/Leochens)
-* :white_check_mark: [小帖](https://apps.apple.com/us/app/xiaotie-batch-image-generator/id6741154916)：iOS 端的模板批量生成图片的工具，支持表格文件和飞书多维表格同步
+* :white_check_mark: [小帖](https://apps.apple.com/us/app/xiaotie-batch-image-generator/id6741154916)：iOS 端的模板批量生成图片的工具，支持表格文件和飞书多维表格同步（仅美区/港区/台区上架）
 
 ### 2025 年 2 月 19 号添加
 #### 邱比特(大连) - [Github](https://github.com/MQbit)
@@ -4398,7 +4398,7 @@
 ---
 #### RyukieSama(广州) - [Github](https://github.com/RyukieSama), [博客](https://ryukiedev.gitbook.io/wiki/)
 * :white_check_mark: [梦见账本](https://apps.apple.com/cn/app/id1498426607)：百变外观，独创智能梦见模式的记账软件
-* :white_check_mark: [隐私访问记录](https://apps.apple.com/cn/app/id1590992377)：系统性分析隐私访问记录，让隐私小偷无处可藏
+* :white_check_mark: [隐私访问记录](https://apps.apple.com/us/app/id1590992377)：系统性分析隐私访问记录，让隐私小偷无处可藏（仅美区/港区/台区上架）
 
 ### 2021年11月16号添加
 ---

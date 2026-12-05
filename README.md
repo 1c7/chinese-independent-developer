@@ -1130,19 +1130,19 @@
 * :white_check_mark: [KinetAios](https://apps.apple.com/cn/app/id6809450051)：macOS 本地优先 AI Agent 工作台，多引擎会话、40+ 内置工具、长期记忆，数据全程留在本机，另有同款开源版 - [更多介绍](https://github.com/phinn/KinetAios)
 * :white_check_mark: [KinetBrief](https://apps.apple.com/cn/app/id6782778566)：AI 会议纪要 App，开完会纪要即有，录音转写与要点提取全在本地完成 - [更多介绍](https://apps.apple.com/cn/app/id6782778566)
 * :white_check_mark: [KinetMinutes](https://apps.apple.com/cn/app/id6813593104)：AI 会议记录 App，开完会纪要即有，本地转写不上传 - [更多介绍](https://apps.apple.com/cn/app/id6813593104)
-* :white_check_mark: [KinetMemory](https://apps.apple.com/cn/app/id6815923723)：间隔复习 App，按遗忘曲线安排复习，该忘的才忘 - [更多介绍](https://apps.apple.com/cn/app/id6815923723)
+* :white_check_mark: [KinetMemory](https://apps.apple.com/us/app/id6815923723)：间隔复习 App，按遗忘曲线安排复习，该忘的才忘（仅美区/港区/台区上架） - [更多介绍](https://apps.apple.com/us/app/id6815923723)
 * :white_check_mark: [KinetStudy](https://apps.apple.com/cn/app/id6797004663)：错题管理 App，错题有人管，家长不用猜 - [更多介绍](https://apps.apple.com/cn/app/id6797004663)
 * :white_check_mark: [KinetMorning](https://apps.apple.com/cn/app/id6779978181)：远程报平安 App，一声平安远程可见 - [更多介绍](https://apps.apple.com/cn/app/id6779978181)
-* :white_check_mark: [Clasp Focus](https://apps.apple.com/cn/app/id6820942179)：专注锁机 App，合上盖子就开始专注 - [更多介绍](https://apps.apple.com/cn/app/id6820942179)
+* :white_check_mark: [Clasp Focus](https://apps.apple.com/us/app/id6820942179)：专注锁机 App，合上盖子就开始专注（仅美区/港区/台区上架） - [更多介绍](https://apps.apple.com/us/app/id6820942179)
 * :white_check_mark: [M5Chat](https://apps.apple.com/cn/app/id6820196518)：口袋里的多引擎 AI 助手，一个 App 切换多家大模型 - [更多介绍](https://apps.apple.com/cn/app/id6820196518)
 * :white_check_mark: [KinetFit](https://apps.apple.com/cn/app/id6773755689)：健康管理 App，先把身体打开 - [更多介绍](https://apps.apple.com/cn/app/id6773755689)
 * :white_check_mark: [KinetSoul](https://apps.apple.com/cn/app/id6780600464)：AI 心理日记，给情绪一个出口 - [更多介绍](https://apps.apple.com/cn/app/id6780600464)
 * :white_check_mark: [KinetRain](https://apps.apple.com/cn/app/id6814033986)：氛围声 App，想下雨就下雨 - [更多介绍](https://apps.apple.com/cn/app/id6814033986)
 * :white_check_mark: [KinetElf](https://apps.apple.com/cn/app/id6807457522)：口袋宠物精灵，会长大的桌面伙伴 - [更多介绍](https://apps.apple.com/cn/app/id6807457522)
-* :white_check_mark: [KinetTask](https://apps.apple.com/us/app/kinettask-private-ai-tasks/id6780944289)：端侧 AI 任务管理器，数据全程本地 SQLite，不上云不建账号 - [更多介绍](https://apps.apple.com/us/app/kinettask-private-ai-tasks/id6780944289)
-* :white_check_mark: [Promptside](https://apps.apple.com/us/app/promptside/id6820624868)：AI 短片创作台，一个人就是整个剧组 - [更多介绍](https://apps.apple.com/us/app/promptside/id6820624868)
-* :white_check_mark: [FurChart](https://apps.apple.com/us/app/furchart-pet-health-records/id6817339084)：宠物健康记录，毛孩子病历不翻抽屉 - [更多介绍](https://apps.apple.com/us/app/furchart-pet-health-records/id6817339084)
-* :white_check_mark: [DuoFolio](https://apps.apple.com/cn/app/id6823855712)：为折叠屏而生的书 - [更多介绍](https://apps.apple.com/cn/app/id6823855712)
+* :white_check_mark: [KinetTask](https://apps.apple.com/us/app/kinettask-private-ai-tasks/id6780944289)：端侧 AI 任务管理器，数据全程本地 SQLite，不上云不建账号（仅美区/港区/台区上架） - [更多介绍](https://apps.apple.com/us/app/kinettask-private-ai-tasks/id6780944289)
+* :white_check_mark: [Promptside](https://apps.apple.com/us/app/promptside/id6820624868)：AI 短片创作台，一个人就是整个剧组（仅美区/港区/台区上架） - [更多介绍](https://apps.apple.com/us/app/promptside/id6820624868)
+* :white_check_mark: [FurChart](https://apps.apple.com/us/app/furchart-pet-health-records/id6817339084)：宠物健康记录，毛孩子病历不翻抽屉（仅美区/港区/台区上架） - [更多介绍](https://apps.apple.com/us/app/furchart-pet-health-records/id6817339084)
+* :white_check_mark: [DuoFolio](https://apps.apple.com/us/app/id6823855712)：为折叠屏而生的书（仅美区/港区/台区上架） - [更多介绍](https://apps.apple.com/us/app/id6823855712)
 
 #### my19940202(上海) - [Github](https://github.com/my19940202)
 * :white_check_mark: [绘页](https://huiye.org)：生成绘本轮播视频，把文字做成一页一页切换的竖屏故事，30 多种手绘风格 — Web 应用 - [更多介绍](https://huiye.org/zh/about)
@@ -3542,7 +3542,7 @@
 * :white_check_mark: [Skills.lc](https://skills.lc/)：AI 技能、Prompt、工作流和 Agent 分享平台，帮助发现和沉淀 AI 使用经验
 
 #### 刀刀 - [Github](https://github.com/sfss5362)
-* :white_check_mark: [Sync Anything](https://apps.apple.com/us/app/sync-anything/id6776331289)：在 iPhone 上实现的 Syncthing 客户端，兼容官方 Syncthing 协议
+* :white_check_mark: [Sync Anything](https://apps.apple.com/us/app/sync-anything/id6776331289)：在 iPhone 上实现的 Syncthing 客户端，兼容官方 Syncthing 协议（仅美区/港区/台区上架）
 * :white_check_mark: [基金自选对比](https://chromewebstore.google.com/detail/papgphnjilajajlfognfbmooabamcnoh)：Chrome 扩展，把自选的多只基金拉到一起对比涨跌走势，一屏看全
 
 #### Ayden(广州) - [Github](https://github.com/Ayden-123)
@@ -3943,7 +3943,7 @@
 * :white_check_mark: [图片转链接工具](https://share-text.org/zh/image-to-url)：把本地图片快速转换成可分享的直链，面向真实使用场景设计，适合需要上传图片、获取 URL，并粘贴到网页、Markdown、工单系统、知识库或聊天工具中的用户。
 
 #### hooosberg - [Github](https://github.com/hooosberg)
-* :white_check_mark: [Rushi 如是](https://apps.apple.com/us/app/rushi-sutra-mala-meditation/id6766074713)：免费、无广告、全离线的 iOS 佛教工具，金刚经·心经·佛珠·抄经四合一，经文文本以 CC0 开源，独立开发者用 Codex AI 写的第一款 iOS App - [开源地址](https://github.com/hooosberg/Rushi)
+* :white_check_mark: [Rushi 如是](https://apps.apple.com/us/app/rushi-sutra-mala-meditation/id6766074713)：免费、无广告、全离线的 iOS 佛教工具，金刚经·心经·佛珠·抄经四合一，经文文本以 CC0 开源，独立开发者用 Codex AI 写的第一款 iOS App（仅美区/港区/台区上架） - [开源地址](https://github.com/hooosberg/Rushi)
 
 #### BHznJNs - [Github](https://github.com/BHznJNs), [博客](https://bhznjns.github.io/)
 * :white_check_mark: [Dais](https://github.com/Dais-Project/Dais)：桌面 AI Agent 客户端/工作台，为非技术用户提供专业 Agent 工作流体验，Claude Cowork 的开源替代
@@ -4385,7 +4385,7 @@
 * :white_check_mark: [Qwen Image Edit](https://qwen-image-edit.com)：AI 图像编辑工具，支持文本指令编辑、照片修复、去水印、专业头像生成和多图像处理
 
 #### 刀刀- [Github](https://github.com/sfss5362)
-* :white_check_mark: [iSnapture](https://apps.apple.com/app/isnapture/id6760424418)：macOS 截图与标注工具，支持长截图、录屏、马赛克等标注
+* :white_check_mark: [iSnapture](https://apps.apple.com/app/isnapture/id6760424418)：macOS 截图与标注工具，支持长截图、录屏、马赛克等标注（仅美区/港区/台区上架）
 
 #### jsxyzb - [Github](https://github.com/jsxyzb)
 * :white_check_mark: [VideoFlux](https://videoflux.video): AI 视频生成平台，支持文本生成视频、图片生成视频及多种创作模式，适用于营销视频、社媒内容、产品演示和创意短片制作，帮助用户快速产出高质量视频内容
