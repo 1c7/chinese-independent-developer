@@ -24,6 +24,11 @@
 
 ## 3. 项目列表
 
+### 2026 年 12 月 6 号添加
+
+#### happy - [GitHub](https://github.com/ka-ggg)
+* :white_check_mark: [table-cleaner 表格清洗小工具](https://table-cleaner.streamlit.app/)：给小商家和办公人员洗表格的在线工具——上传 CSV / XLSX，自动检查空值、重复行和可疑格式，勾选即可删行、改列、算新列，支持多文件批量处理和规则模板；导出带公式注入防护，长编号不会被转数字改值；纯内存处理不落盘、免注册，手机浏览器也能用 - [源码](https://github.com/ka-ggg/table-cleaner)
+
 ### 2026 年 12 月 5 号添加
 
 #### Titanicccc - [GitHub](https://github.com/Titanicccc)
