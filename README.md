@@ -49,6 +49,9 @@
 #### 海拔供应链团队 - [Github](https://github.com/KJAI123)
 * :white_check_mark: [众筹发货成本计算器](https://hbgsc.com/guides/kickstarter-us-fulfillment/)：给准备向美国支持者发货的众筹团队用，同一批订单下输入两条路线的固定费用、每单费用和可发单量，比较中国直发与美国仓派送的总成本和每单均摊，打开网页免费试算、无需注册
 
+#### Wujie Li - [Github](https://github.com/wujieli0207)
+* :white_check_mark: [Days Until Valentine's Day](https://daysuntilvalentinesday.com)：按本地时区实时显示离情人节还有多少天，带实时倒计时、剩余周末数、每年 .ics 日历提醒和 4 周准备清单，打开网页免注册
+
 ### 2026 年 12 月 4 号添加
 
 #### frank(上海) - [GitHub](https://github.com/fxxqq)
