@@ -1551,7 +1551,7 @@
 
 ### 2025 年 8 月 2 号添加
 #### gemoonly - [Twitter](https://x.com/gell_moon)
-* :white_check_mark: [Neetoo](https://apps.apple.com/cn/app/neetoo/id6743790550?mt=12)：上班摸鱼小说阅读器，可以在工作之余尽情的阅读小说，不用担心被发现（macOS，可隐藏）
+* :x: [Neetoo](https://apps.apple.com/cn/app/neetoo/id6743790550?mt=12)：上班摸鱼小说阅读器，可以在工作之余尽情的阅读小说，不用担心被发现（macOS，可隐藏）（已下架）
 
 #### Jay6343 - [Github](https://github.com/1c7/chinese-independent-developer/issues/160#issuecomment-3138860512)
 * :white_check_mark: [AI 亲吻视频生成器](https://kissingai.app/)：用 AI 基于照片创建逼真的接吻视频，从多种亲吻风格中选择，如法式亲吻或雨中亲吻
@@ -2224,7 +2224,7 @@
 * :white_check_mark: [免费在线 AI 卡通图片生成工具](https://aicartoongenerator.org/zh)：将文本和照片转换为令人惊艳的卡通风格图像。它提供多种艺术风格、丰富的自定义选项和高质量的输出，让用户轻松创建独特的头像、社交媒体内容和品牌插画
 
 #### Link (广州) - [Github](https://github.com/LinkTBF)
-* :white_check_mark: [动猫相机](https://apps.apple.com/cn/app/%E5%8A%A8%E7%8C%AB%E7%9B%B8%E6%9C%BA/id6449184105)：一键拍猫表情包的相机 APP
+* :x: [动猫相机](https://apps.apple.com/cn/app/%E5%8A%A8%E7%8C%AB%E7%9B%B8%E6%9C%BA/id6449184105)：一键拍猫表情包的相机 APP（已下架）
 
 #### i365dev - [Github](https://github.com/madawei2699)
 * :white_check_mark: [策引](https://www.myinvestpilot.com/)：全球市场技术分析工具，可以创建多个市场的模拟组合并做深度回测分析。同时正在开发 AI Agent 功能，可帮助用户使用大模型自动生成基于不同交易策略的模拟组合。
@@ -2259,7 +2259,7 @@
 * :white_check_mark: [Ghibli Meme Generator](https://ghibli-meme.com/)：免费生成吉卜力（Ghibli）风格的梗图（meme）
 
 #### Leochens(北京) - [Github](https://github.com/Leochens)
-* :white_check_mark: [小贴](https://apps.apple.com/cn/app/%E5%B0%8F%E8%B4%B4-%E6%99%BA%E8%83%BD%E8%AE%BE%E8%AE%A1%E6%A8%A1%E6%9D%BF%E5%8D%A1%E7%89%87%E7%94%9F%E6%88%90%E5%B7%A5%E5%85%B7/id6741154916)：智能设计模板卡片生成工具 (iOS App)
+* :x: [小贴](https://apps.apple.com/cn/app/%E5%B0%8F%E8%B4%B4-%E6%99%BA%E8%83%BD%E8%AE%BE%E8%AE%A1%E6%A8%A1%E6%9D%BF%E5%8D%A1%E7%89%87%E7%94%9F%E6%88%90%E5%B7%A5%E5%85%B7/id6741154916)：智能设计模板卡片生成工具 (iOS App)（已下架）
 
 ### 2025 年 4 月 1 号添加
 #### Selenium39(广州) - [Github](https://github.com/Selenium39)
@@ -2420,7 +2420,7 @@
 
 ### 2025 年 2 月 20 号添加
 #### Ryan(北京) - [Github](https://github.com/Leochens)
-* :white_check_mark: [小帖](https://apps.apple.com/us/app/xiaotie-batch-image-generator/id6741154916)：iOS 端的模板批量生成图片的工具，支持表格文件和飞书多维表格同步（仅美区/港区/台区上架）
+* :x: [小帖](https://apps.apple.com/us/app/xiaotie-batch-image-generator/id6741154916)：iOS 端的模板批量生成图片的工具，支持表格文件和飞书多维表格同步（已下架）
 
 ### 2025 年 2 月 19 号添加
 #### 邱比特(大连) - [Github](https://github.com/MQbit)
@@ -4051,7 +4051,7 @@
 ### 2023年5月9号添加
 ---
 #### mattewwung(大连)
-* :white_check_mark: [口袋四级](https://apps.apple.com/cn/app/id1673721668)：四级必背高频单词 - [更多介绍](https://apps.apple.com/cn/app/id1673721668)
+* :x: [口袋四级](https://apps.apple.com/cn/app/id1673721668)：四级必背高频单词（已下架） - [更多介绍](https://apps.apple.com/cn/app/id1673721668)
 
 ### 2023年5月8号添加
 ---
@@ -4437,7 +4437,7 @@
 ### 2021年12月8号添加
 ---
 #### RyukieSama(广州) - [Github](https://github.com/RyukieSama), [博客](https://ryukiedev.gitbook.io/wiki/)
-* :white_check_mark: [梦见账本](https://apps.apple.com/cn/app/id1498426607)：百变外观，独创智能梦见模式的记账软件
+* :x: [梦见账本](https://apps.apple.com/cn/app/id1498426607)：百变外观，独创智能梦见模式的记账软件（已下架）
 * :white_check_mark: [隐私访问记录](https://apps.apple.com/us/app/id1590992377)：系统性分析隐私访问记录，让隐私小偷无处可藏（仅美区/港区/台区上架）
 
 ### 2021年11月16号添加
