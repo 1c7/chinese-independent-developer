@@ -63,6 +63,9 @@
 * :white_check_mark: [小米许愿棒](https://wand.lowpower.me/)：让小米蓝牙遥控器 2 Pro 控制 Mac，按住语音键说话、配合输入法打字，音量键滚动长页面，按键可自定义切换应用（Apple 芯片、macOS 14+，非小米官方）
 * :white_check_mark: [会客](https://huike.lowpower.me/)：家庭聚会电视氛围背景网页，约 20 个爵士壁炉、雨夜咖啡馆、水族馆、Lofi 场景，全屏播放或投屏到电视
 
+#### Wujie Li - [Github](https://github.com/wujieli0207)
+* :white_check_mark: [Days Until Valentine's Day](https://daysuntilvalentinesday.com)：按本地时区实时显示离情人节还有多少天，带实时倒计时、剩余周末数、每年 .ics 日历提醒和 4 周准备清单，打开网页免注册
+
 ### 2026 年 12 月 4 号添加
 
 #### frank(上海) - [GitHub](https://github.com/fxxqq)
