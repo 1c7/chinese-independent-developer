@@ -876,8 +876,8 @@
 #### Kan - [Github](https://github.com/kanlac)
 * :white_check_mark: [Tutti](https://tutti-studio.com)：乐谱 PDF 转 MusicXML 工具，直接读取 Sibelius 等打谱软件导出 PDF 里的音符数据，而不是靠图像识别，转完可在 MuseScore、Dorico、Sibelius 里继续编辑，每周 5 页免费
 
-#### AutoResearch
-* :white_check_mark: [AutoResearch](https://autoresearch.me/zh/)：浏览器端 AI 科研系统，将文献探索、科研想法、模型实现、GPU 实验与论文写作连在同一流程。完整系统目前为内测：需在官网提交申请，经管理员审核通过后，按邮件引导设置密码并登录；获批成员获赠 5,000 初始 credits。官方说明内测期间免费，但这是有限额度，不是无限免费；后续方案已在价格页预览，具体价格尚未公布
+#### hakuitachi - [GitHub](https://github.com/hakuitachi)
+* :white_check_mark: [AutoResearch](https://autoresearch.me/zh/)：浏览器端 AI 科研系统，把文献调研、代码、实验与论文初稿连成同一流程，自动检索文献、编写代码、运行实验，再把证据写成论文，覆盖 10+ 个预置研究方向、40+ 个细分领域与 50+ 个精选基准数据集。目前为内测：需在官网提交申请，经管理员审核通过后按邮件引导设置密码并登录；获批成员获赠 5,000 初始 credits（有限额度）。官方说明内测期间免费，但这是有限额度，不是无限免费；后续方案已在价格页预览，具体价格尚未公布
 
 #### aiyo407(广州)
 * :white_check_mark: [SeekPhoto](https://www.seekphoto.cn)：Windows 本地 AI 搜图工具，用一句中文描述（如「海滩日落」「孩子笑脸」）就能在几万张照片里找到那张，还能以图搜图、搜照片上的文字；照片和 AI 都在自己电脑上跑、不上传云端，直接在原有文件夹建索引，免费版永久可用，Pro 一次性买断
