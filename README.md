@@ -26,6 +26,12 @@
 
 ### 2026 年 12 月 5 号添加
 
+#### zhanghucheng - [GitHub](https://github.com/zhanghucheng)
+* :white_check_mark: [PatentGrow](https://patentgrow.meloza.app)：研发专利挖掘与七章技术交底书桌面工作台，本地只读解析代码、PDF 与设计文档，自动提取候选发明点、执行免 Key 公开专利查新与特征对比矩阵，导出代理师交接级 Word 交底书及可编辑 Draw.io / SVG 黑白专利附图；支持 macOS 与 Windows，兼容本机离线 Ollama 与自选大模型，基础版免费免注册，Pro 版 $19/月或 $149/年 - [下载与在线体验](https://github.com/zhanghucheng/patentgrow)
+
+#### Monica Hall - [Github](https://github.com/monica-1988)
+* :white_check_mark: [Wizmade](https://wizmade.si/?ref=chinese-independent-developer)：一站式多模态 AI 创作工作台，整合 GPT Image、Nano Banana、Seedream、FLUX 生图与 Seedance、Kling、Veo、Suno 音视频模型；支持免登录免费图片反推提示词，生成前透明报价、失败自动退点，导出无水印，支持免订阅买断永久点数包与可选月度订阅
+
 #### blowxian - [Github](https://github.com/blowxian)
 * :white_check_mark: [PausePace](https://pausepace.com/zh-hans/)：Mac 菜单栏休息提醒 App，会等你打完电话、讲完幻灯片或打字停顿时再提醒休息；判断是否在通话只读系统「麦克风/摄像头是否在使用」的是否信号，从不请求麦克风、摄像头、屏幕录制权限，同时支持 iPhone 和 Apple Watch；免费下载，可选 Pro（App Store 仅海外区）
 * :white_check_mark: [Improve My Serve](https://improvemyserve.com/zh)：网球发球动作分析工具，上传一段发球视频，在骨架叠加图上看奖杯姿势、落拍、击球点高度和节奏，列出最该先改的 1～3 处和对应练习；网页版免费免注册，另有 iOS App（App Store 仅海外区）
@@ -48,6 +54,14 @@
 
 #### 海拔供应链团队 - [Github](https://github.com/KJAI123)
 * :white_check_mark: [众筹发货成本计算器](https://hbgsc.com/guides/kickstarter-us-fulfillment/)：给准备向美国支持者发货的众筹团队用，同一批订单下输入两条路线的固定费用、每单费用和可发单量，比较中国直发与美国仓派送的总成本和每单均摊，打开网页免费试算、无需注册
+
+#### 蓝天 BlueSky - [Github](https://github.com/359392475-blue-sky), [作品集](https://lowpower.me/)
+* :white_check_mark: [鸡蛋科学](https://apps.apple.com/cn/app/id6824356900)：iPhone 煮蛋计时与鸡蛋菜谱 App，7 档水煮蛋口感跟着提示计时、锁屏能看剩余时间，41 道食谱可离线看，免费、无需登录（需 iOS 26+） - [更多介绍](https://lowpower.me/egg-science/)
+* :white_check_mark: [松鼠截图 F6](https://f6.lowpower.me/)：Mac 截图工具，按 F6 截图后可标注、用六款花纹遮挡隐私，截图历史横向排开、多选一起复制，免费、不用登录（Apple 芯片、macOS 26+）
+* :white_check_mark: [鼠标在哪里](https://mouse.lowpower.me/)：Mac 菜单栏鼠标定位工具，多屏找不到指针时快速一甩出现卡通拖尾、用力摇晃会放大，15 种效果可选，免费、无需注册
+* :white_check_mark: [气球待办](https://balloon.lowpower.me/)：Mac 桌面待办，每件事是一只飘在桌面上的热气球，越接近截止时间飞得越近越大，长期任务交给飞艇，离线保存在本机、无需账号
+* :white_check_mark: [小米许愿棒](https://wand.lowpower.me/)：让小米蓝牙遥控器 2 Pro 控制 Mac，按住语音键说话、配合输入法打字，音量键滚动长页面，按键可自定义切换应用（Apple 芯片、macOS 14+，非小米官方）
+* :white_check_mark: [会客](https://huike.lowpower.me/)：家庭聚会电视氛围背景网页，约 20 个爵士壁炉、雨夜咖啡馆、水族馆、Lofi 场景，全屏播放或投屏到电视
 
 #### Wujie Li - [Github](https://github.com/wujieli0207)
 * :white_check_mark: [Days Until Valentine's Day](https://daysuntilvalentinesday.com)：按本地时区实时显示离情人节还有多少天，带实时倒计时、剩余周末数、每年 .ics 日历提醒和 4 周准备清单，打开网页免注册
@@ -723,7 +737,7 @@
 * :white_check_mark: [Bazi Diff](https://bazi-diff.pages.dev/chart/?time=range&utm_source=chinese_indie_dev&utm_medium=community&utm_campaign=birth_time_zh)：免费八字与紫微斗数排盘，可比较出生时段内哪些八字柱会变，也可用两张虚构盘对照夫妻宫。免注册，出生资料在浏览器内计算 - [中文说明](https://bazi-diff.pages.dev/guides/bazi-without-exact-birth-time/zh-hans/) · [紫微夫妻宫算例](https://bazi-diff.pages.dev/guides/relationship-reflection/zh-hans/?utm_source=chinese_indie_dev&utm_medium=community&utm_campaign=spouse_example_zh#relationship-empty-star) · [两岗事业样稿](https://bazi-diff.pages.dev/sample-report/career/zh-hans/?utm_source=chinese_indie_dev&utm_medium=community&utm_campaign=career_sample_zh)
 
 #### BlynkAI
-* :white_check_mark: [Telo](https://telo.ferryman.app/)：iPhone 和 Apple Watch 上的 AI 健康助手，把 Apple 健康里的睡眠、运动与心率变异性放在一起，方便查看每日状态，也能用语音、照片或文字记录健康事件 - [中国区 App Store](https://apps.apple.com/cn/app/id6761092493)
+* :white_check_mark: [Telo](https://telo.blynkai.app/)：iPhone 和 Apple Watch 上的 AI 健康助手，把 Apple 健康里的睡眠、运动与心率变异性放在一起，方便查看每日状态，也能用语音、照片或文字记录健康事件 - [中国区 App Store](https://apps.apple.com/cn/app/id6761092493)
 
 ### 2026 年 11 月 16 号添加
 
