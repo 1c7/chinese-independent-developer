@@ -18,6 +18,12 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 5 号添加
 
+#### challmy - [GitHub](https://github.com/challmy)
+* :white_check_mark: [Sharkode 沙扣](https://shark.imutoj.cn)：在 Mac 或 Windows 安装桌面端，用 iPhone 扫码绑定；离开书桌后仍能看终端输出、按住说话给电脑上的 AI 发指令，也能用触摸板和键盘改字 - [美区 App Store](https://apps.apple.com/us/app/id6842548275)
+
+#### 蓝色 - [GitHub](https://github.com/blue-idea)
+* :white_check_mark: [LiorUI](https://github.com/blue-idea/liorui/releases)：本地优先的 AI 界面生成桌面工具，一句话或一张截图生成可运行的 React / Next.js / Expo 项目；改样式时点预览里的元素直接定位到源码行号，每次迭代自动打本地 Git 快照可回滚，模型用自己的 Key（OpenAI / DeepSeek / Ollama），项目文件全在本机，免费 - [更多介绍](https://github.com/blue-idea/liorui)
+
 #### Hirasawa_Yui - [GitHub](https://github.com/CyberYui)
 * :white_check_mark: [Ulanzi-YuiWeather](https://github.com/CyberYui/Ulanzi-YuiWeather)：Ulanzi Deck 键面天气插件 —— 键面两行显示「天气 · 城市」和温度，设置页给完整预报；用 Open-Meteo，不需要 API key，内置 352 城市离线表（支持中文/拼音/首字母搜索），断网也能定位
 * :white_check_mark: [dsh-workspace-isolate](https://github.com/CyberYui/dsh-workspace-isolate)：给 DeepSeek Harness 的插件开关加上「工作区」这一级 —— 侧边栏面板列出每个工作区实际在用的插件与技能，勾掉就只在这个工作区关掉，实时生效、不写配置、不用重启
@@ -679,7 +685,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2026 年 9 月 6 号添加
 
 #### Tony Chen - [Github](https://github.com/zhiqingchen)
-* :white_check_mark: [RunWhale](https://github.com/zhiqingchen/RunWhale)：基于 DeepSeek Harness 的开源手机 AI 编程工具，描述需求后生成或修改 Web / Expo 项目，并在同一部手机上预览；支持导入 Git 仓库 - [iOS 下载](https://apps.apple.com/app/id6807644595)
+* :white_check_mark: [RunWhale](https://github.com/zhiqingchen/RunWhale)：基于 DeepSeek Harness 的开源手机 AI 编程工具，描述需求后生成或修改 Web / Expo 项目，并在同一部手机上预览；支持导入 Git 仓库
 
 ### 2026 年 9 月 3 号添加
 

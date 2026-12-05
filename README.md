@@ -26,6 +26,15 @@
 
 ### 2026 年 12 月 5 号添加
 
+#### Titanicccc - [GitHub](https://github.com/Titanicccc)
+* :white_check_mark: [EmoteMaker](https://emotemaker.app/)：面向 Twitch 与 Discord 主播的表情裁切、动图压缩与 AI 生成工具。拖入一张 PNG/GIF 即可在浏览器本地一键导出 Twitch 112/56/28 px、订阅徽章 72/36/18 px、Discord 128 px 与 320 px 贴纸全套规格并逐项校验体积上限（动图逐帧重编码、不上传图片、免注册免费使用）；内置 AI Emote Maker 支持文字生成直接下载整包 ZIP（注册送 10 积分，后续按次积分包无订阅）
+
+#### Levin - [GitHub](https://github.com/levindong2026)
+* :white_check_mark: [Klakk](https://tryklakk.com/zh/windows/)：在 Windows 打字时播放机械键盘风格的音效，可通过耳机听；支持 Windows 10/11 x64、ARM64，首启试用三天，之后 US$6.99 买断（另加适用税）
+
+#### 许新里 - [GitHub](https://github.com/xxlbigbrother)
+* :white_check_mark: [番薯翻译](https://apps.apple.com/cn/app/id6775927019)：在 iPhone 上看没有中文字幕的日语视频，切回 B 站后仍能听原声、看逐句更新的中文浮窗字幕，语音识别和翻译都在本机完成 - [实机录屏](https://weibo.com/3740429455/RtIG0A6Ei)
+
 #### fcwenmingxing - [Github](https://github.com/fcwenmingxing)
 * :white_check_mark: [FloatLens 浮镜](https://fcwenmingxing.github.io/floatlens/info.html)：macOS 窗口置顶与画中画工具，把窗口或框选区域变成持续更新的实时浮窗，而非静态截图。切换应用后，仍能看到视频播放、任务进度和图表变化；支持跨桌面查看与内容缩放，适用于 macOS 15.2+ - [更多介绍](https://github.com/fcwenmingxing/floatlens)
 
@@ -867,8 +876,8 @@
 #### Kan - [Github](https://github.com/kanlac)
 * :white_check_mark: [Tutti](https://tutti-studio.com)：乐谱 PDF 转 MusicXML 工具，直接读取 Sibelius 等打谱软件导出 PDF 里的音符数据，而不是靠图像识别，转完可在 MuseScore、Dorico、Sibelius 里继续编辑，每周 5 页免费
 
-#### AutoResearch
-* :white_check_mark: [AutoResearch](https://autoresearch.me/en/)：浏览器端 AI 科研系统，将文献调研、代码、实验与论文初稿连成同一流程，覆盖 10+ 研究领域、40+ 子方向与 50+ 精选基准数据集。目前为内测：需在官网申请并经管理员审核；获批成员获得 5,000 初始 credits（有限额度）。价格尚未公布。。官方说明内测期间免费，但这是有限额度，不是无限免费；后续方案已在价格页预览，具体价格尚未公布
+#### hakuitachi - [GitHub](https://github.com/hakuitachi)
+* :white_check_mark: [AutoResearch](https://autoresearch.me/zh/)：浏览器端 AI 科研系统，把文献调研、代码、实验与论文初稿连成同一流程，自动检索文献、编写代码、运行实验，再把证据写成论文，覆盖 10+ 个预置研究方向、40+ 个细分领域与 50+ 个精选基准数据集。目前为内测：需在官网提交申请，经管理员审核通过后按邮件引导设置密码并登录；获批成员获赠 5,000 初始 credits（有限额度）。官方说明内测期间免费，但这是有限额度，不是无限免费；后续方案已在价格页预览，具体价格尚未公布
 
 #### aiyo407(广州)
 * :white_check_mark: [SeekPhoto](https://www.seekphoto.cn)：Windows 本地 AI 搜图工具，用一句中文描述（如「海滩日落」「孩子笑脸」）就能在几万张照片里找到那张，还能以图搜图、搜照片上的文字；照片和 AI 都在自己电脑上跑、不上传云端，直接在原有文件夹建索引，免费版永久可用，Pro 一次性买断
@@ -1130,19 +1139,19 @@
 * :white_check_mark: [KinetAios](https://apps.apple.com/cn/app/id6809450051)：macOS 本地优先 AI Agent 工作台，多引擎会话、40+ 内置工具、长期记忆，数据全程留在本机，另有同款开源版 - [更多介绍](https://github.com/phinn/KinetAios)
 * :white_check_mark: [KinetBrief](https://apps.apple.com/cn/app/id6782778566)：AI 会议纪要 App，开完会纪要即有，录音转写与要点提取全在本地完成 - [更多介绍](https://apps.apple.com/cn/app/id6782778566)
 * :white_check_mark: [KinetMinutes](https://apps.apple.com/cn/app/id6813593104)：AI 会议记录 App，开完会纪要即有，本地转写不上传 - [更多介绍](https://apps.apple.com/cn/app/id6813593104)
-* :white_check_mark: [KinetMemory](https://apps.apple.com/cn/app/id6815923723)：间隔复习 App，按遗忘曲线安排复习，该忘的才忘 - [更多介绍](https://apps.apple.com/cn/app/id6815923723)
+* :white_check_mark: [KinetMemory](https://apps.apple.com/us/app/id6815923723)：间隔复习 App，按遗忘曲线安排复习，该忘的才忘（仅美区/港区/台区上架） - [更多介绍](https://apps.apple.com/us/app/id6815923723)
 * :white_check_mark: [KinetStudy](https://apps.apple.com/cn/app/id6797004663)：错题管理 App，错题有人管，家长不用猜 - [更多介绍](https://apps.apple.com/cn/app/id6797004663)
 * :white_check_mark: [KinetMorning](https://apps.apple.com/cn/app/id6779978181)：远程报平安 App，一声平安远程可见 - [更多介绍](https://apps.apple.com/cn/app/id6779978181)
-* :white_check_mark: [Clasp Focus](https://apps.apple.com/cn/app/id6820942179)：专注锁机 App，合上盖子就开始专注 - [更多介绍](https://apps.apple.com/cn/app/id6820942179)
+* :white_check_mark: [Clasp Focus](https://apps.apple.com/us/app/id6820942179)：专注锁机 App，合上盖子就开始专注（仅美区/港区/台区上架） - [更多介绍](https://apps.apple.com/us/app/id6820942179)
 * :white_check_mark: [M5Chat](https://apps.apple.com/cn/app/id6820196518)：口袋里的多引擎 AI 助手，一个 App 切换多家大模型 - [更多介绍](https://apps.apple.com/cn/app/id6820196518)
 * :white_check_mark: [KinetFit](https://apps.apple.com/cn/app/id6773755689)：健康管理 App，先把身体打开 - [更多介绍](https://apps.apple.com/cn/app/id6773755689)
 * :white_check_mark: [KinetSoul](https://apps.apple.com/cn/app/id6780600464)：AI 心理日记，给情绪一个出口 - [更多介绍](https://apps.apple.com/cn/app/id6780600464)
 * :white_check_mark: [KinetRain](https://apps.apple.com/cn/app/id6814033986)：氛围声 App，想下雨就下雨 - [更多介绍](https://apps.apple.com/cn/app/id6814033986)
 * :white_check_mark: [KinetElf](https://apps.apple.com/cn/app/id6807457522)：口袋宠物精灵，会长大的桌面伙伴 - [更多介绍](https://apps.apple.com/cn/app/id6807457522)
-* :white_check_mark: [KinetTask](https://apps.apple.com/us/app/kinettask-private-ai-tasks/id6780944289)：端侧 AI 任务管理器，数据全程本地 SQLite，不上云不建账号 - [更多介绍](https://apps.apple.com/us/app/kinettask-private-ai-tasks/id6780944289)
-* :white_check_mark: [Promptside](https://apps.apple.com/us/app/promptside/id6820624868)：AI 短片创作台，一个人就是整个剧组 - [更多介绍](https://apps.apple.com/us/app/promptside/id6820624868)
-* :white_check_mark: [FurChart](https://apps.apple.com/us/app/furchart-pet-health-records/id6817339084)：宠物健康记录，毛孩子病历不翻抽屉 - [更多介绍](https://apps.apple.com/us/app/furchart-pet-health-records/id6817339084)
-* :white_check_mark: [DuoFolio](https://apps.apple.com/cn/app/id6823855712)：为折叠屏而生的书 - [更多介绍](https://apps.apple.com/cn/app/id6823855712)
+* :white_check_mark: [KinetTask](https://apps.apple.com/us/app/kinettask-private-ai-tasks/id6780944289)：端侧 AI 任务管理器，数据全程本地 SQLite，不上云不建账号（仅美区/港区/台区上架） - [更多介绍](https://apps.apple.com/us/app/kinettask-private-ai-tasks/id6780944289)
+* :white_check_mark: [Promptside](https://apps.apple.com/us/app/promptside/id6820624868)：AI 短片创作台，一个人就是整个剧组（仅美区/港区/台区上架） - [更多介绍](https://apps.apple.com/us/app/promptside/id6820624868)
+* :white_check_mark: [FurChart](https://apps.apple.com/us/app/furchart-pet-health-records/id6817339084)：宠物健康记录，毛孩子病历不翻抽屉（仅美区/港区/台区上架） - [更多介绍](https://apps.apple.com/us/app/furchart-pet-health-records/id6817339084)
+* :white_check_mark: [DuoFolio](https://apps.apple.com/us/app/id6823855712)：为折叠屏而生的书（仅美区/港区/台区上架） - [更多介绍](https://apps.apple.com/us/app/id6823855712)
 
 #### my19940202(上海) - [Github](https://github.com/my19940202)
 * :white_check_mark: [绘页](https://huiye.org)：生成绘本轮播视频，把文字做成一页一页切换的竖屏故事，30 多种手绘风格 — Web 应用 - [更多介绍](https://huiye.org/zh/about)
@@ -3542,7 +3551,7 @@
 * :white_check_mark: [Skills.lc](https://skills.lc/)：AI 技能、Prompt、工作流和 Agent 分享平台，帮助发现和沉淀 AI 使用经验
 
 #### 刀刀 - [Github](https://github.com/sfss5362)
-* :white_check_mark: [Sync Anything](https://apps.apple.com/us/app/sync-anything/id6776331289)：在 iPhone 上实现的 Syncthing 客户端，兼容官方 Syncthing 协议
+* :white_check_mark: [Sync Anything](https://apps.apple.com/us/app/sync-anything/id6776331289)：在 iPhone 上实现的 Syncthing 客户端，兼容官方 Syncthing 协议（仅美区/台区上架）
 * :white_check_mark: [基金自选对比](https://chromewebstore.google.com/detail/papgphnjilajajlfognfbmooabamcnoh)：Chrome 扩展，把自选的多只基金拉到一起对比涨跌走势，一屏看全
 
 #### Ayden(广州) - [Github](https://github.com/Ayden-123)
@@ -3943,7 +3952,7 @@
 * :white_check_mark: [图片转链接工具](https://share-text.org/zh/image-to-url)：把本地图片快速转换成可分享的直链，面向真实使用场景设计，适合需要上传图片、获取 URL，并粘贴到网页、Markdown、工单系统、知识库或聊天工具中的用户。
 
 #### hooosberg - [Github](https://github.com/hooosberg)
-* :white_check_mark: [Rushi 如是](https://apps.apple.com/us/app/rushi-sutra-mala-meditation/id6766074713)：免费、无广告、全离线的 iOS 佛教工具，金刚经·心经·佛珠·抄经四合一，经文文本以 CC0 开源，独立开发者用 Codex AI 写的第一款 iOS App - [开源地址](https://github.com/hooosberg/Rushi)
+* :white_check_mark: [Rushi 如是](https://apps.apple.com/us/app/rushi-sutra-mala-meditation/id6766074713)：免费、无广告、全离线的 iOS 佛教工具，金刚经·心经·佛珠·抄经四合一，经文文本以 CC0 开源，独立开发者用 Codex AI 写的第一款 iOS App（仅美区/港区/台区上架） - [开源地址](https://github.com/hooosberg/Rushi)
 
 #### BHznJNs - [Github](https://github.com/BHznJNs), [博客](https://bhznjns.github.io/)
 * :white_check_mark: [Dais](https://github.com/Dais-Project/Dais)：桌面 AI Agent 客户端/工作台，为非技术用户提供专业 Agent 工作流体验，Claude Cowork 的开源替代
@@ -4385,7 +4394,7 @@
 * :white_check_mark: [Qwen Image Edit](https://qwen-image-edit.com)：AI 图像编辑工具，支持文本指令编辑、照片修复、去水印、专业头像生成和多图像处理
 
 #### 刀刀- [Github](https://github.com/sfss5362)
-* :white_check_mark: [iSnapture](https://apps.apple.com/app/isnapture/id6760424418)：macOS 截图与标注工具，支持长截图、录屏、马赛克等标注
+* :white_check_mark: [iSnapture](https://apps.apple.com/app/isnapture/id6760424418)：macOS 截图与标注工具，支持长截图、录屏、马赛克等标注（仅美区/台区上架）
 
 #### jsxyzb - [Github](https://github.com/jsxyzb)
 * :white_check_mark: [VideoFlux](https://videoflux.video): AI 视频生成平台，支持文本生成视频、图片生成视频及多种创作模式，适用于营销视频、社媒内容、产品演示和创意短片制作，帮助用户快速产出高质量视频内容
@@ -4419,46 +4428,6 @@
 
 #### simple-Jian-tw - [Github](https://github.com/simple-Jian-tw)
 * :white_check_mark: [AnimeGen](https://animegen.ai/)：AI 照片转动漫工具，可将肖像、自拍、宠物或旅行照片转换为多种动漫风格，快速生成可下载结果，适用于头像、社交媒体帖子和创意项目。
-
-### 2026 年 3 月 23 号添加
-
-#### Miracle(杭州) - [Github](https://github.com/zhoulianbo)
-* :white_check_mark: [ScriptMind](https://scriptmind.co/)：提取 YouTube、TikTok、Instagram 视频文案，HD视频无水印下载
-* :white_check_mark: [漫游中国指南](https://wanderchina.guide/)：中国旅游指南，探索地道的中国文化，轻松规划中国游旅程，发现一个美丽而真实的中国。
-* :white_check_mark: [ReadMenuAi](https://readmenuai.com/)：中文菜单翻译器，AI生成对应菜品的图片，不懂中文也可以自信点餐！
-
-#### Moresl - [Github](https://github.com/Moresl)
-* :white_check_mark: [SnapImg](https://github.com/Moresl/snapimg)：图片压缩工具，支持 PNG、JPEG、WebP、AVIF 格式，70%+ 压缩率同时保持画质。支持批量压缩、前后效果滑动对比，图片全程纯内存处理，不保存到磁盘，支持 Docker 自部署。
-
-#### aprilcc666 - [Github](https://github.com/aprilcc666)
-* :white_check_mark: [WhiteScreen.Space](https://whitescreen.space/)：全屏白屏工具，用于检测坏点、节省 OLED 屏幕电量、测试显示器以及清洁屏幕
-
-#### stark-ydq - [Github](https://github.com/stark-ydq)
-* :white_check_mark: [Voice to Instrument](https://voicetoinstrument.com?utm_source=github&utm_medium=directory&utm_campaign=backlink)：AI 工具，将人声录音转换为器乐曲目。上传歌声或录音，AI 自动生成钢琴、吉他、鼓等器乐伴奏。
-
-#### zx88cvb - [Github](https://github.com/zx88cvb)，[博客](https://haydenbi.com/)
-* :white_check_mark: [Mydirs](https://mydirs.com)：导航站收录产品和工具，吸引流量并建立高质量外部链接
-
-### 2026 年 3 月 19 号添加
-
-#### 小鹿(全国旅居中) - [小红书](https://xhslink.com/m/9njPzLyGqiB)
-* :white_check_mark: [cat names](catnames.best)：猫咪起名/猫咪画廊展示
-
-### 2026 年 3 月 18 号添加
-
-#### Albert-Weasker - [Github](https://github.com/Albert-Weasker)
-* :white_check_mark: [socialplugarchive.com](https://www.socialplugarchive.com)：全球首个针对 SocialPlug 的欺诈证据存档库。通过 SEO 和结构化数据，公开披露其虚假交付、退款拖延及欺诈模式，致力于保护开发者与营销人员免受数字资产诈骗。
-
-### 2026 年 3 月 17 号添加
-
-#### lkunxyz - [Github](https://github.com/lkunxyz)
-* :white_check_mark: [Extension聚合平台](https://aiextension.ai)：AI相关的extension聚合平台，免费无限提交
-
-#### damotiansheng - [Github](https://github.com/damotiansheng)
-* :white_check_mark: [Photo Animate AI](https://photoanimate.org/)：利用人工智能动画技术，将静态照片转化为动态、逼真的视频
-
-#### Moresl - [Github](https://github.com/Moresl)
-* :white_check_mark: [ImageMinify](https://github.com/Moresl/ImageMinify)：轻量级图片批量压缩工具，支持 JPEG/PNG/WebP，基于 C# WPF 开发，免费开源
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 
