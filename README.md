@@ -26,6 +26,12 @@
 
 ### 2026 年 12 月 6 号添加
 
+#### yet1111 - [Github](https://github.com/yet1111)
+* :white_check_mark: [指尖剧场 Obsidian Theater](https://github.com/yet1111/obsidian-theater/releases/latest)：纯原生 Android 暗黑液态玻璃 AI 互动小说与角色卡阅读器，免折腾 Termux 或网页套壳，支持导入 SillyTavern V2/V3 角色卡与原生本地世界书，内置 OpenAI/Anthropic/Gemini 三协议 BYOK 预设，全本地离线 Room 存储 + Keystore 加密金库，无账号零追踪、GPL-3.0 开源免费（Android 10+，约 10.7 MB） - [源码与介绍](https://github.com/yet1111/obsidian-theater)
+
+#### zyyao｜中医药知识库
+* :white_check_mark: [zyyao 人体经络穴位数字化图谱](https://www.zyyao.cn/acupoint-map/)：人体经络穴位在线学习工具，支持按穴位名、拼音、国际编码或经络名称搜索，可在正面、背面、侧面和局部视图间切换并进入穴位详情页
+
 #### Tyler - [GitHub](https://github.com/xtylerai2026-oss)
 * :white_check_mark: [千灯专注](https://zhuanlan.zhihu.com/p/2111909510910682318)：不开摄像头、不能聊天的 3D 线上阅览室（微信小程序，微信里搜「千灯专注」）。坐下选 25/50/100 分钟就亮一盏灯，每盏灯都是一个此刻真实在学习的人；手机立在桌上 20 秒不碰变成时钟，可设考研/四六级/期末倒计时；免费、无广告、不用登录
 
@@ -635,7 +641,7 @@
 ### 2026 年 11 月 21 号添加
 
 #### hehehai - [Github](https://github.com/hehehai)
-* :white_check_mark: [Refto](https://refto.one)：Mac 上的素材库，图片、视频、PDF、网页收进一个库，按画面里的文字、录音里的话和相似图片找回来；AI 在本机运行，不上传
+* :white_check_mark: [Refto](https://refto.one/)：面向设计师的原生 macOS 视觉灵感与参考图本地管理工具，支持离线按颜色/画面内容检索素材，并配套免费开放的网页设计灵感库 [Refto Explore](https://refto.one/explore)（一次买断，无订阅）
 * :white_check_mark: [Dicta](https://actnow.dev/zh/dicta)：Mac 会议记录，不拉机器人进会，Zoom、腾讯会议、飞书开会时自动录音，本机分说话人转写并写总结；15 天免费试用，之后一次买断
 * :white_check_mark: [Inboxly](https://actnow.dev/zh/inboxly)：Mac 邮件 App，Gmail、iCloud、QQ 邮箱、163 收进一个收件箱，等你回的信排最前，摘要和回信由本机模型写；15 天免费试用，之后一次买断
 * :white_check_mark: [AudioSmith](https://actnow.dev/zh/audiosmith)：Mac 本机语音工作室，朗读、克隆音色、做有声书、给视频配另一种语言，下载模型后离线可用，免费开源 - [开源代码](https://github.com/hehehai/AudioSmith)
