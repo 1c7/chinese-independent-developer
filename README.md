@@ -26,6 +26,10 @@
 
 ### 2026 年 12 月 6 号添加
 
+#### TangGee - [GitHub](https://github.com/TangGee)
+* :white_check_mark: [XYUtil 在线工具箱](https://www.xyutil.com/zh/)：550+ 纯浏览器本地运行的免费实用工具网站，涵盖图片裁剪压缩与格式转换、大屏倒计时、个税与金融计算、人民币大写、二维码识别、文本排版与 AI Prompt 辅助等 14 大分类，免注册、零数据上传、打开即用 - [English](https://www.xyutil.com/en/)
+* :white_check_mark: [AI Agent 图解指南](https://www.xyutil.com/ai-agent-guide/zh/)：免费免登录的交互式 AI Agent 入门可视化教程，10 个图解章节 + 2 个扩展专题，内置可动手点击的上下文窗口压缩与 Agent 执行循环演示，通俗拆解提示缓存、Tool Calling、MCP、Skills 与多 Agent 协作机制 - [English](https://www.xyutil.com/ai-agent-guide/en/)
+
 #### yet1111 - [Github](https://github.com/yet1111)
 * :white_check_mark: [指尖剧场 Obsidian Theater](https://github.com/yet1111/obsidian-theater/releases/latest)：纯原生 Android 暗黑液态玻璃 AI 互动小说与角色卡阅读器，免折腾 Termux 或网页套壳，支持导入 SillyTavern V2/V3 角色卡与原生本地世界书，内置 OpenAI/Anthropic/Gemini 三协议 BYOK 预设，全本地离线 Room 存储 + Keystore 加密金库，无账号零追踪、GPL-3.0 开源免费（Android 10+，约 10.7 MB） - [源码与介绍](https://github.com/yet1111/obsidian-theater)
 
