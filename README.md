@@ -29,6 +29,9 @@
 #### Tyler - [GitHub](https://github.com/xtylerai2026-oss)
 * :white_check_mark: [千灯专注](https://zhuanlan.zhihu.com/p/2111909510910682318)：不开摄像头、不能聊天的 3D 线上阅览室（微信小程序，微信里搜「千灯专注」）。坐下选 25/50/100 分钟就亮一盏灯，每盏灯都是一个此刻真实在学习的人；手机立在桌上 20 秒不碰变成时钟，可设考研/四六级/期末倒计时；免费、无广告、不用登录
 
+#### 命格宇宙团队 - [主页](https://mingge.org)
+* :white_check_mark: [命格宇宙](https://mingge.org)：命理排盘网站，八字、紫微斗数、七政四余排盘免费免注册，看大运流年与两人合盘，可起六爻、梅花、奇门、大六壬等课，命理百科逐条引用古籍原文，中英日韩四语；会员与命书付费，另有给 AI 助手用的 MCP 服务器 - [English](https://mingge.org/en)
+
 #### 林深 - [GitHub](https://github.com/zidliu11-ops), [主页](https://zidliu11-ops.github.io/)
 * :white_check_mark: [脱敏盾 PII Shield](https://zidliu11-ops.github.io/pii-shield/)：AI 对话与文档纯本地脱敏还原工具，纯单文件零联网运行（Network = 0），发给 DeepSeek/ChatGPT/Claude 前一键替换身份证（ISO 7064 校验）、银行卡（Luhn 校验）、手机号、企业税号与 API 密钥，AI 回复后一键还原真实信息，支持自定义词库与 `.txt/.md/.csv/.json/.log` 拖拽处理，MIT 开源免费免登录 - [源码](https://github.com/zidliu11-ops/zidliu11-ops.github.io/tree/main/pii-shield)
 * :white_check_mark: [2026 年终奖避坑 & 裁员 N+1 精算台](https://zidliu11-ops.github.io/bonus2026/)：财税与劳动法纯本地精算工具，对比 2026 年终奖单独计税与合并计税、预警 6 大跳档盲区并给出数学最优拆分，同时支持裁员 N+1/2N 赔偿、社平三倍免税额与未休年假折算，可导出 1080×1440 脱敏对比长图 PNG，纯单文件零上传、MIT 开源免费 - [源码](https://github.com/zidliu11-ops/zidliu11-ops.github.io/tree/main/bonus2026)
