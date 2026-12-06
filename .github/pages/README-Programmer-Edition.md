@@ -16,10 +16,15 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
-### 2026 年 12 月 5 号添加
+### 2026 年 12 月 6 号添加
+
+#### cooldk - [GitHub](https://github.com/cooldk)
+* :white_check_mark: [Kunavo](https://kunavo.com)：独立 AI API 网关，用同一账户调用文本、图片、视频和音乐接口；可按 API key 查询费用、导出 CSV，并为 key 分组设置月限额，所有分组共用账户预付余额，按使用量计费 - [用量文档](https://kunavo.com/docs/usage)
 
 #### FeedMCP 团队 - [GitHub](https://github.com/FeedMCP)
 * :white_check_mark: [FeedMCP](https://feedmcp.com/zh/?utm_source=chinese-indie)：面向 AI Agent 和开发者的社交与内容公开数据 MCP Server 与统一 REST API，一套 Key 覆盖小红书（含蒲公英）、抖音（含星图与巨量算数）、微信公众号/视频号/搜一搜、微博、B站、知乎、快手及 TikTok、YouTube、X、Instagram、Reddit 等 21 个平台 193 个接口，提供 Python / Node SDK、CLI 与开源文档镜像，按次付费（失败不扣费），注册即送 $0.10 试用额度
+
+### 2026 年 12 月 5 号添加
 
 #### challmy - [GitHub](https://github.com/challmy)
 * :white_check_mark: [Sharkode 沙扣](https://shark.imutoj.cn)：在 Mac 或 Windows 安装桌面端，用 iPhone 扫码绑定；离开书桌后仍能看终端输出、按住说话给电脑上的 AI 发指令，也能用触摸板和键盘改字 - [美区 App Store](https://apps.apple.com/us/app/id6842548275)

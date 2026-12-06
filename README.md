@@ -26,6 +26,14 @@
 
 ### 2026 年 12 月 6 号添加
 
+#### 林深 - [GitHub](https://github.com/zidliu11-ops), [主页](https://zidliu11-ops.github.io/)
+* :white_check_mark: [脱敏盾 PII Shield](https://zidliu11-ops.github.io/pii-shield/)：AI 对话与文档纯本地脱敏还原工具，纯单文件零联网运行（Network = 0），发给 DeepSeek/ChatGPT/Claude 前一键替换身份证（ISO 7064 校验）、银行卡（Luhn 校验）、手机号、企业税号与 API 密钥，AI 回复后一键还原真实信息，支持自定义词库与 `.txt/.md/.csv/.json/.log` 拖拽处理，MIT 开源免费免登录 - [源码](https://github.com/zidliu11-ops/zidliu11-ops.github.io/tree/main/pii-shield)
+* :white_check_mark: [2026 年终奖避坑 & 裁员 N+1 精算台](https://zidliu11-ops.github.io/bonus2026/)：财税与劳动法纯本地精算工具，对比 2026 年终奖单独计税与合并计税、预警 6 大跳档盲区并给出数学最优拆分，同时支持裁员 N+1/2N 赔偿、社平三倍免税额与未休年假折算，可导出 1080×1440 脱敏对比长图 PNG，纯单文件零上传、MIT 开源免费 - [源码](https://github.com/zidliu11-ops/zidliu11-ops.github.io/tree/main/bonus2026)
+* :white_check_mark: [纯离线企业报表自动填充器 ReportAutoFill](https://zidliu11-ops.github.io/report-autofill/)：面向企业内网的多部门报告自动填充工具，纯单文件零外部依赖可下载 `file://` 离线运行，支持 `{{field}}` 与 `[字段]` 双语法占位符及 Excel TSV/CSV/JSON 批量导入，内置周报/月报/财务/复盘 4 套模板，一键导出批量 Markdown 或打印 PDF，MIT 开源免费 - [源码](https://github.com/zidliu11-ops/zidliu11-ops.github.io/tree/main/report-autofill)
+
+#### Linky - [Github](https://github.com/Linky-AIinlink)
+* :white_check_mark: [Digiflowery](https://digiflowery.com/)：数字鲜花赠送平台（免费），自定义花束、附祝福卡片并生成分享链接，收件人打开后看鲜花逐朵绽放的动画、读完卡片可回赠一朵，链接一直有效
+
 #### happy - [GitHub](https://github.com/ka-ggg)
 * :white_check_mark: [table-cleaner 表格清洗小工具](https://table-cleaner.streamlit.app/)：给小商家和办公人员洗表格的在线工具——上传 CSV / XLSX，自动检查空值、重复行和可疑格式，勾选即可删行、改列、算新列，支持多文件批量处理和规则模板；导出带公式注入防护，长编号不会被转数字改值；纯内存处理不落盘、免注册，手机浏览器也能用 - [源码](https://github.com/ka-ggg/table-cleaner)
 
