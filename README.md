@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 7 号添加
 
+#### Yuchuan - [GitHub](https://github.com/15564412316-blip)
+* :white_check_mark: [CitePeel](https://citepeel.com/?utm_source=github&utm_medium=1c7_indie&utm_campaign=citepeel_v3)：AI 搜索可见性体检与 50 站实测拆解库，粘贴网址 2 秒检测无 JS 价格盲区、10 类 AI 爬虫权限、`/llms.txt` 规范与 AI-404 死链，免登录开放 PostHog 与 Peec AI 完整 6 维图表拆解报告，另提供免配第三方 API Key 的远程 MCP - [2026 实测基准报告](https://citepeel.com/research/ai-citation-benchmark-2026/?utm_source=github&utm_medium=1c7_indie&utm_campaign=citepeel_v3)
+
 #### Yang-YTY123 - [GitHub](https://github.com/Yang-YTY123)
 * :white_check_mark: [Lidless](https://yang-yty123.github.io/screen-off-keep-awake/)：Windows 笔记本熄屏挂机小工具，真正关掉内屏背光（不是把亮度调到 0），电脑仍全速运行，整夜跑 AI 推理、编译、渲染不中断；按任意键秒亮且不锁屏，MIT 开源免费 - [源码](https://github.com/Yang-YTY123/screen-off-keep-awake)
 
