@@ -6,6 +6,45 @@
 
 ---
 
+### 2026 年 4 月 6 号添加
+
+#### rain(深圳) - [Github](https://github.com/wang1309)
+* :white_check_mark: [seedance2](https://seedances2.org/)：AI 视频生成平台，体验视频生成模型 Seedance
+
+#### wendy7756 - [Github](https://github.com/wendy7756)
+* :white_check_mark: [sipsip.ai](https://www.sipsip.ai/)：支持30+平台视频AI转录并提取摘要，订阅RSS可以每天发送早报
+
+#### my19940202(上海) - [Github](https://github.com/my19940202)
+* :white_check_mark: [banana-PPT](http://ppt.hoduan.com/)：Banana PPT 是一款基于 AI 的原生 PPT 生成工具。从想法到演示文稿，只需一句话。 告别繁琐的手动排版，让 AI 帮你完成设计、配图、配色的全部工作。（基于开源项目banana-slides）
+
+#### Harries - [Github](https://github.com/Harries)
+* :white_check_mark: [yizhan.club](https://www.yizhan.club/)：发现、比较和推荐最新 AI 工具的平台
+
+#### WildMildNull
+* :white_check_mark: [StreamWindow](https://macdev.cn/)：MacOS平台一款全新的3D窗口管理工具，支持漂亮、炫酷的CoverFlow封面流转特效，摩天轮效果和扑克牌洗牌特效等，满足高效办公的同时，也增添更多好玩的操作乐趣。
+* :white_check_mark: [TickTot](https://macdev.cn/ticktot)：专为老师、家长和儿童设计的钟表时间辅助学习工具，指针支持配置不同颜色，指针以动画形式，动态直观地呈现时针走一小格，分针走几格，秒针转几圈的规律。
+
+#### calderbuild - [Github](https://github.com/calderbuild)
+* :white_check_mark: [MeetSpot 聚点](https://meetspot-irq2.onrender.com/)：多人聚会地点智能推荐工具，输入 2-10 人地址，用球面几何算法计算公平中点，AI 评分推荐附近高评分场所，覆盖 350+ 城市，免费使用无需注册。
+
+#### MattCraftsCode - [Github](https://github.com/MattCraftsCode)
+* :white_check_mark: [AI Amazing](https://aiamazing.art)：AI 图像/视频生产平台，面向创作者与团队
+
+### 2026 年 4 月 5 号添加
+
+#### AprDeci - [Github](https://github.com/AprDeci)
+* :white_check_mark: [bili-music](https://github.com/AprDeci/bili-music)：音乐App，基于 bilibili 音源
+
+#### 1996fanrui - [Github](https://github.com/1996fanrui)
+* :white_check_mark: [Agents Sandbox](https://agents-sandbox.com)：AI Agent 安全沙箱，一条命令让 Claude Code、Codex、OpenClaw 等 AI Agent 在完全隔离的容器中以无限制权限运行，宿主机零风险。支持 CLI 和 Python SDK
+
+* :white_check_mark: [Word Counter - 字数统计工具](https://www.primenotepad.com/tools/word-counter)：字数统计工具，可实时统计文本的字数、字符数、句子数等信息
+
+#### Shawn(北京) - [Github](https://github.com/ShawnHacks)
+* :white_check_mark: [Beautyface AI](https://beautyface.app)：AI 图片生成工具，主要定位人像生成，包括职业照、艺术照、风格化、逆向提示词等 - [更多介绍](https://beautyface.app/)
+* :white_check_mark: [AI Onekit](https://aionekit.com)：AI 聚合模型创作平台 - [更多介绍](https://aionekit.com/models)
+  
+
 ### 2026 年 4 月 3 号添加
 
 #### syakadou - [Github](https://github.com/syakadou)
