@@ -44,6 +44,9 @@
 #### easoninb402 - [GitHub](https://github.com/easoninb402)
 * :white_check_mark: [根策 CenseRoot 出海算账工具箱](https://censeroot.com/zh/tools/)：为一人公司与独立开发者打造的 6 个免登录纯前端跨境算账工具，可测算美国 Wyoming/Delaware LLC 三年成本、Stripe/Paddle/Wise 实收净利（含 Lemon Squeezy 2027 停服提示）、Steam/App Store 抽成与 W-8BEN 预扣税、美元回流汇损及海外 AI 付款排查，支持 URL 参数回填与一键导出 1200×675 PNG 算账卡片，核心零依赖 ESM 计算引擎 MIT 开源免费 - [English](https://censeroot.com/tools/) - [源码](https://github.com/easoninb402/cross-border-fee-math)
 
+#### Wujie Li - [Github](https://github.com/wujieli0207)
+* :white_check_mark: [EditImageText](https://editimagetext.org)：在线改掉截图、海报、菜单、商品图里的文字，保留原字体、光影与宽高比；Google 登录送 2 个免费积分，之后按需购买一次性积分包，无订阅
+
 #### Yang-YTY123 - [GitHub](https://github.com/Yang-YTY123)
 * :white_check_mark: [Lidless](https://yang-yty123.github.io/screen-off-keep-awake/)：Windows 笔记本熄屏挂机小工具，真正关掉内屏背光（不是把亮度调到 0），电脑仍全速运行，整夜跑 AI 推理、编译、渲染不中断；按任意键秒亮且不锁屏，MIT 开源免费 - [源码](https://github.com/Yang-YTY123/screen-off-keep-awake)
 
@@ -55,9 +58,6 @@
 
 #### Alex Reed - [GitHub](https://github.com/alexreed6868)
 * :white_check_mark: [Audio Studio AI](https://audiostudioai.com/)：网页音频工具，可保留原声为英语或中文视频配成 28 种语言并导出双语字幕，也能分离背景音乐、更换人声、为无声视频配音效或从文字生成音频。新账号赠送 25 积分，后续可一次性购买积分，无需订阅
-
-#### Wujie Li - [Github](https://github.com/wujieli0207)
-* :white_check_mark: [EditImageText](https://editimagetext.org)：在线改掉截图、海报、菜单、商品图里的文字，保留原字体、光影与宽高比；Google 登录送 2 个免费积分，之后按需购买一次性积分包，无订阅
 
 ### 2026 年 12 月 6 号添加
 
