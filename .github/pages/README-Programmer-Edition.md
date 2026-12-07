@@ -16,6 +16,11 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 7 号添加
+
+#### m8500321 - [GitHub](https://github.com/m8500321)
+* :white_check_mark: [Token 用量口径核对台](https://claudeu.com/tools/usage-normalizer/?from=indie-programmer)：在浏览器里把 OpenAI Responses、Chat Completions 与 Anthropic Messages 的原生用量 JSON 拆成普通输入、缓存读、缓存写和输出四项，提示缺字段并导出统一 JSON；免登录、不用提供 API Key，另有断网可用的离线包与合成样例，MIT 开源
+
 ### 2026 年 12 月 6 号添加
 
 #### cooldk - [GitHub](https://github.com/cooldk)

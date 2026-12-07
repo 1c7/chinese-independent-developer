@@ -2,6 +2,14 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 7 号添加
+
+#### Titanicccc - [GitHub](https://github.com/Titanicccc)
+* :white_check_mark: [FlankTactics](https://flanktactics.com/)：免费免安装网页版 Stratego 暗棋对战与单人 Signal Run 战术小游戏（含双人好友房、规则与开局布阵指南）
+
+#### shancha - [GitHub](https://github.com/JeffShanCha)
+* :white_check_mark: [Catplay · 摸摸自家猫](https://catplay.games/)：网页摸猫小游戏，选一张自家猫的照片，标出它最喜欢被挠的位置，用手指或鼠标轻抚就会冒出爱心，还可以打开呼噜声。照片只留在当前标签页
+
 ### 2026 年 12 月 5 号添加
 
 #### blowxian - [Github](https://github.com/blowxian)

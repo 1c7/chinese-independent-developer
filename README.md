@@ -26,8 +26,17 @@
 
 ### 2026 年 12 月 7 号添加
 
-#### Titanicccc - [GitHub](https://github.com/Titanicccc)
-* :white_check_mark: [FlankTactics](https://flanktactics.com/)：免费免安装网页版 Stratego 暗棋对战与单人 Signal Run 战术小游戏（含双人好友房、规则与开局布阵指南）
+#### Yang-YTY123 - [GitHub](https://github.com/Yang-YTY123)
+* :white_check_mark: [Lidless](https://yang-yty123.github.io/screen-off-keep-awake/)：Windows 笔记本熄屏挂机小工具，真正关掉内屏背光（不是把亮度调到 0），电脑仍全速运行，整夜跑 AI 推理、编译、渲染不中断；按任意键秒亮且不锁屏，MIT 开源免费 - [源码](https://github.com/Yang-YTY123/screen-off-keep-awake)
+
+#### bytevirts - [Github](https://github.com/bytevirts)
+* :white_check_mark: [EveryGen AI](https://everygen-ai.com)：AI 视频、图像与音频创作平台，聚合 Seedance 2.5、Veo 3.1、Kling 4.0、Wan 3、Nano Banana 2、GPT Image 2.6 等模型，内置对话式多镜头工作室、可一键导出 300 DPI 亚马逊 KDP 印刷 PDF 的 AI 涂色书工作室与儿童绘本动画工作室，另提供十余款免注册本地运行的音视频小工具与开源官方 MCP Server，注册即送 12 体验积分
+
+#### Jalor Shang - [GitHub](https://github.com/shiyi9297)
+* :white_check_mark: [Civika](https://civika.io/)：面向奇幻小说作者与跑团 DM 的免费在线矢量奇幻地图生成器，按地形与气候雨影规则生成大陆，支持直接点击编辑地名、18 种地图印章、DM/玩家双视图，以及真矢量 SVG 与高分辨率 PNG/JPG 导出，纯浏览器运行免注册
+
+#### Alex Reed - [GitHub](https://github.com/alexreed6868)
+* :white_check_mark: [Audio Studio AI](https://audiostudioai.com/)：网页音频工具，可保留原声为英语或中文视频配成 28 种语言并导出双语字幕，也能分离背景音乐、更换人声、为无声视频配音效或从文字生成音频。新账号赠送 25 积分，后续可一次性购买积分，无需订阅
 
 ### 2026 年 12 月 6 号添加
 
@@ -57,9 +66,6 @@
 
 #### happy - [GitHub](https://github.com/ka-ggg)
 * :white_check_mark: [table-cleaner 表格清洗小工具](https://table-cleaner.streamlit.app/)：给小商家和办公人员洗表格的在线工具——上传 CSV / XLSX，自动检查空值、重复行和可疑格式，勾选即可删行、改列、算新列，支持多文件批量处理和规则模板；导出带公式注入防护，长编号不会被转数字改值；纯内存处理不落盘、免注册，手机浏览器也能用 - [源码](https://github.com/ka-ggg/table-cleaner)
-
-#### Yang-YTY123 - [GitHub](https://github.com/Yang-YTY123)
-* :white_check_mark: [Lidless](https://yang-yty123.github.io/screen-off-keep-awake/)：Windows 笔记本熄屏挂机小工具，真正关掉内屏背光（不是把亮度调到 0），电脑仍全速运行，整夜跑 AI 推理、编译、渲染不中断；按任意键秒亮且不锁屏，MIT 开源免费 - [源码](https://github.com/Yang-YTY123/screen-off-keep-awake)
 
 ### 2026 年 12 月 5 号添加
 
