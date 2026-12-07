@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 7 号添加
 
+#### CyberFD - [GitHub](https://github.com/ptonlix)
+* :white_check_mark: [OneSelf](https://github.com/ptonlix/OneSelf)：开源、自托管的个人上下文系统，把经历、笔记和原件收成一份 Markdown 上下文，所属人批准后用同一套 HTTP / MCP 给任意 AI Agent 读取；公开落地页单独上传，人确认后才替换线上站点，MIT，Docker 部署 - [镜像](https://hub.docker.com/r/ptonlix/oneself)
+
 #### TopxAI 团队 - [GitHub](https://github.com/UnbelievableT)
 * :white_check_mark: [TopxAI](https://api.topxai.xyz)：用一个 API Key 调用 TopxAI 的文本、图片、视频和决策模型（文本有 topx-pip、topx-arc、topx-orb）；文本模型兼容 OpenAI Chat Completions 和 Anthropic Messages 两种格式，Claude Code、Codex CLI、Cursor 等工具改 base URL 和 key 即可使用；每个模型一个固定美元价格，从预付余额或月度套餐扣费，不保存请求和回复内容 - [价格与模型](https://api.topxai.xyz/pricing)
 
