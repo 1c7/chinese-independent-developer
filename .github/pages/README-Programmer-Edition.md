@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 7 号添加
 
+#### TopxAI 团队 - [GitHub](https://github.com/UnbelievableT)
+* :white_check_mark: [TopxAI](https://api.topxai.xyz)：一个 API Key 调用 TopxAI 的文本、图片、视频和决策模型（文本有 topx-pip、topx-arc、topx-orb）；文本模型兼容 OpenAI Chat Completions 和 Anthropic Messages 两种格式，Claude Code、Codex CLI、Cursor 等工具改 base URL 和 key 即可使用；每个模型一个固定美元价格，从预付余额或月度套餐扣费，不保存请求和回复内容 - [价格与模型](https://api.topxai.xyz/pricing)
+
 #### lyrics0097 - [GitHub](https://github.com/lyrics0097)
 * :white_check_mark: [CN-Notice-Radar](https://github.com/lyrics0097/cn-notice-radar)：中文生态双轨公告穿透雷达引擎，自动穿透官网列表/RSS → GBK/UTF-8 详情页 → 公开微信公众号推文 → 3× 放大纯图榜单 OCR，内置首跑基线静默防轰炸、飞书/钉钉/企微/SMTP 推送与零外网离线行为质检门禁，MIT 开源
 
