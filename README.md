@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 7 号添加
 
+#### 智核工坊 - [GitHub](https://github.com/superbigtomato)
+* :white_check_mark: [改版清单核对](https://afdian.com/item/cc792144f22d11f1b82452540083324c)：把 Excel 或 WPS 里的新旧装配清单粘进离线网页，按装配位置找出改了版号的零件、增减的用量和换掉的料号，导出带原表行号的 Excel；每版最多 2,000 行，标准版一次购买 9.90 元 - [免费输入样例和核对结果](https://gist.github.com/superbigtomato/0cadd1aab7ad299f41dc888f40279d10)
+
 #### git-benson - [GitHub](https://github.com/git-benson)
 * :white_check_mark: [My Advent With Friend](https://myadventwithfriend.com/)：给朋友一起填的线上圣诞倒数日历，手机浏览器可用；创建者分享邀请链接，朋友从 24 扇门里选一天留一条回忆或一个见面计划，可署名也可匿名让收件人猜，经典版免费、免注册
 
