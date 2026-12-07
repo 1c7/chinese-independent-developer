@@ -26,6 +26,18 @@
 
 ### 2026 年 12 月 7 号添加
 
+#### CM-idea - [GitHub](https://github.com/CM-idea/SnowAir)
+* :white_check_mark: [SnowAir](https://github.com/CM-idea/SnowAir)：仅 5M 级轻量化 Windows 效率工具，涵盖截图、录屏、演示、贴图、识别、翻译、剪贴板、图片编辑、晾衣架等功能，纯 C++ 打造，UI 设计简洁现代，可自定义工具栏，支持离线 OCR 和离线翻译，常驻内存 5M 以内（含晾衣架 10M 左右），单文件无需安装
+
+#### booboosui(北京) - [Github](https://github.com/booboosui)
+* :white_check_mark: [Andee](https://heyandee.com)：住进手机的 AI——自己看屏幕、自己点 App，不装插件、不 Root，能替你把手机上的活干完；记忆和密码存在本机不上传 - [更多介绍](https://github.com/kuafuai/andee)
+
+#### RemoveText.video 团队
+* :white_check_mark: [RemoveText.video](https://removetext.video/)：网页视频剪辑工具，框选成片里的硬字幕或标签，预览修复结果后下载，适合需要复用旧素材但已经没有原始工程的编辑者
+
+#### Foreveryoung1010 - [GitHub](https://github.com/Foreveryoung1010)
+* :white_check_mark: [VPS 站](https://vpszhan.com/)：买 VPS 前先查官网价——搬瓦工、CloudCone、Hostinger 等热门套餐价格逐条核对并标注核对日期与出处，不跑分不吹捧，每款写明不适合谁
+
 #### Yuchuan - [GitHub](https://github.com/15564412316-blip)
 * :white_check_mark: [CitePeel](https://citepeel.com/?utm_source=github&utm_medium=1c7_indie&utm_campaign=citepeel_v3)：AI 搜索可见性体检与 50 站实测拆解库，粘贴网址 2 秒检测无 JS 价格盲区、10 类 AI 爬虫权限、`/llms.txt` 规范与 AI-404 死链，免登录开放 PostHog 与 Peec AI 完整 6 维图表拆解报告，另提供免配第三方 API Key 的远程 MCP - [2026 实测基准报告](https://citepeel.com/research/ai-citation-benchmark-2026/?utm_source=github&utm_medium=1c7_indie&utm_campaign=citepeel_v3)
 
@@ -528,7 +540,7 @@
 * :white_check_mark: [AutoMD](https://automd.macnie.com)：本地 Markdown 阅读器与轻量编辑器，免费、无广告，把文件夹收成工作区做知识库，支持静读、Git 提交与推送，可导出 PDF、Word、HTML、长图和 TXT — Windows
 
 #### 锦囊匣团队 - [GitHub](https://github.com/liangyouyiji-dev)
-* :white_check_mark: [锦囊匣（Jnbox）](https://liangyouyiji.com/help/workflow-formal-run?utm_source=github_indiecn#order-review-run)：让 AI Agent 通过 jnbox 写入钉钉、CRM 等企业系统，团队在工作台确认关键变更并回查结果。
+* :white_check_mark: [锦囊匣（Jnbox）](https://liangyouyiji.com/help/workflow-formal-run?utm_source=github_indiecn#order-review-run)：让 AI Agent 通过 jnbox 写入钉钉、CRM 等企业系统，团队在工作台确认关键变更并回查结果
 
 #### zty5678 - [Github](https://github.com/zty5678)
 * :white_check_mark: [ImageToPrompts](https://imagetoprompts.io/)：AI 图片转提示词工具，上传图片或输入公开图片 URL，即可生成可编辑的绘图提示词；支持 Midjourney、FLUX、JSON 等格式，每天无需登录可免费生成 3 条
