@@ -38,6 +38,9 @@
 #### Alex Reed - [GitHub](https://github.com/alexreed6868)
 * :white_check_mark: [Audio Studio AI](https://audiostudioai.com/)：网页音频工具，可保留原声为英语或中文视频配成 28 种语言并导出双语字幕，也能分离背景音乐、更换人声、为无声视频配音效或从文字生成音频。新账号赠送 25 积分，后续可一次性购买积分，无需订阅
 
+#### Wujie Li - [Github](https://github.com/wujieli0207)
+* :white_check_mark: [EditImageText](https://editimagetext.org)：在线改掉截图、海报、菜单、商品图里的文字，保留原字体、光影与宽高比；Google 登录送 2 个免费积分，之后按需购买一次性积分包，无订阅
+
 ### 2026 年 12 月 6 号添加
 
 #### TangGee - [GitHub](https://github.com/TangGee)
