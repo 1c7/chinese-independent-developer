@@ -38,6 +38,9 @@
 #### Alex Reed - [GitHub](https://github.com/alexreed6868)
 * :white_check_mark: [Audio Studio AI](https://audiostudioai.com/)：网页音频工具，可保留原声为英语或中文视频配成 28 种语言并导出双语字幕，也能分离背景音乐、更换人声、为无声视频配音效或从文字生成音频。新账号赠送 25 积分，后续可一次性购买积分，无需订阅
 
+#### VGIRL520 - [GitHub](https://github.com/VGIRL520)
+* :white_check_mark: [首码集市](https://vgirl.online/)：副业项目聚合与状态追踪平台，把首码/网创项目按「正常/收益下降/跑路」标注成清单，跑路项目自动进避雷存档；另带网创资料库（看广告免费解锁网盘地址），同名微信小程序，PC 直接打开
+
 ### 2026 年 12 月 6 号添加
 
 #### TangGee - [GitHub](https://github.com/TangGee)
