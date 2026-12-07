@@ -24,6 +24,11 @@
 
 ## 3. 项目列表
 
+### 2026 年 12 月 7 号添加
+
+#### Titanicccc - [GitHub](https://github.com/Titanicccc)
+* :white_check_mark: [FlankTactics](https://flanktactics.com/)：免费免安装网页版 Stratego 暗棋对战与单人 Signal Run 战术小游戏（含双人好友房、规则与开局布阵指南）
+
 ### 2026 年 12 月 6 号添加
 
 #### TangGee - [GitHub](https://github.com/TangGee)
