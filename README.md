@@ -26,6 +26,21 @@
 
 ### 2026 年 12 月 7 号添加
 
+#### git-benson - [GitHub](https://github.com/git-benson)
+* :white_check_mark: [My Advent With Friend](https://myadventwithfriend.com/)：给朋友一起填的线上圣诞倒数日历，手机浏览器可用；创建者分享邀请链接，朋友从 24 扇门里选一天留一条回忆或一个见面计划，可署名也可匿名让收件人猜，经典版免费、免注册
+
+#### EyeBlink
+* :white_check_mark: [Blinna](https://blinna-windows-demo.deed.page/zh-hant.html)：Windows 眨眼提醒工具，读长文时用屏幕四角的柔光提示眨眼；相机可用时在本机检测闭眼并淡出，相机不可用时继续定时提醒，网页可直接比较两种提示效果 - [Microsoft Store](https://apps.microsoft.com/detail/9pbq57xr6m73)
+
+#### lxshwyan - [GitHub](https://github.com/lxshwyan)
+* :white_check_mark: [眠迹 NightLedger](https://github.com/lxshwyan/NightLedger)：早上打开 MacBook，就能看到昨晚合盖期间掉了多少电、后台唤醒了几次；能给每晚标记蓝牙开关状态，还能对比几晚的平均每小时掉电量，报告保存在本机，MIT 开源，适用于 Apple 芯片的 MacBook、需 macOS 14 或更高版本 - [下载 macOS 测试版](https://github.com/lxshwyan/NightLedger/releases/tag/v1.6.0)
+
+#### Fugang Cui - [GitHub](https://github.com/fugangcui), [banktorows](https://github.com/banktorows)
+* :white_check_mark: [Nabfox](https://nabfox.com/)：网页工具，从公开的 TikTok、X（Twitter）、Pinterest、Instagram 和 Facebook 链接保存视频、音频、图片和 GIF；免注册、免安装、免费 - [更多介绍](https://nabfox.com/zh-cn/)
+
+#### ABC 科创咨询团队
+* :white_check_mark: [ABC创业公司](https://abcaiatlasglobal.com/)：美国 AI 创业公司双语档案，可搜索 504 家已完成 A 轮或后续融资、独立未上市的公司，按技术方向和轮次筛查，先看产品解决的问题、购买方和融资出处，免费档案摘要可直接浏览
+
 #### CM-idea - [GitHub](https://github.com/CM-idea/SnowAir)
 * :white_check_mark: [SnowAir](https://github.com/CM-idea/SnowAir)：仅 5M 级轻量化 Windows 效率工具，涵盖截图、录屏、演示、贴图、识别、翻译、剪贴板、图片编辑、晾衣架等功能，纯 C++ 打造，UI 设计简洁现代，可自定义工具栏，支持离线 OCR 和离线翻译，常驻内存 5M 以内（含晾衣架 10M 左右），单文件无需安装
 
