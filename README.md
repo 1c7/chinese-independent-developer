@@ -24,6 +24,11 @@
 
 ## 3. 项目列表
 
+### 2026 年 12 月 8 号添加
+
+#### Wujie Li - [Github](https://github.com/wujieli0207)
+* :white_check_mark: [AI Fruit](https://aifruit.app)：专做「水果吃水果」ASMR 短视频的 AI 生成器（aifruit.app），50+ 水果模板一键出片，聚合 Wan 2.5、Seedance、Hailuo、Kling 等模型，直接导出 9:16 竖屏无水印可商用成片；注册送 20 积分，也可一次性购买积分包
+
 ### 2026 年 12 月 7 号添加
 
 #### 智核工坊 - [GitHub](https://github.com/superbigtomato)
