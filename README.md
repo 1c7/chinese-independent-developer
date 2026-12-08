@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 8 号添加
 
+#### pwu2775-dev - [GitHub](https://github.com/pwu2775-dev)
+* :white_check_mark: [GGIP](https://ggip.dpdns.org/)：全球地理情报地图，把航班、船舶、地震、气象、电网和新闻放到同一张二维地图和三维地球上，还能拉远看太阳系；网页演示免安装，Windows 版可在[微软商店](https://apps.microsoft.com/detail/9N6HH77N1RQT)免费下载，GPLv3 开源 - [开源仓库](https://github.com/pwu2775-dev/Global-Geospatial-Intelligence-Platform)
+
 #### suka233 - [GitHub](https://github.com/suka233)
 * :white_check_mark: [积木远程 KubeDesk](https://desk.usekube.com/)：开源的远程桌面，端到端加密，打开就能用，也可以自己搭服务器；控制 Mac 时，对方屏幕会跟着你的窗口变成同样大小，两边不留黑边 - [开源仓库](https://github.com/suka233/kubedesk)
 

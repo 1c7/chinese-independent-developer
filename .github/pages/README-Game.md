@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 8 号添加
 
+#### leonzheng88 - [Github](https://github.com/leonzheng88)
+* :white_check_mark: [世界之树 Eertree（the eertree）](https://eertree.com)：无需登录的低多边形（Low-poly）几何油画风治愈系线上许愿与冥想网站，支持日夜切换、背景轻音乐与中英双语；许下的愿望“阅后即焚”，不会保存、不会上传、没人看得见，确认后化作微光滋养世界树成长
+
 #### clxfff - [GitHub](https://github.com/clxfff)
 * :white_check_mark: [Quiz Lantern 七宗罪测试](https://quizlantern.com/zh)：回答 21 道日常习惯题即可查看七项得分，下载结果卡，还可以和朋友并排比较两人的结果，手机浏览器打开就能玩
 
