@@ -26,6 +26,18 @@
 
 ### 2026 年 12 月 8 号添加
 
+#### suka233 - [GitHub](https://github.com/suka233)
+* :white_check_mark: [积木远程 KubeDesk](https://desk.usekube.com/)：开源的远程桌面，端到端加密，打开就能用，也可以自己搭服务器；控制 Mac 时，对方屏幕会跟着你的窗口变成同样大小，两边不留黑边 - [开源仓库](https://github.com/suka233/kubedesk)
+
+#### 穆超 - [Github](https://github.com/Markmu)
+* :white_check_mark: [7 Sins & Virtues](https://7sinsandvirtues.com/)：英文七宗罪人格测验站，28 题同时测七宗罪与七美德并给出 14 项独立分数和雷达图，另有 21 题七美德测验；免费无需注册，答题在浏览器本地计分不上传
+
+#### WUY165 - [GitHub](https://github.com/WUY165)
+* :white_check_mark: [Monlight Studio](https://wuy165.github.io/monlight/)：Windows 全局鼠标光学星沙特效与桌面萌宠工具，内置 192 款纯代码手绘光效与合成音效，便携压缩包仅约 1.6 MB，默认开启办公专注护盾与全屏游戏自动暂停，打开网页即可免安装试玩全部特效，MIT 开源 - [GitHub 仓库](https://github.com/WUY165/monlight)
+
+#### jinxi12ss-cmyk - [GitHub](https://github.com/jinxi12ss-cmyk)
+* :white_check_mark: [MakeMemeVideo](https://makememevideo.com/)：在线 AI 梗视频制作网站，挑选现成热门梗模板并加入 1–3 张照片，就能生成适配 TikTok、Instagram Reels 和 YouTube Shorts 的竖版梗视频，也能把照片变成 AI 视频内容
+
 #### 晴梢项目方
 * :clock8: [晴梢](https://solo.xin/product/1961)：面向吃喝玩乐的 AI 应用，目前从餐饮做起，可以用店名或关键词找餐馆、筛选候选并查看店铺详情；产品形态为微信小程序，链接是微信扫码访问引导页
 
@@ -53,10 +65,6 @@
 
 #### g-dxw - [GitHub](https://github.com/g-dxw)
 * :white_check_mark: [TraceBloom · 最美轨迹](https://trace-bloom.cqaiclub.online/)：轨迹海报制作网站，导入 GPX、TCX、KML 或 KMZ，把徒步或骑行路线配上地图和照片，导出可打印的 PNG 海报，也能预览 3D 地形相框，免注册，内置示例轨迹 - [项目介绍与导出案例](https://github.com/g-dxw/TraceBloom/blob/main/README_CN.md)
-
-
-#### 穆超 - [Github](https://github.com/Markmu)
-* :white_check_mark: [7 Sins & Virtues](https://7sinsandvirtues.com/)：英文七宗罪人格测验站，28 题同时测七宗罪与七美德并给出 14 项独立分数和雷达图，另有 21 题七美德测验；免费无需注册，答题在浏览器本地计分不上传
 
 ### 2026 年 12 月 7 号添加
 

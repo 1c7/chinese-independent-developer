@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 8 号添加
 
+#### 北洛API 团队 - [GitHub](https://github.com/feng2026-3)
+* :white_check_mark: [北洛API](https://beiluoxi.xyz/)：面向应用开发者的多模型 API 网关，按量计费；可用 OpenAI 兼容接口、Anthropic Messages 或 Gemini 接口接入文本模型，另外提供图像生成接口和分组价目 - [中文接入文档](https://beiluoxi.xyz/help/_full.html)
+
 #### MaggieSun-26
 * :white_check_mark: [中文自然表达与改写](https://skillpay.alipay.com/shelf/product?productId=P0806000216858832&merchantId=2088102730560879)：给 Claude Code、Codex、WorkBuddy 等工具用的中文写作 Skill，把口述整理成周报时会保留原话里的数字、负责人和条件，把已经做完的事和接下来的打算写清楚；9.9 元／30 天，到期不自动续费 - [口述原话与周报对照](https://chinese-writing-demo.shaygessford782.chatgpt.site/)
 
