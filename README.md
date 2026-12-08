@@ -55,6 +55,9 @@
 * :white_check_mark: [TraceBloom · 最美轨迹](https://trace-bloom.cqaiclub.online/)：轨迹海报制作网站，导入 GPX、TCX、KML 或 KMZ，把徒步或骑行路线配上地图和照片，导出可打印的 PNG 海报，也能预览 3D 地形相框，免注册，内置示例轨迹 - [项目介绍与导出案例](https://github.com/g-dxw/TraceBloom/blob/main/README_CN.md)
 
 
+#### 穆超 - [Github](https://github.com/Markmu)
+* :white_check_mark: [7 Sins & Virtues](https://7sinsandvirtues.com/)：英文七宗罪人格测验站，28 题同时测七宗罪与七美德并给出 14 项独立分数和雷达图，另有 21 题七美德测验；免费无需注册，答题在浏览器本地计分不上传
+
 ### 2026 年 12 月 7 号添加
 
 #### 智核工坊 - [GitHub](https://github.com/superbigtomato)
