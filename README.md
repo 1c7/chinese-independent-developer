@@ -47,6 +47,9 @@
 #### g-dxw - [GitHub](https://github.com/g-dxw)
 * :white_check_mark: [TraceBloom · 最美轨迹](https://trace-bloom.cqaiclub.online/)：轨迹海报制作网站，导入 GPX、TCX、KML 或 KMZ，把徒步或骑行路线配上地图和照片，导出可打印的 PNG 海报，也能预览 3D 地形相框，免注册，内置示例轨迹 - [项目介绍与导出案例](https://github.com/g-dxw/TraceBloom/blob/main/README_CN.md)
 
+#### Wujie Li - [Github](https://github.com/wujieli0207)
+* :white_check_mark: [Sketch To](https://www.sketchto.com)：AI 素描与图片互转网站（sketchto.com），把照片转成铅笔、炭笔、水墨等 9 种手绘风格，也能把草图反向生成逼真图像，另附背景移除、图片放大和智能扩图；注册即送试用积分，标准模型 1 积分一次，积分包一次性购买、不强制订阅
+
 ### 2026 年 12 月 7 号添加
 
 #### 智核工坊 - [GitHub](https://github.com/superbigtomato)
