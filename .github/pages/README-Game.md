@@ -2,6 +2,11 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 8 号添加
+
+#### 王二火大 - [GitHub](https://github.com/huangkaoya)
+* :white_check_mark: [网页版尤里的复仇](https://youlidefuchou.com/)：浏览器即时战略游戏项目，支持单机遭遇战、多人联机和导入已有游戏资源 - [网页版玩法指南](https://youlidefuchou.com/web-play-guide)
+
 ### 2026 年 12 月 7 号添加
 
 #### Titanicccc - [GitHub](https://github.com/Titanicccc)

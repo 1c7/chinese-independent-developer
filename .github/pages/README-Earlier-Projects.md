@@ -6,6 +6,56 @@
 
 ---
 
+### 2026 年 4 月 10 号添加
+
+#### 韩数 - [Github](https://github.com/hanshuaikang)
+* :white_check_mark: [哪吒](https://github.com/hanshuaikang/nezha)：专为多项目并行 VibeCoding 打造的轻量级 AI 编程工具，集成了 Claude Code 和 Codex，整合了多项目管理、待办系统、会话管理、虚拟终端、代码编辑器和 Git
+
+#### 刀刀 - [Github](https://github.com/sfss5362)
+* :white_check_mark: [Tabs LOCALLY](https://chromewebstore.google.com/detail/tabs-locally/ioemhkdlhmppnbjclglpfhdblbbhikdd)：替代 Chrome 新标签页的书签管理器，支持文件夹卡片视图、拖拽排序、多选批量操作和搜索高亮
+
+#### Hugh (杭州)
+* :white_check_mark: [SBTI Test](https://sbtitest.me/)：31 道题的纯前端性格测试，隐私无上传与当代“精神状态”诊断。
+
+#### ckfanzhe - [Github](https://github.com/ckfanzhe)
+* :white_check_mark: [QuickInfer](https://ckfanzhe.github.io/quickinfer/)：基于 ONNX Runtime Web 的 YOLOv8 推理，纯 Web 端运行，无需其他环境及后端服务器。
+
+#### evancole-ai - [Github](https://github.com/evancole-ai)
+* :white_check_mark: [BeMusic AI](https://bemusic.ai)：AI 音乐生成器
+
+#### PetersLab - [Github](https://github.com/peters-lab), [Twitter](https://x.com/peterandersone)
+* :white_check_mark: [AI Manga Translator](https://ai-manga-translator.com)：上传漫画，获取像素级精准翻译。智能 OCR、忠实翻译、无缝排版。全部由 AI 驱动
+
+### 2026 年 4 月 9 号添加
+
+#### cabbagehao - [Github](https://github.com/cabbagehao)
+* :white_check_mark: [hermes agent helper](https://hermes-agent.us)：提供 Hermes Agent 的安装、OpenClaw 对比、Docker、部署等相关教程和服务
+
+#### yvonuk - [推特](https://x.com/mcwangcn)
+* :white_check_mark: [Pager.Quest](https://pager.quest)：基于电报的消息推送，支持文字、图片、文档推送，无需另装APP
+
+#### businesszh - [Github](https://github.com/businesszh)
+* :white_check_mark: [happyhorseai.pro](https://happyhorseai.pro/)：AI Video Generator for Text to Video and Image to Video
+
+### 2026 年 4 月 8 号添加
+
+#### Zane造物 - [Github](https://github.com/zhushen12580)
+* :white_check_mark: [StyleSwift(数字女娲)](https://chromewebstore.google.com/detail/styleswift/llchggmimjgnbjlcgpkjmplhfbkjjcli)：给任何网站换皮肤
+
+#### syakadou - [Github](https://github.com/syakadou)
+* :white_check_mark: [paypalfeecalculator](https://paypalfeecalculator.org/)：计算 PayPal 处理费，查看扣除费用后实际收款金额。
+
+#### mooremok - [Github](https://github.com/mooremok)
+* :white_check_mark: [回声笔AI](https://llmapi.fit)：微调模型，提供降重降AI接口服务
+
+### 2026 年 4 月 7 号添加
+
+#### linhuaqian - [Github](https://github.com/linhuaqian)
+* :white_check_mark: [lovecalculator.vip](https://lovecalculator.vip/)：通过名字测试两人是否有缘
+
+#### Rvelamen - [Github](https://github.com/Rvelamen)
+* :white_check_mark: [Octopus](https://github.com/Rvelamen/Octopus)：AI Agent 桌面框架 · 多触手高效协作
+
 ### 2026 年 4 月 6 号添加
 
 #### rain(深圳) - [Github](https://github.com/wang1309)

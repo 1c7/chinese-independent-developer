@@ -29,6 +29,24 @@
 #### Wujie Li - [Github](https://github.com/wujieli0207)
 * :white_check_mark: [AI Fruit](https://aifruit.app)：专做「水果吃水果」ASMR 短视频的 AI 生成器（aifruit.app），50+ 水果模板一键出片，聚合 Wan 2.5、Seedance、Hailuo、Kling 等模型，直接导出 9:16 竖屏无水印可商用成片；注册送 20 积分，也可一次性购买积分包
 
+#### GIFClear 项目组
+* :white_check_mark: [GIFClear](https://gifclear.com/)：把带白底或绿底的 GIF 做成透明动图，保留原有帧间隔和循环方式。纯色去背景在浏览器内免费完成，无需注册；复杂背景可另选需登录的云端 AI
+
+#### Jincheng - [GitHub](https://github.com/jma49)
+* :white_check_mark: [Devot](https://devot.online/zh)：面向 Mac 和 iPhone 的本地优先 Markdown 笔记应用，笔记保存在本机 SQLite 无需账号、零远程遥测，支持实时双向 Markdown 镜像文件夹、个人 iCloud 或自建中继端到端加密同步，以及面向 Claude Code / Codex 的按笔记本授权本地 MCP 桥接 - [开源仓库](https://github.com/devot-notes/devot)
+
+#### fengmao - [GitHub](https://github.com/fengmao)
+* :white_check_mark: [Yesaas](https://yesaas.com/?utm_source=chineseindie&utm_medium=referral&utm_campaign=founder_feedback_202612)：网站评价平台，输入域名即可免费建立公开评价页，读者可写下具体使用体验，站长可公开回复并把评分徽章放进网站或项目 README - [评分徽章示例和用法](https://yesaas.com/help/sharing-a-rating)
+
+#### stimQQ - [GitHub](https://github.com/stimQQ)
+* :white_check_mark: [HappyWan](https://happywan4.video)：长镜头有声 AI 视频生成网站，输入一段文字、上传首帧/首尾帧图片，或只上传一张结尾定格商品图（自动反推前序运镜），就能单次直出 2–45 秒连续不切镜的有声 MP4 视频（对白、动作音效与环境音同步生成，也可一键切静音），支持 21:9 电影宽画幅、16:9、9:16 等 7 种比例及 480p / 720p / 1080p 三档清晰度；网页英文界面，Google 登录，新用户赠送 125 免费积分（可生成 1 条 5 秒 720p 或 9 秒 480p 视频），之后按秒计费，一次性积分包 $11.90 起不订阅永不过期，生成失败自动退还积分 - [提示词示例](https://happywan4.video/happywan-prompts)
+
+#### Jason Liu
+* :white_check_mark: [LinkSet – 链接管理器](https://apps.apple.com/cn/app/id6757075244)：iPhone、iPad 和 Mac 通用的链接管理器，用分享扩展一键存链接，AI 自动按类型和主题分类归档，重复与失效链接可一键清理，iCloud 免费同步、链接数量不限，基础功能免费
+
+#### g-dxw - [GitHub](https://github.com/g-dxw)
+* :white_check_mark: [TraceBloom · 最美轨迹](https://trace-bloom.cqaiclub.online/)：轨迹海报制作网站，导入 GPX、TCX、KML 或 KMZ，把徒步或骑行路线配上地图和照片，导出可打印的 PNG 海报，也能预览 3D 地形相框，免注册，内置示例轨迹 - [项目介绍与导出案例](https://github.com/g-dxw/TraceBloom/blob/main/README_CN.md)
+
 ### 2026 年 12 月 7 号添加
 
 #### 智核工坊 - [GitHub](https://github.com/superbigtomato)
@@ -4308,56 +4326,6 @@
 * :white_check_mark: [Upscayl](https://upscayl.app)：在线 AI 图片放大与增强工具，支持图片去模糊、老照片修复和背景移除，无需安装桌面软件
 * :white_check_mark: [Video Watermark Remover](https://videowatermarkremover.org/)：在线视频水印清理工具，支持上传 MP4、AVI、MOV 等格式，并提供视频文字、标识和物体移除工具
 * :white_check_mark: [Seed Imagine](https://seedimagine.com/)：AI 图片与视频创作工作台，支持文生图、图像编辑、文生视频和图生视频，可在同一网页选择模型和调整输出参数
-
-### 2026 年 4 月 10 号添加
-
-#### 韩数 - [Github](https://github.com/hanshuaikang)
-* :white_check_mark: [哪吒](https://github.com/hanshuaikang/nezha)：专为多项目并行 VibeCoding 打造的轻量级 AI 编程工具，集成了 Claude Code 和 Codex，整合了多项目管理、待办系统、会话管理、虚拟终端、代码编辑器和 Git
-
-#### 刀刀 - [Github](https://github.com/sfss5362)
-* :white_check_mark: [Tabs LOCALLY](https://chromewebstore.google.com/detail/tabs-locally/ioemhkdlhmppnbjclglpfhdblbbhikdd)：替代 Chrome 新标签页的书签管理器，支持文件夹卡片视图、拖拽排序、多选批量操作和搜索高亮
-
-#### Hugh (杭州)
-* :white_check_mark: [SBTI Test](https://sbtitest.me/)：31 道题的纯前端性格测试，隐私无上传与当代“精神状态”诊断。
-
-#### ckfanzhe - [Github](https://github.com/ckfanzhe)
-* :white_check_mark: [QuickInfer](https://ckfanzhe.github.io/quickinfer/)：基于 ONNX Runtime Web 的 YOLOv8 推理，纯 Web 端运行，无需其他环境及后端服务器。
-
-#### evancole-ai - [Github](https://github.com/evancole-ai)
-* :white_check_mark: [BeMusic AI](https://bemusic.ai)：AI 音乐生成器
-
-#### PetersLab - [Github](https://github.com/peters-lab), [Twitter](https://x.com/peterandersone)
-* :white_check_mark: [AI Manga Translator](https://ai-manga-translator.com)：上传漫画，获取像素级精准翻译。智能 OCR、忠实翻译、无缝排版。全部由 AI 驱动
-
-### 2026 年 4 月 9 号添加
-
-#### cabbagehao - [Github](https://github.com/cabbagehao)
-* :white_check_mark: [hermes agent helper](https://hermes-agent.us)：提供 Hermes Agent 的安装、OpenClaw 对比、Docker、部署等相关教程和服务
-
-#### yvonuk - [推特](https://x.com/mcwangcn)
-* :white_check_mark: [Pager.Quest](https://pager.quest)：基于电报的消息推送，支持文字、图片、文档推送，无需另装APP
-
-#### businesszh - [Github](https://github.com/businesszh)
-* :white_check_mark: [happyhorseai.pro](https://happyhorseai.pro/)：AI Video Generator for Text to Video and Image to Video
-
-### 2026 年 4 月 8 号添加
-
-#### Zane造物 - [Github](https://github.com/zhushen12580)
-* :white_check_mark: [StyleSwift(数字女娲)](https://chromewebstore.google.com/detail/styleswift/llchggmimjgnbjlcgpkjmplhfbkjjcli)：给任何网站换皮肤
-
-#### syakadou - [Github](https://github.com/syakadou)
-* :white_check_mark: [paypalfeecalculator](https://paypalfeecalculator.org/)：计算 PayPal 处理费，查看扣除费用后实际收款金额。
-
-#### mooremok - [Github](https://github.com/mooremok)
-* :white_check_mark: [回声笔AI](https://llmapi.fit)：微调模型，提供降重降AI接口服务
-
-### 2026 年 4 月 7 号添加
-
-#### linhuaqian - [Github](https://github.com/linhuaqian)
-* :white_check_mark: [lovecalculator.vip](https://lovecalculator.vip/)：通过名字测试两人是否有缘
-
-#### Rvelamen - [Github](https://github.com/Rvelamen)
-* :white_check_mark: [Octopus](https://github.com/Rvelamen/Octopus)：AI Agent 桌面框架 · 多触手高效协作
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 
