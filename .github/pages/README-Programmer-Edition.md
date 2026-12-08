@@ -16,6 +16,11 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 8 号添加
+
+#### 蓝回响 - [GitHub](https://github.com/blue-idea)
+* :white_check_mark: [LiorUI](https://blueecho-six.vercel.app/products/liorui)：说一句要什么页面，就在本机生成能直接跑的 React + Tailwind 工程；点预览里的任意元素会跳到渲染它的那几行代码，改完即时刷新，项目是普通文件夹、接本地 Ollama 可全流程离线，Windows / macOS / Linux 都有安装包 - [GitHub](https://github.com/blue-idea/liorui)
+
 ### 2026 年 12 月 7 号添加
 
 #### TopxAI 团队 - [GitHub](https://github.com/UnbelievableT)
