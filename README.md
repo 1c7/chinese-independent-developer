@@ -702,7 +702,7 @@
 * :white_check_mark: [MFXGJ 免费小工具](https://ducheng980-coder.github.io/)：免费在线工具集合，35 个工具：个税（五险一金）、贷款、复利计算，字数统计、JSON 格式化、图片压缩、二维码生成等，免注册、手机可用，所有处理都在浏览器本地完成不上传
 
 #### SN0VV - [GitHub](https://github.com/SN0VV0511)
-* :white_check_mark: [SN0VV CITY](https://www.sn0vv.top/)：可以在浏览器里漫游的 3D 滨海城市，点击建筑探索里面的项目，还能坐 08 号楼「技术手稿馆」的电梯，翻看架构笔记和 LoRA 指南
+* :white_check_mark: [SN0VV CITY](https://www.sn0vv.top/)：可以在浏览器里漫游的 3D 滨海城市，点击建筑探索里面的项目，还能坐 08 号楼「技术手稿馆」的电梯，翻看架构笔记和 LoRA 指南 - [源码](https://github.com/SN0VV0511/web-luodi)
 
 #### shil630 - [GitHub](https://github.com/shil630)
 * :white_check_mark: [Thesisee 持见](https://thesisee.com/)：用新财报对照原有投资假设、标注原文依据并留存判断的研究工具 - [产品介绍](https://thesisee.com/product/)
