@@ -24,6 +24,11 @@
 
 ## 3. 项目列表
 
+### 2026 年 12 月 9 号添加
+
+#### 穆超 - [Github](https://github.com/Markmu)
+* :white_check_mark: [Describe This Image](https://describethisimage.com/)：AI 图片描述工具，上传一张图或粘贴图片链接，得到详细描述、alt 文本或图注，支持 8 种语言，适合博客、电商配图和无障碍场景；免注册可试 1 张，Google 登录送 2 张
+
 ### 2026 年 12 月 8 号添加
 
 #### pwu2775-dev - [GitHub](https://github.com/pwu2775-dev)
