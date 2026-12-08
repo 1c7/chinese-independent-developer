@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 8 号添加
 
+#### Wujie Li - [Github](https://github.com/wujieli0207)
+* :white_check_mark: [AI Fruit](https://aifruit.app)：专做「水果吃水果」ASMR 短视频的 AI 生成器（aifruit.app），50+ 水果模板一键出片，聚合 Wan 2.5、Seedance、Hailuo、Kling 等模型，直接导出 9:16 竖屏无水印可商用成片；注册送 20 积分，也可一次性购买积分包
+
 #### GIFClear 项目组
 * :white_check_mark: [GIFClear](https://gifclear.com/)：把带白底或绿底的 GIF 做成透明动图，保留原有帧间隔和循环方式。纯色去背景在浏览器内免费完成，无需注册；复杂背景可另选需登录的云端 AI
 
