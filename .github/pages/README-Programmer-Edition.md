@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 8 号添加
 
+#### MaggieSun-26
+* :white_check_mark: [中文自然表达与改写](https://skillpay.alipay.com/shelf/product?productId=P0806000216858832&merchantId=2088102730560879)：给 Claude Code、Codex、WorkBuddy 等工具用的中文写作 Skill，把口述整理成周报时会保留原话里的数字、负责人和条件，把已经做完的事和接下来的打算写清楚；9.9 元／30 天，到期不自动续费 - [口述原话与周报对照](https://chinese-writing-demo.shaygessford782.chatgpt.site/)
+
 #### Xichen Wu - [GitHub](https://github.com/io-oi-ai)
 * :white_check_mark: [SkillHubs](https://skillhubs.cc)：精选 AI Skills 集合站，收录结构化 Markdown Skill，教 Claude Code、Cursor、ChatGPT 等 AI Agent 完成写 PRD、数据分析、周报等具体任务；可按 11 种角色、10 个场景浏览搜索，下载 .md 即用，任何人都能创建分享 Skill，支持中英文，浏览免费 - [开源代码](https://github.com/io-oi-ai/Skillhub)
 
