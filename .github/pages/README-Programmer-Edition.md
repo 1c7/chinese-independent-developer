@@ -16,10 +16,21 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
-### 2026 年 12 月 7 号添加
+### 2026 年 12 月 8 号添加
+
+#### Xichen Wu - [GitHub](https://github.com/io-oi-ai)
+* :white_check_mark: [SkillHubs](https://skillhubs.cc)：精选 AI Skills 集合站，收录结构化 Markdown Skill，教 Claude Code、Cursor、ChatGPT 等 AI Agent 完成写 PRD、数据分析、周报等具体任务；可按 11 种角色、10 个场景浏览搜索，下载 .md 即用，任何人都能创建分享 Skill，支持中英文，浏览免费 - [开源代码](https://github.com/io-oi-ai/Skillhub)
+
+#### fangnster - [GitHub](https://github.com/fangnster)
+* :white_check_mark: [千里策 ApplyMentor](https://fangnster.github.io/applymentor/?lang=zh)：找岗位、改简历、跟踪投递、练面试，在自己的电脑上就能搞定。免费开源，简历无需上传，AI 可选 - [源码与安装说明](https://github.com/fangnster/applymentor/blob/main/README.zh-CN.md)
 
 #### CyberFD - [GitHub](https://github.com/ptonlix)
 * :white_check_mark: [OneSelf](https://github.com/ptonlix/OneSelf)：开源、自托管的个人上下文与认知系统，把经历、笔记和原件留在你自己的服务器上，让不同 AI 读同一份属于你的上下文，而不必每次重新认识你；Agent 从这些证据里逐渐整理长期画像 Soul 和近期状态 Recent，所属人批准后用同一套 HTTP / MCP 读取，公开站点单独上传且经人确认后才上线，MIT，Docker 部署 - [镜像](https://hub.docker.com/r/ptonlix/oneself)
+
+#### ken73666 - [GitHub](https://github.com/ken73666)
+* :white_check_mark: [AlwaysAgent 配置生成器](https://alwaysagent.app/zh/)：Claude Code 和 Codex 配置生成器，选好 DeepSeek、Kimi、智谱 GLM、MiniMax、OpenRouter 或中转站，直接复制 settings.json 或 config.toml；免费免注册，浏览器本地生成，API Key 不上传 - [离线版和源码](https://github.com/ken73666/claude-code-anywhere/tree/main/tools)
+
+### 2026 年 12 月 7 号添加
 
 #### TopxAI 团队 - [GitHub](https://github.com/UnbelievableT)
 * :white_check_mark: [TopxAI](https://api.topxai.xyz)：用一个 API Key 调用 TopxAI 的文本、图片、视频和决策模型（文本有 topx-pip、topx-arc、topx-orb）；文本模型兼容 OpenAI Chat Completions 和 Anthropic Messages 两种格式，Claude Code、Codex CLI、Cursor 等工具改 base URL 和 key 即可使用；每个模型一个固定美元价格，从预付余额或月度套餐扣费，不保存请求和回复内容 - [价格与模型](https://api.topxai.xyz/pricing)
