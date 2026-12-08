@@ -77,6 +77,9 @@
 #### Alex Reed - [GitHub](https://github.com/alexreed6868)
 * :white_check_mark: [Audio Studio AI](https://audiostudioai.com/)：网页音频工具，可保留原声为英语或中文视频配成 28 种语言并导出双语字幕，也能分离背景音乐、更换人声、为无声视频配音效或从文字生成音频。新账号赠送 25 积分，后续可一次性购买积分，无需订阅
 
+#### g-dxw - [GitHub](https://github.com/g-dxw)
+* :white_check_mark: [TraceBloom · 最美轨迹](https://trace-bloom.cqaiclub.online/)：轨迹海报制作网站，导入 GPX、TCX、KML 或 KMZ，把徒步或骑行路线配上地图和照片，导出可打印的 PNG 海报，也能预览 3D 地形相框，免注册，内置示例轨迹 - [项目介绍与导出案例](https://github.com/g-dxw/TraceBloom/blob/main/README_CN.md)
+
 #### Jason Liu
 * :white_check_mark: [LinkSet – 链接管理器](https://apps.apple.com/cn/app/id6757075244)：iPhone、iPad 和 Mac 通用的链接管理器，用分享扩展一键存链接，AI 自动按类型和主题分类归档，重复与失效链接可一键清理，iCloud 免费同步、链接数量不限，基础功能免费
 
