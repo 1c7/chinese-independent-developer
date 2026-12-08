@@ -5,8 +5,8 @@
 提交者是谁、他以前投过几次、隔了多久，全部不参与判断——同一个作者跨月跨年反复投稿是常态。
 
 用法：
-  gh api "repos/1c7/chinese-independent-developer/issues/160/comments?since=$SINCE&per_page=100" > /tmp/c160.json
-  python3 .github/scripts/pending_submissions.py /tmp/c160.json
+  gh api "repos/1c7/chinese-independent-developer/issues/2217/comments?since=$SINCE&per_page=100" > /tmp/c2217.json
+  python3 .github/scripts/pending_submissions.py /tmp/c2217.json
 
 输出三类：
   [新]     域名和产品名都没命中 → 正常新提交，进检查一

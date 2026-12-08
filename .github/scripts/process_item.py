@@ -17,7 +17,7 @@ PAT_TOKEN = os.getenv("PAT_TOKEN")  # GitHub Personal Access Token
 API_KEY = os.getenv("LLM_API_KEY")  # LLM API 密钥（如 DeepSeek、OpenAI）
 BASE_URL = os.getenv("LLM_BASE_URL", "https://api.openai.com/v1")  # LLM API 基础 URL
 REPO_NAME = "1c7/chinese-independent-developer"  # GitHub 仓库名称
-ISSUE_NUMBER = 160  # 用于收集项目提交的 Issue 编号
+ISSUE_NUMBER = 2217  # 用于收集项目提交的 Issue 编号（旧入口 #160 已于 2026-12-08 关闭）
 ADMIN_HANDLE = "1c7"  # 管理员 GitHub 用户名
 TRIGGER_EMOJI = "rocket"  # 触发处理的表情符号 🚀
 SUCCESS_EMOJI = "hooray"  # 处理成功的表情符号 🎉
@@ -106,13 +106,13 @@ def collect_pending_items(repo, now=None):
     pending_items = [] # 存储 (item_object, parent_issue_object)
     current_time = now or datetime.now(timezone.utc)
 
-    issue160 = repo.get_issue(ISSUE_NUMBER)
+    entry_issue = repo.get_issue(ISSUE_NUMBER)
     time_threshold = current_time - timedelta(days=3)
-    comments160 = issue160.get_comments(since=time_threshold)
-    for comment in comments160:
+    entry_comments = entry_issue.get_comments(since=time_threshold)
+    for comment in entry_comments:
         has_t, has_s = check_reactions(comment)
         if has_t and not has_s:
-            pending_items.append((comment, issue160))
+            pending_items.append((comment, entry_issue))
 
     comment_time_threshold = current_time - timedelta(days=7)
     for issue in repo.get_issues(state='open'):
@@ -138,7 +138,7 @@ def main():
     g = Github(PAT_TOKEN)
     repo = g.get_repo(REPO_NAME)
 
-    # ===== 阶段 1：收集待处理项 (Issue 160 评论 + 其他 Open Issue) =====
+    # ===== 阶段 1：收集待处理项 (投稿入口 #2217 评论 + 其他 Open Issue) =====
     pending_items = collect_pending_items(repo)
 
     if not pending_items:

@@ -1,7 +1,8 @@
 ## 介绍 `.github/` 文件夹的用途
 
 ## 概括
-用户在 https://github.com/1c7/chinese-independent-developer/issues/160 提交评论。   
+用户在 https://github.com/1c7/chinese-independent-developer/issues/2217 提交评论。   
+（旧入口 #160 因评论数达到 2500 上限、无法再回复，已于 2026-12-08 关闭）  
 大部分情况下，格式是不符合规范的（可以理解）  
 需要用程序自动化处理，减少我的时间投入。
 

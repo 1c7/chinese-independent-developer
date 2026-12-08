@@ -2,7 +2,7 @@
 name: chinese-indie-dev
 description: >
   处理 1c7/chinese-independent-developer 仓库的项目提交。
-  检查 issue #160 新评论、新开的 Issue、新开的 PR，
+  检查投稿入口 issue #2217 的新评论、新开的 Issue、新开的 PR，
   将有效项目添加到对应 README，关闭垃圾内容，并把评论区的意见与建议上报维护者。
   历史判例与事故记录在同目录的 references/precedents.md，遇到边界判断时按需查阅。
   当用户要求“收录项目”“处理提交”“处理 issue”“跑一下列表”或运行中国独立开发者列表维护流程时使用。
@@ -10,7 +10,9 @@ description: >
 
 # 中国独立开发者列表：处理项目提交
 
-处理 `1c7/chinese-independent-developer` 的项目提交：扫 #160 评论、open issue、open PR，有效的收进对应 README，无效的按类别拒绝，评论区里的意见与建议单独上报。
+处理 `1c7/chinese-independent-developer` 的项目提交：扫 #2217 评论、open issue、open PR，有效的收进对应 README，无效的按类别拒绝，评论区里的意见与建议单独上报。
+
+**投稿入口是 #2217**（2026-12-08 新开）。旧入口 #160 因评论数顶到 2500 上限、GitHub 拒绝再回复，已于 2026-12-08 关闭，仅作历史存档，**不再扫描、不再回复**。本文所有 `2217` 都是投稿入口号，替换 #2217 时只改这一处即可。
 
 **阅读顺序**：本文是流程和硬约束，每次运行完整读一遍。遇到「→ 判例：X」时按需读 `references/precedents.md` 对应小节，**不要全量加载判例库**。
 
@@ -48,14 +50,14 @@ gh auth status | head -5                                             # 必须是
 
 ```bash
 SINCE=$(date -u -d '72 hours ago' +%Y-%m-%dT%H:%M:%SZ 2>/dev/null || date -u -v-72H +%Y-%m-%dT%H:%M:%SZ)
-COUNT_COMMENTS=$(gh api "repos/1c7/chinese-independent-developer/issues/160/comments?since=$SINCE&per_page=100" | tee /tmp/c160.json | jq 'length')
+COUNT_COMMENTS=$(gh api "repos/1c7/chinese-independent-developer/issues/2217/comments?since=$SINCE&per_page=100" | tee /tmp/c2217.json | jq 'length')
 COUNT_ISSUES=$(gh api "repos/1c7/chinese-independent-developer/issues?state=open&per_page=50" \
-  | jq '[.[] | select(.number != 160 and .pull_request == null)] | length')
+  | jq '[.[] | select(.number != 2217 and .pull_request == null)] | length')
 COUNT_PRS=$(gh api "repos/1c7/chinese-independent-developer/pulls?state=open&per_page=50" \
   | jq '[.[] | select(.head.ref | startswith("auto-add-") | not)] | length')
 echo "新评论: $COUNT_COMMENTS  新Issue: $COUNT_ISSUES  待处理PR: $COUNT_PRS"
 wc -c README.md
-python3 .github/scripts/pending_submissions.py /tmp/c160.json; echo "EXIT=$?"
+python3 .github/scripts/pending_submissions.py /tmp/c2217.json; echo "EXIT=$?"
 ```
 
 - 时间窗默认 **72 小时**，距上次超过 3 天就临时改 `-v-240H`。
@@ -73,14 +75,14 @@ python3 .github/scripts/pending_submissions.py /tmp/c160.json; echo "EXIT=$?"
 
 ---
 
-## 1. 检查一：#160 的新评论
+## 1. 检查一：#2217 的新评论
 
 - 对非我方评论提取产品 URL，用 `grep -rF "<完整URL>" README.md .github/pages/` 查重。
 - URL 已存在 → 静默跳过，**不发致谢**；不存在 → 进 §6。同产品换域名照常收录，描述写独有功能点（→ 判例：F）。
 - **72h 窗口重叠**：被判「拒绝」的评论不会在 README 留痕；发拒绝回复前先查该评论之后有无 `1c7` / `claude[bot]` `@` 过他：
 
 ```bash
-gh api "repos/1c7/chinese-independent-developer/issues/160/comments?per_page=100" \
+gh api "repos/1c7/chinese-independent-developer/issues/2217/comments?per_page=100" \
   | jq --arg since "<created_at>" '[.[] | select(.created_at > $since and (.user.login=="1c7" or .user.login=="claude[bot]"))]'
 ```
 
@@ -91,26 +93,31 @@ gh api "repos/1c7/chinese-independent-developer/issues/160/comments?per_page=100
 > 每次运行都跑，空跑也跑（→ 判例：K）。单 issue 评论接口 `sort`/`direction` 无效，必须按总页数倒着取（→ 判例：J）。
 
 ```bash
-TOTAL=$(gh api repos/1c7/chinese-independent-developer/issues/160 --jq .comments)
-LAST=$(( (TOTAL + 99) / 100 ))
-for p in $((LAST-1)) $LAST; do
-  gh api "repos/1c7/chinese-independent-developer/issues/160/comments?per_page=100&page=$p"
-done | jq -s 'add' \
-  | jq -r '.[] | select(.user.login != "1c7" and .user.login != "claude[bot]")
-           | "\(.created_at[0:10])\t\(.id)\t@\(.user.login)\n\(.body[0:300])\n---"'
+TOTAL=$(gh api repos/1c7/chinese-independent-developer/issues/2217 --jq .comments)
+if [ "$TOTAL" -eq 0 ]; then
+  echo "#2217 暂无评论，1b 跳过"
+else
+  LAST=$(( (TOTAL + 99) / 100 ))
+  PAGES="$LAST"; [ "$LAST" -gt 1 ] && PAGES="$((LAST-1)) $LAST"
+  for p in $PAGES; do
+    gh api "repos/1c7/chinese-independent-developer/issues/2217/comments?per_page=100&page=$p"
+  done | jq -s 'add' \
+    | jq -r '.[] | select(.user.login != "1c7" and .user.login != "claude[bot]")
+             | "\(.created_at[0:10])\t\(.id)\t@\(.user.login)\n\(.body[0:300])\n---"'
+fi
 ```
 
 - **判据**：无「产品名 + 可访问 URL + 描述」三元组、讨论列表本身（纠错、改链接/下架、质疑标准、投诉）→ 登记进汇报。
 - **去重状态**：本地运行可用 `~/.cache/chinese-indie-dev/state.json`（`{"reported_opinion_ids": [], "pinned_issue_numbers": []}`，Routine 环境用 automation memory）排除已上报的 `comment id`。
-- **动作**：不改、不删、不回复、不关闭。登记链接（`https://github.com/1c7/chinese-independent-developer/issues/160#issuecomment-<id>`）、作者、时间、原文摘要（保留原措辞）、类别与建议选项；涉及版权/侵权/删他人条目/指认刷量返佣标「紧急」并置顶。
+- **动作**：不改、不删、不回复、不关闭。登记链接（`https://github.com/1c7/chinese-independent-developer/issues/2217#issuecomment-<id>`）、作者、时间、原文摘要（保留原措辞）、类别与建议选项；涉及版权/侵权/删他人条目/指认刷量返佣标「紧急」并置顶。
 
 ---
 
-## 2. 检查二：所有未关闭的 Issue（排除 #160，不限时间窗）
+## 2. 检查二：所有未关闭的 Issue（排除 #2217，不限时间窗）
 
 ```bash
 gh api "repos/1c7/chinese-independent-developer/issues?state=open&per_page=50" \
-  | jq '[.[] | select(.number != 160 and .pull_request == null)]'
+  | jq '[.[] | select(.number != 2217 and .pull_request == null)]'
 ```
 
 - **有效提交** → 进 §6 → 在**该 issue 本身**发致谢并关闭（不再进 §7 重复 `@`）。
@@ -150,7 +157,7 @@ python3 .github/scripts/merge_pr.py <number> --allow-update   # 作者更新类 
 2. 名字为拼音或明显中国人姓名（含港澳台）。
 3. `gh api users/<username>` / 最近 10 个仓库含中文 bio、中文仓库描述或中国要素（→ 判例：A）。
 
-三条都拿不到结论 → **照常收录**。确凿是老外时：#160 只回评论、Issue 评论后关闭、PR 评论后关闭（不 merge）；用提交者语言只给结论，POST → PATCH → GET 验证，并在最终汇报单列：
+三条都拿不到结论 → **照常收录**。确凿是老外时：#2217 只回评论、Issue 评论后关闭、PR 评论后关闭（不 merge）；用提交者语言只给结论，POST → PATCH → GET 验证，并在最终汇报单列：
 
 ```text
 感谢分享 <产品名>！不过本仓库只收录中国独立开发者的项目（README 开头写明"聚合所有中国独立开发者的项目"），所以暂时不在收录范围内，抱歉。祝 <产品名> 发展顺利！
@@ -222,7 +229,7 @@ python3 .github/scripts/check_links.py <url1> <url2> ...
 @<用户名> 感谢提交，已将你的产品 <产品名> 添加到 <主版面/程序员版面/游戏版面>！
 ```
 
-整理 TSV（`编号<TAB>close|keep<TAB>正文`，PR 与 #160 用 `keep`，独立 Issue 用 `close`）后执行，脚本自动完成 `POST → PATCH → GET 校验正文与 issue_url 归属 → 可选 close`：
+整理 TSV（`编号<TAB>close|keep<TAB>正文`，PR 与 #2217 用 `keep`，独立 Issue 用 `close`）后执行，脚本自动完成 `POST → PATCH → GET 校验正文与 issue_url 归属 → 可选 close`：
 
 ```bash
 python3 .github/scripts/reply.py /tmp/replies.tsv --close
@@ -232,7 +239,7 @@ python3 .github/scripts/reply.py /tmp/replies.tsv --close
 
 ## 8. 收尾扫描（每次必跑，含空跑）
 
-1. 重查 `issues?state=open`（排除 #160）与 `pulls?state=open`（排除 `auto-add-`），有运行期间新冒出的提交立刻按 §2 / §3 补完再汇报。
+1. 重查 `issues?state=open`（排除 #2217）与 `pulls?state=open`（排除 `auto-add-`），有运行期间新冒出的提交立刻按 §2 / §3 补完再汇报。
 2. 5 页签名扫描（发现带 `Generated by` 的我方评论立刻 PATCH 清除并重扫归零 → 判例：I）：
 
 ```bash
@@ -264,7 +271,7 @@ echo "已扫评论: $(jq 'length' /tmp/sig_scan_all.json) 条  检出待修: $(g
 **未收录**：E（原因：老外 / 垃圾广告 / 大厂产品 / 带返佣链接 / 刷量平台 / 重复提交 / 信息无法定位）
 
 **需要你处理的意见/建议（N 条）**
-- [issues/160#issuecomment-123456](链接) @someone：原文摘要 —— 建议：选项（无则写「无」，紧急项置顶）
+- [issues/2217#issuecomment-123456](链接) @someone：原文摘要 —— 建议：选项（无则写「无」，紧急项置顶）
 
 共 N 项收录，M 项未收录，全部处理完毕。
 ```
