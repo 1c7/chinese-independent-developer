@@ -4300,54 +4300,6 @@
 #### largepuma - [Github](https://github.com/largepuma)
 * :white_check_mark: [思畅 AI](https://sichang.xyz/)：私密、无审查、本地优先的中文AI对话
 
-### 2026 年 4 月 14 号添加
-
-#### 王一舠(南京) - [Github](https://github.com/stardust1900), [博客](https://wangxuan.me)
-* :white_check_mark: [草灰笔记](https://github.com/stardust1900/ashes_note)：笔记应用，专注于笔记管理功能。同时还是一款epub阅读器，可以将读书笔记以markdown格式直接导出到笔记管理中 (基于Flutter开发, 跨平台)
-
-#### 河池 - [Github](https://github.com/superbogy), [博客](https://docs.egosapp.com/blog)
-* :white_check_mark: [egos](https://egosapp.com)：零配置 mini-NAS，个人设备文件传输和分享
-
-#### anyfly8 - [Github](https://github.com/anyfly8)
-* :white_check_mark: [热点智读](https://ainsight.aiext.co)：不止看热点，更是懂逻辑；2分钟，看趋势，见未来
-
-#### zhaomario1 - [Github](https://github.com/zhaomario1)
-* :white_check_mark: [Qwen Image](https://imagebyqwen.com/)：AI 图像生成
-
-### 2026 年 4 月 13 号添加
-
-#### dong2019 - [Github](https://github.com/dong2019)
-* :white_check_mark: [thesis_paper](https://github.com/dong2019/thesis_paper)：学位论文审查工具，调用大模型审查语言、参考文献、图表等问题
-
-### 2026 年 4 月 12 号添加
-
-#### jankarong - [Github](https://github.com/jankarong)
-* :white_check_mark: [Before After Photo Maker](https://beforeafterphotomaker.site/)：前后对比图、视频、GIF动图制作，支持多种对比布局（并排展示、交互式滑块对比、分割视图、垂直堆叠）
-
-#### garfi99 - [Github](https://github.com/garfi99)
-* :white_check_mark: [有名](https://nomai.data-ext.com)：用 AI 取好名字的网站，找到独特、易于品牌化的名称
-
-#### kerryhank - [Github](https://github.com/kerryhank)
-* :white_check_mark: [KK Investing](https://kkinvesting.io)：多语言加密货币教育平台，提供交易所注册教程、加密卡评测、DeFi 借贷指南
-
-#### bytevirts - [Github](https://github.com/bytevirts)
-* :white_check_mark: [toolsclaw.com](https://toolsclaw.com)：AI 工具目录，精选 AI 图像生成、视频创作、效率应用和 SaaS 解决方案
-
-#### vorojar - [Github](https://github.com/vorojar)
-* :white_check_mark: [MD Preview](https://github.com/vorojar/md-preview)：Rust 写的超轻量 Markdown 预览工具，替代 Electron 方案
-
-### 2026 年 4 月 11 号添加
-
-#### simple-Jian-tw - [Github](https://github.com/simple-Jian-tw)
-* :white_check_mark: [AnimeGen](https://animegen.ai)：将照片转换为动漫艺术、头像和风格化插图的 AI 工具
-
-#### lisa - [Github](https://github.com/shisan12323)
-* :white_check_mark: [HappyHorse](https://www.happyhorse20.com/)：AI 视频生成，支持文生视频、图生视频
-* :white_check_mark: [Flow AI Video](https://flowaivideo.org)：在线 AI 视频生成工具，支持文字、图片和参考图生成视频，可选择画面比例、分辨率与视频时长
-* :white_check_mark: [Upscayl](https://upscayl.app)：在线 AI 图片放大与增强工具，支持图片去模糊、老照片修复和背景移除，无需安装桌面软件
-* :white_check_mark: [Video Watermark Remover](https://videowatermarkremover.org/)：在线视频水印清理工具，支持上传 MP4、AVI、MOV 等格式，并提供视频文字、标识和物体移除工具
-* :white_check_mark: [Seed Imagine](https://seedimagine.com/)：AI 图片与视频创作工作台，支持文生图、图像编辑、文生视频和图生视频，可在同一网页选择模型和调整输出参数
-
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 
 
