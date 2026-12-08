@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 8 号添加
 
+#### clxfff - [GitHub](https://github.com/clxfff)
+* :white_check_mark: [Quiz Lantern 七宗罪测试](https://quizlantern.com/zh)：回答 21 道日常习惯题即可查看七项得分，下载结果卡，还可以和朋友并排比较两人的结果，手机浏览器打开就能玩
+
 #### Henry Zhang - [GitHub](https://github.com/hongcsd)
 * :white_check_mark: [Cat Sudoku 在线撸猫](https://catsudoku.org/)：浏览器里摸麻薯、听呼噜、梳毛和喂小鱼。免费免登录，解开彩色格子的猫咪数独还能领养另外 14 只猫
 
