@@ -1056,7 +1056,8 @@
 * :white_check_mark: [FinchGram](https://www.finchgram.com)：开源的 macOS Telegram 第三方客户端，Rust + Slint 编写，支持多账号与 MCP（AI 工具接入） - [开源代码](https://github.com/FinchGram/FinchGram)
 
 #### 欧八同学 - [GitHub](https://github.com/ouxxyy)
-* :white_check_mark: [欧八面试陪练](https://interview.redboook.cn/)：中文语音与文字 AI 面试陪练网站，结合目标岗位 JD 与个人真实经历，先练 1–2 分钟自我介绍，再用三道经历题进行连环追问、原话引用五维点评与初答重答对比；内置 AI 产品、后端研发、数据分析等岗位练习库，在线版无需 API Key 即可免费练习（每位访客每天最多新建 3 场，受共享额度限制），也可使用自己的百炼 API Key，项目采用 MIT 协议开源 - [开源代码](https://github.com/ouxxyy/ai-interviewer)
+* :white_check_mark: [欧八面试陪练](https://interview.redboook.cn/)：中英文语音与文字 AI 面试陪练网站，结合目标岗位 JD 与个人真实经历，先练 1–2 分钟自我介绍，再用三道经历题进行连环追问、原话引用五维点评与初答重答对比；内置 15 类高频岗位深挖题库，在线版无需 API Key 即可免费练习（每位访客每天最多新建 8 场，受共享额度限制），支持无麦克风纯文字降级与自备百炼 Key，MIT 协议开源 - [开源代码](https://github.com/ouxxyy/ai-interviewer)
+* :white_check_mark: [职势雷达 · 欧八求职工具站](https://oubacareer.com/radar/)：实时追踪真实雇主官网与国家 24365、国聘网、腾讯、美团等 18 个公开招聘源（500+ 雇主、1,000+ 在招岗、800+ 明薪样本）与国家重点政策传导的免费求职情报工具站，同时提供浏览器本地简历水分自检、15 家大厂入职前查公司清单、12 仓开源求职工具横评及开放 RSS / JSON API，无需注册免费使用 - [更多介绍](https://oubacareer.com/)
 
 #### Vision(广州) - [Github](https://github.com/binbin7418-dotcom)
 * :white_check_mark: [PitchReel](https://pitchreel.newkwlab.com)：把文字简历变成竖版口播视频简历，带讲解和字幕，投递前还能先做一次 AI 就绪度评分
