@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 8 号添加
 
+#### slamancn - [GitHub](https://github.com/slamancn)
+* :white_check_mark: [New API](https://newapi.slaman.cn/)：OpenAI 兼容的大模型接口，目前只提供 Qwen4（模型 id：qwen4-35b-a3b-ud-q4_k_xl），登录后创建令牌，把接口地址填成 https://newapi.slaman.cn/v1 即可调用；免费提供，自愿捐赠，服务资源有限，效果可能不稳定
+
 #### 北洛API 团队 - [GitHub](https://github.com/feng2026-3)
 * :white_check_mark: [北洛API](https://beiluoxi.xyz/)：面向应用开发者的多模型 API 网关，按量计费；可用 OpenAI 兼容接口、Anthropic Messages 或 Gemini 接口接入文本模型，另外提供图像生成接口和分组价目 - [中文接入文档](https://beiluoxi.xyz/help/_full.html)
 
