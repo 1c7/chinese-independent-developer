@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 8 号添加
 
+#### Henry Zhang - [GitHub](https://github.com/hongcsd)
+* :white_check_mark: [Cat Sudoku 在线撸猫](https://catsudoku.org/)：浏览器里摸麻薯、听呼噜、梳毛和喂小鱼。免费免登录，解开彩色格子的猫咪数独还能领养另外 14 只猫
+
 #### 王二火大 - [GitHub](https://github.com/huangkaoya)
 * :white_check_mark: [网页版尤里的复仇](https://youlidefuchou.com/)：浏览器即时战略游戏项目，支持单机遭遇战、多人联机和导入已有游戏资源 - [网页版玩法指南](https://youlidefuchou.com/web-play-guide)
 
