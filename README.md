@@ -175,7 +175,7 @@
 * :white_check_mark: [EmoteMaker](https://emotemaker.app/)：面向 Twitch 与 Discord 主播的表情裁切、动图压缩与 AI 生成工具。拖入一张 PNG/GIF 即可在浏览器本地一键导出 Twitch 112/56/28 px、订阅徽章 72/36/18 px、Discord 128 px 与 320 px 贴纸全套规格并逐项校验体积上限（动图逐帧重编码、不上传图片、免注册免费使用）；内置 AI Emote Maker 支持文字生成直接下载整包 ZIP（注册送 10 积分，后续按次积分包无订阅）
 
 #### Levin - [GitHub](https://github.com/levindong2026)
-* :white_check_mark: [Klakk](https://tryklakk.com/zh/windows/)：在 Windows 打字时播放机械键盘风格的音效，可通过耳机听；支持 Windows 10/11 x64、ARM64，首启试用三天，之后 US$6.99 买断（另加适用税）
+* :white_check_mark: [Klakk](https://tryklakk.com/zh/windows/)：在 Windows 打字时播放机械键盘风格的音效，可通过耳机听；支持 Windows 10/11 x64、ARM64，首启试用三天，之后 US$6.99 买断（另加适用税）；另有[官网 Mac 版（DMG）](https://tryklakk.com/zh/download/#website-mac)，支持 macOS 14 或更新版本（Apple 芯片和 Intel），与 Windows 版分别购买。
 
 #### 许新里 - [GitHub](https://github.com/xxlbigbrother)
 * :white_check_mark: [番薯翻译](https://apps.apple.com/cn/app/id6775927019)：在 iPhone 上看没有中文字幕的日语视频，切回 B 站后仍能听原声、看逐句更新的中文浮窗字幕，语音识别和翻译都在本机完成 - [实机录屏](https://weibo.com/3740429455/RtIG0A6Ei)
