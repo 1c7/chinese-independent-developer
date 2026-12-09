@@ -59,7 +59,7 @@
 * :white_check_mark: [MakeMemeVideo](https://makememevideo.com/)：在线 AI 梗视频制作网站，挑选现成热门梗模板并加入 1–3 张照片，就能生成适配 TikTok、Instagram Reels 和 YouTube Shorts 的竖版梗视频，也能把照片变成 AI 视频内容
 
 #### 晴梢项目方
-* :clock8: [晴梢](https://solo.xin/product/1961)：面向吃喝玩乐的 AI 应用，目前从餐饮做起，可以用店名或关键词找餐馆、筛选候选并查看店铺详情；产品形态为微信小程序，链接是微信扫码访问引导页
+* :clock8: [晴梢](https://solo.xin/product/1961)：面向吃喝玩乐的 AI 应用，目前从餐饮做起，可以用店名或关键词找餐馆、筛选候选并查看店铺详情；产品形态为微信小程序，链接为公开产品介绍页
 
 #### 阅册（Yuece） - [GitHub](https://github.com/x3251991094-eng)
 * :white_check_mark: [阅册](https://yuecereview.top/)：把企业 PDF 产品画册变成可印在名片、传单和包装上的二维码，微信和电脑扫码即看仿真 3D 翻页电子画册；支持跨页与三折页自动拆分、改版替换 PDF 保留原短链和原二维码免重印，首页免登录可直接试翻样册，免费版含 1 本画册额度
