@@ -24,6 +24,11 @@
 
 ## 3. 项目列表
 
+### 2026 年 12 月 9 号添加
+
+#### lin113311221 - [GitHub](https://github.com/lin113311221)
+* :white_check_mark: [收藏搭子](https://product.aiprice.store/savault/)：Windows 和 macOS 收藏整理工具，把选中的小红书、B 站收藏导出为带原帖链接的 Markdown 笔记，配图保存在电脑里
+
 ### 2026 年 12 月 8 号添加
 
 #### pwu2775-dev - [GitHub](https://github.com/pwu2775-dev)
