@@ -44,6 +44,9 @@
 #### 穆超 - [Github](https://github.com/Markmu)
 * :white_check_mark: [Describe This Image](https://describethisimage.com/)：AI 图片描述工具，上传一张图或粘贴图片链接，得到详细描述、alt 文本或图注，支持 8 种语言，适合博客、电商配图和无障碍场景；免注册可试 1 张，Google 登录送 2 张
 
+#### BaZi Chart Calculator 项目组
+* :white_check_mark: [八字排盘计算器 BaZi Chart Calculator](https://bazichartcalculator.com/zh-hant)：免费八字排盘工具，只填出生日期就能排出年月日三柱、日主和五行分布，补上出生时间与城市即得完整四柱，可选按真太阳时校正；免注册，排盘在浏览器本地计算，有英文和繁体中文两版；完整六部分解读与无水印命盘视频为 $9.90 付费解锁
+
 ### 2026 年 12 月 8 号添加
 
 #### Bo Huang - [GitHub](https://github.com/boh5)
