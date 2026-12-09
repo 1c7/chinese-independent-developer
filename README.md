@@ -26,6 +26,12 @@
 
 ### 2026 年 12 月 9 号添加
 
+#### Nano Banana 3 项目组 - [GitHub](https://github.com/ryantryor)
+* :white_check_mark: [Nano Banana 3](https://banananano3.com/)：在线 AI 生图与图片编辑工具，输入文字生成图片，或上传照片用自然语言修改内容；支持多图参考、图片放大、物体提取、图层拆分、分层 SVG、深度与表面法线图，还能把短视频转成静图，并附可复制的提示词示例；新用户通过 Google 登录赠送 10 积分，可体验一次默认设置的标准 1K 生图或改图，后续按积分订阅
+
+#### mouheng2024 - [GitHub](https://github.com/mouheng2024)
+* :white_check_mark: [跨境汇选 RealCNY](https://realcny.com)：海外收款汇率与手续费计算器，输入收到的美元金额，按参考中间价自动扣掉汇率点差、非美卡附加费和提现保底费，算出进国内银行卡或支付宝的真实到手人民币，也能反算对外报价；支持手动改银行牌价，纯浏览器本地计算、免登录不上传账单，另附 14 家收款渠道的实测费率与开户条件对比（免费、无广告）
+
 #### Joe - [GitHub](https://github.com/JoeWorkspace)
 * :white_check_mark: [拾序待办](https://meta.appinn.net/t/topic/91567)：在微信里记下怕忘的小事，点「任务 → 新建」就能保存；还能开一轮 15 分钟专注，到点后由自己确认是否完成，记录只存在当前设备，帖子里有小程序码
 
