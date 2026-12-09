@@ -29,7 +29,13 @@
 #### 穆超 - [Github](https://github.com/Markmu)
 * :white_check_mark: [Describe This Image](https://describethisimage.com/)：AI 图片描述工具，上传一张图或粘贴图片链接，得到详细描述、alt 文本或图注，支持 8 种语言，适合博客、电商配图和无障碍场景；免注册可试 1 张，Google 登录送 2 张
 
+#### Titanicccc - [GitHub](https://github.com/Titanicccc)
+* :white_check_mark: [Bet On My Year](https://betonmyyear.com/)：2027 跨年预言宾果（Prophecy Bingo）免登录互动游戏站，支持创建 5×5 年度预言卡、刮刮乐开奖、好友押注与 9:16 分享海报导出
+
 ### 2026 年 12 月 8 号添加
+
+#### Bo Huang - [GitHub](https://github.com/boh5)
+* :white_check_mark: [Seat Viewpoint](https://seatvp.com/)：免费免登录的 3D 场馆与演唱会座位视野预览对比工具，覆盖全球 271 座体育场馆与演艺场馆，支持 12 种语言、交互式 2D/3D 选座、演唱会舞台与多项目赛事布局切换、身高与站姿调节及双座位同屏视野对比 - [开源 MCP 仓库](https://github.com/boh5/seatvp-mcp)
 
 #### pwu2775-dev - [GitHub](https://github.com/pwu2775-dev)
 * :white_check_mark: [GGIP](https://ggip.dpdns.org/)：全球地理情报地图，把航班、船舶、地震、气象、电网和新闻放到同一张二维地图和三维地球上，还能拉远看太阳系；网页演示免安装，Windows 版可在[微软商店](https://apps.microsoft.com/detail/9N6HH77N1RQT)免费下载，GPLv3 开源 - [开源仓库](https://github.com/pwu2775-dev/Global-Geospatial-Intelligence-Platform)
@@ -108,6 +114,7 @@
 
 #### Yuchuan - [GitHub](https://github.com/15564412316-blip)
 * :white_check_mark: [CitePeel](https://citepeel.com/?utm_source=github&utm_medium=1c7_indie&utm_campaign=citepeel_v3)：AI 搜索可见性体检与 50 站实测拆解库，粘贴网址 2 秒检测无 JS 价格盲区、10 类 AI 爬虫权限、`/llms.txt` 规范与 AI-404 死链，免登录开放 PostHog 与 Peec AI 完整 6 维图表拆解报告，另提供免配第三方 API Key 的远程 MCP - [2026 实测基准报告](https://citepeel.com/research/ai-citation-benchmark-2026/?utm_source=github&utm_medium=1c7_indie&utm_campaign=citepeel_v3)
+* :white_check_mark: [BrollBase](https://brollbase.com/?utm_source=github&utm_medium=1c7_indie&utm_campaign=brollbase_launch)：面向口播创作者与 AI 视频工作流的语义 4K/1080p 空镜库（346 条实拍剪辑素材 + 9:16 安全区预览 + 剧本自动配空镜）与 100 款纯浏览器可改字/改数据的透明底动效贴片（免登录导出 Alpha WebM / 4K MP4 / 透明 PNG 序列），支持 7 工具远程 MCP 直连 Claude Code / Cursor / Remotion - [100 款免费透明底动效库](https://brollbase.com/motion/?utm_source=github&utm_medium=1c7_indie&utm_campaign=brollbase_launch)
 
 #### easoninb402 - [GitHub](https://github.com/easoninb402)
 * :white_check_mark: [根策 CenseRoot 出海算账工具箱](https://censeroot.com/zh/tools/)：为一人公司与独立开发者打造的 6 个免登录纯前端跨境算账工具，可测算美国 Wyoming/Delaware LLC 三年成本、Stripe/Paddle/Wise 实收净利（含 Lemon Squeezy 2027 停服提示）、Steam/App Store 抽成与 W-8BEN 预扣税、美元回流汇损及海外 AI 付款排查，支持 URL 参数回填与一键导出 1200×675 PNG 算账卡片，核心零依赖 ESM 计算引擎 MIT 开源免费 - [English](https://censeroot.com/tools/) - [源码](https://github.com/easoninb402/cross-border-fee-math)
