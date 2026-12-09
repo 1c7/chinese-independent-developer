@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 8 号添加
 
+#### Bo Huang - [GitHub](https://github.com/boh5)
+* :white_check_mark: [Seat Viewpoint](https://seatvp.com/)：免费免登录的 3D 场馆与演唱会座位视野预览对比工具，覆盖全球 271 座体育场馆与演艺场馆，支持 12 种语言、交互式 2D/3D 选座、演唱会舞台与多项目赛事布局切换、身高与站姿调节及双座位同屏视野对比 - [开源 MCP 仓库](https://github.com/boh5/seatvp-mcp)
+
 #### pwu2775-dev - [GitHub](https://github.com/pwu2775-dev)
 * :white_check_mark: [GGIP](https://ggip.dpdns.org/)：全球地理情报地图，把航班、船舶、地震、气象、电网和新闻放到同一张二维地图和三维地球上，还能拉远看太阳系；网页演示免安装，Windows 版可在[微软商店](https://apps.microsoft.com/detail/9N6HH77N1RQT)免费下载，GPLv3 开源 - [开源仓库](https://github.com/pwu2775-dev/Global-Geospatial-Intelligence-Platform)
 
