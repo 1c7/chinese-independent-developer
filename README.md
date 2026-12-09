@@ -27,7 +27,7 @@
 ### 2026 年 12 月 9 号添加
 
 #### Joe - [GitHub](https://github.com/JoeWorkspace)
-* :white_check_mark: [拾序待办](https://meta.appinn.net/t/topic/91567)：在微信里记下怕忘的小事，点「任务 → 新建」就能保存；还能开一轮 15 分钟专注，到点后由自己确认是否完成，记录只存在当前设备 - [开发者自荐帖（含小程序码）](https://meta.appinn.net/t/topic/91567)
+* :white_check_mark: [拾序待办](https://meta.appinn.net/t/topic/91567)：在微信里记下怕忘的小事，点「任务 → 新建」就能保存；还能开一轮 15 分钟专注，到点后由自己确认是否完成，记录只存在当前设备，帖子里有小程序码
 
 #### lin113311221 - [GitHub](https://github.com/lin113311221)
 * :white_check_mark: [收藏搭子](https://product.aiprice.store/savault/)：Windows 和 macOS 收藏整理工具，把选中的小红书、B 站收藏导出为带原帖链接的 Markdown 笔记，配图保存在电脑里
