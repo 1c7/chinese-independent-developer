@@ -6,6 +6,62 @@
 
 ---
 
+### 2026 年 4 月 22 号添加
+
+#### Qiuner - [Github](https://github.com/Qiuner)
+* :white_check_mark: [ai-application-roadmap](https://qiuner.github.io/ai-application-roadmap/zh/)：追踪 AI 应用工程演进的双语路线图，记录 MCP、Function Calling、Multi-agent 等技术的落地时间线、是否被吸收/过时/换名词
+* :white_check_mark: [claude-nexus](https://chromewebstore.google.com/detail/claude-nexus/mjlaeohblnaalakaflnchcmpoojjejka)：Claude.ai 增强插件，支持对话文件夹管理、时间线导航、Prompt 库和对话导出
+
+#### bytevirts - [Github](https://github.com/bytevirts)
+* :white_check_mark: [AI Image Editor](https://ai-image-editor.io)：AI 修图与图片生成工具，支持抠图、消除、放大、风格化和基于提示词的图片编辑，并提供 [ChatGPT Image 2](https://ai-image-editor.io/chatgpt-image-2) 免费体验
+
+#### weipengfei
+* :white_check_mark: [HTML 版 PPT](https://ppt.metatool.chat/)：多 Agent 协作架构，大纲专家负责搭建逻辑骨架，主题专家负责打磨视觉风格，设计师负责把每一页渲染成精致的 HTML 代码。
+  * HTML 原生渲染引擎，可以是在线的https链接，也可以是离线的html文件。
+  * 提供丰富的动画过渡效果        
+  * AI 会自己去搜资料，绝不给你编造数据
+  * 满意的设计，一键变成可复用的模板
+  * 文字修改跟修改ppt一样简单
+
+#### fishisnow - [Github](https://github.com/fishisnow)
+* :white_check_mark: [Square Face Generator](https://squareface.me/)：免费在线生成方形可爱头像，200+ 选项，实时预览，纯浏览器运行，无需注册，比 Flash 版快 10 倍。
+* :white_check_mark: [Pdf To MD Converter](http://mdpdf.net/)：PDF 转 Markdown 在线转换工具（免费）, 快速且精准地把 PDF 文件转换成简洁的 Markdown 格式。
+* :white_check_mark: [Stock Scope](https://invest.fishisnow.xyz/)：在一个平台中，快速看清投资机会、市场宽度、今日强势榜单。
+
+#### kiddyu - [Github](https://github.com/kiddyuchina)
+* :white_check_mark: [Basevolt](https://basevolt.app)：本地优先的 AI 数据库管理客户端。连接数据库，一键生成 Notion 风格的管理后台，承包你所有 Vibe Coding 项目的 CRUD。
+
+### 2026 年 4 月 21 号添加
+
+#### Yuning
+* :white_check_mark: [PlayByFingering](https://www.playbyfingering.com)：面向初学者的指法歌曲练习站，支持 12 孔陶笛、竖笛和 Tin Whistle，提供按歌曲整理的字母谱、简谱和指法图页面。
+
+#### zhaomario1 - [Github](https://github.com/zhaomario1)
+* :white_check_mark: [LoRA AI](https://loraai.me)： 在几秒内创建令人惊叹的 AI 图像
+* :white_check_mark: [aighostface.org](https://aighostface.org/)：Ghostface AI 生成器，将照片转换为 90 年代恐怖风格
+
+#### ouy35521-beep - [Github](https://github.com/ouy35521-beep)
+* :white_check_mark: [Destiny Matrix](https://destinymatrix.ai)：生成命运矩阵图表，并用 AI 解读结果
+
+#### bytevirts - [Github](https://github.com/bytevirts)
+* :white_check_mark: [Nano Banana Free](https://nanobananafree.org)：图像编辑与视频生成工作台，支持产品图精修、人像润色、背景替换和视频生成，并在一个工作流里整合多个 AI 工具。
+
+#### futurearrived - [Github](https://github.com/futurearrived)
+* :white_check_mark: [Nano Banana Labs](https://nanobananalabs.io)：AI 老照片修复与图像增强工具，上传旧照片或低分辨率图像，自动修复划痕、还原清晰度，支持人像增强与色彩优化，无需注册即可使用。
+
+### 2026 年 4 月 18 号添加
+
+#### erickkkyt - [Github](https://github.com/erickkkyt)
+* :white_check_mark: [GPTIMG2 AI](https://gptimg2.ai)：面向真实创作流程的 AI 图像与视频生成平台，支持产品视觉、海报素材、图内文字生成、参考图修订，以及从静态图延展到视频工作流。
+
+### 2026 年 4 月 17 号添加
+
+#### null-object-0000 (上海) - [Github](https://github.com/null-object-0000/ai-clash)
+* :white_check_mark: [AI 对撞机](https://null-object-0000.github.io/ai-clash/)：大模型同屏比拼 Chrome 插件，内置裁判自动归纳终极答案
+
+#### zongguowu - [Github](https://github.com/zongguowu)
+* :white_check_mark: [Wan AI](https://wanai.dev/)：AI 视频生成器，可将文本或图像转换为视频
+
 ### 2026 年 4 月 16 号添加
 
 #### Sun(山东) -
