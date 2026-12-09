@@ -24,6 +24,11 @@
 
 ## 3. 项目列表
 
+### 2026 年 12 月 9 号添加
+
+#### happy - [GitHub](https://github.com/ka-ggg)
+* :white_check_mark: [表格拆分/合并小工具](https://ka-ggg.github.io/table-split-merge/)：把一张 CSV/XLSX 按行数或按班级、部门等列值拆成多份打包下载，或把多张表按表头对齐合并成一张；纯浏览器本地处理、文件不上传，免注册打开即用 - [源码](https://github.com/ka-ggg/table-split-merge)
+
 ### 2026 年 12 月 8 号添加
 
 #### pwu2775-dev - [GitHub](https://github.com/pwu2775-dev)
