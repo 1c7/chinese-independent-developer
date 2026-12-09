@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 9 号添加
 
+#### hanlin-luo(杭州) - [GitHub](https://github.com/hanlin-luo)
+* :white_check_mark: [CardPress](https://hanlin-luo.github.io/cardpress/)：Markdown 转 2x 高清知识卡片与轮播图工具，内置 6 套出版级主题、9 种语义版式与 4 种画幅（小红书 3:4 / X 16:9 / 竖屏 9:16 / 公众号长图），中文、代码与指标零乱码；纯浏览器离线导出、免注册不上传，MIT 开源并附零 pip 命令行与 Agent Skill - [源码](https://github.com/hanlin-luo/cardpress)
+
 #### Nano Banana 3 项目组 - [GitHub](https://github.com/ryantryor)
 * :white_check_mark: [Nano Banana 3](https://banananano3.com/)：在线 AI 生图与图片编辑工具，输入文字生成图片，或上传照片用自然语言修改内容；支持多图参考、图片放大、物体提取、图层拆分、分层 SVG、深度与表面法线图，还能把短视频转成静图，并附可复制的提示词示例；新用户通过 Google 登录赠送 10 积分，可体验一次默认设置的标准 1K 生图或改图，后续按积分订阅
 
