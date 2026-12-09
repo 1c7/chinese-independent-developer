@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 8 号添加
 
+#### jjjjjjjjnnjnn - [GitHub](https://github.com/jjjjjjjjnnjnn)
+* :white_check_mark: [AI-Terminal-Pet](https://github.com/jjjjjjjjnnjnn/ai-terminal-pet)：AI 编码终端桌面状态浮窗工具，在屏幕右上角 56 px 置顶展示 DeepSeek Harness、Claude Code、OpenCode 和 Antigravity 会话的运行、等待与异常状态，免登录、零遥测，Windows 便携包约 4.58 MiB（支持 Scoop 安装，另提供 Linux/macOS 构建与 MIT 源码） - [安装包与发布页](https://github.com/jjjjjjjjnnjnn/ai-terminal-pet/releases/tag/pet-v1.0.24)
+
 #### 北洛API 团队 - [GitHub](https://github.com/feng2026-3)
 * :white_check_mark: [北洛API](https://beiluoxi.xyz/)：面向应用开发者的多模型 API 网关，按量计费；可用 OpenAI 兼容接口、Anthropic Messages 或 Gemini 接口接入文本模型，另外提供图像生成接口和分组价目 - [中文接入文档](https://beiluoxi.xyz/help/_full.html)
 
