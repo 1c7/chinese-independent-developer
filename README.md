@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 9 号添加
 
+#### 穆超 - [Github](https://github.com/Markmu)
+* :white_check_mark: [Describe This Image](https://describethisimage.com/)：AI 图片描述工具，上传一张图或粘贴图片链接，得到详细描述、alt 文本或图注，支持 8 种语言，适合博客、电商配图和无障碍场景；免注册可试 1 张，Google 登录送 2 张
+
 #### Titanicccc - [GitHub](https://github.com/Titanicccc)
 * :white_check_mark: [Bet On My Year](https://betonmyyear.com/)：2027 跨年预言宾果（Prophecy Bingo）免登录互动游戏站，支持创建 5×5 年度预言卡、刮刮乐开奖、好友押注与 9:16 分享海报导出
 
