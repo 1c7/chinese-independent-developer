@@ -24,10 +24,24 @@
 
 ## 3. 项目列表
 
-### 2026 年 12 月 9 号添加
+### 2026 年 12 月 10 号添加
+
+#### Jordan - [GitHub](https://github.com/Frio99)
+* :white_check_mark: [AI Face Swap Live](https://aifaceswaplive.net/)：浏览器内实时换脸工具，上传一张正面照并打开摄像头，就能把自己实时换成照片里的人，头部转动、表情和口型都保留；全程在云端跑，无需安装也无需显卡，Windows 与 Mac（含 Apple Silicon）用 Chrome 或 Edge 都能跑，可经 OBS 窗口采集推流到 Twitch、Kick、YouTube Live；注册送 60 秒免费额度、不绑卡 - [更多介绍](https://aifaceswaplive.net/face-swap-for-streaming)
+
+#### 郭鹏 - [Github](https://github.com/287523023qq-hue)
+* :white_check_mark: [ShotGuard Studio](https://287523023qq-hue.github.io/ai-cinematic-skills/)：AI 视频运镜提示词防废片体检与改写工具，粘贴即梦、可灵、Runway、Sora、Veo 或海螺的提示词，5 毫秒查出假变焦 2D 裁切、多轴运镜冲突和动作叠罗汉等 10 类废片隐患并一键改写；内置 30+ 中英双语电影运镜词库和角色三视图锁脸生成器，纯浏览器本地运行、免费无需注册，另附开源 Edge/Chrome/Firefox 浏览器插件 - [更多介绍](https://github.com/287523023qq-hue/camera-prompt-quickcheck)
+
+#### TwiClip 团队 - [GitHub](https://github.com/XHExcaliburMorgan)
+* :white_check_mark: [TwiClip 视频保存工具](https://twiclip.app/?lang=zh-CN#save)：免费保存 X / Twitter 的公开视频，粘贴帖子链接即可拿到下载链接；视频由原站提供，原帖被删除、转为私密或源链接过期后下载链接可能失效。同域的发现页与排行榜另有按日榜、周榜、近 30 天浏览的热门视频，含仅限成年人访问的内容
 
 #### hanlin-luo(杭州) - [GitHub](https://github.com/hanlin-luo)
 * :white_check_mark: [CardPress](https://hanlin-luo.github.io/cardpress/)：Markdown 转 2x 高清知识卡片与轮播图工具，内置 6 套出版级主题、9 种语义版式与 4 种画幅（小红书 3:4 / X 16:9 / 竖屏 9:16 / 公众号长图），中文、代码与指标零乱码；纯浏览器离线导出、免注册不上传，MIT 开源并附零 pip 命令行与 Agent Skill - [源码](https://github.com/hanlin-luo/cardpress)
+
+#### BaZi Chart Calculator 项目组 - [GitHub](https://github.com/stone16)
+* :white_check_mark: [八字排盘计算器 BaZi Chart Calculator](https://bazichartcalculator.com/zh-hant)：免费八字排盘工具，只填出生日期就能排出年月日三柱、日主和五行分布，补上出生时间与城市即得完整四柱，可选按真太阳时校正；免注册，排盘在浏览器本地计算，有英文和繁体中文两版；完整六部分解读与无水印命盘视频为 $9.90 付费解锁
+
+### 2026 年 12 月 9 号添加
 
 #### Nano Banana 3 项目组 - [GitHub](https://github.com/ryantryor)
 * :white_check_mark: [Nano Banana 3](https://banananano3.com/)：在线 AI 生图与图片编辑工具，输入文字生成图片，或上传照片用自然语言修改内容；支持多图参考、图片放大、物体提取、图层拆分、分层 SVG、深度与表面法线图，还能把短视频转成静图，并附可复制的提示词示例；新用户通过 Google 登录赠送 10 积分，可体验一次默认设置的标准 1K 生图或改图，后续按积分订阅
@@ -46,9 +60,6 @@
 
 #### 穆超 - [Github](https://github.com/Markmu)
 * :white_check_mark: [Describe This Image](https://describethisimage.com/)：AI 图片描述工具，上传一张图或粘贴图片链接，得到详细描述、alt 文本或图注，支持 8 种语言，适合博客、电商配图和无障碍场景；免注册可试 1 张，Google 登录送 2 张
-
-#### BaZi Chart Calculator 项目组
-* :white_check_mark: [八字排盘计算器 BaZi Chart Calculator](https://bazichartcalculator.com/zh-hant)：免费八字排盘工具，只填出生日期就能排出年月日三柱、日主和五行分布，补上出生时间与城市即得完整四柱，可选按真太阳时校正；免注册，排盘在浏览器本地计算，有英文和繁体中文两版；完整六部分解读与无水印命盘视频为 $9.90 付费解锁
 
 ### 2026 年 12 月 8 号添加
 
