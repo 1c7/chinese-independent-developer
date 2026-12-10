@@ -24,6 +24,19 @@
 
 ## 3. 项目列表
 
+### 2026 年 12 月 11 号添加
+
+#### Quincy(Canada) - [GitHub](https://github.com/Quincy515)
+* :white_check_mark: [FreeTCF](https://freetcf.com/)：TCF Canada 法语考试备考网站，提供听力和阅读模考、AI 写作批改及口语反馈
+
+#### JohnUncle - [GitHub](https://github.com/JohnUncle)
+* :white_check_mark: [MakeGridfinity](https://makegridfinity.cc/)：给 3D 打印玩家用的 Gridfinity 收纳设计工具，可按抽屉尺寸生成底板和盒子，导出 STL 或 3MF
+* :white_check_mark: [STL to STEP Converter](https://stltostepconverter.org/)：在浏览器里把 STL 网格转换成 STEP，适合需要把 3D 打印模型导入 CAD 的用户
+* :white_check_mark: [The Colour Edit](https://wardrobehues.site/)：可查看柔夏和柔秋色板、参考穿搭示例，也可在线比较这两种个人色彩季型
+
+#### weiyuan zhou(Seattle) - [GitHub](https://github.com/ayithub)
+* :white_check_mark: [YHZ.IO](https://yhz.io)：输入提示词或歌词即可创作歌曲，还能编配翻唱、分离音轨并保存可复用声音，无需乐器或录音棚经验 - [更多介绍](https://yhz.io/blog/future-of-ai-in-music-creation)
+
 ### 2026 年 12 月 10 号添加
 
 #### Bill Chan(香港) - [Github](https://github.com/billpwchan)
