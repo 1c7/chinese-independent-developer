@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 10 号添加
 
+#### hejiaz - [GitHub](https://github.com/hejiaz)
+* :white_check_mark: [Native AI Coordinator](https://github.com/hejiaz/native-ai-coordinator)：Mac 多 AI 协作应用，选一个 AI 当 planner，把任务的各步整段交给 ChatGPT、Claude、Gemini、Kimi、DeepSeek 等网页会话（含 Deep Research、Claude Cowork）和 Claude Code、Codex，读回结果再定下一步，省去在各家 AI 之间来回复制粘贴；用已有订阅，无需 API key，开源免费
+
 #### Super Agent 团队
 * :white_check_mark: [Super Agent](https://super-agent.team/)：常驻 AI 助手，把任务交给你自己电脑上已登录的 Claude Code 或 Codex 去完成，在浏览器（含手机）里聊天、审批改动和命令，文件留在本机；免费版可连接电脑使用，Pro 版 $14.90/月 增加 24 小时助手、微信和 Telegram 控制及定时任务
 
