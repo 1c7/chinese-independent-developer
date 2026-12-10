@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 10 号添加
 
+#### Super Agent 团队
+* :white_check_mark: [Super Agent](https://super-agent.team/)：常驻 AI 助手，把任务交给你自己电脑上已登录的 Claude Code 或 Codex 去完成，在浏览器（含手机）里聊天、审批改动和命令，文件留在本机；免费版可连接电脑使用，Pro 版 $14.90/月 增加 24 小时助手、微信和 Telegram 控制及定时任务
+
 #### BosAPI 团队 - [GitHub](https://github.com/varium-ai)
 * :white_check_mark: [BosAPI 企业 AI 安全网关](https://bosapi.net/)：开源、自托管的大模型与 AI 编程安全网关（Go + React，一行 Docker 命令私有化部署），将上游供应商 API Key 与官方订阅 OAuth 留在自有服务器，按团队签发受限网关 Key 并管控 Claude Code、Codex、Cursor 等客户端的可用模型、QPS 与周期额度，内置 50 ms 同步敏感凭证脱敏审计与 3 款浏览器本地免登录测试工具，0% Token 抽成（MIT 社区版免费） - [开源仓库](https://github.com/varium-ai/bosapi)
 
