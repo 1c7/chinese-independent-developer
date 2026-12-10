@@ -26,6 +26,12 @@
 
 ### 2026 年 12 月 10 号添加
 
+#### Bill Chan(香港) - [Github](https://github.com/billpwchan)
+* :white_check_mark: [初雪](https://chuxue.billpwchan.art/?ref=1c7)：让 Mac 桌面跟着季节和节日变的菜单栏应用。冬天雪积在 Dock 和窗口顶上，Dock 上住着会打雪仗的雪人；跨年零点，桌面上的光点从 10 倒数，变成 2027，烟花升起；后面还有新春醒狮、花吹雪、花火大会、七夕和中秋。下雪和节日当天免费，收藏版 ¥1.99，MIT 开源 - [更多介绍](https://github.com/billpwchan/chuxue)
+
+#### 拓元AI团队 - [Github](https://github.com/arbitrarystone)
+* :white_check_mark: [拓元AI](https://tuoyuanai.com/)：一句话成片，全自动拆解剧本、场景、人物、道具、分镜图，专业的 AI 视频制作平台 - [打开团队短片《高燃打斗》的制作画布](https://tuoyuanai.com/inspiration/42?view=process)
+
 #### mango111 - [GitHub](https://github.com/mango111)
 * :white_check_mark: [LyricCut](https://lyriccut.app/)：记得副歌唱了哪几句时，可以直接选歌词行截取那段录音，微调开头和结尾后导出 MP3 或 WAV；剪辑在浏览器内完成，免注册
 
