@@ -35,9 +35,6 @@
 #### mango111 - [GitHub](https://github.com/mango111)
 * :white_check_mark: [LyricCut](https://lyriccut.app/)：记得副歌唱了哪几句时，可以直接选歌词行截取那段录音，微调开头和结尾后导出 MP3 或 WAV；剪辑在浏览器内完成，免注册
 
-#### Jordan - [GitHub](https://github.com/Frio99)
-* :white_check_mark: [AI Face Swap Live](https://aifaceswaplive.net/)：浏览器内实时换脸工具，上传一张正面照并打开摄像头，就能把自己实时换成照片里的人，头部转动、表情和口型都保留；全程在云端跑，无需安装也无需显卡，Windows 与 Mac（含 Apple Silicon）用 Chrome 或 Edge 都能跑，可经 OBS 窗口采集推流到 Twitch、Kick、YouTube Live；注册送 60 秒免费额度、不绑卡 - [更多介绍](https://aifaceswaplive.net/face-swap-for-streaming)
-
 #### 郭鹏 - [Github](https://github.com/287523023qq-hue)
 * :white_check_mark: [ShotGuard Studio](https://287523023qq-hue.github.io/ai-cinematic-skills/)：AI 视频运镜提示词防废片体检与改写工具，粘贴即梦、可灵、Runway、Sora、Veo 或海螺的提示词，5 毫秒查出假变焦 2D 裁切、多轴运镜冲突和动作叠罗汉等 10 类废片隐患并一键改写；内置 30+ 中英双语电影运镜词库和角色三视图锁脸生成器，纯浏览器本地运行、免费无需注册，另附开源 Edge/Chrome/Firefox 浏览器插件 - [更多介绍](https://github.com/287523023qq-hue/camera-prompt-quickcheck)
 
