@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 10 号添加
 
+#### BosAPI 团队 - [GitHub](https://github.com/varium-ai)
+* :white_check_mark: [BosAPI 企业 AI 安全网关](https://bosapi.net/)：开源、自托管的大模型与 AI 编程安全网关（Go + React，一行 Docker 命令私有化部署），将上游供应商 API Key 与官方订阅 OAuth 留在自有服务器，按团队签发受限网关 Key 并管控 Claude Code、Codex、Cursor 等客户端的可用模型、QPS 与周期额度，内置 50 ms 同步敏感凭证脱敏审计与 3 款浏览器本地免登录测试工具，0% Token 抽成（MIT 社区版免费） - [开源仓库](https://github.com/varium-ai/bosapi)
+
 #### EveningStudy - [GitHub](https://github.com/EveningStudy)
 * :white_check_mark: [Verre](https://github.com/EveningStudy/verre)：约 14 MB 的原生 Rust + 系统 WebView 桌面与网页客户端，将本机已安装登录的 Claude Code、Codex、Devin、Kiro、Antigravity 等 22 种 AI 编程命令行工具收进同一窗口，零系统提示词与 MCP 注入（提供原始 JSON 日志逐行核验），支持跨工具只读历史搜索、父子会话并排查看、局域网/Tailscale 手机远控批权限与离线语音输入，MIT 开源（Windows / macOS / Linux） - [下载](https://github.com/EveningStudy/verre/releases)
 
