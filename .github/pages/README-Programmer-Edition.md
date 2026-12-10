@@ -16,6 +16,11 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 10 号添加
+
+#### EveningStudy - [GitHub](https://github.com/EveningStudy)
+* :white_check_mark: [Verre](https://github.com/EveningStudy/verre)：约 14 MB 的原生 Rust + 系统 WebView 桌面与网页客户端，将本机已安装登录的 Claude Code、Codex、Devin、Kiro、Antigravity 等 22 种 AI 编程命令行工具收进同一窗口，零系统提示词与 MCP 注入（提供原始 JSON 日志逐行核验），支持跨工具只读历史搜索、父子会话并排查看、局域网/Tailscale 手机远控批权限与离线语音输入，MIT 开源（Windows / macOS / Linux） - [下载](https://github.com/EveningStudy/verre/releases)
+
 ### 2026 年 12 月 9 号添加
 
 #### slamancn - [GitHub](https://github.com/slamancn)
