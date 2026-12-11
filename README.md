@@ -42,6 +42,9 @@
 #### weiyuan zhou(Seattle) - [GitHub](https://github.com/ayithub)
 * :white_check_mark: [YHZ.IO](https://yhz.io)：输入提示词或歌词即可创作歌曲，还能编配翻唱、分离音轨并保存可复用声音，无需乐器或录音棚经验 - [更多介绍](https://yhz.io/blog/future-of-ai-in-music-creation)
 
+#### Wujie Li - [Github](https://github.com/wujieli0207)
+* :white_check_mark: [DepthMapAI](https://depthmapai.com)：AI 深度图生成器（depthmapai.com），把任意照片转成 16 位无损深度图或 3D 法线贴图，用白话描述就能压平背景，适合激光雕刻、CNC 浮雕和 3D 建模；一次性积分包，无订阅
+
 ### 2026 年 12 月 10 号添加
 
 #### Bill Chan(香港) - [Github](https://github.com/billpwchan)
