@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 11 号添加
 
+#### Wujie Li - [Github](https://github.com/wujieli0207)
+* :white_check_mark: [DepthMapAI](https://depthmapai.com)：AI 深度图生成器，把任意照片转成 16 位无损深度图或 3D 法线贴图，用白话描述就能压平背景，适合激光雕刻、CNC 浮雕和 3D 建模；一次性积分包，无订阅
+
 #### 梁晨 - [Github](https://github.com/mrliang-github)
 * :white_check_mark: [CutPlan Studio](https://cuttinglistoptimizer.com)：浏览器里用的胶合板 2D 与线性料 1D 开料优化器，按锯缝和封边算可下锯的开料顺序，免费可用到 2 张板 / 6 根料
 * :white_check_mark: [SlideBeaver](https://html-to-pptx.com)：把 Claude/ChatGPT 或手写的 HTML 幻灯片在浏览器里预览微调后导出静态 PPTX，免注册、文件不上传
@@ -41,9 +44,6 @@
 
 #### weiyuan zhou(Seattle) - [GitHub](https://github.com/ayithub)
 * :white_check_mark: [YHZ.IO](https://yhz.io)：输入提示词或歌词即可创作歌曲，还能编配翻唱、分离音轨并保存可复用声音，无需乐器或录音棚经验 - [更多介绍](https://yhz.io/blog/future-of-ai-in-music-creation)
-
-#### Wujie Li - [Github](https://github.com/wujieli0207)
-* :white_check_mark: [DepthMapAI](https://depthmapai.com)：AI 深度图生成器（depthmapai.com），把任意照片转成 16 位无损深度图或 3D 法线贴图，用白话描述就能压平背景，适合激光雕刻、CNC 浮雕和 3D 建模；一次性积分包，无订阅
 
 ### 2026 年 12 月 10 号添加
 
