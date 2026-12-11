@@ -26,6 +26,11 @@
 
 ### 2026 年 12 月 11 号添加
 
+#### 梁晨 - [Github](https://github.com/mrliang-github)
+* :white_check_mark: [CutPlan Studio](https://cuttinglistoptimizer.com)：浏览器里用的胶合板 2D 与线性料 1D 开料优化器，按锯缝和封边算可下锯的开料顺序，免费可用到 2 张板 / 6 根料
+* :white_check_mark: [SlideBeaver](https://html-to-pptx.com)：把 Claude/ChatGPT 或手写的 HTML 幻灯片在浏览器里预览微调后导出静态 PPTX，免注册、文件不上传
+* :white_check_mark: [PetMorph](https://www.petmorph.app/)：用宠物清晰照片生成 AI 肖像、拟人角色演绎、证件风格照片和节日贺卡图，登录后免费 2 次，后续按次买积分无订阅
+
 #### Quincy(Canada) - [GitHub](https://github.com/Quincy515)
 * :white_check_mark: [FreeTCF](https://freetcf.com/)：TCF Canada 法语考试备考网站，提供听力和阅读模考、AI 写作批改及口语反馈
 
@@ -1650,7 +1655,7 @@
 * :white_check_mark: [UUScribe](https://scribe.uustudio.cc/)：在线音视频转文字工具，上传录音或粘贴 YouTube 链接，在线校对并导出 TXT、DOCX、PDF、CSV、SRT/VTT；支持说话人区分、翻译和 AI 摘要，免费账号每月 120 分钟，另有按量付费及订阅方案
 
 #### 2EU55 - [Github](https://github.com/2EU55)
-* :white_check_mark: [巨浪 AI](https://jvlangai.com/)：AI 模型/API 报价查询网站（免费），无需登录，可按模型查服务商报价、计费单位和原始来源，区分账户余额与实际费用
+* :white_check_mark: [巨浪 AI](https://jvlangai.com/)：AI 模型/API 报价查询网站，可按模型对比各家中转站的报价、计费单位和原始来源，区分账户余额与实际费用；每天自动探测这些站点的官网连通性与公开报价，列出连续正常天数与报价条数，并对连续多日失联的站点给出跑路预警，免费、无需登录
 
 #### Wenxi闻西 - [Github](https://github.com/wenxiuncle/)
 * :white_check_mark: [趣站博物馆](https://sitopia.youquhome.com/)：英文 Sitopia 取自复合词 Site+Utopia，意为网站乌托邦，在浪漫温馨的游戏世界里沉浸式浏览趣站 - [更多介绍](https://youquhome.com/12870/)
