@@ -45,6 +45,9 @@
 #### weiyuan zhou(Seattle) - [GitHub](https://github.com/ayithub)
 * :white_check_mark: [YHZ.IO](https://yhz.io)：输入提示词或歌词即可创作歌曲，还能编配翻唱、分离音轨并保存可复用声音，无需乐器或录音棚经验 - [更多介绍](https://yhz.io/blog/future-of-ai-in-music-creation)
 
+#### happy - [GitHub](https://github.com/ka-ggg)
+* :white_check_mark: [证件照换底色小工具](https://ka-ggg.github.io/id-photo-bg/)：把纯色背景证件照换成白底/蓝底/红底（可自定义颜色），可裁一寸/二寸/小二寸下载；纯浏览器本地处理、照片不上传，免注册打开即用 - [源码](https://github.com/ka-ggg/id-photo-bg)
+
 ### 2026 年 12 月 10 号添加
 
 #### Bill Chan(香港) - [Github](https://github.com/billpwchan)
