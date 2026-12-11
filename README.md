@@ -26,12 +26,15 @@
 
 ### 2026 年 12 月 11 号添加
 
+#### Yueve-Wu - [Github](https://github.com/Yueve-Wu)
+* :white_check_mark: [ChatVault](https://yueve-tools.pages.dev)：AI 对话整理与导出工具，纯本地解析 ChatGPT/Claude/DeepSeek 导出记录并转成 Obsidian Markdown 或知识卡片长图，免注册不上传 - [开源仓库](https://github.com/Yueve-Wu/chatvault)
+* :white_check_mark: [MarkCard 墨卡](https://yueve-tools.pages.dev/markcard/)：Markdown 公众号排版与小红书 3:4 多页卡片生成器，写一遍文章同时产出富文本排版与多页滑动配图，纯本地渲染免注册 - [开源仓库](https://github.com/Yueve-Wu/markcard)
+
 #### 陈陈
 * :white_check_mark: [订单表合并器](https://mbd.pub/o/bread/YZaXk55vag==)：Windows 11 x64 离线工具，批量合并 Excel 订单表，按订单号和 SKU 去重并单独列出金额冲突，保留原文件，一次性购买 ¥9.90
 
 #### GPT Image 2 团队 - [Github](https://github.com/andywang201212-design)
 * :white_check_mark: [GPT Image 2](https://gpt-image2.net)：AI 图片生成与编辑网站，文字渲染准确率 95% 以上，适合海报、商品标签、信息图和界面草图；支持文生图和用一句话改图（换背景、去物体），最高 4K 输出，可导出透明背景 PNG
-
 #### Wujie Li - [Github](https://github.com/wujieli0207)
 * :white_check_mark: [DepthMapAI](https://depthmapai.com)：AI 深度图生成器，把任意照片转成 16 位无损深度图或 3D 法线贴图，用白话描述就能压平背景，适合激光雕刻、CNC 浮雕和 3D 建模；一次性积分包，无订阅
 
