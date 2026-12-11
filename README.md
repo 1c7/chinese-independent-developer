@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 11 号添加
 
+#### 丁俊凯(杭州) - [GitHub](https://github.com/JackieJLZW)
+* :white_check_mark: [兰桥远控](https://lanbridge.com.cn/)：跨平台远程桌面与挂机看守工具，被控 Win10+（x64）或 Apple 芯片 Mac（macOS 14+）安装客户端在线后，另一台电脑、平板或手机打开浏览器即可 WebRTC 直控，支持 1 GiB 文件传输与需本人点击批准才执行的小兰 AI 排障；免费版无弹窗广告、不误判商用踢线（公网 1080p/30FPS + 1 条进程退出告警），VIP 首发 ¥12.90/月（含公网 2K、2×2 四机监控墙、本地只读 OCR 邮件告警与 Windows 无显示器虚拟桌面） - [更多介绍](https://lanbridge.com.cn/web-remote.html) · [国际站](https://lanbridge.cc/)
+
 #### Yueve-Wu - [Github](https://github.com/Yueve-Wu)
 * :white_check_mark: [ChatVault](https://yueve-tools.pages.dev)：AI 对话整理与导出工具，纯本地解析 ChatGPT/Claude/DeepSeek 导出记录并转成 Obsidian Markdown 或知识卡片长图，免注册不上传 - [开源仓库](https://github.com/Yueve-Wu/chatvault)
 * :white_check_mark: [MarkCard 墨卡](https://yueve-tools.pages.dev/markcard/)：Markdown 公众号排版与小红书 3:4 多页卡片生成器，写一遍文章同时产出富文本排版与多页滑动配图，纯本地渲染免注册 - [开源仓库](https://github.com/Yueve-Wu/markcard)
