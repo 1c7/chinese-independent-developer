@@ -16,6 +16,11 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 11 号添加
+
+#### BosAgent 团队 - [GitHub](https://github.com/secure-typex)
+* :white_check_mark: [BosAgent](https://bosagent.ai/)：运行在自己电脑上的本地 AI 编程与工作流智能体工作台（macOS / Windows + iOS / Android），直接读写本地 Git 仓库、跑测试并在内置浏览器核验页面，接入自有 Claude、GPT、DeepSeek API Key（零加价）或本地免费 Ollama；离开工位时用端到端加密配对的手机随时语音派单、逐字审批越界终端命令并查看 50 轮文件级 Diff 回执，个人免费版永久免费（本地桌面执行核心 MIT 开源） - [中文官网](https://bosagent.cn/) · [开源仓库](https://github.com/secure-typex/bos-agent-ai)
+
 ### 2026 年 12 月 10 号添加
 
 #### hejiaz - [GitHub](https://github.com/hejiaz)
