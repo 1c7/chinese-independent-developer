@@ -6,6 +6,41 @@
 
 ---
 
+### 2026 年 5 月 4 号添加
+
+#### retryu - [Github](https://github.com/retryu)
+* :white_check_mark: [RecentFollowed](https://recentfollowed.net)：匿名查看任何 Instagram 账号最近关注的人，按性别分类（Women / Men / Others），无需登录
+
+#### peacefullmind - [Github](https://github.com/peacefullmind)
+* :white_check_mark: [imagesv2.ai](https://imagesv2.ai/)：AI 视觉工具箱，提供透明 PNG 生成、SVG 图标制作、海报转 PSD、文章配图、微信聊天截图、推文截图、抖音/TikTok 直播间模拟、LinkedIn 商务头像、个人风格卡、360° 全景图等任务型工具。
+
+#### sitecheck - [Github](https://github.com/mymickey/sitecheck)
+* :white_check_mark: [SiteCheck](https://sitecheck.top)：SiteCheck 是一个灵感来源于 https://ipcheck.ing 的 MacOS 桌面端软件 官网是 sitecheck.top，我一直是 ipcheck.ing 的忠实用户，平时只要切换代理、排查线路或者看 DNS 出口，第一反应就是先打开它看一眼。也正因为用得足够久，我才慢慢有了自己做一个同类小工具的想法。SiteCheck 就是在这个基础上做出来的，一个更轻一点、专门常驻 macOS menubar 的本地 app，把我最常用的几件事单独拎出来：看连通性、看 DNS 测试、顺手看一下当前公网 IP。不是想替代 ipcheck.ing，而是想把我自己每天真会反复点开的那部分体验，做成一个更直接的小工具。另外需要致敬阿禅给我们带来这么好用的工具
+
+### 2026 年 5 月 3 号添加
+
+#### nanobanana-co - [Github](https://github.com/nanobanana-co)
+* :white_check_mark: [GPT Image 2](https://gptimg2.io/zh)：由 OpenAI 最先进图像模型支持的一站式图像生成与编辑工具
+
+#### ScanRead Team
+* :white_check_mark: [ScanRead.ai](https://scanread.ai)：OCR 文字提取工具，支持 100+ 语言，可从图片、PDF、截图和手写文档中提取文字
+
+#### my19940202(上海) - [Github](https://github.com/my19940202)
+* :white_check_mark: [aihaibao-AI海报](https://aihaibao.org/)：小店铺的海报也能高大上！店铺主图、详情长图不用再一张张抠：上传实拍 + 卖点，一键出多套上架图；还想对齐竞品？粘贴链接复刻风格，几分钟批量出同款调性素材
+
+### 2026 年 4 月 30 号添加
+
+#### weird94 - [Github](https://github.com/weird94)
+* :white_check_mark: [Scrapilot](https://scrapilot.cc)：AI 爬虫插件，零代码采集任意网页数据，运行在真实浏览器中，天然抗反爬，支持定时自动化工作流
+
+#### zhugezifang - [Github](https://github.com/zhugezifang)
+* :white_check_mark: [小红书图片、视频、Live图下载 - 去水印免费下载](https://rednote-downloader.online/zh)：小红书视频下载工具，支持下载视频和图片，保持原画质，无水印，无需安装
+* :white_check_mark: [小红书去水印视频 下载器](https://www.xhs-download.org/zh)：小红书去水印视频下载器，可保存小红书视频，高质量无水印，无需注册，适用于所有设备
+* :white_check_mark: [小红书去水印工具 - 免费下载无水印小红书视频和图片](https://rednotevideodownload.org/zh)：小红书去水印下载器，一键去除水印下载视频和图片，保持高清画质，无需注册
+
+#### yvonuk - [推特](https://x.com/mcwangcn)
+* :white_check_mark: [Moono AI 帮你写歌](https://music.stockai.trade)：AI 音乐生成器
+
 ### 2026 年 4 月 28 号添加
 
 #### yuhoayu-arch - [Github](https://github.com/yuhoayu-arch)
