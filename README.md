@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 12 号添加
 
+#### i-mufeng - [GitHub](https://github.com/i-mufeng)
+* :white_check_mark: [Muffin Aurora](https://aimg.imufeng.cn/)：中文 AI 绘图工作台，从灵感画廊选图带入提示词，出图后可用一句话修改画面，也可沿用上次的提示词和设置再画一版
+
 #### andywang201212-design - [GitHub](https://github.com/andywang201212-design)
 * :white_check_mark: [Flux 3](https://flux3-ai.com/)：在线 AI 图片与视频生成网站，图片模式支持文生图和参考图改图，可选 1K/2K/4K 画质、画幅比例、一次最多 4 张；视频模式支持文生视频、图生视频、视频续写和关键帧控制
 * :white_check_mark: [AI Image Editor - Aggiii](https://aggiii.com/)：浏览器里的 AI 修图网站，上传图片后用一句话描述修改即可，支持换背景、去物体和水印、换装、模糊照片变清晰、照片转卡通或油画、生成式填充和扩图
