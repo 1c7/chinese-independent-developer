@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 12 号添加
 
+#### iCodeWoods - [GitHub](https://github.com/iCodeWoodsGames)
+* :white_check_mark: [三国·天下弈](https://icodewoodsgames.github.io/sanguo-grand-stratagem/1c7.html)：浏览器里玩的三国大战略游戏，36 城九州沙盘、74 位名将、5 个史实剧本，城池内政加亲手指挥的实时会战和武将单挑；免费、无广告、无需注册，中英双语，请用电脑浏览器打开；武将立绘由 AI 生成，代码和文字由 AI 辅助编写
+
 #### liuzhen264 - [GitHub](https://github.com/liuzhen264)
 * :white_check_mark: [Anime Pixel Legends Wiki](https://animepixellegends-game.wiki/)：面向《Anime Pixel Legends》玩家的英文攻略站，整理角色强度榜、配队、装备、兑换码和按等级走的成长路线，站内宝石计算器可按预算估算抽取次数并比较结果 - [计算器](https://animepixellegends-game.wiki/gems)
 
