@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 12 号添加
 
+#### MuseRay 团队 - [GitHub](https://github.com/muserayai)
+* :white_check_mark: [MuseRay 沐光](https://museray.ai/)：一站式多模态 AI 创作平台，覆盖 AI 绘图（文生图/参考图编辑）、AI 视频生成（文生视频/图生视频）与 AI 音乐配音音效；集成 GPT Image 2.6、Nano Banana 3、FLUX 3、Midjourney、Kling 4.0、Seedance 2.5、Veo 3.1、Suno v6、ElevenLabs 等 50+ 模型，支持生成前实时积分报价、失败自动退还及开放 MCP 服务供 Claude/Cursor 直接调用；注册送 20 积分并支持每日签到，另有永不过期的按需积分包 - [中文版](https://museray.ai/zh/)
+
 #### Yanagi42 - [GitHub](https://github.com/Yanagi42)
 * :white_check_mark: [DayDial](https://github.com/Yanagi42/daydial)：Windows 原生自动屏幕时间与专注复盘工具，开源免费（MIT），不用手动计时，自动把多款应用与网页归并到项目时间线，支持按 P 键一键脱敏、导出 Markdown 日报和 3:2 分享卡；1.75 MB 单文件、后台约 2 MB 内存，纯本地零联网
 
