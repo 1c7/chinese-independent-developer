@@ -24,6 +24,27 @@
 
 ## 3. 项目列表
 
+### 2026 年 12 月 12 号添加
+
+#### gourdinthramer406-cyber - [GitHub](https://github.com/gourdinthramer406-cyber)
+* :white_check_mark: [H3Img](https://h3img.com/)：基于浏览器的 MiniMax H3 图像生成与编辑工作区，用提示词出图、最多 16 张参考图改图，可选五种画幅比例与 2K/4K 输出
+* :white_check_mark: [Ghost Mannequin Tool](https://www.ghostmannequintool.com/)：面向服装卖家的 AI 商品图工具，把衣架、平铺或人台穿着的服装照片转成隐形人台图或平铺商品图，支持服装换色与预设时尚模特；新账号首张免费，之后一次性图片包 10 张 $2.99 起
+* :white_check_mark: [GifSlim](https://gifslim.com/)：浏览器里的 GIF 压缩与视频转 GIF 工具，可设目标体积压缩并预览对比前后效果，媒体文件不会上传
+* :white_check_mark: [GIFBloom](https://gifbloom.com/)：在线 GIF、APNG 与静态图片工具，可压缩、编辑帧、制作动画和转换格式，文件在浏览器本地处理、无需注册（免费）
+
+#### Jiguang - [Github](https://github.com/indielucas)
+* :white_check_mark: [CheckPassportPhoto](https://checkpassportphoto.com/)：美国护照与签证照片在线自查工具，按纸质护照、网上换发或签证抽签上传选对应规则，在本地量头围、眼睛位置、倾斜、背景和清晰度，拿不准的项标注待人工确认；免费预览与证件照裁剪，可选付费包拿无水印高清 JPEG 与打印排版
+
+#### CatKing - [GitHub](https://github.com/CatKingAC)
+* :white_check_mark: [IndiePerks](https://indieperks.dev/zh/)：独立开发者的创业额度清单，收录 AWS、Cloudflare、Vercel、Supabase 等云服务的免费额度与创业优惠，每条标注最后核验日期、超额后是停服还是扣费、能不能自己申请，每天自动比对官方定价页更新，中英双语、开源免费 - [源码](https://github.com/CatKingAC/indieperks)
+
+#### yanhua1010 - [GitHub](https://github.com/yanhua1010)
+* :white_check_mark: [to3dmodel](https://to3dmodel.com/)：AI 图片转 3D 模型网站，上传一张照片或手绘图生成带贴图的 3D 模型，也支持一句话文字生成 3D，可下载 STL、GLB、OBJ、USDZ；第一个模型免注册，注册再送 5 次免费草稿，允许商用 - [中文版](https://to3dmodel.com/zh/)
+* :white_check_mark: [STL Splitter](https://stlsplitter.com/)：3D 打印模型切块工具，把超出打印机尺寸的 STL、3MF、OBJ 按打印床大小切成小块并自动加定位销，内置拓竹、Prusa、创想三维、Elegoo 等机型预设；免注册，模型在浏览器本地处理不上传 - [中文版](https://stlsplitter.com/zh/)
+
+#### weiyuan zhou(Seattle) - [GitHub](https://github.com/ayithub)
+* :white_check_mark: [Voice for You](https://v4u.io/)：浏览器里的 AI 音乐与音频创作工作室，输入提示词或歌词生成歌曲，也支持翻唱、音乐视频、文字转语音、音频编辑、人声移除和分轨 - [更多介绍](https://v4u.io/zh/about-us)
+
 ### 2026 年 12 月 11 号添加
 
 #### 陈陈

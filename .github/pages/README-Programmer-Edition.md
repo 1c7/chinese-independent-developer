@@ -16,6 +16,11 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 12 号添加
+
+#### TokenAPIX 团队 - [GitHub](https://github.com/tiebanshenshuapp-bot)
+* :white_check_mark: [TokenAPIX](https://tokenapix.com)：把 108 款大模型统一成一套接口，改一行 base_url 就能换模型，兼容 OpenAI、Claude、Gemini 协议；人民币计价、支付宝充值，余额不足时直接拒绝请求不会调着调着欠费，定价接口免登录可查 - [定价](https://tokenapix.com/api/pricing)
+
 ### 2026 年 12 月 11 号添加
 
 #### BosAgent 团队 - [GitHub](https://github.com/secure-typex)

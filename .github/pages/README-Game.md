@@ -2,6 +2,14 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 12 号添加
+
+#### liuzhen264 - [GitHub](https://github.com/liuzhen264)
+* :white_check_mark: [Anime Pixel Legends Wiki](https://animepixellegends-game.wiki/)：面向《Anime Pixel Legends》玩家的英文攻略站，整理角色强度榜、配队、装备、兑换码和按等级走的成长路线，站内宝石计算器可按预算估算抽取次数并比较结果 - [计算器](https://animepixellegends-game.wiki/gems)
+
+#### ELONSPARK - [GitHub](https://github.com/elonsparkaisolutions-wq)
+* :clock8: [星星点灯](https://lumen-keeper-demo-20261130.songelon.chatgpt.site/)：中文推灯解谜小游戏，在花园里把金色星灯推到花形灯座点亮居民的心愿，十关单机益智、30 颗挑战星，支持撤回与提示，开发中免费试玩 - [更多介绍](https://gogashare.u-zu.co.jp/?game=g38552f97)
+
 ### 2026 年 12 月 10 号添加
 
 #### Web Games Daily - [GitHub](https://github.com/cdg18703860154-lang)
