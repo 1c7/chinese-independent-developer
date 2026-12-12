@@ -26,6 +26,10 @@
 
 ### 2026 年 12 月 12 号添加
 
+#### andywang201212-design - [GitHub](https://github.com/andywang201212-design)
+* :white_check_mark: [Flux 3](https://flux3-ai.com/)：在线 AI 图片与视频生成网站，图片模式支持文生图和参考图改图，可选 1K/2K/4K 画质、画幅比例、一次最多 4 张；视频模式支持文生视频、图生视频、视频续写和关键帧控制
+* :white_check_mark: [AI Image Editor - Aggiii](https://aggiii.com/)：浏览器里的 AI 修图网站，上传图片后用一句话描述修改即可，支持换背景、去物体和水印、换装、模糊照片变清晰、照片转卡通或油画、生成式填充和扩图
+
 #### gourdinthramer406-cyber - [GitHub](https://github.com/gourdinthramer406-cyber)
 * :white_check_mark: [H3Img](https://h3img.com/)：基于浏览器的 MiniMax H3 图像生成与编辑工作区，用提示词出图、最多 16 张参考图改图，可选五种画幅比例与 2K/4K 输出
 * :white_check_mark: [Ghost Mannequin Tool](https://www.ghostmannequintool.com/)：面向服装卖家的 AI 商品图工具，把衣架、平铺或人台穿着的服装照片转成隐形人台图或平铺商品图，支持服装换色与预设时尚模特；新账号首张免费，之后一次性图片包 10 张 $2.99 起
