@@ -26,6 +26,10 @@
 
 ### 2026 年 12 月 12 号添加
 
+#### Ken - [GitHub](https://github.com/ken80207)
+* :white_check_mark: [毛孩時光 Fluffy Days](https://apps.apple.com/tw/app/id6844523389)：全家一起照顾宠物的记录 App，点一下记下喂饭、喝水、便便、散步、吃药，家人手机实时同步、每笔记录都看得到是谁记的，不用再在群里问“喂过了没”；免注册，数据只存在自己和家人的 iCloud，无广告、无追踪；免费版可记 1 只宠物并与 1 位家人共享，完整版一次买断 US$3.99、全家共用（没有中国区） - [更多介绍](https://apps.kennily.app/fluffydays/)
+* :white_check_mark: [小倆口 Lovebooth](https://apps.apple.com/tw/app/id6846052718)：两个人一起用的情侣 App，每天同一道题（365+ 题、20 个分类），对方先答你也看不到，两人都答完才一起翻开，再拍成一格拍贴存进你们的拍贴簿；共享日历、想你和心情一直免费；免注册，数据只在两人自己的 iCloud，无广告；完整版一次买断 US$4.99，一人购买两人都能用（没有中国区） - [更多介绍](https://apps.kennily.app/lovebooth/)
+
 #### i-mufeng - [GitHub](https://github.com/i-mufeng)
 * :white_check_mark: [Muffin Aurora](https://aimg.imufeng.cn/)：中文 AI 绘图工作台，从灵感画廊选图带入提示词，出图后可用一句话修改画面，也可沿用上次的提示词和设置再画一版
 
