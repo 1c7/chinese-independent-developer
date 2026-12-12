@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 13 号添加
 
+#### Aa8601213213 - [GitHub](https://github.com/Aa8601213213)
+* :white_check_mark: [免费无广告软件替代导航](https://aa8601213213.github.io/free-no-ads-tools-2026/zh/)：开源免费软件替代方案导航站，整理 PDF 处理、C盘清理、局域网与 10G 大文件传输、无水印录屏、远程桌面、解压缩与办公等 12 类高频痛点的零广告开源替代工具，提供实测对比表与防踩坑配置步骤，纯静态网页打开即查 - [GitHub](https://github.com/Aa8601213213/free-no-ads-tools-2026)
+
 #### setro1403 - [GitHub](https://github.com/setro1403)
 * :white_check_mark: [Kismets AI · 紫微](https://ziwei.fatehash.com/zh?utm_source=github&utm_medium=referral&utm_campaign=ziwei_entry&utm_content=indiecn)：紫微斗数排盘工具，选出生城市后可看真太阳时校准前后是否跨时辰；登录后可免费排盘和查看性格速览，深入解读需积分，仅供成年人娱乐参考
 * :white_check_mark: [坐一会儿](https://kismets.ai/zuo/?room=rain&from=indiecn)：免注册的在线打坐房间，听雨坐三分钟，也可以建一间小院发给朋友，各自决定何时开始、坐多久，不用开摄像头或聊天
