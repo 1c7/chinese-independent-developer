@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 12 号添加
 
+#### Titanicccc - [GitHub](https://github.com/Titanicccc)
+* :white_check_mark: [Bank Statement Formatter](https://bankstatementformatter.com/)：纯浏览器本地将银行对账单 PDF 转为双表 Excel（.xlsx）与 QuickBooks/Xero CSV；文本型 PDF 零上传且免注册免费转前 3 页，内置逐行余额平账校验条与加密 PDF 本地解密，支持扫描件按页一次性 AI OCR（无月费订阅） - [更多格式](https://bankstatementformatter.com/bank-statement-to-excel)
+
 #### i-mufeng - [GitHub](https://github.com/i-mufeng)
 * :white_check_mark: [Muffin Aurora](https://aimg.imufeng.cn/)：中文 AI 绘图工作台，从灵感画廊选图带入提示词，出图后可用一句话修改画面，也可沿用上次的提示词和设置再画一版
 
