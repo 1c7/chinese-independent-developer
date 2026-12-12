@@ -29,6 +29,13 @@
 #### Yanagi42 - [GitHub](https://github.com/Yanagi42)
 * :white_check_mark: [DayDial](https://github.com/Yanagi42/daydial)：Windows 原生自动屏幕时间与专注复盘工具，开源免费（MIT），不用手动计时，自动把多款应用与网页归并到项目时间线，支持按 P 键一键脱敏、导出 Markdown 日报和 3:2 分享卡；1.75 MB 单文件、后台约 2 MB 内存，纯本地零联网
 
+#### Ken - [GitHub](https://github.com/ken80207)
+* :white_check_mark: [毛孩時光 Fluffy Days](https://apps.apple.com/tw/app/id6844523389)：全家一起照顾宠物的记录 App，点一下记下喂饭、喝水、便便、散步、吃药，家人手机实时同步、每笔记录都看得到是谁记的，不用再在群里问“喂过了没”；免注册，数据只存在自己和家人的 iCloud，无广告、无追踪；免费版可记 1 只宠物并与 1 位家人共享，完整版一次买断 US$3.99、全家共用（没有中国区） - [更多介绍](https://apps.kennily.app/fluffydays/)
+* :white_check_mark: [小倆口 Lovebooth](https://apps.apple.com/tw/app/id6846052718)：两个人一起用的情侣 App，每天同一道题（365+ 题、20 个分类），对方先答你也看不到，两人都答完才一起翻开，再拍成一格拍贴存进你们的拍贴簿；共享日历、想你和心情一直免费；免注册，数据只在两人自己的 iCloud，无广告；完整版一次买断 US$4.99，一人购买两人都能用（没有中国区） - [更多介绍](https://apps.kennily.app/lovebooth/)
+
+#### yjh070311 - [GitHub](https://github.com/yjh070311)
+* :white_check_mark: [ZoomGrid](https://yjh070311.github.io/zoomgrid/)：科研论文实验对比图与同步局部放大工作台，拖入多方法结果图后画框实时同步截取同坐标细节，支持像素无损放大、本地自动算 PSNR/SSIM 与 1:1 误差热力图 Colorbar，导出混合矢量 PDF 与 Overleaf LaTeX 代码；100% 浏览器本地处理不上传原图，MIT 开源 - [源码](https://github.com/yjh070311/zoomgrid)
+
 #### i-mufeng - [GitHub](https://github.com/i-mufeng)
 * :white_check_mark: [Muffin Aurora](https://aimg.imufeng.cn/)：中文 AI 绘图工作台，从灵感画廊选图带入提示词，出图后可用一句话修改画面，也可沿用上次的提示词和设置再画一版
 
@@ -1008,7 +1015,7 @@
 * :white_check_mark: [资料星球](https://resources.packscena.com/)：中文学习与创作资料导航，按语言学习、AI、内容创作等主题查找资料，先看目录预览，再跳转对应网盘免费领取，浏览无需注册
 
 #### chilayt - [GitHub](https://github.com/chilayt)
-* :white_check_mark: [Bazi Diff](https://bazi-diff.pages.dev/chart/?time=range&utm_source=chinese_indie_dev&utm_medium=community&utm_campaign=birth_time_zh)：免费八字与紫微斗数排盘，可比较出生时段内哪些八字柱会变，也可用两张虚构盘对照夫妻宫。免注册，出生资料在浏览器内计算 - [中文说明](https://bazi-diff.pages.dev/guides/bazi-without-exact-birth-time/zh-hans/) · [紫微夫妻宫算例](https://bazi-diff.pages.dev/guides/relationship-reflection/zh-hans/?utm_source=chinese_indie_dev&utm_medium=community&utm_campaign=spouse_example_zh#relationship-empty-star) · [两岗事业样稿](https://bazi-diff.pages.dev/sample-report/career/zh-hans/?utm_source=chinese_indie_dev&utm_medium=community&utm_campaign=career_sample_zh)
+* :white_check_mark: [Bazi Diff](https://bazi.speechendings.com/chart/?time=range&utm_source=chinese_indie_dev&utm_medium=community&utm_campaign=birth_time_zh)：免费八字与紫微斗数排盘，可比较出生时段内哪些八字柱会变，也可用两张虚构盘对照夫妻宫。免注册，出生资料在浏览器内计算 - [中文说明](https://bazi.speechendings.com/guides/bazi-without-exact-birth-time/zh-hans/) · [紫微夫妻宫算例](https://bazi.speechendings.com/guides/relationship-reflection/zh-hans/?utm_source=chinese_indie_dev&utm_medium=community&utm_campaign=spouse_example_zh#relationship-empty-star) · [两岗事业样稿](https://bazi.speechendings.com/sample-report/career/zh-hans/?utm_source=chinese_indie_dev&utm_medium=community&utm_campaign=career_sample_zh)
 
 #### BlynkAI
 * :white_check_mark: [Telo](https://telo.blynkai.app/)：iPhone 和 Apple Watch 上的 AI 健康助手，把 Apple 健康里的睡眠、运动与心率变异性放在一起，方便查看每日状态，也能用语音、照片或文字记录健康事件 - [中国区 App Store](https://apps.apple.com/cn/app/id6761092493)
