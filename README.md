@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 12 号添加
 
+#### fcwenmingxing - [GitHub](https://github.com/fcwenmingxing)
+* :white_check_mark: [AirScreen](https://github.com/fcwenmingxing/AirScreen)：macOS 窗口化投屏接收器，通过 AirPlay 或 DLNA 将手机屏幕和视频投到可缩放、可置顶的窗口，投屏时仍可继续操作 Mac；支持播放控制与 13 种语言，免费开源，适用于 macOS 13+ - [下载](https://github.com/fcwenmingxing/AirScreen/releases/latest)
+
 #### MuseRay 团队 - [GitHub](https://github.com/muserayai)
 * :white_check_mark: [MuseRay 沐光](https://museray.ai/)：一站式多模态 AI 创作平台，覆盖 AI 绘图（文生图/参考图编辑）、AI 视频生成（文生视频/图生视频）与 AI 音乐配音音效；集成 GPT Image 2.6、Nano Banana 3、FLUX 3、Midjourney、Kling 4.0、Seedance 2.5、Veo 3.1、Suno v6、ElevenLabs 等 50+ 模型，支持生成前实时积分报价、失败自动退还及开放 MCP 服务供 Claude/Cursor 直接调用；注册送 20 积分并支持每日签到，另有永不过期的按需积分包 - [中文版](https://museray.ai/zh/)
 
