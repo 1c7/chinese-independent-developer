@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 12 号添加
 
+#### yjh070311 - [GitHub](https://github.com/yjh070311)
+* :white_check_mark: [ZoomGrid](https://yjh070311.github.io/zoomgrid/)：科研论文实验对比图与同步局部放大工作台，拖入多方法结果图后画框实时同步截取同坐标细节，支持像素无损放大、本地自动算 PSNR/SSIM 与 1:1 误差热力图 Colorbar，导出混合矢量 PDF 与 Overleaf LaTeX 代码；100% 浏览器本地处理不上传原图，MIT 开源 - [源码](https://github.com/yjh070311/zoomgrid)
+
 #### i-mufeng - [GitHub](https://github.com/i-mufeng)
 * :white_check_mark: [Muffin Aurora](https://aimg.imufeng.cn/)：中文 AI 绘图工作台，从灵感画廊选图带入提示词，出图后可用一句话修改画面，也可沿用上次的提示词和设置再画一版
 
