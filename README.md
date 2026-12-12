@@ -24,6 +24,30 @@
 
 ## 3. 项目列表
 
+### 2026 年 12 月 13 号添加
+
+#### setro1403 - [GitHub](https://github.com/setro1403)
+* :white_check_mark: [Kismets AI · 紫微](https://ziwei.fatehash.com/zh?utm_source=github&utm_medium=referral&utm_campaign=ziwei_entry&utm_content=indiecn)：紫微斗数排盘工具，选出生城市后可看真太阳时校准前后是否跨时辰；登录后可免费排盘和查看性格速览，深入解读需积分，仅供成年人娱乐参考
+* :white_check_mark: [坐一会儿](https://kismets.ai/zuo/?room=rain&from=indiecn)：免注册的在线打坐房间，听雨坐三分钟，也可以建一间小院发给朋友，各自决定何时开始、坐多久，不用开摄像头或聊天
+
+#### jaygao0608 - [GitHub](https://github.com/jaygao0608)
+* :white_check_mark: [QR Tool Lab](https://qrtoollab.pages.dev/)：在线二维码工具，支持生成静态码和 GIF 动画二维码、从图片解码，也可创建能在印刷后更换目标网址的活码
+* :white_check_mark: [外地车导航](https://waidiche.cn/)：面向自驾进京的外地车主，按起点和终点提供路线规划参考，并整理进京证办理入口、材料和办证流程
+* :white_check_mark: [好券](https://haoquan.xyz/)：按外卖、打车、住宿等生活场景整理优惠入口，方便在下单前查找对应平台的优惠券
+
+#### 微言 - [GitHub](https://github.com/lxshwyan)
+* :white_check_mark: [造物主](https://wyanhub.com/godmode/)：互动星空创作工具，用鼠标或摄像头手势点亮星星，把一句话写进星空，再将这片星空保存为 PNG 星图
+* :white_check_mark: [万物像素化](https://wyanhub.com/pixel-studio/)：像素画与拼豆图纸制作工具，把照片转成像素画，逐格修改颜色，再导出带色号和用量清单的拼豆图纸，照片全程在浏览器本地处理
+
+#### Picmova
+* :white_check_mark: [Picmova](https://picmova.com)：把宠物照片等图片转成想要的 AI 图片，可生成不同风格的 AI 宠物肖像与艺术照，适合个人、旅行、艺术和电商用途
+
+#### beijuhehe - [GitHub](https://github.com/beijuhehe)
+* :white_check_mark: [TipKay 企业版](https://www.tipkay.com/enterprise)：给一起管店铺、写公众号、拍短视频的同事配好 AI 员工，大家用同一套商品图和品牌资料起稿，换人也能接着用
+
+#### 南朝译 - [GitHub](https://github.com/DDG2023)
+* :white_check_mark: [公司核名与商标风险自测工具](https://www.nanchaoyi.com/)：按拟用字号、注册城市与行业查看用字检查项、商标类别参考、组织形式提示和官方查询入口
+
 ### 2026 年 12 月 12 号添加
 
 #### Titanicccc - [GitHub](https://github.com/Titanicccc)

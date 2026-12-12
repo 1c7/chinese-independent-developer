@@ -2,6 +2,14 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 13 号添加
+
+#### sam ice - [GitHub](https://github.com/sam-ice-star)
+* :white_check_mark: [Anime Pixel Legends guides](https://animepixelegends.wiki/)：面向《Anime Pixel Legends》玩家的英文查询站，方便更快找到更多英雄和装备
+
+#### 陈陈
+* :white_check_mark: [轮渡存根](https://last-shift-ferry.cuddlydecor1025.chatgpt.site/)：两人各看半张船票，靠聊天拼出船名和座号，也能独自翻票解谜；网页免费玩，《末班声带》双人 PDF 正篇另售 ¥2.90
+
 ### 2026 年 12 月 12 号添加
 
 #### iCodeWoods - [GitHub](https://github.com/iCodeWoodsGames)
