@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 12 号添加
 
+#### Titanicccc - [GitHub](https://github.com/Titanicccc)
+* :white_check_mark: [Bank Statement Formatter](https://bankstatementformatter.com/)：纯浏览器本地将银行对账单 PDF 转为双表 Excel（.xlsx）与 QuickBooks/Xero CSV；文本型 PDF 零上传且免注册免费转前 3 页，内置逐行余额平账校验条与加密 PDF 本地解密，支持扫描件按页一次性 AI OCR（无月费订阅） - [更多格式](https://bankstatementformatter.com/bank-statement-to-excel)
+
 #### fcwenmingxing - [GitHub](https://github.com/fcwenmingxing)
 * :white_check_mark: [AirScreen](https://github.com/fcwenmingxing/AirScreen)：macOS 窗口化投屏接收器，通过 AirPlay 或 DLNA 将手机屏幕和视频投到可缩放、可置顶的窗口，投屏时仍可继续操作 Mac；支持播放控制与 13 种语言，免费开源，适用于 macOS 13+ - [下载](https://github.com/fcwenmingxing/AirScreen/releases/latest)
 
