@@ -16,6 +16,14 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 14 号添加
+
+#### Anagnoraxis
+* :white_check_mark: [Anagnoraxis Shop](https://shop.anagnoraxis.com/)：基于现有商城框架定制和运营的中文订阅商城，提供适合本人账号的 ChatGPT 付费订阅，购买前可对照各套餐的适用条件、办理方式和售后说明
+
+#### ztxtech - [GitHub](https://github.com/ztxtech)
+* :white_check_mark: [ztxexp](https://github.com/ztxtech/ztxexp)：Python 实验管理工具，把每组参数、运行状态和指标存到本地，扩充参数网格时可跳过已成功的组合，再用 pandas 比较新旧结果 - [更多介绍](https://ztxtech.github.io/ztxexp/)
+
 ### 2026 年 12 月 13 号添加
 
 #### zhexusun10 - [GitHub](https://github.com/zhexusun10)
