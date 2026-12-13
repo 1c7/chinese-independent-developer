@@ -51,6 +51,9 @@
 #### 南朝译 - [GitHub](https://github.com/DDG2023)
 * :white_check_mark: [公司核名与商标风险自测工具](https://www.nanchaoyi.com/)：按拟用字号、注册城市与行业查看用字检查项、商标类别参考、组织形式提示和官方查询入口
 
+#### Wujie Li - [GitHub](https://github.com/wujieli0207)
+* :white_check_mark: [TruckLeadDB](https://truckleaddb.com)：美国卡车保险线索库（truckleaddb.com），把 FMCSA 公开备案按 37 个州整理成「即将续保、非自愿停驶、新获授权」三类线索，剔除约 44.8% 非货运车辆，每条带做过格式与 MX 校验的联邦备案邮箱，首页可先下 10 行样本 CSV 验数据；面向卖商业卡车险的经纪人与 MGA，按州和信号付费，未脱敏邮箱与电话在付费档
+
 ### 2026 年 12 月 12 号添加
 
 #### Titanicccc - [GitHub](https://github.com/Titanicccc)
