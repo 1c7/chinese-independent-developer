@@ -30,6 +30,9 @@
 * :white_check_mark: [士恒钣金 SheetMetal OS](https://sheetos.cn/)：管道保温与白铁钣金展开下料软件，输入工地实测周长与外弧即可在本机离线生成弯头、三通、大小头、天方地圆等 20 种构件展开图与每站素线表，无需注册即可免费计算并导出无水印 1:1 分层 DXF 切割图（Android / Windows） - [20种构件工具库](https://sheetos.cn/tools/)
 * :white_check_mark: [SheetMetal OS (North America)](https://sushiheng.com/)：面向北美 HVAC 风管与工业管道保温车间的英制钣金展开与自动套料软件，支持 1/16" 分数英寸、ASTM NPS 管径表、1:1 R12 DXF 及 G20 激光/等离子数控切割程序输出
 
+#### jedzqer - [GitHub](https://github.com/jedzqer)
+* :white_check_mark: [Tilefold](https://github.com/jedzqer/Tilefold)：像用手机文件夹一样整理 Windows 11 桌面，拖动图标分组，单击启动应用，文件留在原处。
+
 #### NovaDev Studio - [GitHub](https://github.com/Dreamt-Deer-Waking-Fish)
 * :white_check_mark: [账单体检官 2026 (BillWrapped)](https://dreamt-deer-waking-fish.github.io/billwrapped-2026/)：100% 浏览器本地零上传合并微信支付（UTF-8）与支付宝（原版 GBK 自动转码）年度账单，自动剔除余额宝/提现/退款互转，3 秒生成 9:16 朋友圈可晒消费人格长图
 * :white_check_mark: [发票合合 (InvoiceMerge)](https://dreamt-deer-waking-fish.github.io/invoice-merge/)：纯浏览器本地将 PDF/图片电子发票一键排成 A4 二合一/四合一裁剪虚线打印版，自动识别发票号、开票日期与价税合计并防重复报销，导出 Excel 报销台账
