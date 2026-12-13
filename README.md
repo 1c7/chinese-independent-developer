@@ -29,6 +29,13 @@
 #### PocketAIGC (北京) - [GitHub](https://github.com/Pocketaigc)
 * :white_check_mark: [SeedTopic](https://seedtopic.com/home)：出海品牌自助 Reddit 营销与版规预检平台，发帖前自动检查 Subreddit 版规和报价，提供登出态公网可见性核验与 48 小时删帖自动退分，按次积分无订阅 - [更多介绍](https://seedtopic.com/about)
 
+#### MuadibUsul(广州) - [GitHub](https://github.com/MuadibUsul)
+* :white_check_mark: [士恒钣金 SheetMetal OS](https://sheetos.cn/)：管道保温与白铁钣金展开下料软件，输入工地实测周长与外弧即可在本机离线生成弯头、三通、大小头、天方地圆等 20 种构件展开图与每站素线表，无需注册即可免费计算并导出无水印 1:1 分层 DXF 切割图（Android / Windows） - [20种构件工具库](https://sheetos.cn/tools/)
+* :white_check_mark: [SheetMetal OS (North America)](https://sushiheng.com/)：面向北美 HVAC 风管与工业管道保温车间的英制钣金展开与自动套料软件，支持 1/16" 分数英寸、ASTM NPS 管径表、1:1 R12 DXF 及 G20 激光/等离子数控切割程序输出
+
+#### jedzqer - [GitHub](https://github.com/jedzqer)
+* :white_check_mark: [Tilefold](https://github.com/jedzqer/Tilefold)：像用手机文件夹一样整理 Windows 11 桌面，拖动图标分组，单击启动应用，文件留在原处。
+
 #### NovaDev Studio - [GitHub](https://github.com/Dreamt-Deer-Waking-Fish)
 * :white_check_mark: [账单体检官 2026 (BillWrapped)](https://dreamt-deer-waking-fish.github.io/billwrapped-2026/)：100% 浏览器本地零上传合并微信支付（UTF-8）与支付宝（原版 GBK 自动转码）年度账单，自动剔除余额宝/提现/退款互转，3 秒生成 9:16 朋友圈可晒消费人格长图
 * :white_check_mark: [发票合合 (InvoiceMerge)](https://dreamt-deer-waking-fish.github.io/invoice-merge/)：纯浏览器本地将 PDF/图片电子发票一键排成 A4 二合一/四合一裁剪虚线打印版，自动识别发票号、开票日期与价税合计并防重复报销，导出 Excel 报销台账
@@ -74,6 +81,9 @@
 
 #### 南朝译 - [GitHub](https://github.com/DDG2023)
 * :white_check_mark: [公司核名与商标风险自测工具](https://www.nanchaoyi.com/)：按拟用字号、注册城市与行业查看用字检查项、商标类别参考、组织形式提示和官方查询入口
+
+#### happy - [GitHub](https://github.com/ka-ggg)
+* :white_check_mark: [图片压缩/格式转换小工具](https://ka-ggg.github.io/image-compress/)：批量压缩图片、JPG/PNG/WebP 互转，可调质量、限最大边长或压到指定 KB 以内，逐张对比体积、可打包 ZIP 下载；纯浏览器本地处理、图片不上传，免注册打开即用 - [源码](https://github.com/ka-ggg/image-compress)
 
 ### 2026 年 12 月 12 号添加
 
