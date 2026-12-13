@@ -4140,60 +4140,6 @@
 * :white_check_mark: [AITrustList](https://aitrustlist.com/)：AI工具目录导航网站，收录AI工具并对网站做流量排名
 * :white_check_mark: [Needoh Fun](https://needoh.fun/)：Needoh 评测指南，以及 Needoh 和其他高端指尖玩具的最新产品资讯，缓解压力，享受乐趣
 
-### 2026 年 5 月 24 号添加
-
-#### XFSeven7 - [Github](https://github.com/XFSeven7)
-* :white_check_mark: [novel-helper](https://github.com/XFSeven7/novel-helper)：网文小说助手，适合长篇连载作者，想自己掌控稿件与设定文件的写作者，希望用 AI 辅助校对与分析、但不想把书稿交给云平台的人。
-
-### 2026 年 5 月 23 号添加
-
-#### HaMuh - [GitHub](https://github.com/HarryMuh)
-* :white_check_mark: [Gemini Omni](https://omni-gemini.ai/)：AI 视频生成工具，支持文本/图片/对话生成带原生同步音效的 4K 电影级短视频，提供多模态参考、角色一致性锁定和对话式编辑
-
-### 2026 年 5 月 22 号添加
-
-#### asui(泉州) - [Github](https://github.com/xingxingc),
-* :white_check_mark: [随机头像](https://appgallery.huawei.com/app/detail?id=com.xing.suijitouxiang)：鸿蒙App，支持鸿蒙5.0以上系统，一键生成风格多样的搞怪头像，支持下载
-
-#### morvanzhou
-* :white_check_mark: [MeTool](https://metool.online)：纯前端在线工具箱，86+ 工具覆盖图片、视频、3D、文档、开发等六大分类，全程浏览器本地处理，文件不上传、无需注册
-
-#### SnowPeakMa - [GitHub](https://github.com/SnowPeakMa)
-* :white_check_mark: [isCompress](https://www.iscompress.com/)：隐私安全的在线图片压缩工具，完全在浏览器本地处理，支持批量压缩与ZIP打包下载
-
-### 2026 年 5 月 20 号添加
-
-#### fayecat - [GitHub](https://github.com/fayecat)
-* :white_check_mark: [Floaty](https://www.floatytool.com/)：让 Mac 任意窗口一键置顶悬浮，专注看视频、写代码、对照文档时无需频繁切换窗口
-* :white_check_mark: [Cloaky](https://www.cloakyapp.com/)：在 Mac 上创建遮挡层，遮住指定区域或敏感内容，适合录屏、演示、线下办公等隐私场景
-* :white_check_mark: [Remindy](https://remindytool.com/)：Mac 上的 Spotlight 风格极简提醒工具，键盘优先，输入自然语言快速创建提醒与待办事项
-
-#### 2569658930(东莞) - [Github](https://github.com/2569658930)
-* :white_check_mark: [Suno Funnel](https://2569658930.github.io/tan/)：AI 音乐翻唱/Remix 提示词一键生成工具，选艺人+填想法+选风格 → 3 秒生成 Suno prompt，内置汽水音乐上传过审攻略、100 条精选 Prompt 模板、15 位艺人风格参数库。零依赖，开箱即用，网页版/命令行双模式。
-
-### 2026 年 5 月 19 号添加
-
-#### Paul Peng（深圳）
-* :white_check_mark: [憩连](https://www.qliann.com)：项目整理工具，按「空间→项目→时刻→事件→子事件」结构管理事件、文件和讨论，可按时间、主题或重要性灵活排列
-
-#### yv1ing(合肥) - [Github](https://github.com/yv1ing)
-* :white_check_mark: [Z3r0](https://z3r0.fans/)：基于多Agent协同的红队协作平台，内置安全领域专家团队和可控沙盒环境，自动化完成情报、渗透、逆向等工作
-
-### 2026 年 5 月 18 号添加
-
-#### worminone - [Github](https://github.com/worminone)
-* :white_check_mark: [Where Is This Place](https://whereisthisplace.app)：基于人工智能的定位查找应用，能够从照片、截图和旅行图片中识别出地点，上传图片即可利用AI图像识别技术发现所在国家、城市、地标、旅游景点或确切位置
-
-#### worminone - [Github](https://github.com/worminone)
-* :white_check_mark: [WhatsMyName App](https://whatsmynameapp.app/)：在 700 多个社交媒体平台、游戏网站、论坛和网站上查找用户名，搜索社交资料并检查账户可用性。
-
-#### godfengliang - [Github](https://github.com/godfengliang)
-* :white_check_mark: [Leakscope](https://leakscope.surge.sh/)：浏览器指纹检测工具，单 HTML 文件，零依赖，可离线使用
-* :white_check_mark: [Pixelsqueeze](https://pixelsqueeze.surge.sh/)：图片压缩工具，支持精确尺寸，单HTML文件，零依赖，可离线使用
-* :white_check_mark: [Envguard](https://envguard.surge.sh/)：代码秘密扫描工具，单HTML文件，零依赖，支持离线使用 - [GitHub 仓库](https://github.com/godfengliang/envguard)
-* :white_check_mark: [Screencap Studio](https://screencap-studio.surge.sh/)：截图注释工具，单个 HTML 文件，零依赖，可离线使用
-* :white_check_mark: [Billcraft](https://github.com/godfengliang/billcraft)：单 HTML 文件的发票生成工具，零依赖，支持离线使用
-
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 
 
