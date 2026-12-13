@@ -26,17 +26,33 @@
 
 ### 2026 年 12 月 13 号添加
 
+#### SC - [GitHub](https://github.com/3922348401)
+* :white_check_mark: [开场有礼 Stage Draw](https://xiaostarfire.com/creators/sc/products/stage-draw/)：年会离线抽奖工具，从 Excel 或 WPS 粘贴名单，主持人和观众分屏显示，正式抽取前自动清空彩排结果，支持跨轮去重和 CSV 导出，电脑端中英双语，9.90 元一次购买
+
+#### Wujie Li - [GitHub](https://github.com/wujieli0207)
+* :white_check_mark: [TruckLeadDB](https://truckleaddb.com)：美国卡车保险线索库（truckleaddb.com），把 FMCSA 公开备案按 37 个州整理成「即将续保、非自愿停驶、新获授权」三类线索，剔除约 44.8% 非货运车辆，每条带做过格式与 MX 校验的联邦备案邮箱，首页可先下 10 行样本 CSV 验数据；面向卖商业卡车险的经纪人与 MGA，按州和信号付费，未脱敏邮箱与电话在付费档
+
+#### danaflatley100-lang - [GitHub](https://github.com/danaflatley100-lang)
+* :white_check_mark: [VideoToFrames](https://videotoframes.net)：浏览器本地运行的免费视频抽帧工具，不上传视频文件，可按时间间隔或帧步长截取画面，支持限定片段范围和逐帧查看，导出单张或打包 ZIP 的 JPG、PNG、WebP 图片
+* :white_check_mark: [AI Image to 3D](https://aiimageto3d.net)：在线 AI 3D 建模工具，用单张参考图、多视角照片、草图或文字提示生成可旋转带贴图的 3D 网格，在浏览器里预览并导出 GLB、OBJ、STL；含免费图生 3D 体验和 GLB 转 STL 工具
+
+#### jaygao0608 - [GitHub](https://github.com/jaygao0608)
+* :white_check_mark: [微信指数研究工作室](https://wxindex.pages.dev/)：在浏览器整理选题词，逐词记录微信内核对结果并导出 CSV，不提供实时指数查询
+* :white_check_mark: [接单需求清单](https://jiedan-studio.pages.dev/)：把网站、小程序和设计需求整理成可复制的清单，逐项确认设备、交付范围和验收条件
+* :white_check_mark: [进京通](https://jinjingtong.com/)：按途经道路核对进京证种类、有效期和续办日期，附官方办理入口，不代办
+* :white_check_mark: [QR Tool Lab](https://qrtoollab.pages.dev/)：在线二维码工具，支持生成静态码和 GIF 动画二维码、从图片解码，也可创建能在印刷后更换目标网址的活码
+* :white_check_mark: [外地车导航](https://waidiche.cn/)：面向自驾进京的外地车主，按起点和终点提供路线规划参考，并整理进京证办理入口、材料和办证流程
+* :white_check_mark: [好券](https://haoquan.xyz/)：按外卖、打车、住宿等生活场景整理优惠入口，方便在下单前查找对应平台的优惠券
+
 #### Aa8601213213 - [GitHub](https://github.com/Aa8601213213)
 * :white_check_mark: [免费无广告软件替代导航](https://aa8601213213.github.io/free-no-ads-tools-2026/zh/)：开源免费软件替代方案导航站，整理 PDF 处理、C盘清理、局域网与 10G 大文件传输、无水印录屏、远程桌面、解压缩与办公等 12 类高频痛点的零广告开源替代工具，提供实测对比表与防踩坑配置步骤，纯静态网页打开即查 - [GitHub](https://github.com/Aa8601213213/free-no-ads-tools-2026)
+
+#### sheldonix - [GitHub](https://github.com/sheldonix)
+* :white_check_mark: [TikAce](https://tikace.com/zh-cn)：TikTok 作品备份工具，粘贴自己或获授权的公开作品链接，按需勾选图集照片并按原顺序打包成 ZIP，也可从视频导出 MP3，免注册
 
 #### setro1403 - [GitHub](https://github.com/setro1403)
 * :white_check_mark: [Kismets AI · 紫微](https://ziwei.fatehash.com/zh?utm_source=github&utm_medium=referral&utm_campaign=ziwei_entry&utm_content=indiecn)：紫微斗数排盘工具，选出生城市后可看真太阳时校准前后是否跨时辰；登录后可免费排盘和查看性格速览，深入解读需积分，仅供成年人娱乐参考
 * :white_check_mark: [坐一会儿](https://kismets.ai/zuo/?room=rain&from=indiecn)：免注册的在线打坐房间，听雨坐三分钟，也可以建一间小院发给朋友，各自决定何时开始、坐多久，不用开摄像头或聊天
-
-#### jaygao0608 - [GitHub](https://github.com/jaygao0608)
-* :white_check_mark: [QR Tool Lab](https://qrtoollab.pages.dev/)：在线二维码工具，支持生成静态码和 GIF 动画二维码、从图片解码，也可创建能在印刷后更换目标网址的活码
-* :white_check_mark: [外地车导航](https://waidiche.cn/)：面向自驾进京的外地车主，按起点和终点提供路线规划参考，并整理进京证办理入口、材料和办证流程
-* :white_check_mark: [好券](https://haoquan.xyz/)：按外卖、打车、住宿等生活场景整理优惠入口，方便在下单前查找对应平台的优惠券
 
 #### 微言 - [GitHub](https://github.com/lxshwyan)
 * :white_check_mark: [造物主](https://wyanhub.com/godmode/)：互动星空创作工具，用鼠标或摄像头手势点亮星星，把一句话写进星空，再将这片星空保存为 PNG 星图
@@ -50,9 +66,6 @@
 
 #### 南朝译 - [GitHub](https://github.com/DDG2023)
 * :white_check_mark: [公司核名与商标风险自测工具](https://www.nanchaoyi.com/)：按拟用字号、注册城市与行业查看用字检查项、商标类别参考、组织形式提示和官方查询入口
-
-#### Wujie Li - [GitHub](https://github.com/wujieli0207)
-* :white_check_mark: [TruckLeadDB](https://truckleaddb.com)：美国卡车保险线索库（truckleaddb.com），把 FMCSA 公开备案按 37 个州整理成「即将续保、非自愿停驶、新获授权」三类线索，剔除约 44.8% 非货运车辆，每条带做过格式与 MX 校验的联邦备案邮箱，首页可先下 10 行样本 CSV 验数据；面向卖商业卡车险的经纪人与 MGA，按州和信号付费，未脱敏邮箱与电话在付费档
 
 ### 2026 年 12 月 12 号添加
 

@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 13 号添加
 
+#### 沐雪清泽 - [GitHub](https://github.com/muxueqingze)
+* :white_check_mark: [PerchPins](https://perchpins.mythic-emu-4290.chatgpt.site/)：给 Godot 4 用的 AnimatedSprite2D 挂点插件，在检查器里逐帧标出鸟喙、手心等挂点，调换帧序或翻转角色时灯笼、帽子等挂件跟着原图走；基础插件和「夜航」示例免费可商用，批量补点扩展另售
+
 #### mcncarl - [GitHub](https://github.com/mcncarl)
 * :white_check_mark: [SocialBatchAPI](https://socialbatchapi.com/zh)：覆盖 X、YouTube、TikTok、抖音、小红书等 16 个平台的公开社媒数据平台，通过 REST API 或 MCP 批量获取帖子、账号资料、评论和搜索结果，支持视频转写；一次可提交最多 1,000 条帖子链接，先估价，失败项不扣费
 
