@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 13 号添加
 
+#### rwv - [GitHub](https://github.com/rwv)
+* :white_check_mark: [Flash 保存计划](https://flash.homes/)：中文 Flash 档案馆，保存了 24 万多份 SWF 文件，可以搜名字、看截图找回老游戏和动画，浏览器里就能玩，无需安装插件
+
 #### 游岛项目组
 * :white_check_mark: [游岛](https://island.whenly.top/)：微信聚会小游戏，朋友在同一块屏幕上各按一指选出先手，也能把常去的餐馆做成午饭转盘；官网可看玩法和演示，游戏在微信内运行
 
