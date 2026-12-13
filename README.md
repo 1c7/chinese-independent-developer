@@ -316,6 +316,7 @@
 
 #### Levin - [GitHub](https://github.com/levindong2026)
 * :white_check_mark: [Klakk](https://tryklakk.com/zh/windows/)：在 Windows 打字时播放机械键盘风格的音效，可通过耳机听；支持 Windows 10/11 x64、ARM64，首启试用三天，之后 US$6.99 买断（另加适用税）；另有[官网 Mac 版（DMG）](https://tryklakk.com/zh/download/#website-mac)，支持 macOS 14 或更新版本（Apple 芯片和 Intel），与 Windows 版分别购买
+* :white_check_mark: [Parle Français](https://getparle.app/app/)：iPhone 和 iPad 法语口语练习应用，看带字幕的短对话，逐句回放并录下自己的回答；前 4 个入门任务和 35 个发音示范免费，完整课程需订阅
 
 #### 许新里 - [GitHub](https://github.com/xxlbigbrother)
 * :white_check_mark: [番薯翻译](https://apps.apple.com/cn/app/id6775927019)：在 iPhone 上看没有中文字幕的日语视频，切回 B 站后仍能听原声、看逐句更新的中文浮窗字幕，语音识别和翻译都在本机完成 - [实机录屏](https://weibo.com/3740429455/RtIG0A6Ei)
