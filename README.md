@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 13 号添加
 
+#### PocketAIGC (北京) - [GitHub](https://github.com/Pocketaigc)
+* :white_check_mark: [SeedTopic](https://seedtopic.com/home)：出海品牌自助 Reddit 营销与版规预检平台，发帖前自动检查 Subreddit 版规和报价，提供登出态公网可见性核验与 48 小时删帖自动退分，按次积分无订阅 - [更多介绍](https://seedtopic.com/about)
+
 #### NovaDev Studio - [GitHub](https://github.com/Dreamt-Deer-Waking-Fish)
 * :white_check_mark: [账单体检官 2026 (BillWrapped)](https://dreamt-deer-waking-fish.github.io/billwrapped-2026/)：100% 浏览器本地零上传合并微信支付（UTF-8）与支付宝（原版 GBK 自动转码）年度账单，自动剔除余额宝/提现/退款互转，3 秒生成 9:16 朋友圈可晒消费人格长图
 * :white_check_mark: [发票合合 (InvoiceMerge)](https://dreamt-deer-waking-fish.github.io/invoice-merge/)：纯浏览器本地将 PDF/图片电子发票一键排成 A4 二合一/四合一裁剪虚线打印版，自动识别发票号、开票日期与价税合计并防重复报销，导出 Excel 报销台账
