@@ -72,6 +72,9 @@
 #### 南朝译 - [GitHub](https://github.com/DDG2023)
 * :white_check_mark: [公司核名与商标风险自测工具](https://www.nanchaoyi.com/)：按拟用字号、注册城市与行业查看用字检查项、商标类别参考、组织形式提示和官方查询入口
 
+#### happy - [GitHub](https://github.com/ka-ggg)
+* :white_check_mark: [图片压缩/格式转换小工具](https://ka-ggg.github.io/image-compress/)：批量压缩图片、JPG/PNG/WebP 互转，可调质量、限最大边长或压到指定 KB 以内，逐张对比体积、可打包 ZIP 下载；纯浏览器本地处理、图片不上传，免注册打开即用 - [源码](https://github.com/ka-ggg/image-compress)
+
 ### 2026 年 12 月 12 号添加
 
 #### Titanicccc - [GitHub](https://github.com/Titanicccc)
