@@ -26,6 +26,11 @@
 
 ### 2026 年 12 月 13 号添加
 
+#### NovaDev Studio - [GitHub](https://github.com/Dreamt-Deer-Waking-Fish)
+* :white_check_mark: [账单体检官 2026 (BillWrapped)](https://dreamt-deer-waking-fish.github.io/billwrapped-2026/)：100% 浏览器本地零上传合并微信支付（UTF-8）与支付宝（原版 GBK 自动转码）年度账单，自动剔除余额宝/提现/退款互转，3 秒生成 9:16 朋友圈可晒消费人格长图
+* :white_check_mark: [发票合合 (InvoiceMerge)](https://dreamt-deer-waking-fish.github.io/invoice-merge/)：纯浏览器本地将 PDF/图片电子发票一键排成 A4 二合一/四合一裁剪虚线打印版，自动识别发票号、开票日期与价税合计并防重复报销，导出 Excel 报销台账
+* :white_check_mark: [SciPlot Studio 顶刊科研绘图工坊](https://dreamt-deer-waking-fish.github.io/sciplot-studio/)：在线预览 Nature/Science/Cell/IEEE/NeurIPS 顶刊配色与规范，一键生成 600 DPI 矢量级 Matplotlib/Seaborn 源码，原生解决中英文宋体+Times New Roman 混排乱码
+
 #### SC - [GitHub](https://github.com/3922348401)
 * :white_check_mark: [开场有礼 Stage Draw](https://xiaostarfire.com/creators/sc/products/stage-draw/)：年会离线抽奖工具，从 Excel 或 WPS 粘贴名单，主持人和观众分屏显示，正式抽取前自动清空彩排结果，支持跨轮去重和 CSV 导出，电脑端中英双语，9.90 元一次购买
 
