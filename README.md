@@ -26,6 +26,21 @@
 
 ### 2026 年 12 月 14 号添加
 
+#### Flapflops3 - [GitHub](https://github.com/Flapflops3)
+* :white_check_mark: [Self Coverflow](https://github.com/Flapflops3/Self-Coverflow)：在桌面把专辑封面排成唱片架，滚动找到想听的一张双击播放，收进 Windows 11 任务栏后又能上拉看同步歌词；可跟随本机已登录的音乐 App，也能直接播放本地 MP3 与 FLAC，Windows、macOS、Debian/Ubuntu 都有安装包 - [更多介绍](https://github.com/Flapflops3/Self-Coverflow/releases/tag/v1.0.0-beta.8)
+
+#### gourdinthramer406-cyber - [GitHub](https://github.com/gourdinthramer406-cyber)
+* :white_check_mark: [Virtue Test](https://virtuestest.app/)：七美德人格测验，28 条陈述分别算出七项美德分数并画成雷达图卡片，可下载 PNG 结果图、分享结果链接或和朋友比结果，不需要注册账号（免费）
+
+#### 明媚开发工作室 - [GitHub](https://github.com/MingmeiEnglishStudio)
+* :white_check_mark: [明媚英语](https://english.mingmeilab.com/)：跨平台离线英语学习软件，导入 MDX 词典和英文原版书后边读边查词，用字幕逐句精听跟读，按计划复习收藏的生词与例句，学习记录可跨设备同步；Windows 当前为 Alpha 体验版 - [下载页](https://english.mingmeilab.com/download/)
+
+#### kaiorahubdesk-seo - [GitHub](https://github.com/kaiorahubdesk-seo)
+* :white_check_mark: [Genjutsu AI](https://genjutsuai.dev/)：独立的网页版 AI 视频编辑与特效工具，做角色替换与跨帧场景重绘，保留原片段的构图、人物动作和镜头运动，只重写画面与风格；免登录可先免费生成 720p 首帧预览，Google 登录再送 1 次 4 秒 Lite 预览，正式视频按积分包购买、无订阅（与 Higgsfield Genjutsu 无关）
+* :white_check_mark: [Image to Image AI](https://imagetoimageai.run/)：浏览器端 AI 图生图工具，上传照片、草图或商品图，用提示词或 25 种以上风格模板在保留构图的前提下重绘风格与背景，免注册、出图无水印，免费额度用完后按积分包购买
+* :white_check_mark: [PetPicto](https://petpicto.com/)：宠物与人像合拍影棚，把分开拍摄的宠物照和家人的照片合成一张光影自然的影棚肖像，先免费生成 3 张带水印预览，满意后单张 $19、3 张 $33 买断，无订阅
+* :white_check_mark: [JPEG to PDF](https://jpegtopdf.org/)：纯浏览器本地运行的 JPG/JPEG 转 PDF 与合并工具，拖拽排好顺序、选好纸张尺寸就导出单个 PDF，图片全程在本机转换不上传，不需要注册、无水印（免费）
+
 #### Feng Zeng - [GitHub](https://github.com/xiaofengzii)
 * :white_check_mark: [Screen Issues](https://www.screenissues.com/)：在线屏幕检测工具，用全屏纯色帮助普通用户检查手机、笔记本和显示器的坏点、亮点及漏光，无需安装或注册（免费）
 
