@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 14 号添加
 
+#### YujxZJCN - [GitHub](https://github.com/YujxZJCN)
+* :white_check_mark: [HiDesign](https://github.com/YujxZJCN/HiDesign)：给产品、设计和前端团队用的产品原型工作台，把「梳理需求方向 → 内置 Excalidraw 画多页线框图 → 生成可交互 HTML 原型并直接拖拽改 DOM 或圈选批注改稿」放在同一套本地环境里；支持接入自有大模型 API、多人协作评论与版本树视觉对比，Node.js 或 Docker 一行命令即可本地自托管（Apache-2.0 开源）
+
 #### opusnewbee-pixel - [GitHub](https://github.com/opusnewbee-pixel)
 * :white_check_mark: [UseFlowAPI MCP & n8n 节点](https://useflowapi.com/mcp)：把 Nano Banana 3、FLUX 3.1、Seedance 2.5、Kling 4.0、Veo 3.1、HappyWan 等 26 款 AI 图片与视频模型统一成单套接口与按次/按秒固定美元计价，生成失败或超时自动全额退费；提供免安装远程 Streamable HTTP MCP、开源本地包 `npx -y @useflowapi/mcp` 与 n8n 社区节点 `n8n-nodes-useflowapi`，附 $0 测试 Key 可先跑通全部工具 - [MCP 源码](https://github.com/opusnewbee-pixel/useflowapi-mcp) / [n8n 节点源码](https://github.com/opusnewbee-pixel/n8n-nodes-useflowapi)
 
