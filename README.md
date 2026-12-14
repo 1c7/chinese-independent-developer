@@ -25,8 +25,26 @@
 ## 3. 项目列表
 
 ### 2026 年 12 月 14 号添加
+
+#### Feng Zeng - [GitHub](https://github.com/xiaofengzii)
+* :white_check_mark: [Screen Issues](https://www.screenissues.com/)：在线屏幕检测工具，用全屏纯色帮助普通用户检查手机、笔记本和显示器的坏点、亮点及漏光，无需安装或注册（免费）
+
 #### my19940202 - [GitHub](https://github.com/my19940202)
-* :white_check_mark: [VoiceCard](http://voicecard.app/zh?utm=github-1c7)：音频转卡片笔记工具，把录音整理成带摘要、步骤和时间线的可分享卡片，阅读友好，分享分享。
+* :white_check_mark: [VoiceCard](https://voicecard.app/zh?utm=github-1c7)：音频转卡片笔记工具，把录音整理成带摘要、步骤和时间线的可分享卡片，阅读友好
+
+#### kiya0908 - [GitHub](https://github.com/kiya0908)
+* :white_check_mark: [Secret Santa Generator](https://secret-santagenerator.com)：圣诞交换礼物抽签工具，粘贴名单后在浏览器本地洗牌，可设排除规则、礼物预算和交换日期，只生成一个私密链接发给群里，每人输自己名字只看自己的对象，不收邮箱、无需注册，3 人起、不限制人数（免费）
+* :white_check_mark: [Santagiftai](https://santagiftai.com)：用 1 到 2 张照片生成圣诞老人送礼视频，可选屋顶吊车或烟囱跳舞的画面，导出 10 秒 9:16 竖屏 MP4，带原生声音、无水印，按次买积分（30 积分 $2.99 起），生成失败自动退还积分
+* :white_check_mark: [Magi 2 Play](https://magi2play.com)：Sand AI 的 MAGI-2 模型第三方网页工作室，输入提示词或用首尾帧、最多 20 个图片/视频/音频参考，生成 4 到 30 秒 1080p 25fps 片段，对白、拟音与配乐在同一遍生成，按每秒 6 积分计费，失败自动全额退费；与 Sand AI 无隶属或背书关系
+
+#### Domainsun(深圳) - [GitHub](https://github.com/Domainsun)
+* :white_check_mark: [LuckHub 余位雷达](https://slot.luckhub.cc/)：稀缺补货与预约余位提醒工具，覆盖 Apple 中国官翻与直营店自提、深圳公租房认租、事业编与三甲医院招考补录、Global Entry 144 机场面签及京都任天堂博物馆退票；打开即免费实时查看当前余位，放号或补货变动时通过邮件、Telegram、钉钉、企业微信或微信推送即时提醒（支持中英双语） - [实战放号攻略](https://slot.luckhub.cc/articles)
+
+#### IsThis Labs - [Github](https://github.com/isthis-labs)
+* :white_check_mark: [IsThisSong.ai](https://isthissong.ai/)：AI 音乐检测工具，在浏览器本地检查歌曲，可查看文件标签、回听报告标出的可疑片段，也支持批量检查并导出结果，音频无需上传
+
+#### niyongsheng - [GitHub](https://github.com/niyongsheng)
+* :white_check_mark: [CopyCraft 字帖工坊](https://copycraft.looplooptech.com/)：练字帖生成工具，支持姓名、汉字、拼音、古诗词、英文单词、数学运算等 24 种字帖，自定义字体与格子后导出 A4 PDF/Word，Web 免费，macOS/Windows/Linux 桌面端可离线使用，内容全部本地生成不上传 - [更多介绍](https://github.com/niyongsheng/CopyCraft)
 
 ### 2026 年 12 月 13 号添加
 
