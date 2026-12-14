@@ -29,6 +29,9 @@
 #### Jacky(上海)
 * :white_check_mark: [SplitImageToLayers](https://splitimagetolayers.com)：浏览器端的 AI 分层工具，把一张平面 JPG/PNG/WebP 拆成 4 或 6 张对齐的透明 RGBA 图层，背景按被遮挡的层次重建而不是掏一个洞，可导出多图层 PSD 和透明 PNG 包；有 1 积分水印预览，正式出图按一次性积分包购买、无订阅
 
+#### Pengtao - [GitHub](https://github.com/pengtao199)
+* :white_check_mark: [AppPad](https://apppad.app/)：macOS 26 的启动台替代启动器，光标旁面板不遮当前窗口，也能切全屏应用网格；支持文件夹、拖拽排序、键盘导航与触控板手势，原生 SwiftUI、Apple 公证、免账号，免费版可日常使用，Pro 一次买断 $4.99 起（支持 Apple 芯片与 Intel）
+
 #### Flapflops3 - [GitHub](https://github.com/Flapflops3)
 * :white_check_mark: [Self Coverflow](https://github.com/Flapflops3/Self-Coverflow)：在桌面把专辑封面排成唱片架，滚动找到想听的一张双击播放，收进 Windows 11 任务栏后又能上拉看同步歌词；可跟随本机已登录的音乐 App，也能直接播放本地 MP3 与 FLAC，Windows、macOS、Debian/Ubuntu 都有安装包 - [更多介绍](https://github.com/Flapflops3/Self-Coverflow/releases/tag/v1.0.0-beta.8)
 
