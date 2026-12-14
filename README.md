@@ -29,6 +29,15 @@
 #### 胡方捷 - [GitHub](https://github.com/tomato-hug)
 * :white_check_mark: [星奈 Sena Prompt Pet](https://sena.douqu.online/)：开源桌面应用，按 ⌥E 在任意文本框把粗糙草稿原地改写成结构化提示词，解决 AI 理解人类话语的最后一公里，桌宠会随打字弹钢琴，支持 macOS/Windows - [源码](https://github.com/tomato-hug/sena-prompt-pet)
 
+#### rabbit-1014 - [GitHub](https://github.com/rabbit-1014)
+* :white_check_mark: [Quotafoil](https://zhuankuai.com/o/bread/uEBXm3iPV)：面向自由职业者和工作室的离线 AI 账单分摊工具，手填或导入 CSV 就能按项目用量把一张总账单拆分到各个客户名下，为每位客户单独导出只含自己项目的费用明细；解压后用浏览器打开即用、无需 API 密钥，免费体验版可试算 5 行，完整版 19.90 元买断
+
+#### vivy - [GitHub](https://github.com/khk11030808-cmd)
+* :white_check_mark: [vivyTV](https://vivyv.com)：自己维护的番剧在线观看站，打开就能直接看，站内不放广告、没有弹窗，也不用注册账号
+
+#### 宅K 开发者(台湾) - [GitHub](https://github.com/h1431532403240)
+* :white_check_mark: [宅K](https://hitokara.app/zh-hant/)：Apple Music 的 KTV 歌词 App，放歌时歌词像 KTV 一样逐字变色，日文歌汉字自动标振假名、可切罗马拼音，对唱歌曲按声部变色，Apple TV 版可用手机点歌、多人一起点，iPhone、iPad、Mac 都能装；歌词显示免费，MV 背景属进阶版（年订阅 NT$390、月订阅 NT$60 或 NT$790 买断，含 7 天试用），唱整首需订阅 Apple Music；仅台湾、日本、美国等区上架，中国大陆区暂未提供 - [App Store](https://apps.apple.com/tw/app/id6825262422)
+
 #### 数字黑森林 - [GitHub](https://github.com/i-smile)
 * :white_check_mark: [Textend](https://textend.app/zh)：面向 AI 时代的 Markdown 编辑器，在原文旁核对前后矛盾的日期、数字，预览改动后逐条采纳或留作批注，支持 Mac 和 Windows，基础编辑免费，AI 功能需自配服务 - [实机演示](https://textend.app/zh/videos#whole-draft-review)
 * :white_check_mark: [Sonano](https://sonano.app/zh/)：Mac 本地 AI 配音和转写工具，脚本改一句就只重做那一句，保留其他段落的原声，免费版每天可配音 5,000 字符、转写 30 分钟，需 Apple 芯片和 macOS 26 或更高版本 - [多角色试听](https://sonano.app/zh/agent#agent-case)
@@ -64,6 +73,7 @@
 * :white_check_mark: [Secret Santa Generator](https://secret-santagenerator.com)：圣诞交换礼物抽签工具，粘贴名单后在浏览器本地洗牌，可设排除规则、礼物预算和交换日期，只生成一个私密链接发给群里，每人输自己名字只看自己的对象，不收邮箱、无需注册，3 人起、不限制人数（免费）
 * :white_check_mark: [Santagiftai](https://santagiftai.com)：用 1 到 2 张照片生成圣诞老人送礼视频，可选屋顶吊车或烟囱跳舞的画面，导出 10 秒 9:16 竖屏 MP4，带原生声音、无水印，按次买积分（30 积分 $2.99 起），生成失败自动退还积分
 * :white_check_mark: [Magi 2 Play](https://magi2play.com)：Sand AI 的 MAGI-2 模型第三方网页工作室，输入提示词或用首尾帧、最多 20 个图片/视频/音频参考，生成 4 到 30 秒 1080p 25fps 片段，对白、拟音与配乐在同一遍生成，按每秒 6 积分计费，失败自动全额退费；与 Sand AI 无隶属或背书关系
+* :white_check_mark: [MakeHeadBop](https://makeheadbop.net)：浏览器里的点头动画生成器，上传 1 到 4 张照片（自拍、动漫 OC、宠物），选好风格和 phonk 节拍后自动把头部抠成透明图层跟着鼓点点头，支持单人或多头排队，导出 MP4 与 GIF，可实时调 BPM 和点头角度；免登录每天 1 次 AI 分层、本地快切不限次，积分包 $4.99 起一次买断、无订阅
 
 #### Domainsun(深圳) - [GitHub](https://github.com/Domainsun)
 * :white_check_mark: [LuckHub 余位雷达](https://slot.luckhub.cc/)：稀缺补货与预约余位提醒工具，覆盖 Apple 中国官翻与直营店自提、深圳公租房认租、事业编与三甲医院招考补录、Global Entry 144 机场面签及京都任天堂博物馆退票；打开即免费实时查看当前余位，放号或补货变动时通过邮件、Telegram、钉钉、企业微信或微信推送即时提醒（支持中英双语） - [实战放号攻略](https://slot.luckhub.cc/articles)
