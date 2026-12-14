@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 14 号添加
 
+#### 胡方捷 - [GitHub](https://github.com/tomato-hug)
+* :white_check_mark: [星奈 Sena Prompt Pet](https://sena.douqu.online/)：开源桌面应用，按 ⌥E 在任意文本框把粗糙草稿原地改写成结构化提示词，解决 AI 理解人类话语的最后一公里，桌宠会随打字弹钢琴，支持 macOS/Windows - [源码](https://github.com/tomato-hug/sena-prompt-pet)
+
 #### 数字黑森林 - [GitHub](https://github.com/i-smile)
 * :white_check_mark: [Textend](https://textend.app/zh)：面向 AI 时代的 Markdown 编辑器，在原文旁核对前后矛盾的日期、数字，预览改动后逐条采纳或留作批注，支持 Mac 和 Windows，基础编辑免费，AI 功能需自配服务 - [实机演示](https://textend.app/zh/videos#whole-draft-review)
 * :white_check_mark: [Sonano](https://sonano.app/zh/)：Mac 本地 AI 配音和转写工具，脚本改一句就只重做那一句，保留其他段落的原声，免费版每天可配音 5,000 字符、转写 30 分钟，需 Apple 芯片和 macOS 26 或更高版本 - [多角色试听](https://sonano.app/zh/agent#agent-case)
