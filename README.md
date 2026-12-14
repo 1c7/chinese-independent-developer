@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 15 号添加
 
+#### Avrinkong - [GitHub](https://github.com/Avrinkong)
+* :white_check_mark: [PitchShiftLab](https://pitchshiftlab.com/)：在线变调变速工具，歌曲升降调 ±12 半音、0.5–2 倍变速不变调，可设 A/B 循环练习段并导出 WAV/MP3，浏览器本地处理不上传、无需注册（免费）
+
 #### sam - [GitHub](https://github.com/xiezhengyang1990-beep)
 * :white_check_mark: [方舟智管](https://fangzhouzhiguan47.top/)：教培校长的 AI 经营系统，把校区表格导进来后用大白话问一句，就能查出营收、续费、退费的变化并直接画成图表、出月度汇报，改动数据前先征求确认，可申请 14 天内测 - [免登记体验（虚构数据）](https://fangzhouzhiguan47.top/demo.html)
 
