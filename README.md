@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 14 号添加
 
+#### Titanicccc - [GitHub](https://github.com/Titanicccc)
+* :white_check_mark: [Grapes With Me](https://grapeswith.me/)：2027 跨年「桌下吃 12 颗葡萄」互动许愿盘与 12 声钟声节奏小游戏（英文/西语双轨），支持好友匿名贴愿望、0.95 秒节拍互动、2027 命运特调与 9:16 跨年海报免费导出，纯网页免注册即开即玩 - [西语版](https://grapeswith.me/es)
+
 #### Flapflops3 - [GitHub](https://github.com/Flapflops3)
 * :white_check_mark: [Self Coverflow](https://github.com/Flapflops3/Self-Coverflow)：在桌面把专辑封面排成唱片架，滚动找到想听的一张双击播放，收进 Windows 11 任务栏后又能上拉看同步歌词；可跟随本机已登录的音乐 App，也能直接播放本地 MP3 与 FLAC，Windows、macOS、Debian/Ubuntu 都有安装包 - [更多介绍](https://github.com/Flapflops3/Self-Coverflow/releases/tag/v1.0.0-beta.8)
 
