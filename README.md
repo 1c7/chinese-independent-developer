@@ -24,6 +24,10 @@
 
 ## 3. 项目列表
 
+### 2026 年 12 月 14 号添加
+#### my19940202 - [GitHub](https://github.com/my19940202)
+* :white_check_mark: [VoiceCard](http://voicecard.app/zh?utm=github-1c7)：音频转卡片笔记工具，把录音整理成带摘要、步骤和时间线的可分享卡片，阅读友好，分享分享。
+
 ### 2026 年 12 月 13 号添加
 
 #### PocketAIGC (北京) - [GitHub](https://github.com/Pocketaigc)
