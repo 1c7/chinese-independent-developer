@@ -4124,44 +4124,6 @@
 #### tonik(杭州)
 * :white_check_mark: [Zilivo AI](https://zilivo.io)：AI 图片和视频创作平台
 
-### 2026 年 5 月 28 号添加
-
-#### nanobanana-co - [Github](https://github.com/nanobanana-co)
-* :white_check_mark: [banana video](https://bananavideo.ai/zh)：AI 视频与图像生成平台，集成 Veo 3.1、Nano Banana 2、GPT Image 2 和 Seedance 2.0 模型，支持文生图、图像编辑到电影级视频生成的全流程创作
-
-#### yvonuk - [推特](https://x.com/mcwangcn)
-* :white_check_mark: [babel.town](https://babel.town)：公共聊天室，其他用户的发言会自动翻译成你使用的语言，实现无障碍交流
-
-#### benny(佛山)
-* :white_check_mark: [htmltourl](https://htmltourl.com/)：专为 AI 编程设计的快速上线工具，粘贴 HTML 代码即可一键生成在线访问链接
-
-#### vampirewy - [Github](https://github.com/vampirewy)
-* :white_check_mark: [Launchumo](https://launchumo.com/)：专注于独立开发者 AI SaaS 产品的导航站，帮助用户快速发现实用的 AI 工具，也帮助 AI SaaS 创业者和独立开发者获得更多曝光，通过更清晰、更聚焦的产品收录方式，让用户不用在杂乱的信息中筛选就能找到值得尝试的新 AI 产品。
-
-#### zhugezifang - [Github](https://github.com/zhugezifang)
-* :white_check_mark: [notepad link](https://notepadlink.online/)：记事本，支持创建文本，通过链接和二维码方式进行分享
-
-#### 羊上上 - [Github](https://github.com/yangbishang)
-* :white_check_mark: [GEO Wiki](https://geo.wiki/)：面向 AI 搜索时代的百科全书
-
-### 2026 年 5 月 26 号添加
-
-#### zhugezifang - [Github](https://github.com/zhugezifang)
-* :white_check_mark: [免费在线pdf工具](https://www.pdf24tools.online/zh/)：PDF 工具，支持合并、分割、压缩、转换和编辑
-* :white_check_mark: [免费在线工具箱](https://www.10015tools.online/zh)：提供 1000+ 在线工具，包括开发人员工具、代码格式化、压缩、加密、解密、下载链接转换、JSON 格式化、正则测试、favicon 在线制作、字帖工具、中文简繁体转换、迅雷下载链接转换、进制转换、二维码、照片压缩、PDF 合并
-
-#### ysykzheng(武汉)
-* :white_check_mark: [FormCrab.com](https://formcrab.com/)：获取私密链接，隐藏邮箱并正常接收消息，避免垃圾邮件
-
-### 2026 年 5 月 25 号添加
-
-#### Leochens - [Github](https://github.com/Leochens)
-* :white_check_mark: [MuseUI](https://muse.guantou.site/)：开源的纯浏览器运行的 AI 画布式图片工作台，可生成 UI 原型、文章封面、信息图、Logo、贴纸、社交媒体配图
-
-#### Shawn(北京) - [Github](https://github.com/ShawnHacks), [博客](https://indietion.com/)
-* :white_check_mark: [AITrustList](https://aitrustlist.com/)：AI工具目录导航网站，收录AI工具并对网站做流量排名
-* :white_check_mark: [Needoh Fun](https://needoh.fun/)：Needoh 评测指南，以及 Needoh 和其他高端指尖玩具的最新产品资讯，缓解压力，享受乐趣
-
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 
 
