@@ -26,14 +26,14 @@
 
 ### 2026 年 12 月 14 号添加
 
-#### 胡方捷 - [GitHub](https://github.com/tomato-hug)
-* :white_check_mark: [星奈 Sena Prompt Pet](https://sena.douqu.online/)：开源桌面应用，按 ⌥E 在任意文本框把粗糙草稿原地改写成结构化提示词，解决 AI 理解人类话语的最后一公里，桌宠会随打字弹钢琴，支持 macOS/Windows - [源码](https://github.com/tomato-hug/sena-prompt-pet)
-
 #### rabbit-1014 - [GitHub](https://github.com/rabbit-1014)
 * :white_check_mark: [Quotafoil](https://zhuankuai.com/o/bread/uEBXm3iPV)：面向自由职业者和工作室的离线 AI 账单分摊工具，手填或导入 CSV 就能按项目用量把一张总账单拆分到各个客户名下，为每位客户单独导出只含自己项目的费用明细；解压后用浏览器打开即用、无需 API 密钥，免费体验版可试算 5 行，完整版 19.90 元买断
 
 #### vivy - [GitHub](https://github.com/khk11030808-cmd)
 * :white_check_mark: [vivyTV](https://vivyv.com)：自己维护的番剧在线观看站，打开就能直接看，站内不放广告、没有弹窗，也不用注册账号
+
+#### 胡方捷 - [GitHub](https://github.com/tomato-hug)
+* :white_check_mark: [星奈 Sena Prompt Pet](https://sena.douqu.online/)：开源桌面应用，按 ⌥E 在任意文本框把粗糙草稿原地改写成结构化提示词，解决 AI 理解人类话语的最后一公里，桌宠会随打字弹钢琴，支持 macOS/Windows - [源码](https://github.com/tomato-hug/sena-prompt-pet)
 
 #### 宅K 开发者(台湾) - [GitHub](https://github.com/h1431532403240)
 * :white_check_mark: [宅K](https://hitokara.app/zh-hant/)：Apple Music 的 KTV 歌词 App，放歌时歌词像 KTV 一样逐字变色，日文歌汉字自动标振假名、可切罗马拼音，对唱歌曲按声部变色，Apple TV 版可用手机点歌、多人一起点，iPhone、iPad、Mac 都能装；歌词显示免费，MV 背景属进阶版（年订阅 NT$390、月订阅 NT$60 或 NT$790 买断，含 7 天试用），唱整首需订阅 Apple Music；仅台湾、日本、美国等区上架，中国大陆区暂未提供 - [App Store](https://apps.apple.com/tw/app/id6825262422)
