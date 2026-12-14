@@ -2,6 +2,11 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 15 号添加
+
+#### haley-park - [GitHub](https://github.com/haley-park)
+* :white_check_mark: [MiniGameGPT](https://minigamegpt.com/zh-cn/)：网页小游戏合集，40 多款打开即玩，免下载免注册，五子棋、斗地主、快艇骰子等可和朋友联机，还有线上山寺、自习室和桌游咖啡馆等 3D 实时空间，支持中文等 16 种语言（游戏免费，寺庙里的求签、祈愿灯笼等少量项目付费可选）
+
 ### 2026 年 12 月 14 号添加
 
 #### Titanicccc - [GitHub](https://github.com/Titanicccc)

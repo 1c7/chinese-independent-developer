@@ -24,6 +24,14 @@
 
 ## 3. 项目列表
 
+### 2026 年 12 月 15 号添加
+
+#### sam - [GitHub](https://github.com/xiezhengyang1990-beep)
+* :white_check_mark: [方舟智管](https://fangzhouzhiguan47.top/)：教培校长的 AI 经营系统，把校区表格导进来后用大白话问一句，就能查出营收、续费、退费的变化并直接画成图表、出月度汇报，改动数据前先征求确认，可申请 14 天内测 - [免登记体验（虚构数据）](https://fangzhouzhiguan47.top/demo.html)
+
+#### danaflatley100-lang - [GitHub](https://github.com/danaflatley100-lang)
+* :white_check_mark: [AutoTyper](https://autotyper.net)：在 Google 文档里整理稿件时，按设定时长把已经写好的文字分几次录入，录入期间可以关掉标签页去忙别的，任务在后台继续，稿件保留原文，提供免费档可先试一次
+
 ### 2026 年 12 月 14 号添加
 
 #### rabbit-1014 - [GitHub](https://github.com/rabbit-1014)
