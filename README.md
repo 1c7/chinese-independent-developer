@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 14 号添加
 
+#### 胡方捷 - [GitHub](https://github.com/tomato-hug)
+* :white_check_mark: [星奈 Sena Prompt Pet](https://sena.douqu.online/)：开源桌面应用，按 ⌥E 在任意文本框把粗糙草稿原地改写成结构化提示词，解决 AI 理解人类话语的最后一公里，桌宠会随打字弹钢琴，支持 macOS/Windows - [源码](https://github.com/tomato-hug/sena-prompt-pet)
+
 #### rabbit-1014 - [GitHub](https://github.com/rabbit-1014)
 * :white_check_mark: [Quotafoil](https://zhuankuai.com/o/bread/uEBXm3iPV)：面向自由职业者和工作室的离线 AI 账单分摊工具，手填或导入 CSV 就能按项目用量把一张总账单拆分到各个客户名下，为每位客户单独导出只含自己项目的费用明细；解压后用浏览器打开即用、无需 API 密钥，免费体验版可试算 5 行，完整版 19.90 元买断
 
