@@ -4059,48 +4059,6 @@
 #### jankarong(温哥华) - [GitHub](https://github.com/jankarong)
 * :white_check_mark: [AIInLink](https://aiinlink.com)：AI 工具、SaaS 产品和独立开发者项目发现目录，收录适合创作者、开发者和团队使用的 AI 产品，支持分类浏览、工具详情、收藏、评论和提交入口。
 
-### 2026 年 6 月 6 号添加
-
-#### wang1309 - [Github](https://github.com/wang1309)
-* :white_check_mark: [Hello Kitty Coloring Pages](https://hellokittycoloringpages.com/)：支持 Hello Kitty 填色纸下载、打印、在线填色、AI 自动填色、AI 定制填色纸等功能
-
-#### Alex Zheng
-* :white_check_mark: [Messy2Sheet](https://messy2sheet.com/)：AI 文档转表格工具，把截图、邮件订单和 PDF 价格表按自定义字段整理成 Excel/CSV，支持保存可复用 Recipe
-
-#### fishisnow - [Github](https://github.com/fishisnow)
-* :white_check_mark: [PIXAE](https://pixae.app/)：AI 原生创作平台，支持在浏览器端生成图像、视频，提供去背景、老照片修复、高清化、魔法擦除等专项工具及即用型 AI Prompt showcase。
-
-
-#### EveryReach - [Github](https://github.com/Zhangfengmo)
-* :white_check_mark: [2AI Tools](https://2ai.tools/)：AI 工具导航与发现平台，按需求搜索和对比 AI 工具，支持按免费/免费增值/付费/开源筛选，提供工作流推荐和每日 AI 资讯，可社区提交新工具
-
-#### shadycheer - [Github](https://github.com/shadycheer)
-* :white_check_mark: [MusiCard](https://musi-card-two.vercel.app)：音乐分享卡生成工具，Spotify / Apple Music 链接转高清图卡，自动拉歌词可选词嵌入，专为国内聊天场景设计
-
-### 2026 年 6 月 5 号添加
-
-#### carl4carter - [Github](https://github.com/carl4carter)
-* :white_check_mark: [PropertyPhotoVideo](https://propertyphotovideo.com)：将房产照片转换为惊艳视频
-
-#### z1991817 - [Github](https://github.com/z1991817)
-* :white_check_mark: [moyuHot](https://moyuhot.com/)：热搜聚合与新闻阅读平台，支持微博、知乎、B站、抖音、GitHub Trending、V2EX 等实时热榜 - [GitHub 仓库](https://github.com/z1991817/moyuhot)
-
-#### zeweihan - [Github](https://github.com/zeweihan)
-* :white_check_mark: [AI Workdeck](https://github.com/zeweihan/aiworkdeck)：面向法律和文档密集型工作流的 AI 原生 IDE 工作空间
-
-#### nanos(杭州) - [Github](https://github.com/cabbagehao)
-* :white_check_mark: [恋するへびべあ診断](https://kumatype-shindan.xyz/)：20问日语熊系恋爱类型诊断，提供16种结果、相性对比和MBTI差异说明。
-
-#### 独行录 - [Github](https://github.com/yzlee)
-* :white_check_mark: [独行录](https://opcmenu.com)：一人公司的「大众点评」与交流网络，已收录上千个一人公司（OPC）主理人和他们的产品，可浏览发现、点评打分，主理人之间还能关注、私信、组队
-
-#### kbmjj123 
-* :white_check_mark: [BulkPicTools](https://bulkpictools.com)：免费浏览器端图片批量处理工具，支持**工具链串联**（压缩→转格式→裁剪一次完成，无需重复上传），本地 AI 去背景/人脸模糊（WebGPU，无需 API Key），支持 200+ 张图片批量处理，文件不上传服务器。
-
-#### 馒头饭 - [Github](https://github.com/mantoufan)
-* :white_check_mark: [cv.cm](https://cv.cm)：浏览器本地 PDF、图片和二维码工具，文件不上传；另有阅后即焚云剪切板
-* :white_check_mark: [cv.cm 免费测试](https://cv.cm/zh-cn/tests/)：125 个免费测试，有 MBTI、大五人格、骨架诊断、肤质测试、DND 阵营、哈利波特魔杖和动漫角色测试，9 种语言，答案只在浏览器里计分，不上传、不用注册
-
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 
 
