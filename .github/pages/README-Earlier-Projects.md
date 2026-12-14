@@ -6,6 +6,38 @@
 
 ---
 
+### 2026 年 6 月 4 号添加
+
+#### imsg - [Github](https://github.com/imsg)
+* :white_check_mark: [AIGPTImage](https://aigptimage.org)：基于 GPT Image 2 的私有、生产级 AI 图像工作室
+* :white_check_mark: [AI Raphael](https://airaphael.org)：支持 Nano Banana Pro 和 GPT Image 2 图像模型的 AI 图像生成与编辑工作台
+
+#### willard-yuan - [Github](https://github.com/willard-yuan)
+* :white_check_mark: [ScrollShot](https://apps.apple.com/cn/app/scrollshot-%E6%BB%9A%E5%8A%A8%E6%88%AA%E5%9B%BE-%E6%8B%BC%E6%8E%A5%E9%95%BF%E5%9B%BE/id6760192003)：通过录屏自动生成像素级完美超长图的滚动截图工具 - [官方网站](https://scrollshot.work/zh)
+
+#### Incense(普吉岛) - [Github](https://github.com/IncenseHou)
+* :white_check_mark: [ChronosTimetable](https://chronostimetable.cloud/)：面向国际教育行业的分析型 Timetable 管理系统
+* :white_check_mark: [Smart Match AI](https://www.smartmatchai.online/)：自定义条件和精度来匹配两列不同的数据，更加自由的 Excel lookup/vlookup
+
+#### Cheng 
+* :white_check_mark: [Pilipala](https://pilipala.app/)：音乐播放器，支持本地音频，直连网盘，WebDAV等音源。支持iOS，Android，MacOS，Windows，Linux平台，自定义歌单，离线优先，多端同步。
+
+### 2026 年 6 月 3 号添加
+
+#### YiceKit - [Github](https://github.com/Yice-AI)
+* :white_check_mark: [YiceKit](https://yicekit.com/)：AI 工具导航与在线工具箱，按写作、绘画、视频、编程、办公、营销和 SEO 等场景整理 AI 工具，也提供 SEO 标题检查、Meta Description 检查、Slug 生成器和 robots.txt 生成器等可直接使用的小工具。
+
+#### bad-superman - [Github](https://github.com/bad-superman)
+* :white_check_mark: [拼豆图纸生成器](https://pindou.amz-tools.xyz/)：上传图片，秒变拼豆图纸
+
+#### Ahrisy - [Github](https://github.com/Ahrisya), [博客](https://ahrisy.com/)
+* :white_check_mark: [Curlo](https://curlo.ahrisy.com)：纯本地 AI 驱动的 Mac 端音频管理与搜索 App，支持语义搜索、相似音频搜索、元数据搜索与编辑、UCS 分类与标签与本地 API
+
+### 2026 年 6 月 2 号添加
+
+#### ch3coohlink - [Github](https://github.com/ch3coohlink)
+* :white_check_mark: [ch3 music editor](https://ch3graph.com)：文本驱动的音乐编辑器，注重交互体验
+
 ### 2026 年 6 月 1 号添加
 
 #### 刀刀 - [Github](https://github.com/sfss5362)
