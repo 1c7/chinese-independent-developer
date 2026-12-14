@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 14 号添加
 
+#### opusnewbee-pixel - [GitHub](https://github.com/opusnewbee-pixel)
+* :white_check_mark: [UseFlowAPI MCP & n8n 节点](https://useflowapi.com/mcp)：把 Nano Banana 3、FLUX 3.1、Seedance 2.5、Kling 4.0、Veo 3.1、HappyWan 等 26 款 AI 图片与视频模型统一成单套接口与按次/按秒固定美元计价，生成失败或超时自动全额退费；提供免安装远程 Streamable HTTP MCP、开源本地包 `npx -y @useflowapi/mcp` 与 n8n 社区节点 `n8n-nodes-useflowapi`，附 $0 测试 Key 可先跑通全部工具 - [MCP 源码](https://github.com/opusnewbee-pixel/useflowapi-mcp) / [n8n 节点源码](https://github.com/opusnewbee-pixel/n8n-nodes-useflowapi)
+
 #### Anagnoraxis
 * :white_check_mark: [Anagnoraxis Shop](https://shop.anagnoraxis.com/)：基于现有商城框架定制和运营的中文订阅商城，提供适合本人账号的 ChatGPT 付费订阅，购买前可对照各套餐的适用条件、办理方式和售后说明
 
