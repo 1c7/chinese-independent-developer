@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 14 号添加
 
+#### Flapflops3 - [GitHub](https://github.com/Flapflops3)
+* :white_check_mark: [Paperfold](https://github.com/Flapflops3/Paperfold)：在 Codex 里用产品截图和更新日志制作折页说明书，每个主题占两页，一页看图，一页看操作步骤，可导出 PDF 或单个 HTML 文件，读者用浏览器就能离线翻页、双击铺开、点击折痕收起 - [更多介绍](https://github.com/Flapflops3/Paperfold/releases/tag/v1.0.0)
+
 #### YujxZJCN - [GitHub](https://github.com/YujxZJCN)
 * :white_check_mark: [HiDesign](https://github.com/YujxZJCN/HiDesign)：给产品、设计和前端团队用的产品原型工作台，把「梳理需求方向 → 内置 Excalidraw 画多页线框图 → 生成可交互 HTML 原型并直接拖拽改 DOM 或圈选批注改稿」放在同一套本地环境里；支持接入自有大模型 API、多人协作评论与版本树视觉对比，Node.js 或 Docker 一行命令即可本地自托管（Apache-2.0 开源）
 
