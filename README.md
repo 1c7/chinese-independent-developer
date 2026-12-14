@@ -26,14 +26,23 @@
 
 ### 2026 年 12 月 15 号添加
 
+#### danaflatley100-lang - [GitHub](https://github.com/danaflatley100-lang)
+* :white_check_mark: [Text Animation](https://textanimation.org)：网页文字动画工具，可把短标题做成打字、滚动或手写效果，在浏览器预览后导出 GIF、MP4 或 PNG
+* :white_check_mark: [AutoTyper](https://autotyper.net)：在 Google 文档里整理稿件时，按设定时长把已经写好的文字分几次录入，录入期间可以关掉标签页去忙别的，任务在后台继续，稿件保留原文，提供免费档可先试一次
+
 #### Avrinkong - [GitHub](https://github.com/Avrinkong)
 * :white_check_mark: [PitchShiftLab](https://pitchshiftlab.com/)：在线变调变速工具，歌曲升降调 ±12 半音、0.5–2 倍变速不变调，可设 A/B 循环练习段并导出 WAV/MP3，浏览器本地处理不上传、无需注册（免费）
 
+#### jorchford - [GitHub](https://github.com/jorchford)
+* :white_check_mark: [Tactile（妙触）](https://app.needai.top/app/tactile)：Mac 触控板与妙控鼠标手势增强工具，一指搭放轻点秒切标签页、在触控板画字母（C 复制 / V 粘贴 / W 关标签）直接触发动作，并补齐妙控鼠标物理中键轻点、窗口分屏吸附与菜单栏剪贴板历史；纯 Swift 6 原生开发，内存常驻不到 50MB、闲置 0% CPU，所有基础触控板与 20 种字符/笔画手势永久免费免登录，Pro 买断制 - [GitHub 发布页](https://github.com/jorchford/tactile)
+* :white_check_mark: [蓝憩 BlueNap](https://app.needai.top/app/bluenap)：免费开源的 Mac 蓝牙与 Wi-Fi 休眠守护工具，MacBook 合盖睡眠时自动切断蓝牙音频外设与无线网络，防止休眠电脑后台唤醒抢连手机正在听歌的 AirPods 或偷跑电量，开盖唤醒即刻自动重连 - [开源源码](https://github.com/jorchford/BlueNap)
+* :white_check_mark: [私译 PrivaTranslate](https://app.needai.top/app/privatranslate)：iOS 本地离线大模型多模态翻译工具，翻译模型在手机端侧离线运行、原文与语音零云端上传，支持拍照 OCR、面对面实时语音对话与文档翻译，免费下载体验，Pro 提供订阅或买断（仅美区等海外区上架） - [App Store（美区）](https://apps.apple.com/us/app/id6812903388)
+* :white_check_mark: [枕边听 SleepWise](https://app.needai.top/app/somni)：iOS 白噪音与睡前放松助眠应用，提供多轨环境音自由混音、极简暗黑界面与科学呼吸引导，免费下载使用，进阶曲库支持订阅或终身买断（仅美区等海外区上架） - [App Store（美区）](https://apps.apple.com/us/app/id6809207556)
+* :white_check_mark: [iScan](https://app.needai.top/app/iscan)：iOS 文档扫描与证件拼版工具，支持身份证 1:1 单页拼版复印、合同手写电子签名、离线 OCR 文字提取与 PDF 导出，基础扫描免费，VIP 可订阅或买断（仅美区等海外区上架） - [App Store（美区）](https://apps.apple.com/us/app/id6811291798)
+* :white_check_mark: [iFileManager](https://app.needai.top/app/ifilemanager)：iOS 文件管理与多格式解压缩工具，支持 ZIP/RAR/7Z 本地解压、同一 Wi-Fi 下与电脑浏览器无线互传文件及 AES-256 加密保险箱，免费下载含买断选项（仅美区等海外区上架） - [App Store（美区）](https://apps.apple.com/us/app/id6811295888)
+
 #### sam - [GitHub](https://github.com/xiezhengyang1990-beep)
 * :white_check_mark: [方舟智管](https://fangzhouzhiguan47.top/)：教培校长的 AI 经营系统，把校区表格导进来后用大白话问一句，就能查出营收、续费、退费的变化并直接画成图表、出月度汇报，改动数据前先征求确认，可申请 14 天内测 - [免登记体验（虚构数据）](https://fangzhouzhiguan47.top/demo.html)
-
-#### danaflatley100-lang - [GitHub](https://github.com/danaflatley100-lang)
-* :white_check_mark: [AutoTyper](https://autotyper.net)：在 Google 文档里整理稿件时，按设定时长把已经写好的文字分几次录入，录入期间可以关掉标签页去忙别的，任务在后台继续，稿件保留原文，提供免费档可先试一次
 
 ### 2026 年 12 月 14 号添加
 

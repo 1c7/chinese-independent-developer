@@ -16,6 +16,11 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 15 号添加
+
+#### jorchford - [GitHub](https://github.com/jorchford)
+* :white_check_mark: [NovaCast](https://app.needai.top/app/novacast)：macOS 菜单栏 Xcode 远程无线真机调试网桥，突破苹果要求同局域网的物理限制，支持通过 Tailscale、Netbird 或 ZeroTier 跨异地 Wi-Fi 发现并连接 iPhone 真机进行 LLDB 断点调试与构建安装，一次性买断制
+
 ### 2026 年 12 月 14 号添加
 
 #### Flapflops3 - [GitHub](https://github.com/Flapflops3)
