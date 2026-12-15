@@ -26,6 +26,11 @@
 
 ### 2026 年 12 月 15 号添加
 
+#### Ken - [GitHub](https://github.com/ken80207)
+* :white_check_mark: [小暖窩 Nestmates](https://apps.apple.com/tw/app/id6845091708)：全家一起分担家务的清单 App，今天有哪些家务、谁来做、做完没打开就知道；可认领、指定或设定轮流，拜托家人顺路买东西还能附照片；免注册，数据只在自己和家人的 iCloud，无广告、无追踪；免费版可设 5 件固定家务并与 1 位家人共用，完整版一次买断 US$4.99、全家共用（没有中国区） - [更多介绍](https://nestmates.kennily.app/)
+* :white_check_mark: [有空嗎 Anyfree](https://apps.apple.com/tw/app/id6846340256)：几个人共用的共享日历，每个人一种颜色，一眼看出这个月谁有安排、哪天大家都有空；可分配接送、记农历生日、拍纸本通知自动加入；免注册，数据只在成员自己的 iCloud，无广告、无追踪；完整版一次买断 US$4.99，日历里任何一人购买全员可用（没有中国区） - [更多介绍](https://anyfree.kennily.app/)
+* :white_check_mark: [Daylog](https://apps.apple.com/tw/app/id6788821606)：旅行 Vlog 相机，每天拍几秒，自动串成一支片，不用剪；可开共同旅程邀旅伴各用自己的 iPhone 拍，每段标上是谁拍的，再沿着走过的路线重播；41 款实时滤镜，免注册、无广告，影片可备份到自己的 iCloud；免费版可完整记录一趟旅行，Pro 一次买断不订阅
+
 #### Kaiora Desk - [Github](https://github.com/kaiorahubdesk-seo)
 * :white_check_mark: [MAGI-2 AI Video Generator](https://magi-2aivideo.com/)：独立运营的浏览器端 AI 视频工作室（与 Sand.ai 无关联），支持文生/图生/参考生 4–30 秒 1080p 同步音频视频；每日免费脚本与画面预览，完整视频渲染需登录及积分
 
