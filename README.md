@@ -29,6 +29,11 @@
 #### wanghao-SunSky - [GitHub](https://github.com/wanghao-SunSky)
 * :white_check_mark: [鲸续聊](https://jingxuliao.com/)：DeepSeek 旧对话迁移工具，免登录在浏览器本地查看 ZIP 或 JSON、统计字数、导出 Markdown，也可登录后导入原始 ZIP 接着聊 - [四种文件实测](https://jingxuliao.com/guides/deepseek-zip-import-error/)
 
+#### Ken - [GitHub](https://github.com/ken80207)
+* :white_check_mark: [小暖窩 Nestmates](https://apps.apple.com/tw/app/id6845091708)：全家一起分担家务的清单 App，今天有哪些家务、谁来做、做完没打开就知道；可认领、指定或设定轮流，拜托家人顺路买东西还能附照片；免注册，数据只在自己和家人的 iCloud，无广告、无追踪；免费版可设 5 件固定家务并与 1 位家人共用，完整版一次买断 US$4.99、全家共用（没有中国区） - [更多介绍](https://nestmates.kennily.app/)
+* :white_check_mark: [有空嗎 Anyfree](https://apps.apple.com/tw/app/id6846340256)：几个人共用的共享日历，每个人一种颜色，一眼看出这个月谁有安排、哪天大家都有空；可分配接送、记农历生日、拍纸本通知自动加入；免注册，数据只在成员自己的 iCloud，无广告、无追踪；完整版一次买断 US$4.99，日历里任何一人购买全员可用（没有中国区） - [更多介绍](https://anyfree.kennily.app/)
+* :white_check_mark: [Daylog](https://apps.apple.com/tw/app/id6788821606)：旅行 Vlog 相机，每天拍几秒，自动串成一支片，不用剪；可开共同旅程邀旅伴各用自己的 iPhone 拍，每段标上是谁拍的，再沿着走过的路线重播；41 款实时滤镜，免注册、无广告，影片可备份到自己的 iCloud；免费版可完整记录一趟旅行，Pro 一次买断不订阅
+
 #### Kaiora Desk - [Github](https://github.com/kaiorahubdesk-seo)
 * :white_check_mark: [MAGI-2 AI Video Generator](https://magi-2aivideo.com/)：独立运营的浏览器端 AI 视频工作室（与 Sand.ai 无关联），支持文生/图生/参考生 4–30 秒 1080p 同步音频视频；每日免费脚本与画面预览，完整视频渲染需登录及积分
 
@@ -1713,7 +1718,7 @@
 * :white_check_mark: [馆长（NCurator）](https://www.guanzhangai.cn/zh)：用自然语言读取、创建和编辑本地 DOCX、XLSX、PPTX 的开源 AI 办公助手，支持查看文件修改差异、PDF 阅读和本地知识库检索，软件免费、自备模型 API Key，Windows、macOS 可用 — [开源仓库](https://github.com/Yoan98/Ncurator)
 
 #### goodlettdummett-alt - [Github](https://github.com/goodlettdummett-alt)
-* :white_check_mark: [知周 ZhiZhou](https://zhizhou.app/)：八字、紫微斗数、易经本命卦三套对照的排盘网站。按出生地经度、均时差和各地历史夏令时自动换算真太阳时，排盘免登录、由程序按历法计算；留邮箱即可免费生成完整报告、前两节免费读，解锁全文按次付费（价格见 [价格页](https://zhizhou.app/pricing)），首单 7 天内不满意可全额退款，有简繁两版 - [真太阳时换算器](https://zhizhou.app/true-solar)
+* :white_check_mark: [知周 ZhiZhou](https://zhizhou.app/)：中文命理排盘与报告网站，程序按天文历法排盘（含真太阳时换算），把八字、紫微斗数、易经本命卦三套方法放在一起对照，用白话写成报告。价格见[价格页](https://zhizhou.app/pricing)，首单 7 天可退 - [真太阳时换算器](https://zhizhou.app/true-solar)
 
 #### 沉默者之二 - [Github](https://github.com/chenmozhe008)
 * :white_check_mark: [闪电全能下载](https://github.com/chenmozhe008/shandian-download)：Mac 下载工具，磁力、种子、网页文件和 YouTube、B 站、抖音、小红书视频放在一个窗口下载，复制链接按 ⌘V 即开始，抖音小红书无水印，电影可边下边看，免费开源
