@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 15 号添加
 
+#### Jeriel（台湾） - [官网](https://www.tucope.com/zh)
+* :white_check_mark: [Tucope](https://www.tucope.com/zh)：和朋友家人一起管钱的记账 App，打一句话就能记账、分账、记下谁欠谁，不用绑定银行，也能在 Claude 和 ChatGPT 里使用，iOS 和 Android 免费下载（没有中国区）
+
 #### Daniel Gross - [GitHub](https://github.com/obcl3w)
 * :white_check_mark: [BayDL](https://baydl.com/)：浏览器扩展，一键保存eBay商品的全尺寸图片和MP4视频，导出带AI情感分析的买家评价，并给商品做SEO评分
 
