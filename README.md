@@ -26,6 +26,19 @@
 
 ### 2026 年 12 月 15 号添加
 
+#### Kaiora Desk - [Github](https://github.com/kaiorahubdesk-seo)
+* :white_check_mark: [MAGI-2 AI Video Generator](https://magi-2aivideo.com/)：独立运营的浏览器端 AI 视频工作室（与 Sand.ai 无关联），支持文生/图生/参考生 4–30 秒 1080p 同步音频视频；每日免费脚本与画面预览，完整视频渲染需登录及积分
+
+#### CraftLeaf & Stardust Studio - [Github](https://github.com/963239327)
+* :white_check_mark: [RedacStep](https://963239327.github.io/redacstep-web/?ref=1c7)：写操作手册和 Bug 报告用的浏览器扩展，每次点击自动截图成编号步骤，截图前先在本机把姓名、邮箱、卡号、API 密钥等打码，不上传、不用注册；免费版每份指南最多 15 步，Pro 一次买断 $19 - [Edge 扩展商店](https://microsoftedge.microsoft.com/addons/detail/eigafpcdhbokogadklgabhilfkhhjahp?utm_source=1c7&utm_medium=social&utm_campaign=launch) - [Chrome 应用商店](https://chromewebstore.google.com/detail/kekhhpfhpfeebkhojokobdgbkimhaodl?utm_source=1c7&utm_medium=social&utm_campaign=launch)
+
+#### nickjeason - [GitHub](https://github.com/nickjeason)
+* :white_check_mark: [海外仓账单复核与跨月抵扣](https://mbd.pub/o/bread/YZaXlJ5xZQ==)：跨境卖家的离线对账工具，按合同单价复算 CSV 账单，核对仓库承诺的抵扣是否已在后续账单列清，生成中英文核对函；AI 辅助开发，一次购买 ¥29.90
+* :white_check_mark: [Shopify 店面网络声明助手与上线自查单](https://mbd.pub/o/bread/YZaXlJ5rbQ==)：用离线网页把店面组件访问的网址整理成配置片段，配两页 PDF 记录上线检查结果；AI 辅助制作，一次购买 ¥9.90
+
+#### hzy2009999 - [GitHub](https://github.com/hzy2009999)
+* :white_check_mark: [像场 AI - 电商商业视觉工作台](https://image.heyuiot.com/)：面向电商卖家与工厂的 AI 商业视觉工作台，支持保版式全图联动改型号/改中文卖点（告别汉字乱码）、800×800 ≤300KB 纯白底直传入池图、服装人台转真人模特上身与商品短视频制作（新用户免费送 5 张额度，失败自动退额）
+
 #### 0waitgoo - [GitHub](https://github.com/0waitgoo)
 * :white_check_mark: [杂盒 ZaBox](https://zahe.hiitun.top/)：浏览器新标签页里收网页、整理资料、管日程计划，设计师/程序员/娱乐电影预设开箱可用，免费开源，数据默认存本地
 * :white_check_mark: [HIITUN Matrix 盒豚矩阵](https://media.hiitun.top/)：不用在 16 个平台之间来回切换，在一个本地优先的桌面工作台里管多账号、写草稿、确认发布，免费版可管 3 个账号
