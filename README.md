@@ -26,13 +26,31 @@
 
 ### 2026 年 12 月 15 号添加
 
-#### wanghao-SunSky - [GitHub](https://github.com/wanghao-SunSky)
-* :white_check_mark: [鲸续聊](https://jingxuliao.com/)：DeepSeek 旧对话迁移工具，免登录在浏览器本地查看 ZIP 或 JSON、统计字数、导出 Markdown，也可登录后导入原始 ZIP 接着聊 - [四种文件实测](https://jingxuliao.com/guides/deepseek-zip-import-error/)
+#### Daniel Gross - [GitHub](https://github.com/obcl3w)
+* :white_check_mark: [BayDL](https://baydl.com/)：浏览器扩展，一键保存eBay商品的全尺寸图片和MP4视频，导出带AI情感分析的买家评价，并给商品做SEO评分
+
+#### 老颜 - [Github](https://github.com/yan9651688)
+* :white_check_mark: [易拓 AI · 字幕校时](https://yan9651688.github.io/yituo-ai-lab/retime.html?src=share)：免费在线 SRT 校时工具，选「校准我的字幕」可整轨提前或延后，另存新文件，全程在本机处理
+
+#### CropImages - [GitHub](https://github.com/chen157674)
+* :white_check_mark: [CropImages](https://cropimages.app/zh/)：批量图片裁剪工具，一次可将最多 100 张图片裁成统一尺寸，支持逐张调整取景框、打包下载 ZIP，图片在浏览器本地处理，无需上传
+
+#### 隐翼团队 - [GitHub](https://github.com/JohnsonZou)
+* :white_check_mark: [InvisiCopilot 隐翼](https://invisicopilot.com/zh/)：和同伴模拟面试时分别转写提问和回答，支持中英文切换与逐轮复盘，适用于 Mac 和 Windows，公测注册赠送 100 积分，用完可另购
 
 #### Ken - [GitHub](https://github.com/ken80207)
 * :white_check_mark: [小暖窩 Nestmates](https://apps.apple.com/tw/app/id6845091708)：全家一起分担家务的清单 App，今天有哪些家务、谁来做、做完没打开就知道；可认领、指定或设定轮流，拜托家人顺路买东西还能附照片；免注册，数据只在自己和家人的 iCloud，无广告、无追踪；免费版可设 5 件固定家务并与 1 位家人共用，完整版一次买断 US$4.99、全家共用（没有中国区） - [更多介绍](https://nestmates.kennily.app/)
 * :white_check_mark: [有空嗎 Anyfree](https://apps.apple.com/tw/app/id6846340256)：几个人共用的共享日历，每个人一种颜色，一眼看出这个月谁有安排、哪天大家都有空；可分配接送、记农历生日、拍纸本通知自动加入；免注册，数据只在成员自己的 iCloud，无广告、无追踪；完整版一次买断 US$4.99，日历里任何一人购买全员可用（没有中国区） - [更多介绍](https://anyfree.kennily.app/)
 * :white_check_mark: [Daylog](https://apps.apple.com/tw/app/id6788821606)：旅行 Vlog 相机，每天拍几秒，自动串成一支片，不用剪；可开共同旅程邀旅伴各用自己的 iPhone 拍，每段标上是谁拍的，再沿着走过的路线重播；41 款实时滤镜，免注册、无广告，影片可备份到自己的 iCloud；免费版可完整记录一趟旅行，Pro 一次买断不订阅
+
+#### Kai Jiang - [Github](https://github.com/jiangqizheng)
+* :white_check_mark: [MeetNewAI](https://meetnewai.com/zh)：AI 工具与模型选型网站，按写作、绘图等任务找工具，勾选最多 3 个模型并排看跑分和价格，免登录可查免费额度与申请条件
+
+#### wanghao-SunSky - [GitHub](https://github.com/wanghao-SunSky)
+* :white_check_mark: [鲸续聊](https://jingxuliao.com/)：DeepSeek 旧对话迁移工具，免登录在浏览器本地查看 ZIP 或 JSON、统计字数、导出 Markdown，也可登录后导入原始 ZIP 接着聊 - [四种文件实测](https://jingxuliao.com/guides/deepseek-zip-import-error/)
+
+#### 棱栈工具社 - [Github](https://github.com/loudylyy-pixel)
+* :white_check_mark: [合幕改版清单](https://lengzhan-tools.lolouloudyloudy.chatgpt.site/)：免费字幕改版对比工具，给剪辑师和译者标出重剪后改过的数字、拆合句和仅调时片段，可在本机导出带时码的 CSV；由棱栈工具社使用 AI 辅助开发，网页免登录，内置两版《清晨的电车》字幕可试 - [更多介绍](https://github.com/loudylyy-pixel/hemu-cutdiff)
 
 #### Kaiora Desk - [Github](https://github.com/kaiorahubdesk-seo)
 * :white_check_mark: [MAGI-2 AI Video Generator](https://magi-2aivideo.com/)：独立运营的浏览器端 AI 视频工作室（与 Sand.ai 无关联），支持文生/图生/参考生 4–30 秒 1080p 同步音频视频；每日免费脚本与画面预览，完整视频渲染需登录及积分
