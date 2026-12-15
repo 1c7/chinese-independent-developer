@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 15 号添加
 
+#### duiniuluantanqin - [https://github.com/duiniuluantanqin]
+* :white_check_mark: [MediaInsight](https://mediainsight360.com/)：面向音视频开发者的开源媒体分析工具。把 MP4、MKV、FLV、MPEG-TS 或者 MP3、M4A、JPG、PNG 文件拖进浏览器，就能查看容器结构、数据包、帧和时间戳，还能分析网络流比如HTTP-FLV、Websocket-TS、HLS、HTTP-FMP4 等。点击结构树里的字段，还能定位到文件中对应的字节或比特，方便排查播放和解码问题。文件在浏览器本地解析，无需安装或上传。
+
 #### jorchford - [GitHub](https://github.com/jorchford)
 * :white_check_mark: [NovaCast](https://app.needai.top/app/novacast)：macOS 菜单栏 Xcode 远程无线真机调试网桥，突破苹果要求同局域网的物理限制，支持通过 Tailscale、Netbird 或 ZeroTier 跨异地 Wi-Fi 发现并连接 iPhone 真机进行 LLDB 断点调试与构建安装，一次性买断制
 
