@@ -26,6 +26,9 @@
 
 ### 2026 年 12 月 15 号添加
 
+#### wanghao-SunSky - [GitHub](https://github.com/wanghao-SunSky)
+* :white_check_mark: [鲸续聊](https://jingxuliao.com/)：DeepSeek 旧对话迁移工具，免登录在浏览器本地查看 ZIP 或 JSON、统计字数、导出 Markdown，也可登录后导入原始 ZIP 接着聊 - [四种文件实测](https://jingxuliao.com/guides/deepseek-zip-import-error/)
+
 #### Kaiora Desk - [Github](https://github.com/kaiorahubdesk-seo)
 * :white_check_mark: [MAGI-2 AI Video Generator](https://magi-2aivideo.com/)：独立运营的浏览器端 AI 视频工作室（与 Sand.ai 无关联），支持文生/图生/参考生 4–30 秒 1080p 同步音频视频；每日免费脚本与画面预览，完整视频渲染需登录及积分
 
