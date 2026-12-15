@@ -24,10 +24,27 @@
 
 ## 3. 项目列表
 
-### 2026 年 12 月 15 号添加
+### 2026 年 12 月 16 号添加
+
+#### ChengTang1205 - [Github](https://github.com/ChengTang1205)
+* :white_check_mark: [信号早报](https://signal-brief-e8i.pages.dev/?utm_source=indie_cn)：把不同媒体对同一事件的中英文报道放在一起，免登录就能对照标题、读原文，也可以按主题订阅 RSS - [更多介绍](https://github.com/ChengTang1205/signal-brief#readme)
+
+#### dapetpet - [Github](https://github.com/dapetpet)
+* :white_check_mark: [Seller Cost Lab](https://dapetpet.itch.io/seller-cost-lab)：给用 Excel 管理进货的跨境卖家，在浏览器本地比较按体积或重量分摊头程后的单件利润，算退货、报损和保本价，可免费下载离线 HTML 版
+
+#### jordanxjason08-ironman - [GitHub](https://github.com/jordanxjason08-ironman)
+* :white_check_mark: [Grok 大学中文学习站](https://grok.51winwin.com/?lang=zh)：免费学习 AI 基础、Grok Bot 和 Grok Build，听普通话讲解时可以对照英文字幕，免登录即可看课 - [更多介绍](https://github.com/jordanxjason08-ironman/Grok-University-CN/blob/main/README.zh-CN.md)
 
 #### Jeriel（台湾） - [官网](https://www.tucope.com/zh)
 * :white_check_mark: [Tucope](https://www.tucope.com/zh)：和朋友家人一起管钱的记账 App，打一句话就能记账、分账、记下谁欠谁，不用绑定银行，也能在 Claude 和 ChatGPT 里使用，iOS 和 Android 免费下载（没有中国区）
+
+#### 云佳压图团队
+* :white_check_mark: [云佳压图](https://tools.xyunjia.com/sku/)：浏览器本地批量处理商品图，按 Excel 中的原文件名匹配货号，统一尺寸、补白并压缩成 JPG。先免费处理前 3 张，4.99 元一次买断后每批最多 200 张
+
+#### Anagnoraxis - [Github](https://github.com/Anagnoraxis)
+* :white_check_mark: [Anagnoraxis 网络检测](https://net.anagnoraxis.com/)：浏览器网络排查工具，切换 Wi-Fi 和手机热点后，可对照四个站点看到的出口与五次 HTTPS 响应采样，按需检查 DNS 和 IPv4、IPv6 连通性 - [排查指南](https://anagnoraxis.com/builds/network-check/guides/)
+
+### 2026 年 12 月 15 号添加
 
 #### Daniel Gross - [GitHub](https://github.com/obcl3w)
 * :white_check_mark: [BayDL](https://baydl.com/)：浏览器扩展，一键保存eBay商品的全尺寸图片和MP4视频，导出带AI情感分析的买家评价，并给商品做SEO评分

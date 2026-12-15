@@ -16,19 +16,24 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
-### 2026 年 12 月 15 号添加
+### 2026 年 12 月 16 号添加
+
+#### niyongsheng - [GitHub](https://github.com/niyongsheng)
+* :white_check_mark: [PinShell](https://pinshell.looplooptech.com/)：Mac 菜单栏上的 AI 桌面悬浮窗，通过 MCP 或 CLI 把本地 HTML 变成始终置顶、可交互的界面，内置十余款现成模板（待办、五子棋、股票看板、系统状态等），Apache 2.0 开源 - [更多介绍](https://github.com/niyongsheng/PinShell)
+
+#### Orlando Liu - [GitHub](https://github.com/yushui2022)
+* :white_check_mark: [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser)：开源多环境浏览器，本机同时保留多个账号的登录状态，用 MCP 或 Playwright 测试邀请、审批等跨角色流程 - [中文说明](https://github.com/yushui2022/Moltskin-Browser/blob/main/docs/i18n/README.zh-CN.md)
 
 #### ccobcode - [GitHub](https://github.com/ccobcode)
 * :white_check_mark: [Ocellus](https://github.com/ccobcode/ocellus)：自托管的多角色 AI 渗透测试与代码审计平台，由一队 LLM Agent 对已授权的目标组织做目标驱动的黑盒测试和源码审计；每条怀疑都要用实时证据确认或排除，漏洞初稿由复核 Agent 在干净上下文里重审，任务与日志存于 PostgreSQL，重启后可续跑；命令在 Docker 沙箱里执行，支持 Anthropic 与 OpenAI 兼容 API，需自备 API Key，AGPL-3.0 开源，仅限授权测试
+
+### 2026 年 12 月 15 号添加
 
 #### duiniuluantanqin - [GitHub](https://github.com/duiniuluantanqin)
 * :white_check_mark: [MediaInsight](https://mediainsight360.com/)：面向音视频开发者的开源媒体分析工具。把 MP4、MKV、FLV、MPEG-TS 或者 MP3、M4A、JPG、PNG 文件拖进浏览器，就能查看容器结构、数据包、帧和时间戳，还能分析网络流比如HTTP-FLV、Websocket-TS、HLS、HTTP-FMP4 等。点击结构树里的字段，还能定位到文件中对应的字节或比特，方便排查播放和解码问题。文件在浏览器本地解析，无需安装或上传
 
 #### jorchford - [GitHub](https://github.com/jorchford)
 * :white_check_mark: [NovaCast](https://app.needai.top/app/novacast)：macOS 菜单栏 Xcode 远程无线真机调试网桥，突破苹果要求同局域网的物理限制，支持通过 Tailscale、Netbird 或 ZeroTier 跨异地 Wi-Fi 发现并连接 iPhone 真机进行 LLDB 断点调试与构建安装，一次性买断制
-
-#### Orlando Liu - [GitHub](https://github.com/yushui2022)
-* :white_check_mark: [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser)：开源多环境浏览器，本机同时保留多个账号的登录状态，用 MCP 或 Playwright 测试邀请、审批等跨角色流程 - [中文说明](https://github.com/yushui2022/Moltskin-Browser/blob/main/docs/i18n/README.zh-CN.md)
 
 ### 2026 年 12 月 14 号添加
 

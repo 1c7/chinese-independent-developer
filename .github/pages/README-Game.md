@@ -2,6 +2,11 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 16 号添加
+
+#### kiya0908 - [Github](https://github.com/kiya0908)
+* :white_check_mark: [Silver Palace Guide](https://silverpalace.guide)：Silver Palace（SilverPalace）非官方粉丝攻略站，整理 v1.0 首发兑换码、全部 21 个角色、T0–T2 强度榜，以及 Motives / Implements / Epiphanies / Catalysts 装备数据库，附免费抽卡保底计算器和突破规划器
+
 ### 2026 年 12 月 15 号添加
 
 #### coolzeta - [GitHub](https://github.com/coolzeta)
