@@ -26,6 +26,10 @@
 
 ### 2026 年 12 月 15 号添加
 
+#### 0waitgoo - [GitHub](https://github.com/0waitgoo)
+* :white_check_mark: [杂盒 ZaBox](https://zahe.hiitun.top/)：浏览器新标签页里收网页、整理资料、管日程计划，设计师/程序员/娱乐电影预设开箱可用，免费开源，数据默认存本地
+* :white_check_mark: [HIITUN Matrix 盒豚矩阵](https://media.hiitun.top/)：不用在 16 个平台之间来回切换，在一个本地优先的桌面工作台里管多账号、写草稿、确认发布，免费版可管 3 个账号
+
 #### danaflatley100-lang - [GitHub](https://github.com/danaflatley100-lang)
 * :white_check_mark: [Text Animation](https://textanimation.org)：网页文字动画工具，可把短标题做成打字、滚动或手写效果，在浏览器预览后导出 GIF、MP4 或 PNG
 * :white_check_mark: [AutoTyper](https://autotyper.net)：在 Google 文档里整理稿件时，按设定时长把已经写好的文字分几次录入，录入期间可以关掉标签页去忙别的，任务在后台继续，稿件保留原文，提供免费档可先试一次
