@@ -6,6 +6,91 @@
 
 ---
 
+### 2026 年 6 月 18 号添加
+
+#### Ezreal(武汉) - [Github](https://github.com/ezrealyi126)
+* :white_check_mark: [YiTools](https://yitools.top)：工具箱，JSON 格式化/Base64/图片压缩/PDF 合并等 34 个工具，纯本地处理数据不上传，免费无广告
+
+#### lilyli-crypto - [Github](https://github.com/lilyli-crypto)
+* :white_check_mark: [PortWise](https://portwise.io)：AI 投资顾问，将市场数据、公司公告、新闻资讯和交易信号转化为关于股票、ETF 和投资组合的通俗易懂的回答
+
+#### Harries - [Github](https://github.com/Harries)
+* :white_check_mark: [Skills.lc](https://skills.lc/)：AI 技能、Prompt、工作流和 Agent 分享平台，帮助发现和沉淀 AI 使用经验
+
+#### 刀刀 - [Github](https://github.com/sfss5362)
+* :white_check_mark: [Sync Anything](https://apps.apple.com/us/app/sync-anything/id6776331289)：在 iPhone 上实现的 Syncthing 客户端，兼容官方 Syncthing 协议（仅美区/台区上架）
+* :white_check_mark: [基金自选对比](https://chromewebstore.google.com/detail/papgphnjilajajlfognfbmooabamcnoh)：Chrome 扩展，把自选的多只基金拉到一起对比涨跌走势，一屏看全
+
+#### Ayden(广州) - [Github](https://github.com/Ayden-123)
+* :white_check_mark: [Video to Prompt](https://video2prompt.io/)：将视频内容转换为可用于 AI 创作的提示词
+
+#### Linden(深圳) - [Github](https://github.com/IIterm)
+* :white_check_mark: [Seamless Canvas](https://seamlesscanvas.com)：AI 无缝纹理生成器，通过文字描述或上传图像生成可平铺纹理 - [更多介绍](https://seamlesscanvas.com)
+
+#### gg896877825-star - [Github](https://github.com/gg896877825-star)
+* :white_check_mark: [LaunchAlways](https://launchalways.com)：集成 SEO 检测优化、自动外链提交、网站 icon 设计和邮箱验证的网站上线与增长工作台
+
+### 2026 年 6 月 16 号添加
+
+#### Leo(广州) - [Github](https://github.com/huangyoudong30-lab)
+* :white_check_mark: [Pokecut](https://www.pokecut.com/)：免费使用的 AI 图像编辑/生成器
+
+#### Iven Wang(天津) - [Github](https://github.com/IVENWG), [博客](https://chartmini.com/blog)
+* :white_check_mark: [ChartMini](https://chartmini.com)：面向交易者的 K 线复盘、纸上交易和刻意练习工具，帮助用户在真实历史行情中训练交易判断。 - [更多介绍](https://chartmini.com)
+
+#### Tom - [GitHub](https://github.com/ykphdzz)
+* :white_check_mark: [TarotYet](https://tarotyet.com/)：免费 AI 塔罗牌占卜平台。提供情境感知的 Yes/No 塔罗占卜和深度爱情塔罗解读，帮助做出清晰可行的决策
+#### Vin - [Github](https://github.com/vinxu)
+* :white_check_mark: [CastReader](https://castreader.com)：把网页、Kindle、微信读书、PDF 读给你听,还能边读边讲解,支持 40+ 语言(Chrome 插件)
+
+### 2026 年 6 月 15 号添加
+
+#### Lessur(广州) - [Github](https://github.com/lessurlx)
+* :white_check_mark: [StoryIntoVideo](https://storyintovideo.com/)：AI 故事转视频 | 小说一键生成短剧视频
+
+#### Jixer(成都) - [Github](https://github.com/jixer666), [博客](https://vuepress.jixer.top/)
+* :white_check_mark: [Omni](http://omni.jixer.top)：专属于个人的知识库，支持Notion风格富文本编辑器，无限制创建文档
+
+### 2026 年 6 月 14 号添加
+
+#### Ronnie - [Github](https://github.com/Ronnie2025)
+* :white_check_mark: [AI 工作流模板生成器](https://ronnie2025.github.io/ai-agent-workbench-starter-pack/template-generator.html)：免费 AI 工作流生成工具，输入重复任务、角色和输出格式，自动生成任务边界、处理步骤、提示词和质检清单。
+* :white_check_mark: [闲鱼虚拟资料网盘发货检查器](https://ronnie2025.github.io/xianyu-netdisk-delivery-checker/)：面向闲鱼虚拟资料卖家的发货前自查工具，检查网盘链接、提取码、无实物说明、补发规则和退款边界，浏览器本地生成买家说明、售后边界和订单记录 CSV。 - [更多介绍](https://github.com/Ronnie2025/xianyu-netdisk-delivery-checker)
+
+#### pang3fan-creator - [Github](https://github.com/pang3fan-creator)
+* :white_check_mark: [HEICPDF](https://heicpdf.to)：免费将 HEIC/HEIF 图片转换为 PDF，支持批量转换，无需注册，隐私安全
+* :white_check_mark: [TrySchedule](https://tryschedule.com)：免费在线日程规划，拖拽式时间管理，支持多种模板，无需注册
+
+### 2026 年 6 月 13 号添加
+
+#### pang3fan-creator - [Github](https://github.com/pang3fan-creator)
+* :white_check_mark: [ExtractKeywords](https://extractkeywords.com)：AI 驱动的关键词提取工具，支持中英文，免费使用，无需注册，纯前端实现，隐私安全
+
+### 2026 年 6 月 12 号添加
+
+#### biboom(广州)
+* :white_check_mark: [快捷跳转-随处选中](https://chromewebstore.google.com/detail/leximixer-%E5%BF%AB%E6%8D%B7%E8%B7%B3%E8%BD%AC-%E9%9A%8F%E5%A4%84%E9%80%89%E4%B8%AD%EF%BC%8C%E5%8D%B3%E5%88%BB%E6%90%9C%E7%B4%A2/mddlokbokgdcfcdabimfhjmbplokgkif?hl=zh-CN&utm_source=ext_sidebar)：选中任意网页文本，一键发送到 LexiMixer、google、chatgpt 等工具。
+
+#### zxcHolmes - [Github](https://github.com/zxcHolmes)
+* :white_check_mark: [JustOpenFile](https://justopenfile.com/zh)：在浏览器中打开任何文件，无需安装或账户，支持 PDF、Word、Excel、ZIP、视频等数十种格式。
+
+#### Jimmy - [Github](https://github.com/jimmy0256)
+* :white_check_mark: [PhotoEditorAI](https://photoeditorai.online/)：AI 图片编辑工具，一句话将图片变为自己想要的样子，支持 NanoBanano 2, GPT images 2 模型，支持无限画布。
+
+### 2026 年 6 月 10 号添加
+
+#### Yansoul - [Github](https://github.com/Yansoul)
+* :white_check_mark: [FlowPrompter](https://flowprompter.app/)：屏幕共享和录屏时不可见的透明提词器，支持自定义字体、滚动速度、镜像翻转，适合直播、视频录制和在线演讲
+
+#### 江辰(杭州) - [Github](https://github.com/xuya227939)
+* :white_check_mark: [SnapVee Studio](https://snapvee.com/)：社媒创作工具，支持 50+ 社媒平台内容获取、字幕、视频内容总结、生图、生视频等
+
+#### xmm(杭州) - [Github](https://github.com/xmm852003204)
+* :white_check_mark: [vocal range test](https://vocalrangetest.org)：可视化的音乐网站，提供音域测试、音准测试、音感测试、音色测试等，具有音乐氛围的工具网站
+
+#### yvonuk - [推特](https://x.com/mcwangcn)
+* :white_check_mark: [just talk english](https://talk.babel.town)：完全免费的实时 AI 语音聊天服务，无需登录，无广告，可随时打断
+
 ### 2026 年 6 月 9 号添加
 
 #### Narcooo - [Github](https://github.com/Narcooo)
