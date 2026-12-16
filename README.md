@@ -30,10 +30,27 @@
 
 ## 项目列表
 
-### 2026 年 12 月 16 号添加
+### 2026 年 12 月 17 号添加
+
+#### jinbinyang - [GitHub](https://github.com/jinbinyang)
+* :white_check_mark: [年会抽签台](https://zhuankuai.com/o/bread/u6qxsczhf)：离线大屏抽奖工具，名单在本机处理。有人缺席只补一个名额，能用独立页面复算每轮结果。AI 辅助开发，20 人免费试用，正式版 29.90 元
+
+#### EntryKite - [GitHub](https://github.com/marynicholk)
+* :white_check_mark: [EntryKite](https://entrykite.com/zh/)：签证查询网站，在 3D 地球上选护照和目的地，就能看到要不要签证、能待多久、要花多少钱；30 个主要目的地附来源和核对日期，另有申根 90/180 天计算器和多国行程检查，免费、免注册
+
+#### zhuangyuan8585-spec - [Github](https://github.com/zhuangyuan8585-spec)
+* :white_check_mark: [运费侦探](https://yunfei-zhentan.deed.page/reader.html)：跨境物流对账工具，在浏览器本地合并多期 Excel 或 CSV，按运单核对重复扣费、补扣和跨月退款，可追溯到原表行号
+
+#### jordanxjason08-ironman - [GitHub](https://github.com/jordanxjason08-ironman)
+* :white_check_mark: [GitSteam](https://gitsteam.51winwin.com/)：像逛 Steam 一样逛 GitHub，先看桌宠、音乐工具等项目的演示，再读中英双语指南，找到作者的官方下载 - [项目仓库](https://github.com/jordanxjason08-ironman/GitSteam)
 
 #### Horace - [Github](https://github.com/horace68)
 * :white_check_mark: [AI Image to Image](https://aiimagetoimage.dev/zh)：在线 AI 图生图与分层画布工作台，上传参考图即可换背景、画笔局部重绘、拆分图层并输出原生透明 PNG 和最高 8K 成品，不设月付订阅，一次性积分包 $3.90 起，画布分层示例免登录直接体验
+
+#### 0xkaka - [GitHub](https://github.com/0xkaka), [博客](https://vpsding.com/blog)
+* :white_check_mark: [VPS叮](https://vpsding.com/)：免登录海外 VPS 实时补货监控与网络自查工具，覆盖 24 家主机商 1,000+ 套餐库存和 25 家官方优惠码，内置 32 源 IP 纯净度与双源 DNS/WebRTC 泄露检测 - [DNS 防漏直测](https://vpsding.com/dns/)
+
+### 2026 年 12 月 16 号添加
 
 #### zzgtylor - [Github](https://github.com/zzgtylor)
 * :white_check_mark: [WordCut 字剪](https://zzgtylor.github.io/WordCut/)：浏览器音视频剪辑器，像改 Word 文档一样删掉说错的那句话，画面、声音和字幕一起剪，支持本地转写 - [开源仓库](https://github.com/zzgtylor/WordCut)

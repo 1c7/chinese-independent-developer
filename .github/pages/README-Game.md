@@ -2,6 +2,11 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 17 号添加
+
+#### AYUAN - [GitHub](https://github.com/834392934-create)
+* :clock8: [《现代战线 HD》](https://github.com/834392934-create/ModernFrontHD)：PC 离线即时战略游戏。选中己方单位按 E 切进第一人称，AI 接手基地建设和生产，再按 E 回到同一局指挥。个人非商用免费，源码试玩需 Node.js 和 WebGL
+
 ### 2026 年 12 月 16 号添加
 
 #### Jackson0413
