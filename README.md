@@ -26,6 +26,12 @@
 
 ### 2026 年 12 月 16 号添加
 
+#### 羊毛堆团队
+* :white_check_mark: [羊毛堆](https://yangmaodui.com/)：购物查券 App，粘贴商品链接可看券后价和预估返利，网页版还能免登录比较外卖凑单前后的实付差额 - [外卖凑单计算器](https://yangmaodui.com/guide/waimai-hongbao#coupon-tool)
+
+#### Corrie Nova - [GitHub](https://github.com/corrie0871-commits)
+* :white_check_mark: [她形 FORMA](https://formacoach.top/?utm_source=indie_cn)：面向成年女性的运动计划网站，按自己的空闲时间安排下一次训练，练完记下感受，下次调整计划时再翻回来看 - [项目源码与自托管说明](https://github.com/corrie0871-commits/forma)
+
 #### ChengTang1205 - [Github](https://github.com/ChengTang1205)
 * :white_check_mark: [信号早报](https://signal-brief-e8i.pages.dev/?utm_source=indie_cn)：把不同媒体对同一事件的中英文报道放在一起，免登录就能对照标题、读原文，也可以按主题订阅 RSS - [更多介绍](https://github.com/ChengTang1205/signal-brief#readme)
 
