@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 16 号添加
 
+#### Horace - [Github](https://github.com/horace68)
+* :white_check_mark: [AI Image to Image](https://aiimagetoimage.dev/zh)：在线 AI 图生图与分层画布工作台，上传参考图即可换背景、画笔局部重绘、拆分图层并输出原生透明 PNG 和最高 8K 成品，不设月付订阅，一次性积分包 $3.90 起，画布分层示例免登录直接体验
+
 #### zzgtylor - [Github](https://github.com/zzgtylor)
 * :white_check_mark: [WordCut 字剪](https://zzgtylor.github.io/WordCut/)：浏览器音视频剪辑器，像改 Word 文档一样删掉说错的那句话，画面、声音和字幕一起剪，支持本地转写 - [开源仓库](https://github.com/zzgtylor/WordCut)
 
