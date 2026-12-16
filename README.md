@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 16 号添加
 
+#### 龚锐恺 Steven Gong - [GitHub](https://github.com/stevengongqwe-code)
+* :white_check_mark: [NOVIP 大学生免费工具箱](https://novip.site)：期末成绩反推、证件照压缩、PDF 合并等约 100 个校园工具，免登录无水印，文件在浏览器本地处理不用上传 - [开源仓库](https://github.com/stevengongqwe-code/novip-open)
+
 #### 羊毛堆团队
 * :white_check_mark: [羊毛堆](https://yangmaodui.com/)：购物查券 App，粘贴商品链接可看券后价和预估返利，网页版还能免登录比较外卖凑单前后的实付差额 - [外卖凑单计算器](https://yangmaodui.com/guide/waimai-hongbao#coupon-tool)
 
