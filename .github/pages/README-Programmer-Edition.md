@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 16 号添加
 
+#### Moordeck - [GitHub](https://github.com/moordeck)
+* :white_check_mark: [Moordeck](https://moordeck.com/zh)：本地优先的隔离浏览器工作区与 Zero-CDP AI 运行时，提供签名 macOS 桌面端（Moordeck.app）、Linux 无头守护（mdkd）、12 工具本地 MCP 与标准 Local API，支持独立代理隔离与团队加密同步（本地免费 5 个工作区免登录使用） - [更多介绍](https://moordeck.com/zh/ai)
+
 #### ztxtech - [GitHub](https://github.com/ztxtech)
 * :white_check_mark: [Light RSI](https://github.com/ztxtech/light-rsi)：面向编程智能体的 Agent Skill，把目标和可复现的验收条件写进项目，由另一个空白会话的智能体独立运行检查，没通过就把失败带进下一轮 - [更多介绍](https://ztxtech.github.io/light-rsi/)
 
