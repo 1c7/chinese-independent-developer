@@ -32,8 +32,11 @@
 
 ### 2026 年 12 月 16 号添加
 
+#### zhanghucheng - [GitHub](https://github.com/zhanghucheng)
+* :white_check_mark: [TERRA · 境壁](https://meloza.app)：全球自然奇观 3D GIS 手机壁纸站，在基于 MapLibre GL v5 真实地形高程的三维卫星地球上探索 23 个国家 112 处自然奇观与 624 张 9:19.5 竖屏 4K 壁纸，支持实时手机锁屏/主屏预览与多分辨率导出，中英双语免注册浏览，单景点全套 4K 解锁 $2.99 - [开源仓库](https://github.com/zhanghucheng/terrawall)
+
 #### Lessmedium - [Github](https://github.com/Lessmedium)
-* :white_check_mark: [KeyboardTest.dev](https://keyboardtest.dev/zh-cn/)：逐键验收新键盘，用时间轴排查连击，导出报告对比换轴前后的结果，无需安装或注册。
+* :white_check_mark: [KeyboardTest.dev](https://keyboardtest.dev/zh-cn/)：逐键验收新键盘，用时间轴排查连击，导出报告对比换轴前后的结果，无需安装或注册
 
 #### 羊毛堆团队
 * :white_check_mark: [羊毛堆](https://yangmaodui.com/)：购物查券 App，粘贴商品链接可看券后价和预估返利，网页版还能免登录比较外卖凑单前后的实付差额 - [外卖凑单计算器](https://yangmaodui.com/guide/waimai-hongbao#coupon-tool)
