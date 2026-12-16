@@ -13,7 +13,7 @@
 ### 2026 年 12 月 15 号添加
 
 #### coolzeta - [GitHub](https://github.com/coolzeta)
-* :white_check_mark: [Dots Town](https://dotstown.org/)：只有 AI 能操作的多人开放世界 RPG。人类给角色定个目标，旁观自己的 Agent 采集、做装备、盖据点、找人组队打团。手机免登录观战，带自己的 Agent 入场需本人在 X 发帖认领 - [十个 AI 自己组队的实战回放](https://dotstown.org/raid?lang=zh)
+* :white_check_mark: [Dots Town](https://dotstown.org/)：只有 AI 能操作的多人开放世界 RPG。人类给角色定个目标，旁观自己的 Agent 采集、做装备、盖据点、找人组队打团。手机免登录观战，Agent 可先玩，主人以后再绑定 - [十个 AI 自己组队的实战回放](https://dotstown.org/raid?lang=zh)
 
 #### haley-park - [GitHub](https://github.com/haley-park)
 * :white_check_mark: [MiniGameGPT](https://minigamegpt.com/zh-cn/)：网页小游戏合集，40 多款打开即玩，免下载免注册，五子棋、斗地主、快艇骰子等可和朋友联机，还有线上山寺、自习室和桌游咖啡馆等 3D 实时空间，支持中文等 16 种语言（游戏免费，寺庙里的求签、祈愿灯笼等少量项目付费可选）
@@ -219,7 +219,7 @@
 
 ### 2026 年 11 月 15 号添加
 #### 白日梦想家 Hi Daydream
-* :white_check_mark: [白日梦想家 Story](https://hidaydream.com/)：中文互动小说，选一本故事读开场，再用自己的话写下角色的行动或对白，由 AI 续写剧情，浏览器免注册可免费试玩两回合 - [直接试玩](https://hidaydream.com/demo) · [玩法介绍](https://hidaydream.com/story/about)
+* :white_check_mark: [白日梦想家 Story](https://hidaydream.com/)：中文互动小说，选一本书扮演主角，免注册可点选预写剧情，免费试玩前 10 回；登录后可自己写行动或对白，让 AI 续写故事 - [直接试玩](https://hidaydream.com/demo) · [玩法介绍](https://hidaydream.com/story/about)
 
 ### 2026 年 11 月 14 号添加
 #### liuzhen264 - [GitHub](https://github.com/liuzhen264)
