@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 16 号添加
 
+#### 制伴科技
+* :white_check_mark: [慢识](https://meta.appinn.net/t/topic/98529)：微信小程序，答 30 道生活题看自己的六维雷达图，双方同意后还能把两个人的相处习惯画在同一张图上对照，文末有小程序码
+
 #### pkuhanchao-lgtm - [Github](https://github.com/pkuhanchao-lgtm)
 * :white_check_mark: [碳基生存指南](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/)：免费双语交互指南，47 条分级策略教你牵稳绳子驾驭 AI、留住肉身爽感，含免登录页内自查与不插电抽卡 - [更多介绍](https://github.com/pkuhanchao-lgtm/Carbon-Survival-Guide)
 
