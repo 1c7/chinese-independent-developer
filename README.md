@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 16 号添加
 
+#### Kai Jiang - [Github](https://github.com/jiangqizheng)
+* :white_check_mark: [Dotslug](https://dotslug.com)：域名与品牌用户名查重网站，输入一个名字，并发核验 30 精选后缀与 30 平台句柄，诚实三态结果，7 家注册商零联盟中立年续费与 3 年总价，免登录即可试用
+
 #### 制伴科技
 * :white_check_mark: [慢识](https://meta.appinn.net/t/topic/98529)：微信小程序，答 30 道生活题看自己的六维雷达图，双方同意后还能把两个人的相处习惯画在同一张图上对照，文末有小程序码
 
