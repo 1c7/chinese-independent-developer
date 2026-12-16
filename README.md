@@ -32,6 +32,12 @@
 
 ### 2026 年 12 月 17 号添加
 
+#### TranslatorMax - [GitHub](https://github.com/mymark21)
+* :white_check_mark: [Translator Max](https://translatormax.com)：AI 文档翻译工具，支持 PDF、Markdown 与 TXT 文件翻译，覆盖 65+ 语言与 500+ 专业译者，保留原始排版，免费版可直接使用
+
+#### mirad - [GitHub](https://github.com/mirad-tech)
+* :white_check_mark: [Vellora](https://mirad-tech.github.io/vellora/)：开源原生 Markdown 编辑器，打开就是排版好的文档、直接在上面改，F6 一键切源码；默认不联网、无账号无统计，Windows/Linux/macOS 都能用，Windows 安装包约 17MB - [开源仓库](https://github.com/mirad-tech/vellora)
+
 #### liuzhen264 - [GitHub](https://github.com/liuzhen264)
 * :white_check_mark: [Skydive Guide](https://skydiveopenai.com/zh)：Mac 用户可以查 ChatGPT Skydive 的开通条件、跟着步骤设置语音操控，再按 Excel、Finder 等应用复制示例指令。中英文独立指南，免费阅读，与 OpenAI 无隶属关系
 

@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 17 号添加
 
+#### Celery - [GitHub](https://github.com/celery-web)
+* :white_check_mark: [Celery Leaf Lab](https://celery-web.github.io/leaf-lab/)：免费像素集卡小游戏。你和朋友或 AI 拿到相同的 14 包卡，每包三选一，比谁先集齐八个青铜部位。练习无需登录或连接钱包，不发链上卡牌 - [更多介绍](https://github.com/celery-web/leaf-lab)
+
 #### AYUAN - [GitHub](https://github.com/834392934-create)
 * :clock8: [《现代战线 HD》](https://github.com/834392934-create/ModernFrontHD)：PC 离线即时战略游戏。选中己方单位按 E 切进第一人称，AI 接手基地建设和生产，再按 E 回到同一局指挥。个人非商用免费，源码试玩需 Node.js 和 WebGL
 

@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 17 号添加
 
+#### Alex - [GitHub](https://github.com/alexechoi)
+* :white_check_mark: [Concord](https://getconcord.ai)：开源 MCP 服务器，让 Claude Code、Codex、Cursor、Gemini CLI 等 AI 编程 Agent 跨工具互发消息、在编辑前认领工作，并附带证据交接任务 - [开源仓库](https://github.com/Get-Concord-AI/concord-mcp)
+
 #### EveryInfra（万有引擎） - [GitHub](https://github.com/everyinfra)
 * :white_check_mark: [EveryInfra](https://everyinfra.com/zh)：面向开发者与 AI Agent 的公开数据 API 与托管 MCP 服务，单个 Key 接入 121 个平台（小红书、抖音、TikTok、Instagram、Amazon 等）888 项数据能力、17 个全网搜索工具和 52 种验证码识别，按次计费 - [接入文档](https://github.com/everyinfra/everyinfra-agent-plugins)
 
