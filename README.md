@@ -3969,46 +3969,6 @@
 #### Felix - [Github](https://github.com/greek-zzf)
 * :white_check_mark: [Loomet](https://loomet.app/)：网页端串珠图案制作工具，支持图片导入、精准珠子用量统计、真实珠子预览、手机端 Build Mode 和 PDF 导出
 
-
-### 2026 年 7 月 3 号添加
-
-#### zxcHolmes - [Github](https://github.com/zxcHolmes)
-* :white_check_mark: [AppRank](https://apprank.aibit.im)：查看 App Store 各国 App 排行榜，汲取爆款 App 思路，支持搜索任意国家 App
-
-### 2026 年 7 月 2 号添加
-
-#### AntHome(洛阳)
-* :white_check_mark: [AiSiteLink](https://www.aisitelink.com/)：传统网址导航与 AI 网址导航结合，注册后可自定义个人导航网站
-
-#### qqxufo
-* :white_check_mark: [ImgToSTL](https://imgtostl.com/)：面向 3D 打印的 AI 图片转 STL 转换器
-
-#### pi(杭州)
-* :white_check_mark: [email signature generator](https://email-signature-generator.online/)：专业邮件签名生成器（免费）
-
-#### Jimmy (北京) - [Github](https://github.com/)
-* :white_check_mark: [ToolGarden](https://toolgarden.xyz)：全能工具箱，免费在线，包含 JSON、PDF、图片、二维码、信息编解码、字幕制作等常用工具，完全本地浏览器处理，隐私安全
-
-### 2026 年 7 月 1 号添加
-
-#### woshiliyana - [Github](https://github.com/woshiliyana)
-* :white_check_mark: [AudienceCue](https://audiencecue.com/zh/tools/youtube-comment-downloader)：YouTube 公开视频评论下载和受众分析工具，粘贴视频或 Shorts 链接即可导出 CSV，并把评论整理成带证据的受众报告
-
-### 2026 年 6 月 30 号添加
-
-#### yeshimin(温州) - [Github](https://github.com/yeshimin)
-* :white_check_mark: [叉叉笔记](https://blog.yeshimin.com/2026/05/12/product-todo5/)：本地工作台，集成笔记、待办、日程、工具和密码管理，macOS App Store 桌面端可搜索安装
-
-#### JDK9762 - [Github](https://github.com/JDK9762)
-* :white_check_mark: [VideoMonkey](https://videomonkey.cc)：直接在浏览器中运行的本地视频工具箱，支持压缩、格式转换、提取音频，无需安装软件，本地运行
-
-#### hwlvipone - [Github](https://github.com/hwlvipone)
-* :white_check_mark: [Attachment Style Test](https://attachmentstyletest.app/)：深度情感依恋关系测验网站
-
-#### yoga666996 - [Github](https://github.com/yoga666996)
-* :white_check_mark: [Seed Audio](https://seed-audio.org)：AI 语音生成与在线音乐创作工具
-* :white_check_mark: [Wan3Pro](https://wan3pro.video)：AI 在线视频生成工具
-
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 
 
