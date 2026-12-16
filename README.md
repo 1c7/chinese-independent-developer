@@ -2,9 +2,15 @@
 聚合所有中国独立开发者的项目
 
 ### 子版面
+
+<details>
+<summary>点击展开 / 收起子版面</summary>
+
 - [程序员版面](./.github/pages/README-Programmer-Edition.md)：使用需要命令行或写代码
 - [游戏版面](./.github/pages/README-Game.md)：都是游戏
 - [2018 ~ 2026 年收录的项目](./.github/pages/README-Earlier-Projects.md)：项目太多，从主列表单独分出一册
+
+</details>
 
 备注：您当前查看的是主版面，收录的产品是打开即用，和子版面中的产品类型不同。
 
