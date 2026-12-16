@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 16 号添加
 
+#### Weekend 项目 - [GitHub](https://github.com/zhangwen9229)
+* :white_check_mark: [Weekend 周末](https://weekend.my-ai.club/)：不用登录就能按区、日期、年龄和费用找北京亲子活动，查看场馆公告和官方预约入口；站内也可以切换到展览
+
 #### Hannes Wan - [GitHub](https://github.com/hannes-wan)
 * :white_check_mark: [Story Loom](https://hannes-software.com/story-loom/)：离线剧本写作和围读工具，可给角色分配 12 种英美英语声音，听对白时逐行跟读，修改后再试听
 
@@ -294,6 +297,7 @@
 
 #### i-mufeng - [GitHub](https://github.com/i-mufeng)
 * :white_check_mark: [Muffin Aurora](https://aimg.imufeng.cn/)：中文 AI 绘图工作台，从灵感画廊选图带入提示词，出图后可用一句话修改画面，也可沿用上次的提示词和设置再画一版
+* :white_check_mark: [Swoop](https://swoop.muffin.xin/)：开源桌面下载器，可以把大文件排到夜间下载，暂停后继续，更新同名文件时先保留旧版，支持 Windows x64 和 Apple 芯片 Mac（免费） - [更多介绍](https://github.com/i-mufeng/muffin-swoop/blob/main/README.zh-CN.md)
 
 #### andywang201212-design - [GitHub](https://github.com/andywang201212-design)
 * :white_check_mark: [Flux 3](https://flux3-ai.com/)：在线 AI 图片与视频生成网站，图片模式支持文生图和参考图改图，可选 1K/2K/4K 画质、画幅比例、一次最多 4 张；视频模式支持文生视频、图生视频、视频续写和关键帧控制
