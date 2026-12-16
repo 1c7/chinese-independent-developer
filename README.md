@@ -32,8 +32,23 @@
 
 ### 2026 年 12 月 16 号添加
 
-#### Kai Jiang - [Github](https://github.com/jiangqizheng)
-* :white_check_mark: [Dotslug](https://dotslug.com)：域名与品牌用户名查重网站，输入一个名字，并发核验 30 精选后缀与 30 平台句柄，诚实三态结果，7 家注册商零联盟中立年续费与 3 年总价，免登录即可试用
+#### zzgtylor - [Github](https://github.com/zzgtylor)
+* :white_check_mark: [WordCut 字剪](https://zzgtylor.github.io/WordCut/)：浏览器音视频剪辑器，像改 Word 文档一样删掉说错的那句话，画面、声音和字幕一起剪，支持本地转写 - [开源仓库](https://github.com/zzgtylor/WordCut)
+
+#### 好AI导演团队 - [GitHub](https://github.com/haoc2986-cpu)
+* :white_check_mark: [好AI导演](https://haoaicenter.com/)：Windows 短视频制作工具，导入朗读音频后按节奏拆分镜头，先看各镜头首帧和制作报价，再决定是否生成。标准版 39 元/月
+
+#### mark-timeless - [GitHub](https://github.com/mark-timeless)
+* :white_check_mark: [PredictScope](https://predictscope.app/)：在地球上点选城市，免登录查看 AI 榜单、央行决议等事件的预测概率和相关新闻，注册后可设置概率变动提醒
+
+#### iiwish - [GitHub](https://github.com/iiwish)
+* :white_check_mark: [SoloConvert](https://soloconvert.com/zh)：把 iPhone 的 HEIC 转成 JPG、从视频里提取 MP3、把图片压到 100 KB 以内，打开网页就能做，文件在自己电脑上处理、不上传，免注册，每天免费 5 次
+
+#### First Sale Arena - [GitHub](https://github.com/metaeye51-cmd)
+* :white_check_mark: [接单成本计算器](https://d349gmtlk3a606.cloudfront.net/calculator.html?lang=zh&src=indielist)：为接到一单免费试做了好几次？输入试做次数、工时和工具费，算出保本报价和再改两小时能剩多少钱 - [离线版和算例](https://github.com/metaeye51-cmd/first-sale-arena)
+
+#### Canoe - [GitHub](https://github.com/hiETsang)
+* :white_check_mark: [SoundStickerHub](https://soundstickerhub.com/)：免费在线声音贴纸编辑器，可以给贴纸、GIF 或短视频配音效，在浏览器本地预览并导出视频，无需注册
 
 #### 制伴科技
 * :white_check_mark: [慢识](https://meta.appinn.net/t/topic/98529)：微信小程序，答 30 道生活题看自己的六维雷达图，双方同意后还能把两个人的相处习惯画在同一张图上对照，文末有小程序码
@@ -104,6 +119,7 @@
 
 #### Kai Jiang - [Github](https://github.com/jiangqizheng)
 * :white_check_mark: [MeetNewAI](https://meetnewai.com/zh)：AI 工具与模型选型网站，按写作、绘图等任务找工具，勾选最多 3 个模型并排看跑分和价格，免登录可查免费额度与申请条件
+* :white_check_mark: [Dotslug](https://dotslug.com)：域名与品牌用户名查重网站，输入一个名字，并发核验 30 精选后缀与 30 平台句柄，诚实三态结果，7 家注册商零联盟中立年续费与 3 年总价，免登录即可试用
 
 #### wanghao-SunSky - [GitHub](https://github.com/wanghao-SunSky)
 * :white_check_mark: [鲸续聊](https://jingxuliao.com/)：DeepSeek 旧对话迁移工具，免登录在浏览器本地查看 ZIP 或 JSON、统计字数、导出 Markdown，也可登录后导入原始 ZIP 接着聊 - [四种文件实测](https://jingxuliao.com/guides/deepseek-zip-import-error/)
@@ -187,6 +203,7 @@
 
 #### Feng Zeng - [GitHub](https://github.com/xiaofengzii)
 * :white_check_mark: [Screen Issues](https://www.screenissues.com/)：在线屏幕检测工具，用全屏纯色帮助普通用户检查手机、笔记本和显示器的坏点、亮点及漏光，无需安装或注册（免费）
+* :white_check_mark: [Left and Right Sound Test](https://leftrightsoundtest.com/)：在浏览器里分别播放左声道、右声道或双声道，快速排查耳机、耳塞和音箱的左右接反或单侧无声。免注册，也可下载立体声 WAV 在其他播放器里复查
 
 #### my19940202 - [GitHub](https://github.com/my19940202)
 * :white_check_mark: [VoiceCard](https://voicecard.app/zh?utm=github-1c7)：音频转卡片笔记工具，把录音整理成带摘要、步骤和时间线的可分享卡片，阅读友好
