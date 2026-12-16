@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 17 号添加
 
+#### liuzhen264 - [GitHub](https://github.com/liuzhen264)
+* :white_check_mark: [Skydive Guide](https://skydiveopenai.com/zh)：Mac 用户可以查 ChatGPT Skydive 的开通条件、跟着步骤设置语音操控，再按 Excel、Finder 等应用复制示例指令。中英文独立指南，免费阅读，与 OpenAI 无隶属关系
+
 #### jinbinyang - [GitHub](https://github.com/jinbinyang)
 * :white_check_mark: [年会抽签台](https://zhuankuai.com/o/bread/u6qxsczhf)：离线大屏抽奖工具，名单在本机处理。有人缺席只补一个名额，能用独立页面复算每轮结果。AI 辅助开发，20 人免费试用，正式版 29.90 元
 
