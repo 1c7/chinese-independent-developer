@@ -32,9 +32,6 @@
 
 ### 2026 年 12 月 16 号添加
 
-#### ztxtech - [GitHub](https://github.com/ztxtech)
-* :white_check_mark: [Light RSI](https://github.com/ztxtech/light-rsi)：面向编程智能体的 Agent Skill，把目标和可复现的验收条件写进项目，由另一个空白会话的智能体独立运行检查，没通过就把失败带进下一轮 - [更多介绍](https://ztxtech.github.io/light-rsi/)
-
 #### pkuhanchao-lgtm - [Github](https://github.com/pkuhanchao-lgtm)
 * :white_check_mark: [碳基生存指南](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/)：免费双语交互指南，47 条分级策略教你牵稳绳子驾驭 AI、留住肉身爽感，含免登录页内自查与不插电抽卡 - [更多介绍](https://github.com/pkuhanchao-lgtm/Carbon-Survival-Guide)
 

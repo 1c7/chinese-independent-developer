@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 16 号添加
 
+#### ztxtech - [GitHub](https://github.com/ztxtech)
+* :white_check_mark: [Light RSI](https://github.com/ztxtech/light-rsi)：面向编程智能体的 Agent Skill，把目标和可复现的验收条件写进项目，由另一个空白会话的智能体独立运行检查，没通过就把失败带进下一轮 - [更多介绍](https://ztxtech.github.io/light-rsi/)
+
 #### OneFeedAPI - [GitHub](https://github.com/onefeedapi)
 * :white_check_mark: [OneFeedAPI](https://onefeedapi.com/zh/)：社交媒体数据 API，可用同一套参数格式查询小红书笔记、抖音热榜和公众号文章。支持 MCP，查接口和价格免费，实时查询按次计费 - [接入示例](https://github.com/onefeedapi/onefeedapi-mcp)
 
