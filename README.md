@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 16 号添加
 
+#### 龚锐恺 Steven Gong - [GitHub](https://github.com/stevengongqwe-code)
+* :white_check_mark: [NOVIP 大学生免费工具箱](https://novip.site)：期末成绩反推、证件照压缩、PDF 合并等约 100 个校园工具，免登录无水印，文件在浏览器本地处理不用上传 - [开源仓库](https://github.com/stevengongqwe-code/novip-open)
+
 #### zhanghucheng - [GitHub](https://github.com/zhanghucheng)
 * :white_check_mark: [TERRA · 境壁](https://meloza.app)：全球自然奇观 3D GIS 手机壁纸站，在基于 MapLibre GL v5 真实地形高程的三维卫星地球上探索 23 个国家 112 处自然奇观与 624 张 9:19.5 竖屏 4K 壁纸，支持实时手机锁屏/主屏预览与多分辨率导出，中英双语免注册浏览，单景点全套 4K 解锁 $2.99 - [开源仓库](https://github.com/zhanghucheng/terrawall)
 
