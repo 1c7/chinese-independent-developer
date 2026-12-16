@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 16 号添加
 
+#### OneFeedAPI - [GitHub](https://github.com/onefeedapi)
+* :white_check_mark: [OneFeedAPI](https://onefeedapi.com/zh/)：社交媒体数据 API，可用同一套参数格式查询小红书笔记、抖音热榜和公众号文章。支持 MCP，查接口和价格免费，实时查询按次计费 - [接入示例](https://github.com/onefeedapi/onefeedapi-mcp)
+
 #### niyongsheng - [GitHub](https://github.com/niyongsheng)
 * :white_check_mark: [PinShell](https://pinshell.looplooptech.com/)：Mac 菜单栏上的 AI 桌面悬浮窗，通过 MCP 或 CLI 把本地 HTML 变成始终置顶、可交互的界面，内置十余款现成模板（待办、五子棋、股票看板、系统状态等），Apache 2.0 开源 - [更多介绍](https://github.com/niyongsheng/PinShell)
 
