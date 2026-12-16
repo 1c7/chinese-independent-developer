@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 16 号添加
 
+#### Yating Zhao - [GitHub](https://github.com/yatingzhaoo)
+* :white_check_mark: [Mardo](https://mardoapp.com/)：在 iPhone 或 iPad 上打开聊天里收到的 .md 文件，按标题跳转、查看排版后的表格，保存在本地的文档无需登录就能离线阅读（仅美区 App Store 上架） - [App Store（美区）](https://apps.apple.com/us/app/mardo-markdown-reader/id6805788150)
+
 #### 龚锐恺 Steven Gong - [GitHub](https://github.com/stevengongqwe-code)
 * :white_check_mark: [NOVIP 大学生免费工具箱](https://novip.site)：期末成绩反推、证件照压缩、PDF 合并等约 100 个校园工具，免登录无水印，文件在浏览器本地处理不用上传 - [开源仓库](https://github.com/stevengongqwe-code/novip-open)
 
