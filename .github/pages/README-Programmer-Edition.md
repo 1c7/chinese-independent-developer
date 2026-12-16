@@ -19,7 +19,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ### 2026 年 12 月 16 号添加
 
 #### EveryInfra（万有引擎） - [GitHub](https://github.com/everyinfra)
-* :white_check_mark: [EveryInfra](https://everyinfra.com/zh)：面向开发者与 AI Agent 的公开数据 API 与托管 MCP 服务，单个 Key 接入 121 个平台（小红书、抖音、TikTok、Instagram、Amazon 等）871 项数据接口、17 个全网搜索工具和 52 种验证码识别，按次计费且失败与空结果不扣费 - [接入文档](https://github.com/everyinfra/everyinfra-agent-plugins)
+* :white_check_mark: [EveryInfra](https://everyinfra.com/zh)：面向开发者与 AI Agent 的公开数据 API 与托管 MCP 服务，单个 Key 接入 121 个平台（小红书、抖音、TikTok、Instagram、Amazon 等）871 项数据接口、17 个全网搜索工具和 52 种验证码识别，按次计费且请求失败不扣费 - [接入文档](https://github.com/everyinfra/everyinfra-agent-plugins)
 
 #### Moordeck - [GitHub](https://github.com/moordeck)
 * :white_check_mark: [Moordeck](https://moordeck.com/zh)：本地优先的隔离浏览器工作区与 Zero-CDP AI 运行时，提供签名 macOS 桌面端（Moordeck.app）、Linux 无头守护（mdkd）、12 工具本地 MCP 与标准 Local API，支持独立代理隔离与团队加密同步（本地免费 5 个工作区免登录使用） - [更多介绍](https://moordeck.com/zh/ai)
