@@ -6,6 +6,58 @@
 
 ---
 
+### 2026 年 6 月 24 号添加
+
+#### 刀刀 - [Github](https://github.com/sfss5362)
+* :white_check_mark: [Markclip](https://chromewebstore.google.com/detail/markclip-copy-any-part-of/hibnhmfncpddjendfainhipkbnblpdee)：一键复制 Claude 回复的任意片段为干净 Markdown，表格/代码/公式/mermaid 全保留
+
+#### Levine - [Github](https://github.com/Enivel)
+* :white_check_mark: [Kepo](https://kepo.ai)：AI Mac 桌面组件工具，把网页、RSS 和社交媒体更新变成可一键唤起的桌面组件
+
+#### biboom(广州) - [Github](https://github.com/li150)
+* :white_check_mark: [X 评论护盾](https://www.cloxapps.com/x-comment-shield)：本地采集 X 帖子评论及识别风险评论并支持单条批量屏蔽、举报等
+
+#### jankarong - [Github](https://github.com/jankarong)
+* :white_check_mark: [Before After Photo Maker](https://beforeafterphotomaker.com/)：免费在线制作前后对比照片，支持并排、滑块、分割等多种布局，适合健身、装修、美妆等场景
+
+### 2026 年 6 月 23 号添加
+
+#### Corey Chiu(深圳) - [Github](https://github.com/iAmCorey)
+* :white_check_mark: [Show Me the Codes](https://showmethe.codes/)：给独立开发者、Builder、一人公司做的 link-in-bio 产品，展示你的产品
+
+#### Austin - [Github](https://github.com/haywang)
+* :white_check_mark: [SaaSHunt](https://saashunt.net/)：精选 SaaS 工具导航网站，发现和探索各类优质的免费与付费 SaaS 产品
+
+### 2026 年 6 月 22 号添加
+
+#### pandaupup - [Github](https://github.com/pandaupup)
+* :white_check_mark: [Audio Compressor](https://audio-compressor.org/)：音频压缩工具，支持 MP3、WAV、M4A、AAC、OGG 等格式在浏览器本地压缩，减小文件大小
+* :white_check_mark: [YouTube Playlist Length](https://ytplaylistlengthpro.org/)：YouTube 播放列表时长计算器，可计算总播放时长、倍速观看时间和学习计划
+* :white_check_mark: [Overtime Calculator](https://overtimecalculatorpro.org/)：加班工资计算器，支持 overtime pay、time and a half、double time、time card 等工时估算
+* :white_check_mark: [Schulte Table](https://schulte-table.org/)：舒尔特方格训练，视觉注意力训练工具，支持不同尺寸表格和计时练习
+
+#### jankarong - [Github](https://github.com/jankarong)
+* :white_check_mark: [DigiCakey](https://digicakey.com/)：免费制作个性化数字蛋糕，自定义糖霜、水果、蜡烛和卡片，通过一个链接将礼物送给朋友
+
+#### HaydenBi - [博客](https://haydenbi.com/)
+* :white_check_mark: [Toolaunch](https://toolaunch.app/)：AI、SaaS 和工具项目导航站，助力独立开发者和创业者展示自己的产品获得曝光
+
+### 2026 年 6 月 21 号添加
+
+#### JaxonZhou - [Github](https://github.com/yuzhou6)
+* :white_check_mark: [CreateYourMusic AI](https://createyourmusic.ai)：AI 音乐生成器，把文字描述、歌词或诗句变成带人声、旋律和编曲的完整歌曲，支持多风格生成和 MP3/WAV 下载
+
+#### batecn(北京) - [Github](https://github.com/batecn)
+* :white_check_mark: [MacroAI](https://sowe.com/)：Windows 桌面宏自动化工具，支持图像识别、OCR、界面变化检测、Lua 脚本和可视化节点编排，无广告 - [更多介绍](https://github.com/batecn/MacroAI)
+
+### 2026 年 6 月 20 号添加
+
+#### asdf17128 - [Github](https://github.com/asdf17128)
+* :white_check_mark: [BiliTV](https://github.com/asdf17128/bili-webos)：LG webOS 电视的开源哔哩哔哩客户端，遥控器操作，支持弹幕、番剧和直播，纯本地运行免代理
+
+#### Leo(上海) 
+* :white_check_mark: [Speakora](https://speakora.io/)：AI voice generator for creators
+
 ### 2026 年 6 月 18 号添加
 
 #### Ezreal(武汉) - [Github](https://github.com/ezrealyi126)
