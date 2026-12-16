@@ -25,7 +25,6 @@ SERIES = [
     ROOT / "README.md",
     ROOT / ".github" / "pages" / "README-Programmer-Edition.md",
     ROOT / ".github" / "pages" / "README-Game.md",
-    ROOT / ".github" / "pages" / "README-International.md",
     ROOT / ".github" / "pages" / "README-Earlier-Projects.md",
     ROOT / ".github" / "pages" / "README-Earlier-Projects-2.md",
 ]
