@@ -231,7 +231,7 @@ def main():
         date_header = f"### {today_str}"
 
         if date_header not in readme_text:
-            new_readme = readme_text.replace("3. 项目列表\n", f"3. 项目列表\n\n{date_header}\n")
+            new_readme = readme_text.replace("## 项目列表\n", f"## 项目列表\n\n{date_header}\n")
         else:
             new_readme = readme_text
 

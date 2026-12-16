@@ -71,7 +71,7 @@ class LintEntriesTests(unittest.TestCase):
 - [程序员版面](./.github/pages/README-Programmer-Edition.md)：说明
 - [外部产品](https://bad.test)：不该放在这里
 
-## 3. 项目列表
+## 项目列表
 """
         errs = lint_entries.check_subsection_links(readme)
         self.assertEqual(len(errs), 1)

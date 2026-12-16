@@ -14,7 +14,7 @@ SAMPLE_README_HEADER = """## 中国独立开发者项目列表
 - [程序员版面](./.github/pages/README-Programmer-Edition.md)：使用需要命令行或写代码
 - [2018 ~ 2025 年收录的项目](./.github/pages/README-Earlier-Projects.md)：项目太多，从主列表单独分出一册
 
-## 3. 项目列表
+## 项目列表
 
 """
 

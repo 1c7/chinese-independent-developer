@@ -110,7 +110,7 @@ def lint_entry_line(line: str, location: str = "") -> list[str]:
 def check_subsection_links(readme_text: str) -> list[str]:
     """检查 README.md 顶部「### 子版面」区块是否混入外部产品链接。"""
     start = readme_text.find("### 子版面")
-    end = readme_text.find("## 3. 项目列表")
+    end = readme_text.find("## 项目列表")
     if start < 0 or end < 0 or end <= start:
         return []
     errors = []
