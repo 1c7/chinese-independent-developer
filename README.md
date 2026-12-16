@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 16 号添加
 
+#### Lessmedium - [Github](https://github.com/Lessmedium)
+* :white_check_mark: [KeyboardTest.dev](https://keyboardtest.dev/zh-cn/)：逐键验收新键盘，用时间轴排查连击，导出报告对比换轴前后的结果，无需安装或注册。
+
 #### 羊毛堆团队
 * :white_check_mark: [羊毛堆](https://yangmaodui.com/)：购物查券 App，粘贴商品链接可看券后价和预估返利，网页版还能免登录比较外卖凑单前后的实付差额 - [外卖凑单计算器](https://yangmaodui.com/guide/waimai-hongbao#coupon-tool)
 
