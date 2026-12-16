@@ -19,6 +19,7 @@ TARGET_FILES = [
     "README.md",
     ".github/pages/README-Programmer-Edition.md",
     ".github/pages/README-Game.md",
+    ".github/pages/README-International.md",
 ]
 
 DATE_HEADER_RE = re.compile(

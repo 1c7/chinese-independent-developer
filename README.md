@@ -5,6 +5,7 @@
 - [程序员版面](./.github/pages/README-Programmer-Edition.md)：使用需要命令行或写代码
 - [游戏版面](./.github/pages/README-Game.md)：都是游戏
 - [2018 ~ 2026 年收录的项目](./.github/pages/README-Earlier-Projects.md)：项目太多，从主列表单独分出一册
+- [国际开发者版面（非中国开发者）](./.github/pages/README-International.md)：外国独立开发者投稿的项目，不属于本列表收录范围
 
 备注：您当前查看的是主版面，收录的产品是打开即用，和子版面中的产品类型不同。
 
