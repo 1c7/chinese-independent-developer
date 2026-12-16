@@ -1,16 +1,14 @@
 ## 中国独立开发者项目列表
 聚合所有中国独立开发者的项目
 
-### 子版面
-
 <details>
-<summary>点击展开 / 收起子版面</summary>
+<summary>子版面与项目说明（点击展开 / 收起）</summary>
+
+### 子版面
 
 - [程序员版面](./.github/pages/README-Programmer-Edition.md)：使用需要命令行或写代码
 - [游戏版面](./.github/pages/README-Game.md)：都是游戏
 - [2018 ~ 2026 年收录的项目](./.github/pages/README-Earlier-Projects.md)：项目太多，从主列表单独分出一册
-
-</details>
 
 备注：您当前查看的是主版面，收录的产品是打开即用，和子版面中的产品类型不同。
 
@@ -27,6 +25,8 @@
 | 开发中 | 已上线 | 已关闭或缺乏维护 |
 |--------|--------|--------|
 | :clock8: | :white_check_mark: | :x: |
+
+</details>
 
 ## 3. 项目列表
 
