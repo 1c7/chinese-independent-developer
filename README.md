@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 17 号添加
 
+#### cao123-2024 - [GitHub](https://github.com/cao123-2024)
+* :white_check_mark: [FluentCopy](https://luminayun.cn/fluentcopy/)：更快的 Windows 文件传输工具，支持资源管理器拖放、进度可见、停止并回滚。Windows 10/11 x64 · MIT
+
 #### qiuaoyang - [GitHub](https://github.com/qiuaoyang2655-png)
 * :white_check_mark: [Offline Micro-Tools](https://stunning-pixie-69caa5.netlify.app)：纯本地零依赖离线单文件 HTML 工具合集，包含 SheetForge（RFC-4180 CSV/TSV 清洗去重与透视）、Resume2Site（简历实时预览与 PDF）和 InvoiceForge（多币种发票与 PDF），内置中英双语切换，无后端零上传；Lite 版 MIT 开源免费，可选一次性买断 Pro 版（$9–$16） - [GitHub 开源](https://github.com/qiuaoyang2655-png/offline-micro-tools)
 
