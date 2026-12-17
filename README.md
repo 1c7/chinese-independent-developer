@@ -38,6 +38,12 @@
 #### LanternW(上海) - [GitHub](https://github.com/LanternW)
 * :white_check_mark: [SpokesX](https://www.spokesx.com)：AI 口播与短视频营销工作台，支持用固定形象和声线的可复用虚拟演员或纯提示词制作产品视频，生成前展示精确积分报价并内置发布前人工审阅与本地 MP4 导出，月付套餐 $49 起，另提供 5 款免登录浏览器规划工具 - [免费工具](https://www.spokesx.com/tools)
 
+#### upchr - [GitHub](https://github.com/upchr)
+* :white_check_mark: [猫窝 Meow](https://github.com/upchr/meow)：GPL-3.0 开源跨端影视客户端，手机/电脑/电视/NAS 同源同进度，支持弹幕、直播、个人片库与投屏；导入 TVBox / FongMi / CatVod 源包即可跨端播放 - [下载](https://github.com/upchr/meow/releases/latest)
+
+#### tingjian666-afk - [GitHub](https://github.com/tingjian666-afk)
+* :white_check_mark: [货号出图台 · 单图免费版](https://sku-photo-pair.tingjian666.chatgpt.site/)：给网店卖家做商品图，点一下商品选好裁切位置，或选择白底留边，一次下载 800 × 800 方图和 900 × 1200 竖图；图片在浏览器本地处理，无需登录
+
 #### TranslatorMax - [GitHub](https://github.com/mymark21)
 * :white_check_mark: [Translator Max](https://translatormax.com)：AI 文档翻译工具，支持 PDF、Markdown 与 TXT 文件翻译，覆盖 65+ 语言与 500+ 专业译者，保留原始排版，免费版可直接使用
 
@@ -64,9 +70,6 @@
 
 #### 0xkaka - [GitHub](https://github.com/0xkaka), [博客](https://vpsding.com/blog)
 * :white_check_mark: [VPS叮](https://vpsding.com/)：免登录海外 VPS 实时补货监控与网络自查工具，覆盖 24 家主机商 1,000+ 套餐库存和 25 家官方优惠码，内置 32 源 IP 纯净度与双源 DNS/WebRTC 泄露检测 - [DNS 防漏直测](https://vpsding.com/dns/)
-
-#### upchr - [GitHub](https://github.com/upchr)
-* :white_check_mark: [猫窝 Meow](https://github.com/upchr/meow)：GPL-3.0 开源跨端影视客户端，手机/电脑/电视/NAS 同源同进度，支持弹幕、直播、个人片库与投屏；导入 TVBox / FongMi / CatVod 源包即可跨端播放 - [下载](https://github.com/upchr/meow/releases/latest)
 
 ### 2026 年 12 月 16 号添加
 
