@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 17 号添加
 
+#### LanternW(上海) - [GitHub](https://github.com/LanternW)
+* :white_check_mark: [SpokesX](https://www.spokesx.com)：AI 口播与短视频营销工作台，支持用固定形象和声线的可复用虚拟演员或纯提示词制作产品视频，生成前展示精确积分报价并内置发布前人工审阅与本地 MP4 导出，月付套餐 $49 起，另提供 5 款免登录浏览器规划工具 - [免费工具](https://www.spokesx.com/tools)
+
 #### TranslatorMax - [GitHub](https://github.com/mymark21)
 * :white_check_mark: [Translator Max](https://translatormax.com)：AI 文档翻译工具，支持 PDF、Markdown 与 TXT 文件翻译，覆盖 65+ 语言与 500+ 专业译者，保留原始排版，免费版可直接使用
 
