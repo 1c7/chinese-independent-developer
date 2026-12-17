@@ -59,6 +59,9 @@
 #### 0xkaka - [GitHub](https://github.com/0xkaka), [博客](https://vpsding.com/blog)
 * :white_check_mark: [VPS叮](https://vpsding.com/)：免登录海外 VPS 实时补货监控与网络自查工具，覆盖 24 家主机商 1,000+ 套餐库存和 25 家官方优惠码，内置 32 源 IP 纯净度与双源 DNS/WebRTC 泄露检测 - [DNS 防漏直测](https://vpsding.com/dns/)
 
+#### upchr - [GitHub](https://github.com/upchr)
+* :white_check_mark: [猫窝 Meow](https://github.com/upchr/meow)：GPL-3.0 开源跨端影视客户端，手机/电脑/电视/NAS 同源同进度，支持弹幕、直播、个人片库与投屏；导入 TVBox / FongMi / CatVod 源包即可跨端播放 - [下载](https://github.com/upchr/meow/releases/latest)
+
 ### 2026 年 12 月 16 号添加
 
 #### zzgtylor - [Github](https://github.com/zzgtylor)
