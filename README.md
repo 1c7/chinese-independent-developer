@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 17 号添加
 
+#### Foreverse - [GitHub](https://github.com/foreverse-app)
+* :white_check_mark: [Foreverse 新梦](https://foreverse.app)：原生安卓/iOS AI 小说分支续写与手机酒馆 App，导入 EPUB/TXT 可在不改原文的前提下开平行剧情分支，兼容 SillyTavern 角色卡/世界书/预设/正则，支持直连 60+ 模型供应商自带 API Key，无月费订阅 - [免费在线角色卡工具](https://foreverse.app/labs)
+
 #### LanternW(上海) - [GitHub](https://github.com/LanternW)
 * :white_check_mark: [SpokesX](https://www.spokesx.com)：AI 口播与短视频营销工作台，支持用固定形象和声线的可复用虚拟演员或纯提示词制作产品视频，生成前展示精确积分报价并内置发布前人工审阅与本地 MP4 导出，月付套餐 $49 起，另提供 5 款免登录浏览器规划工具 - [免费工具](https://www.spokesx.com/tools)
 
