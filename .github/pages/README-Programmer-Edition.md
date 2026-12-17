@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 17 号添加
 
+#### 刘小排 - [GitHub](https://github.com/liuxiaopai-ai)
+* :white_check_mark: [A7s Builder](https://builder.a7s.ai/zh/)：MIT 开源的 Cloudflare 原生 AI 产品全栈脚手架，基于 TanStack Start + Workers/D1/R2/Containers 与官方 `cf` CLI（无需 wrangler），把 `START.md` 发给 Codex、Orca、Claude Code 等编程智能体即可免 Docker 本地预览，内置 8 语、Waffo / Dodo / Stripe 支付、订阅/积分/买断与 A7s Analytics 增长闭环（代码免费开源，上线后的云资源、AI 模型与支付费用按第三方定价另计） - [开源仓库](https://github.com/A7s-AI/a7s-builder)
+
 #### 钟智强 - [Github](https://github.com/ctkqiang), [博客](https://ctkqiang.xin)
 * :white_check_mark: [NezhaVault 哪吒密库](https://github.com/ctkqiang/NezhaVault)：自托管、零 GUI 的密钥管理引擎，AArch64 汇编核心直接调用 Darwin 系统调用，内置 SM3 / HMAC-SM3 / PBKDF2 / AES-256-GCM，经 Unix 套接字原始二进制帧协议通信且无需 SDK，支持密钥版本化、能力密钥与回复前持久化哈希链审计
 * :white_check_mark: [乾坤圈 QianKunQuan](https://github.com/ctkqiang/QianKunQuan)：面向红队的侦察作战平台，集成高并发端口扫描、服务与版本识别、CNVD 与 1,000+ CVE 指纹关联、Web 侦察、子域名枚举与攻击路径推荐，支持一键全量侦察与红队报告输出 — Go 单文件
