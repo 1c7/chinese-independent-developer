@@ -32,6 +32,10 @@
 
 ### 2026 年 12 月 17 号添加
 
+#### lemoncn - [GitHub](https://github.com/lemoncn)
+
+* :white_check_mark: [脉高 mindGo](https://www.mindgoai.com/discover/)：区别于 WorkBuddy 等通用智能体，独创内置「星鉴台」多维质量雷达（自动诊断短板、交前自检）、科研工作流与成果网盘的桌面 AI 智能体——在本地工作区跑完 PRISMA 系统综述、样本量计算、Meta 分析，直接产出可交付的 DOCX/XLSX/PDF 与可复现脚本，数据不离开本机；桌面版免费（macOS Apple Silicon / Windows x64，预览版）
+
 #### XIAOY20 - [GitHub](https://github.com/XIAOY20)
 * :white_check_mark: [岚屿 Isle](https://github.com/XIAOY20/Isle/releases/tag/v0.2.4-portable)：免费开源的 Windows 桌面美化工具，能给壁纸配一款可换皮肤的时钟，把常用应用放进液态玻璃快捷栏；点一下小猫就能隐藏桌面图标，不移动文件 - [功能介绍和三张效果图](https://github.com/XIAOY20/Isle#readme)
 
