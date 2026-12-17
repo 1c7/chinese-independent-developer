@@ -42,6 +42,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 #### EveryInfra（万有引擎） - [GitHub](https://github.com/everyinfra)
 * :white_check_mark: [EveryInfra](https://everyinfra.com/zh)：面向开发者与 AI Agent 的公开数据 API 与托管 MCP 服务，单个 Key 接入 121 个平台（小红书、抖音、TikTok、Instagram、Amazon 等）888 项数据能力、17 个全网搜索工具和 52 种验证码识别，按次计费 - [接入文档](https://github.com/everyinfra/everyinfra-agent-plugins)
 
+#### Charlie W - [Github](https://github.com/charliewwdev)
+* :white_check_mark: [AI Panel](https://ai.dtok.io)：开源自部署的 Token 中转站系统（Go + React，MIT），一个兼容 OpenAI / Anthropic 的入口接自己的上游密钥，自定卖价，给每个客户发独立密钥、余额和账单，内置充值套餐与订单管理；一条命令 Docker 部署，也支持内网离线安装 - [在线演示](https://demo.ai.dtok.io) · [开源仓库](https://github.com/ai-dashboad/ai-panel)
+
 ### 2026 年 12 月 16 号添加
 
 #### Moordeck - [GitHub](https://github.com/moordeck)
