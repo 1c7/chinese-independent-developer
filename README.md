@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 17 号添加
 
+#### lockeforo - [GitHub](https://github.com/lockeforo)
+* :white_check_mark: [SendMailAs](https://sendmailas.byteloop.me/)：Gmail 网页版浏览器扩展，多个域名的来信转到同一个 Gmail 收件箱后，可在原会话里选择对应的域名地址回复，首个自定义发件地址免费 - [更多介绍](https://sendmailas.byteloop.me/zh/blog/cloudflare-routing-reply-from-gmail/)
+
 #### Foreverse - [GitHub](https://github.com/foreverse-app)
 * :white_check_mark: [Foreverse 新梦](https://foreverse.app)：原生安卓/iOS AI 小说分支续写与手机酒馆 App，导入 EPUB/TXT 可在不改原文的前提下开平行剧情分支，兼容 SillyTavern 角色卡/世界书/预设/正则，支持直连 60+ 模型供应商自带 API Key，无月费订阅 - [免费在线角色卡工具](https://foreverse.app/labs)
 
