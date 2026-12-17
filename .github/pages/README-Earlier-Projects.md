@@ -6,6 +6,66 @@
 
 ---
 
+### 2026 年 7 月 8 号添加
+
+#### fanbidog - [Github](https://github.com/fanbidog)
+* :white_check_mark: [OkkMax](https://www.okkmax.com/)：AI API 中转站评测与监测工具，聚合模型纯度、在线率、延迟、价格、用户点评和福利活动 - [更多介绍](https://github.com/fanbidog/okkmax-web)
+
+#### zhouwan9001
+* :white_check_mark: [MusicAura AI](https://musicaura.ai)：AI 音乐生成器，把情绪、场景、歌词或文字提示变成原创歌曲和背景音乐，支持试听和下载
+
+#### alexyuetmout - [Github](https://github.com/alexyuetmout)
+* :white_check_mark: [CraftMusic AI](https://craftmusic.ai/)：AI 音乐和歌词生成器，从提示词、歌词想法或项目需求生成歌曲与纯音乐，支持风格控制、草稿比较和下载
+
+#### andytu8866(深圳) - Github
+* :white_check_mark: [BGChanger - AI 视频背景移除与换脸](https://bgchanger.video)：在浏览器中一键替换或移除视频背景，支持高精度 AI 换脸与基础视频剪辑，无需安装客户端与绿幕
+
+#### axuan(广州)
+* :white_check_mark: [PicText - 图片文字编辑器](https://imagetexteditor.net/)：AI 驱动的图片文本编辑器，检测并替换照片、截图和产品图中的文本，同时保留原始布局和字体
+* :white_check_mark: [Musefy - AI 音乐制作](https://music-generator.net)：将提示词转化为 AI 歌曲、歌词和背景音乐
+
+#### xbaicai0
+* :white_check_mark: [Seedance 2.5](https://seedance25ai.im)：字节跳动推出的 AI 视频生成器，输入提示词生成原生 4K 画质、时长达 30 秒的视频，支持最多 50 个参考输入，免费使用
+
+### 2026 年 7 月 7 号添加
+
+#### xianyu110 - [Github](https://github.com/xianyu110)
+* :white_check_mark: [Gptimage2](https://gptimage2.asia/)：AI 图片生成工具
+
+### 2026 年 7 月 6 号添加
+
+#### 萝卜(杭州) - [WheelPage](https://wheelpage.com/)
+* :white_check_mark: [抛骰子](https://wheelpage.com/dice-roller/)：3D 抛骰子网站，支持多种类型骰子
+
+#### SignalTo Team
+* :white_check_mark: [SignalTo](https://signalto.io/)：TradingView webhook 提醒转发工具，将策略警报自动发送到 Telegram、Discord 和飞书，支持自动重试、投递日志和去重
+
+#### xianyu110 - [Github](https://github.com/xianyu110)
+* :white_check_mark: [Image Prompt Generator](https://image-prompt-generator.com/)：免费 AI 图像提示词生成器和提示词库，支持多模型筛选和提示词生成 - [更多介绍](https://github.com/xianyu110/image-prompt-generator)
+
+#### xianyu110 - [Github](https://github.com/xianyu110)
+* :white_check_mark: [GrokTask](https://trygroktask.asia/)：基于 Grok AI 的智能任务自动化平台，支持定时任务、AI 自动执行、信息收集与分析
+
+#### zxcHolmes - [Github](https://github.com/zxcHolmes)
+* :white_check_mark: [HN 每日精选](https://pageslabs.com/zh)：每日更新 Hacker News 热门话题和讨论，支持多语言
+
+#### Felix - [Github](https://github.com/greek-zzf)
+* :white_check_mark: [Passport Size Photo](https://passportsizephoto.net)：证件照制作工具，上传照片后选择国家/证件预设，预览尺寸、背景和人脸裁剪，下载数字文件或 4x6 打印排版
+
+### 2026 年 7 月 5 号添加
+
+#### Ian(海外)
+* :white_check_mark: [IELTS Writing Checker](https://ieltswritingchecker.org/)：雅思作文批改和辅导
+
+#### my19940202(上海) - [Github](https://github.com/my19940202)
+* :white_check_mark: [黄油单词](https://waiyuka.cc)：背单词工具，免费，每张单词卡配有 AI 插图、单词发音和例句朗读，支持西班牙语、法语、德语、日语
+  
+
+### 2026 年 7 月 4 号添加
+
+#### Felix - [Github](https://github.com/greek-zzf)
+* :white_check_mark: [Loomet](https://loomet.app/)：网页端串珠图案制作工具，支持图片导入、精准珠子用量统计、真实珠子预览、手机端 Build Mode 和 PDF 导出
+
 ### 2026 年 7 月 3 号添加
 
 #### zxcHolmes - [Github](https://github.com/zxcHolmes)
