@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 17 号添加
 
+#### Foreverse - [GitHub](https://github.com/foreverse-app)
+* :white_check_mark: [Foreverse 新梦](https://foreverse.app)：原生安卓/iOS AI 小说分支续写与手机酒馆 App，导入 EPUB/TXT 可在不改原文的前提下开平行剧情分支，兼容 SillyTavern 角色卡/世界书/预设/正则，支持直连 60+ 模型供应商自带 API Key，无月费订阅 - [免费在线角色卡工具](https://foreverse.app/labs)
+
 #### TranslatorMax - [GitHub](https://github.com/mymark21)
 * :white_check_mark: [Translator Max](https://translatormax.com)：AI 文档翻译工具，支持 PDF、Markdown 与 TXT 文件翻译，覆盖 65+ 语言与 500+ 专业译者，保留原始排版，免费版可直接使用
 
