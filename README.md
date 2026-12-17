@@ -32,6 +32,20 @@
 
 ### 2026 年 12 月 17 号添加
 
+#### vuuihc - [GitHub](https://github.com/vuuihc)
+* :white_check_mark: [CleanIP.cc](https://cleanip.cc)：浏览器出口 IP 风险与 ASN 自查工具（Chrome 扩展 + 网页），扩展弹窗只测浏览器这一侧（出口 IP 默认打码、网络类型、ASN 与所属组织、声誉或时区一致性，以及面向 AI 编程/支付等服务的规则型提示分），权限仅 storage 和 cleanip.cc；官网另提供可选免费深审，含完整 WebRTC ICE 检查与「浏览器 vs 终端」双列对照（该对照在官网深审内，不在扩展弹窗里）（免费） - [Chrome 扩展](https://chromewebstore.google.com/detail/fbekddlhpdfaplibaipjaekajkdlkhgi)
+
+#### Sven Shi - [GitHub](https://github.com/SvenShii)
+* :white_check_mark: [猛男相册](https://apps.apple.com/cn/app/id6821314693?pt=127615569&ct=mr1219-1c7&mt=8)：手机选片工具，从一组相似照片中自动挑一张、裁好构图发朋友圈，不加滤镜；原片默认保留，可按需清理；内置示例免费，处理自己的照片需订阅或买断 - [更多介绍](https://machoroll-otters.sageoriole16.chatgpt.site/?lang=zh)
+
+#### Himi - [GitHub](https://github.com/HIMISGOOD)
+* :white_check_mark: [三分熟字幕](https://chromewebstore.google.com/detail/ialajinbcabkjompgcbedlbbaknbfjki?hl=zh-CN)：外语听力练习插件，看 YouTube 时只模糊译文，先听原声，没听懂再悬停核对；也能用 B 站已有字幕练听力
+
+#### Hou Weijun - [GitHub](https://github.com/aaomino233-cmd)
+* :white_check_mark: [Audio Reverser](https://www.audio-reverser.com/)：浏览器本地音频倒放工具，文件不上传，打开网页就能倒放播放
+* :white_check_mark: [Dream Interpreter](https://www.dream-interpreter.app/)：AI 梦境解读工具，根据你写下的梦境做象征性反思，不预测未来、也不做诊断
+* :white_check_mark: [Free Psychic Reading](https://www.free-psychic-reading.app/)：自助三张塔罗解读工具，分别看现状、盲点和下一步，不是真人占卜或健康服务
+
 #### lockeforo - [GitHub](https://github.com/lockeforo)
 * :white_check_mark: [SendMailAs](https://sendmailas.byteloop.me/)：Gmail 网页版浏览器扩展，多个域名的来信转到同一个 Gmail 收件箱后，可在原会话里选择对应的域名地址回复，首个自定义发件地址免费 - [更多介绍](https://sendmailas.byteloop.me/zh/blog/cloudflare-routing-reply-from-gmail/)
 
