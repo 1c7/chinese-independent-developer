@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 17 号添加
 
+#### yuzhang-zhong - [GitHub](https://github.com/yuzhang-zhong)
+* :white_check_mark: [AnyApp to Personal Agents](https://yuzhang-zhong.github.io/AnyAPP-to-PersonalAgents/zh/)：开源 MIT Agent Skill，给 Claude Code、Codex、Hermes Agent、OpenClaw 等宿主安装，把 30 个中美常用 App 的工作流改造成个人 Agent 可复用的 Skill，只用公开来源和用户自己的文件，不替用户登录、发布、发送、付款或预订，附 Python 3.9+ 标准库 CLI - [开源仓库](https://github.com/yuzhang-zhong/AnyAPP-to-PersonalAgents)
+
 #### Gold VM Manager - [GitHub](https://github.com/wbw20000)
 * :white_check_mark: [Gold VM Manager](https://goldvmmanager.com)：把 Claude Code / Codex 等 AI 编码 agent 跑进隔离 Debian/macOS 虚拟机——一台 Apple Silicon Mac 或 Windows 机器多开互不串扰，带专用代理出口围栏；免费底座，$29 买断小 C Sub-Agent 编排 - [开源仓库](https://github.com/wbw20000/gold-vm-manager)
 
