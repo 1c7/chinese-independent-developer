@@ -18,6 +18,18 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 17 号添加
 
+#### 钟智强 - [Github](https://github.com/ctkqiang), [博客](https://ctkqiang.xin)
+* :white_check_mark: [NezhaVault 哪吒密库](https://github.com/ctkqiang/NezhaVault)：自托管、零 GUI 的密钥管理引擎，AArch64 汇编核心直接调用 Darwin 系统调用，内置 SM3 / HMAC-SM3 / PBKDF2 / AES-256-GCM，经 Unix 套接字原始二进制帧协议通信且无需 SDK，支持密钥版本化、能力密钥与回复前持久化哈希链审计
+* :white_check_mark: [乾坤圈 QianKunQuan](https://github.com/ctkqiang/QianKunQuan)：面向红队的侦察作战平台，集成高并发端口扫描、服务与版本识别、CNVD 与 1,000+ CVE 指纹关联、Web 侦察、子域名枚举与攻击路径推荐，支持一键全量侦察与红队报告输出 — Go 单文件
+* :white_check_mark: [capybara](https://github.com/NezhaCyber/capybara)：轻量本地容器运行时宿主，在 Apple Silicon macOS 上用 AArch64 汇编实现宿主控制器、kqueue 代理、CLI 与客户机 init，经 Unix 套接字代理 dockerd，同时提供 Linux / Termux / Windows 的零依赖 C11 实现
+* :white_check_mark: [warden](https://github.com/ctkqiang/warden)：本地优先的蓝队 IOC 工作台，单个静态 Go 二进制内置嵌入式 SQLite 威胁情报语料库、Web 仪表盘与被动 OSINT 采集器，支持多源 IOC 去重关联、STIX 2.1 导出与中英双语界面
+* :white_check_mark: [nezha_cyber_bounty_mcp](https://github.com/ctkqiang/nezha_cyber_bounty_mcp)：面向补天、CNVD、腾讯 TSRC、小米 MiSRC 等 33 家国内漏洞赏金平台的纯 Ruby MCP 服务端，44 个工具涵盖授权登记、范围守卫、BAN=DDoS 拦截、AES-256-GCM 加密保险库、技能驱动测试计划、中文漏洞报告七道门校验与浏览器扩展自动填表提交
+* :white_check_mark: [Vexora](https://github.com/ctkqiang/Vexora)：面向授权安全测试的模块化侦察控制台与 MCP 服务端，内置 84 个被动侦察、主动探测、TLS/DNS、威胁情报富化与平台专项模块，提供 Metasploit 风格交互终端、MITRE ATT&CK 映射与 JSON 日志输出 — 纯 Ruby 零运行时依赖
+* :white_check_mark: [nzhackeronemcp](https://github.com/ctkqiang/nzhackeronemcp)：本地 HackerOne REST API v1 MCP 服务端与漏洞赏金 CLI，纯 Ruby 零运行时依赖，覆盖 21 个 Hacker API 与 152 个 Customer API 接口，内置项目范围分析、报告起草与中文说明文档工作流，密钥与数据不经第三方中转
+* :white_check_mark: [spectre](https://github.com/ctkqiang/spectre)：离线优先的应急响应 OSINT 分诊 CLI，基于本地 SQLite 缓存对 IP、域名、URL、文件哈希、JA3 指纹与 CVE 做亚毫秒级研判，默认不联网、无需 API Key，可选 `--live` 查询 RDAP / 反向 DNS / ASN 并缓存结果
+* :white_check_mark: [nezha_cyber_firmware](https://github.com/NezhaCyber/nezha_cyber_firmware)：基于 Bruce Firmware 独立演进的 ESP32 / ESP32-S3 开源硬件安全固件分支，集成 Wi-Fi / BLE / RF / RFID / IR / Sub-GHz 工具、Wi-Fi 与 BLE 雷达、诊断日志、哪吒主题界面与默认简体中文 / 英文双语，适配 LilyGO T-Deck、M5StickC Plus 等开发板
+* :white_check_mark: [wifisec](https://github.com/ctkqiang/wifisec)：六边形架构的 Go 无线安全测试工具，帧注入交给 ESP8266 / ESP32 协处理器，宿主机在 macOS / Linux / Windows / Termux 免 root 运行，支持授权环境下的 PMKID 主动获取、EAPOL 握手包捕获与 Hashcat 22000/16800 离线导出
+
 #### Gold VM Manager - [GitHub](https://github.com/wbw20000)
 * :white_check_mark: [Gold VM Manager](https://goldvmmanager.com)：把 Claude Code / Codex 等 AI 编码 agent 跑进隔离 Debian/macOS 虚拟机——一台 Apple Silicon Mac 或 Windows 机器多开互不串扰，带专用代理出口围栏；免费底座，$29 买断小 C Sub-Agent 编排 - [开源仓库](https://github.com/wbw20000/gold-vm-manager)
 

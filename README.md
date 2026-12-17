@@ -32,6 +32,10 @@
 
 ### 2026 年 12 月 17 号添加
 
+#### 钟智强 - [Github](https://github.com/ctkqiang), [博客](https://ctkqiang.xin)
+* :white_check_mark: [PwnCamera](https://github.com/ctkqiang/PwnCamera)：面向 IP 摄像头（ONVIF / RTSP）的授权安全评估 App 与命令行工具，发现设备、验证凭据、枚举配置、提取 RTSP 流地址并录像抓拍，内置 466 条厂商知识库；Android APK 可直接安装，也提供 Windows / macOS / Linux 二进制与 MCP 服务端
+* :white_check_mark: [DeauthCtrl](https://github.com/ctkqiang/DeauthCtrl)：面向授权安全研究与无线协议实验的 Android 战术终端，6 大战场共 61 个战术模块，集成 LiteRT-LM 本地离线大模型、VpnService Wireshark 式逐包解析与 39 支队伍换装主题系统 — 纯 Kotlin，提供独立 APK 下载
+
 #### vuuihc - [GitHub](https://github.com/vuuihc)
 * :white_check_mark: [CleanIP.cc](https://cleanip.cc)：浏览器出口 IP 风险与 ASN 自查工具（Chrome 扩展 + 网页），扩展弹窗只测浏览器这一侧（出口 IP 默认打码、网络类型、ASN 与所属组织、声誉或时区一致性，以及面向 AI 编程/支付等服务的规则型提示分），权限仅 storage 和 cleanip.cc；官网另提供可选免费深审，含完整 WebRTC ICE 检查与「浏览器 vs 终端」双列对照（该对照在官网深审内，不在扩展弹窗里）（免费） - [Chrome 扩展](https://chromewebstore.google.com/detail/fbekddlhpdfaplibaipjaekajkdlkhgi)
 
