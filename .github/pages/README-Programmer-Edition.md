@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 17 号添加
 
+#### Gold VM Manager - [GitHub](https://github.com/wbw20000)
+* :white_check_mark: [Gold VM Manager](https://goldvmmanager.com)：把 Claude Code / Codex 等 AI 编码 agent 跑进隔离 Debian/macOS 虚拟机——一台 Apple Silicon Mac 或 Windows 机器多开互不串扰，带专用代理出口围栏；免费底座，$29 买断小 C Sub-Agent 编排 - [开源仓库](https://github.com/wbw20000/gold-vm-manager)
+
 #### Alex - [GitHub](https://github.com/alexechoi)
 * :white_check_mark: [Concord](https://getconcord.ai)：开源 MCP 服务器，让 Claude Code、Codex、Cursor、Gemini CLI 等 AI 编程 Agent 跨工具互发消息、在编辑前认领工作，并附带证据交接任务 - [开源仓库](https://github.com/Get-Concord-AI/concord-mcp)
 

@@ -47,9 +47,6 @@
 #### TranslatorMax - [GitHub](https://github.com/mymark21)
 * :white_check_mark: [Translator Max](https://translatormax.com)：AI 文档翻译工具，支持 PDF、Markdown 与 TXT 文件翻译，覆盖 65+ 语言与 500+ 专业译者，保留原始排版，免费版可直接使用
 
-#### Gold VM Manager - [GitHub](https://github.com/wbw20000)
-* :white_check_mark: [Gold VM Manager](https://goldvmmanager.com)：把 Claude Code / Codex 等 AI 编码 agent 跑进隔离 Debian/macOS 虚拟机——一台 Apple Silicon Mac 或 Windows 机器多开互不串扰，带专用代理出口围栏；免费底座，$29 买断小 C Sub-Agent 编排 - [开源仓库](https://github.com/wbw20000/gold-vm-manager)
-
 #### mirad - [GitHub](https://github.com/mirad-tech)
 * :white_check_mark: [Vellora](https://mirad-tech.github.io/vellora/)：开源原生 Markdown 编辑器，打开就是排版好的文档、直接在上面改，F6 一键切源码；默认不联网、无账号无统计，Windows/Linux/macOS 都能用，Windows 安装包约 17MB - [开源仓库](https://github.com/mirad-tech/vellora)
 
