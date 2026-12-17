@@ -2,6 +2,11 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 18 号添加
+
+#### Anoxia Liu (Shanghai) - [GitHub](https://github.com/bobkingdom)
+* :white_check_mark: [NFL Krillion](https://nflkrillion.net/)：每日七道 NFL 球员竞猜题，为每条线索猜一名球员，答案越冷门获得的码数越多，向 60 码目标推进；浏览器内免费游玩，支持英文与简体中文
+
 ### 2026 年 12 月 17 号添加
 
 #### Celery - [GitHub](https://github.com/celery-web)

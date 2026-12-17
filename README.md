@@ -30,10 +30,32 @@
 
 ## 项目列表
 
-### 2026 年 12 月 17 号添加
+### 2026 年 12 月 18 号添加
+
+#### Leslie - [GitHub](https://github.com/leslieeeth)
+* :white_check_mark: [incake](https://incake.app/)：Apple 芯片 Mac 上的开源个人记账软件，能把支付宝、微信支付和银行卡里的同一笔消费对上，按月查看现金和净资产变化（公开测试版） - [使用指南](https://guide.incake.app/)
+
+#### xiaofanfanethan0417-droid - [GitHub](https://github.com/xiaofanfanethan0417-droid)
+* :white_check_mark: [FFolioApply](https://ffolioapply.cn/)：设计求职工具，按岗位从整本 PDF 中推荐作品页并标注原页码，方便核对后连同简历一起导出（官网可体验样例，桌面版付费）
+
+#### isixe - [Github](https://github.com/isixe)
+* :white_check_mark: [PicNook 图角落](https://picnook.itea.dev/)：浏览器图片工具箱，13 大分类共 53 个工具，覆盖裁切、调色、动画制作与批量压缩，全部在浏览器本地处理
+* :white_check_mark: [VoiceNook 声角落](https://voicenook.itea.dev/)：浏览器音频工具箱，6 大分类共 22 个工具，覆盖剪辑、混缩、格式转换与变体生成，全部在浏览器本地处理
+* :white_check_mark: [VideoNook 视角落](https://videonook.itea.dev/)：浏览器视频工具箱，9 大分类共 21 个工具，覆盖剪辑、拼接、转码压缩与 AI 视频放大，全部在浏览器本地处理
 
 #### cao123-2024 - [GitHub](https://github.com/cao123-2024)
 * :white_check_mark: [FluentCopy](https://luminayun.cn/fluentcopy/)：更快的 Windows 文件传输工具，支持资源管理器拖放、进度可见、停止并回滚。Windows 10/11 x64 · MIT
+
+#### hawkhai - [GitHub](https://github.com/hawkhai)
+* :white_check_mark: [WordTap](https://wordtap.cn/)：把正在读的英文粘贴进来，点词查中文释义、听整句，再跟打一遍找出拼错的字母，免费使用，无需注册 - [更多介绍](https://github.com/hawkhai/wordtap.cn)
+
+#### BoringRank - [GitHub](https://github.com/boringrank)
+* :white_check_mark: [BoringRank](https://boringrank.com/zh)：出海独立站白帽外链管理工具，提供免登录免费外链验活（退登视角检查 HTTP 200、隐藏 noindex、真实 `<a>` 链接与 rel 属性）、910 个实测可用免费目录表（另含 98 个日韩西港台目录）及 Day 1/7/14/30 自动复查，绝不绕过验证码 - [免登录验链工具](https://boringrank.com/zh/backlink-check)
+
+#### Canoe - [GitHub](https://github.com/hiETsang)
+* :white_check_mark: [Wan-Animate](https://wan-animate.com/)：用参考视频里的动作驱动角色图片，或在保留原动作的同时替换视频主体，适合做角色动画和短片原型，生成前可查看积分报价
+
+### 2026 年 12 月 17 号添加
 
 #### qiuaoyang - [GitHub](https://github.com/qiuaoyang2655-png)
 * :white_check_mark: [Offline Micro-Tools](https://stunning-pixie-69caa5.netlify.app)：纯本地零依赖离线单文件 HTML 工具合集，包含 SheetForge（RFC-4180 CSV/TSV 清洗去重与透视）、Resume2Site（简历实时预览与 PDF）和 InvoiceForge（多币种发票与 PDF），内置中英双语切换，无后端零上传；Lite 版 MIT 开源免费，可选一次性买断 Pro 版（$9–$16） - [GitHub 开源](https://github.com/qiuaoyang2655-png/offline-micro-tools)

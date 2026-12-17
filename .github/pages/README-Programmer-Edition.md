@@ -16,10 +16,18 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
-### 2026 年 12 月 17 号添加
+### 2026 年 12 月 18 号添加
+
+#### yincongcyincong - [GitHub](https://github.com/yincongcyincong)
+* :white_check_mark: [VA](https://github.com/yincongcyincong/VA)：开源 3D 桌面伙伴，绑定 Codex、Claude Code 或 DeepSeek Harness 后，直接开口提问，AI 娘会读出回复、显示字幕，还能挥手、跳舞。支持 macOS 和 Windows - [下载](https://github.com/yincongcyincong/VA/releases/latest)
+
+#### Charlie W - [Github](https://github.com/charliewwdev)
+* :white_check_mark: [AI Panel](https://ai.dtok.io)：开源自部署的 Token 中转站系统（Go + React，MIT），一个兼容 OpenAI / Anthropic 的入口接自己的上游密钥，自定卖价，给每个客户发独立密钥、余额和账单，内置充值套餐与订单管理；一条命令 Docker 部署，也支持内网离线安装 - [在线演示](https://demo.ai.dtok.io) · [开源仓库](https://github.com/ai-dashboad/ai-panel)
 
 #### 刘小排 - [GitHub](https://github.com/liuxiaopai-ai)
 * :white_check_mark: [A7s Builder](https://builder.a7s.ai/zh/)：MIT 开源的 Cloudflare 原生 AI 产品全栈脚手架，基于 TanStack Start + Workers/D1/R2/Containers 与官方 `cf` CLI（无需 wrangler），把 `START.md` 发给 Codex、Orca、Claude Code 等编程智能体即可免 Docker 本地预览，内置 8 语、Waffo / Dodo / Stripe 支付、订阅/积分/买断与 A7s Analytics 增长闭环（代码免费开源，上线后的云资源、AI 模型与支付费用按第三方定价另计） - [开源仓库](https://github.com/A7s-AI/a7s-builder)
+
+### 2026 年 12 月 17 号添加
 
 #### 钟智强 - [Github](https://github.com/ctkqiang), [博客](https://ctkqiang.xin)
 * :white_check_mark: [NezhaVault 哪吒密库](https://github.com/ctkqiang/NezhaVault)：自托管、零 GUI 的密钥管理引擎，AArch64 汇编核心直接调用 Darwin 系统调用，内置 SM3 / HMAC-SM3 / PBKDF2 / AES-256-GCM，经 Unix 套接字原始二进制帧协议通信且无需 SDK，支持密钥版本化、能力密钥与回复前持久化哈希链审计
@@ -44,9 +52,6 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 #### EveryInfra（万有引擎） - [GitHub](https://github.com/everyinfra)
 * :white_check_mark: [EveryInfra](https://everyinfra.com/zh)：面向开发者与 AI Agent 的公开数据 API 与托管 MCP 服务，单个 Key 接入 121 个平台（小红书、抖音、TikTok、Instagram、Amazon 等）888 项数据能力、17 个全网搜索工具和 52 种验证码识别，按次计费 - [接入文档](https://github.com/everyinfra/everyinfra-agent-plugins)
-
-#### Charlie W - [Github](https://github.com/charliewwdev)
-* :white_check_mark: [AI Panel](https://ai.dtok.io)：开源自部署的 Token 中转站系统（Go + React，MIT），一个兼容 OpenAI / Anthropic 的入口接自己的上游密钥，自定卖价，给每个客户发独立密钥、余额和账单，内置充值套餐与订单管理；一条命令 Docker 部署，也支持内网离线安装 - [在线演示](https://demo.ai.dtok.io) · [开源仓库](https://github.com/ai-dashboad/ai-panel)
 
 ### 2026 年 12 月 16 号添加
 
