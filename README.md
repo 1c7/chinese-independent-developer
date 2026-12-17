@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 18 号添加
 
+#### michael0127 - [GitHub](https://github.com/michael0127)
+* :white_check_mark: [igtrackr](https://igtrackr.com)：Instagram 公开账号数据查看工具，输入用户名查看粉丝变化、近期关注、互动率和发帖时段，不需要 Instagram 密码；注册免费账号后每天 1 次账号分析，Pro 付费版 $12/月（英文界面）
+
 #### Leslie - [GitHub](https://github.com/leslieeeth)
 * :white_check_mark: [incake](https://incake.app/)：Apple 芯片 Mac 上的开源个人记账软件，能把支付宝、微信支付和银行卡里的同一笔消费对上，按月查看现金和净资产变化（公开测试版） - [使用指南](https://guide.incake.app/)
 
