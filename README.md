@@ -32,6 +32,20 @@
 
 ### 2026 年 12 月 17 号添加
 
+#### XIAOY20 - [GitHub](https://github.com/XIAOY20)
+* :white_check_mark: [岚屿 Isle](https://github.com/XIAOY20/Isle/releases/tag/v0.2.4-portable)：免费开源的 Windows 桌面美化工具，能给壁纸配一款可换皮肤的时钟，把常用应用放进液态玻璃快捷栏；点一下小猫就能隐藏桌面图标，不移动文件 - [功能介绍和三张效果图](https://github.com/XIAOY20/Isle#readme)
+
+#### FreeCompressJPG - [GitHub](https://github.com/hunqiulu)
+* :white_check_mark: [FreeCompressJPG](https://freecompressjpg.com/zh-cn)：图片压缩工具，输入目标大小（如 50KB）自动找出不超过该大小的最高画质，适合报名照、签证照等有大小限制的上传；支持 HEIC 转 JPG、PNG/GIF 压缩、视频转 GIF，浏览器本地处理不上传，免费无需注册
+
+#### 米9 - [GitHub](https://github.com/qgongsun315-arch)
+* :white_check_mark: [SKU Review](https://mi9-tools.deed.page/#sku)：供应商报价核对工具，按货号比对 Excel 和 CSV，标出重复报价、漏报和涨跌异常，保留原表行号供复核（在线示例，电脑离线版 29.90 元买断）
+* :white_check_mark: [出图台](https://mi9-tools.deed.page/#photo)：商品图批处理工具，一次最多处理 60 张静态图，可批量留边、加文字水印、按序号命名并打包下载（在线示例，电脑离线版 9.90 元买断）
+* :white_check_mark: [折一封生日信](https://mi9-tools.deed.page/#gift)：生日贺卡制作工具，把合照和祝福做成能拆信、点按吹蜡烛的 HTML 贺卡，也可导出 PNG 分享（在线示例，电脑离线版 9.90 元买断）
+
+#### Dot1226 - [GitHub](https://github.com/Dot1226)
+* :white_check_mark: [IAP Break-Even](https://dot1226.github.io/iap-break-even/)：面向产品和运营团队的订阅应用商业测算网站，输入投放预算、订阅价格和 AI 用量，估算还要准备多少资金、几个月能回本，免费免注册，可离线使用 - [互动案例](https://dot1226.github.io/iap-break-even/tokens/?lang=zh)
+
 #### vuuihc - [GitHub](https://github.com/vuuihc)
 * :white_check_mark: [CleanIP.cc](https://cleanip.cc)：浏览器出口 IP 风险与 ASN 自查工具（Chrome 扩展 + 网页），扩展弹窗只测浏览器这一侧（出口 IP 默认打码、网络类型、ASN 与所属组织、声誉或时区一致性，以及面向 AI 编程/支付等服务的规则型提示分），权限仅 storage 和 cleanip.cc；官网另提供可选免费深审，含完整 WebRTC ICE 检查与「浏览器 vs 终端」双列对照（该对照在官网深审内，不在扩展弹窗里）（免费） - [Chrome 扩展](https://chromewebstore.google.com/detail/fbekddlhpdfaplibaipjaekajkdlkhgi)
 
