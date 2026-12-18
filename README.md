@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 18 号添加
 
+#### pkuhanchao-lgtm - [Github](https://github.com/pkuhanchao-lgtm)
+* :white_check_mark: [人生窗口期](https://pkuhanchao-lgtm.github.io/LifeWindows/)：人生选择查询工具，按年龄和近况从 108 个窗口中找出三件可以先试的事，支持离线阅读和本地日记 - [更多介绍](https://github.com/pkuhanchao-lgtm/LifeWindows)
+
 #### Mason Lowe - [Github](https://github.com/lmxjw3)
 * :white_check_mark: [TextBench](https://textbench.net/)：无需登录的免费在线文本工具箱，可去除多余换行、检测并清除隐形字符，生成上标和下标等功能
 * :white_check_mark: [GradeCalculator.study](https://gradecalculator.study/)：面向美国学生的在线成绩计算器，输入作业、测验和考试的分数及权重，即可算出当前课程成绩
