@@ -18,6 +18,12 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 18 号添加
 
+#### VelVet8418 - [GitHub](https://github.com/VelVet8418)
+* :white_check_mark: [cite-or-die](https://github.com/VelVet8418/cite-or-die)：开源 Claude Code 调研插件，生成报告和逐条核查引用的账本，按编号查看原文摘录和删改理由，支持 Python 离线查看示例 - [在线试判](https://velvet8418.github.io/cite-or-die/)
+
+#### amlun(北京) - [Github](https://github.com/amlun), [博客](https://www.amlun.com)
+* :white_check_mark: [AgentLens](https://agentlens.amlun.com)：开源的 macOS 本地会话查看器，按项目浏览 Codex、Claude Code 和 Cursor 的会话，可搜索消息、命令和文件路径，并查看 Token 用量和估算费用 - [更多介绍](https://github.com/amlun/agentlens)
+
 #### yincongcyincong - [GitHub](https://github.com/yincongcyincong)
 * :white_check_mark: [VA](https://github.com/yincongcyincong/VA)：开源 3D 桌面伙伴，绑定 Codex、Claude Code 或 DeepSeek Harness 后，直接开口提问，AI 娘会读出回复、显示字幕，还能挥手、跳舞。支持 macOS 和 Windows - [下载](https://github.com/yincongcyincong/VA/releases/latest)
 

@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 18 号添加
 
+#### itqzw - [GitHub](https://github.com/itqzw)
+* :white_check_mark: [萌鱼奇遇记](https://mengyu-qiyuji.tuftedode8.chatgpt.site/)：微信单机休闲小游戏，划线护送小鱼，把游过的轨迹连成明信片，还能解每日水道谜题，布置自己的水族馆（免费，含广告）
+
 #### Anoxia Liu (Shanghai) - [GitHub](https://github.com/bobkingdom)
 * :white_check_mark: [NFL Krillion](https://nflkrillion.net/)：每日七道 NFL 球员竞猜题，为每条线索猜一名球员，答案越冷门获得的码数越多，向 60 码目标推进；浏览器内免费游玩，支持英文与简体中文
 

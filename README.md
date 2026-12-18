@@ -32,6 +32,23 @@
 
 ### 2026 年 12 月 18 号添加
 
+#### Mason Lowe - [Github](https://github.com/lmxjw3)
+* :white_check_mark: [TextBench](https://textbench.net/)：无需登录的免费在线文本工具箱，可去除多余换行、检测并清除隐形字符，生成上标和下标等功能
+* :white_check_mark: [GradeCalculator.study](https://gradecalculator.study/)：面向美国学生的在线成绩计算器，输入作业、测验和考试的分数及权重，即可算出当前课程成绩
+* :white_check_mark: [BreezyWheel](https://yesornowheel.fun/)：打开网页就能转的随机转盘，可以在 Yes 和 No 之间随机选一个，也可以填入自己的选项并保存转盘，适合抽签、选活动或做日常决定
+
+#### amlun(北京) - [Github](https://github.com/amlun), [博客](https://www.amlun.com)
+* :white_check_mark: [Sweep](https://sweep.amlun.com)：开源的 macOS 清理与空间整理工具，扫描只读，结果默认不勾选，确认后才移入废纸篓 - [更多介绍](https://github.com/amlun/sweep)
+
+#### hywh0y0ung-debug - [GitHub](https://github.com/hywh0y0ung-debug)
+* :white_check_mark: [风口雷达](https://radar.huy4ng.com)：每天早上扫描最近 24 小时新出现的副业风口与独立站选品热点，每条机会标注真实触发日期、做四层深挖并给出 7 天执行 SOP；30 天后公开复盘对账，命中和窗口关闭都公开，不藏结果。已连发 43 期、750 条机会，免费订阅周报
+
+#### John - [GitHub](https://github.com/jhonhsk7-droid)
+* :white_check_mark: [Lovevoice](https://lovevoice.ai/)：浏览器文字转语音工作台，粘贴脚本或上传文本文件即可生成配音，提供约 300 种语音、70+ 种语言，可调语速和音调，支持导出 MP3，访客可试听短样本，无需订阅
+
+#### andywang201212-design - [GitHub](https://github.com/andywang201212-design)
+* :white_check_mark: [Nano Banana 3](https://nanobanana3-ai.org/)：在线 AI 图片生成与编辑工具，支持文生图和上传照片按文字指令修改，可选多种画幅比例并一次生成多张效果
+
 #### michael0127 - [GitHub](https://github.com/michael0127)
 * :white_check_mark: [igtrackr](https://igtrackr.com)：Instagram 公开账号数据查看工具，输入用户名查看粉丝变化、近期关注、互动率和发帖时段，不需要 Instagram 密码；注册免费账号后每天 1 次账号分析，Pro 付费版 $12/月（英文界面）
 
