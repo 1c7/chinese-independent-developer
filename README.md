@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 18 号添加
 
+#### Horace - [Github](https://github.com/horace68)
+* :white_check_mark: [FreeVideoGenerator](https://freevideogenerator.app/zh)：浏览器端多模型 AI 短视频生成工作台，汇总 Seedance 2.5/2.0、Veo 3.1、Sora 2、Wan 3.0、Kling 3.0 等 36 条视频模型路线，提供永久不过期的一次性积分包（$4.90 试水包起，免订阅绑定），失败任务自动退还积分、导出 MP4 不加平台可见水印，并支持 Remote MCP 接入
+
 #### jeffliu05042 - [Github](https://github.com/jeffliu05042)
 * :white_check_mark: [Dashboard Graph 周表试算器](https://jeffliu05042.github.io/research-chart-lab/?src=github&via=1c7)：期货研究画图工具，从 Excel 粘贴两周的库存、现货价和期货价，联动查看库存与基差两张图，免注册，可下载单文件离线用 - [更多介绍](https://github.com/jeffliu05042/research-chart-lab)
 
