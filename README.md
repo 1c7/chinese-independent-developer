@@ -30,6 +30,13 @@
 
 ## 项目列表
 
+### 2026 年 12 月 19 号添加
+
+#### 吉训学 - [GitHub](https://github.com/jixunxue)
+* :white_check_mark: [天空云短链](https://06t.cn/)：免费无广告的短链与二维码工具，长链接一键缩成 6 位短链，可自定义后缀、设访问密码，带点击统计和批量二维码，另有 50 个免登录在线小工具
+* :white_check_mark: [06t 在线小工具](https://06t.cn/tools)：50 个打开就能用的网页工具，二维码生成与识别、Base64 与 URL 编解码、时间戳转换、JSON 格式化、MD5/SHA 哈希、图片压缩等，全部本地计算不上传数据
+
+
 ### 2026 年 12 月 18 号添加
 
 #### jeffliu05042 - [Github](https://github.com/jeffliu05042)
