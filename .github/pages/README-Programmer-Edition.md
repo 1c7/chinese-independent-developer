@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 18 号添加
 
+#### fly20160817 - [GitHub](https://github.com/fly20160817)
+* :white_check_mark: [译回 · Xcode 占位符检查](https://stringreturn-check.chalkyjuniper128.chatgpt.site/)：iOS 本地化检查工具，粘贴原文和译文，按参数编号核对类型、命名标记和换行，单条检查免费，在浏览器本地处理
+
 #### VelVet8418 - [GitHub](https://github.com/VelVet8418)
 * :white_check_mark: [cite-or-die](https://github.com/VelVet8418/cite-or-die)：开源 Claude Code 调研插件，生成报告和逐条核查引用的账本，按编号查看原文摘录和删改理由，支持 Python 离线查看示例 - [在线试判](https://velvet8418.github.io/cite-or-die/)
 

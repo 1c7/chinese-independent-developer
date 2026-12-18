@@ -32,6 +32,21 @@
 
 ### 2026 年 12 月 18 号添加
 
+#### jeffliu05042 - [Github](https://github.com/jeffliu05042)
+* :white_check_mark: [Dashboard Graph 周表试算器](https://jeffliu05042.github.io/research-chart-lab/?src=github&via=1c7)：期货研究画图工具，从 Excel 粘贴两周的库存、现货价和期货价，联动查看库存与基差两张图，免注册，可下载单文件离线用 - [更多介绍](https://github.com/jeffliu05042/research-chart-lab)
+
+#### 0xErnest - [Github](https://github.com/0xErnest)
+* :white_check_mark: [订阅瞄](https://submiao.com/)：ChatGPT 和 Claude 代充商家比价站，按八项公开资料核对各家官网的标价、退款、质保、交付方式、到账时效和客服，另查域名注册日和每 6 小时一次的可达性探测，买家点评需附已完成订单截图
+
+#### baicaofa - [GitHub](https://github.com/baicaofa)
+* :white_check_mark: [Keybr 单词打字练习](https://www.keybr.com.cn/)：在电脑上边打字边背四六级、考研单词，跟打后默写筛错词，免费免注册打开就能练
+
+#### Peng Li - [GitHub](https://github.com/lipengxs)
+* :white_check_mark: [Name in Tune](https://nameintune.com/)：个性化英文歌曲赠礼网站，输入名字、纪念场合和共同回忆，先审核编辑歌词再生成录音，支持 MP3/WAV 下载和私人礼物页；完整歌曲为一次性付费套餐，9 美元起
+
+#### RowReceipt - [GitHub](https://github.com/a88132100)
+* :white_check_mark: [裝盒日](https://a88132100.github.io/RowReceipt/boxday/)：甜点工作室备货工具，按取货日合并各款礼盒的饼干用量，扣掉已备量后列出每种口味还差几块，免登录本地试算 - [更多介绍](https://portaly.cc/wunbai__0407)
+
 #### pkuhanchao-lgtm - [Github](https://github.com/pkuhanchao-lgtm)
 * :white_check_mark: [人生窗口期](https://pkuhanchao-lgtm.github.io/LifeWindows/)：人生选择查询工具，按年龄和近况从 108 个窗口中找出三件可以先试的事，支持离线阅读和本地日记 - [更多介绍](https://github.com/pkuhanchao-lgtm/LifeWindows)
 
