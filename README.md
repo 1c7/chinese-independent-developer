@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 19 号添加
 
+#### Nuco - [GitHub](https://github.com/Nuco1231231321)
+* :white_check_mark: [YT to Text](https://yttotext.com/zh)：YouTube 字幕与逐字稿提取工具，支持单视频、Shorts、整条播放列表与 `@handle` 频道批量提取，网页端提供最长 180 分钟无字幕 AI 语音转写，可导出 TXT/SRT/VTT/Markdown/CSV/JSON 及适配 NotebookLM 的合并文档，并提供 REST API、Chrome 扩展与远程托管 MCP 服务器；支持中英西日法意 6 种语言，免登录即可提取单条视频字幕
+
 #### makelifeasier - [GitHub](https://github.com/makelifeasier)
 * :white_check_mark: [超星学习通课件下载](https://makelifeasier.github.io/chaoxing-pdfdownloader-courseware/)：Chrome 和 Edge 扩展，最多 6 个课节并行扫描，跨章节预览 PDF、PPT，勾选后按类型打包，中途关页也能接着下
 * :white_check_mark: [Clash Kill Switch](https://makelifeasier.github.io/Clash-Kill-Switch-SuperPower/zh/)：Windows 11 上的 Clash Verge Rev 防直连工具，配套内核切换规则和全局保护时先断流再改路由，还能为指定应用核验出口 IP
