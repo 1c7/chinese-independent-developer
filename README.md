@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 19 号添加
 
+#### Nuco - [GitHub](https://github.com/Nuco1231231321)
+* :white_check_mark: [YT to Text](https://yttotext.com/zh)：YouTube 字幕与逐字稿提取工具，支持单视频、Shorts、整条播放列表与 `@handle` 频道批量提取，网页端提供最长 180 分钟无字幕 AI 语音转写，可导出 TXT/SRT/VTT/Markdown/CSV/JSON 及适配 NotebookLM 的合并文档，并提供 REST API、Chrome 扩展与远程托管 MCP 服务器；支持中英西日法意 6 种语言，免登录即可提取单条视频字幕
+
 #### 曦微 - [GitHub](https://github.com/Xiwei753)
 * :white_check_mark: [素笺写作](https://github.com/Xiwei753/xiezuoruanjian)：面向长篇创作的开源写作软件，正文以纯文本保存在本地，提供 HarmonyOS 与 Linux/Windows 桌面客户端，可组织项目、卷和章节 - [下载](https://github.com/Xiwei753/xiezuoruanjian/releases/latest)
 
