@@ -16,6 +16,11 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 19 号添加
+
+#### Adonis0123 - [GitHub](https://github.com/Adonis0123)
+* :white_check_mark: [sideby](https://github.com/Adonis0123/sideby)：AI 编程 CLI 多账号并行管理器，同时运行工作号、个人号和 API 账号（支持 Claude Code、Codex、Grok Build、pi、Antigravity），软链接共享 skills 与 hooks，内置本地 5h/7d 额度面板和 macOS 状态栏，纯本地不读凭据（MIT 开源） - [npm](https://www.npmjs.com/package/sideby)
+
 ### 2026 年 12 月 18 号添加
 
 #### leongaooo(北京) - [GitHub](https://github.com/leongaooo)

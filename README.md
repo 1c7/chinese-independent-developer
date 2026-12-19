@@ -32,16 +32,47 @@
 
 ### 2026 年 12 月 19 号添加
 
+#### panzidila - [GitHub](https://github.com/panzidila)
+* :white_check_mark: [拾卷](https://37lh1eyl9pp3lgf5qvv.traesite.cn/)：Windows 教师组卷工具，把旧试卷中的题目和配图存到本机，按知识点选题，分别导出学生卷和含解析的教师版
+
+#### nico - [Github](https://github.com/nico267)
+* :white_check_mark: [LyricVideoMaker](https://lyricvideomaker.app/)：在线歌词视频制作工具，上传歌曲或公开 Suno 链接，自动转录歌词后可调整逐行时间轴与字幕样式，导出歌词视频
+
+#### clzttt - [GitHub](https://github.com/clzttt)
+* :white_check_mark: [打字赢](https://dazi.win)：在线打字速度测试，中文按「字/分」计速，拼音练习不打声调也算对；另有英文、繁体中文和 60 多种编程语言词库，计时、名句、禅模式等多种模式，免费无需注册，基于 Monkeytype 中文化改造并开源 - [GitHub 开源](https://github.com/clzttt/dazi.win)
+
+#### Adonis0123 - [GitHub](https://github.com/Adonis0123)
+* :white_check_mark: [TypePilot](https://github.com/Adonis0123/typepilot)：按应用自动切换输入法的桌面工具，支持 Windows 11 与 macOS，无需浏览器扩展即可让 Chrome 地址栏用英文、网页用中文；Rust 原生双进程，后台常驻极轻且完全离线开源（GPL-3.0） - [下载最新版](https://github.com/Adonis0123/typepilot/releases)
+
+#### Avrinkong - [GitHub](https://github.com/Avrinkong)
+* :white_check_mark: [aiclip](https://clippingaifree.com/)：无需上传、免登录、无水印的浏览器本地长视频切片工具，自动识别音量峰值与画面切换点，拖拽重构 9:16 竖屏 Shorts/Reels/TikTok 短片并生成 FFmpeg 批量命令
+
+#### FurshawFu - [GitHub](https://github.com/FurshawFu)
+* :white_check_mark: [中学英语精读](https://englearndeep.cn/?src=directory)：用初中英语动画练精读、翻译、听写和朗读背诵，免登录可自测、看错因和完整练习《八百米》，完整片库按学年付费
+
 #### Nuco - [GitHub](https://github.com/Nuco1231231321)
 * :white_check_mark: [YT to Text](https://yttotext.com/zh)：YouTube 字幕与逐字稿提取工具，支持单视频、Shorts、整条播放列表与 `@handle` 频道批量提取，网页端提供最长 180 分钟无字幕 AI 语音转写，可导出 TXT/SRT/VTT/Markdown/CSV/JSON 及适配 NotebookLM 的合并文档，并提供 REST API、Chrome 扩展与远程托管 MCP 服务器；支持中英西日法意 6 种语言，免登录即可提取单条视频字幕
 
 #### 曦微 - [GitHub](https://github.com/Xiwei753)
 * :white_check_mark: [素笺写作](https://github.com/Xiwei753/xiezuoruanjian)：面向长篇创作的开源写作软件，正文以纯文本保存在本地，提供 HarmonyOS 与 Linux/Windows 桌面客户端，可组织项目、卷和章节 - [下载](https://github.com/Xiwei753/xiezuoruanjian/releases/latest)
 
+#### fsy1sfas - [GitHub](https://github.com/fsy1sfas)
+* :white_check_mark: [FrameMint](https://fsy1sfas.github.io/FrameMint/)：切片精灵帧对齐工具，自动按脚底/中心锚点把每张帧摆正，修掉走路动画的上下抖动，浏览器纯本地处理、免注册、零上传
+
 #### 轻舟效率工坊 - [GitHub](https://github.com/ylty1516)
 * :white_check_mark: [星耀年会 3D](https://jungal.live/lottery/)：离线 3D 球体年会大屏抽奖工具，支持 Excel/CSV 导入名单、防重复抽奖、3 套主题与 Web Audio 合成音效，30 人内免登录在线即用，支持中英切换 - [开源源码](https://github.com/ylty1516/xingyao-lottery-3d)
 * :white_check_mark: [票汇通](https://jungal.live/invoice/)：浏览器纯本地数电发票批量解析工具，零上传解析 PDF/OFD/XML 发票并导出带公式 Excel 报销汇总表，支持重复发票标红、规范重命名与 A4 二合一/四合一打印拼版 - [开源源码](https://github.com/ylty1516/piaohuitong-invoice-excel)
 * :white_check_mark: [极速离线办公箱](https://jungal.live/office/)：零上传的本地 PDF 与 Excel 批量处理工具箱，涵盖 PDF 合并拆分压缩中文水印，以及多表 Excel 合并、按列拆分和两表差异对账，打开即用不上传服务器 - [开源源码](https://github.com/ylty1516/local-office-toolbox)
+
+#### summerlx-me - [GitHub](https://github.com/summerlx-me)
+* :white_check_mark: [1cat 猫咪收藏馆](https://1cat.cat/)：翻看有立体景深的像素猫卡，沿世界地图探访 16 个有猫的地方，还能用自己的猫照片在本机制作手机壁纸，无需注册
+
+#### RowReceipt - [GitHub](https://github.com/a88132100)
+* :white_check_mark: [字卡便當](https://a88132100.github.io/RowReceipt/cuebento/)：动态字幕工具，把 SRT 或 WebVTT 做成透明 MOV 和单独的 WAV 音效，免费版可导出 3 句、最长 15 秒 - [更多介绍](https://github.com/a88132100/RowReceipt/tree/main/media/cuebento)
+* :white_check_mark: [開蓋快報](https://a88132100.github.io/RowReceipt/steam-pop/)：店铺公告制作工具，改几行字就能做售罄、店休或预购通知，用内置小笼包动画免费导出 5 秒 MP4 或一张 PNG - [更多介绍](https://github.com/a88132100/RowReceipt/tree/main/media/night-market)
+
+#### null-object-0000 - [Github](https://github.com/null-object-0000)
+* :white_check_mark: [定格厨房](https://kitchen.snewbie.site/)：把收藏的做菜视频和图文整理成菜谱的微信小程序，支持按食材重量换算用量、分步跟做、家庭共享和生成采购清单；官网可直接试用换算和计时工具 - [官网源码](https://github.com/null-object-0000/frame-kitchen-web)
 
 #### makelifeasier - [GitHub](https://github.com/makelifeasier)
 * :white_check_mark: [超星学习通课件下载](https://makelifeasier.github.io/chaoxing-pdfdownloader-courseware/)：Chrome 和 Edge 扩展，最多 6 个课节并行扫描，跨章节预览 PDF、PPT，勾选后按类型打包，中途关页也能接着下
@@ -3888,9 +3919,6 @@
 
 #### jaychouchannel - [Github](https://github.com/jaychouchannel)
 * :white_check_mark: [拼图编辑器 Puzzle Builder](https://github.com/jaychouchannel/Front-Pattern)：纯前端零依赖的可视化拼图低代码编辑器，在画布上拖拽矩形即可创建文本/图片/视频/按钮/卡片，支持多页面与按钮跳转、撤销重做、本地保存及一键导出可独立部署的 HTML 文件
-
-#### Avrinkong - [GitHub](https://github.com/Avrinkong)
-* :white_check_mark: [aiclip](https://clippingaifree.com/)：无需上传、免登录、无水印的浏览器本地长视频切片工具，自动识别音量峰值与画面切换点，拖拽重构 9:16 竖屏 Shorts/Reels/TikTok 短片并生成 FFmpeg 批量命令
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 
