@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 18 号添加
 
+#### Horace - [Github](https://github.com/horace68)
+* :white_check_mark: [FreeVideoGenerator](https://freevideogenerator.app/zh)：浏览器端多模型 AI 短视频生成工作台，汇总 Seedance 2.5/2.0、Veo 3.1、Sora 2、Wan 3.0、Kling 3.0 等 36 条视频模型路线，提供永久不过期的一次性积分包（$4.90 试水包起，免订阅绑定），失败任务自动退还积分、导出 MP4 不加平台可见水印，并支持 Remote MCP 接入
+
 #### liu-cn
 * :white_check_mark: [恰研工具](https://tools.qiayanai.com/zh/)：无需注册，在浏览器里给 PDF 加密码、把图片压到指定大小，或检查字幕时间是否重叠
 
