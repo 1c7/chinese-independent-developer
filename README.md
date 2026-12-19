@@ -127,6 +127,7 @@
 
 #### liu-cn - [GitHub](https://github.com/liu-cn)
 * :white_check_mark: [恰研工具](https://tools.qiayanai.com/zh/)：无需注册，在浏览器里给 PDF 加密码、把图片压到指定大小，或检查字幕时间是否重叠
+* :white_check_mark: [SayLater](https://saylater.qiayanai.com/)：iPhone 语音提醒工具，说一句话就能设置提醒，可选先振动，没响应时一分钟后响铃。需 iOS 26 或更高版本，暂未在中国大陆上架 - [App Store](https://apps.apple.com/app/id6845489688)
 
 #### jeffliu05042 - [Github](https://github.com/jeffliu05042)
 * :white_check_mark: [Dashboard Graph 周表试算器](https://jeffliu05042.github.io/research-chart-lab/?src=github&via=1c7)：期货研究画图工具，从 Excel 粘贴两周的库存、现货价和期货价，联动查看库存与基差两张图，免注册，可下载单文件离线用 - [更多介绍](https://github.com/jeffliu05042/research-chart-lab)
