@@ -32,11 +32,12 @@
 
 ### 2026 年 12 月 19 号添加
 
+#### nico - [Github](https://github.com/nico267)
+* :white_check_mark: [ForgeGUI](https://forgegui.co/)：给 Roblox 等游戏创作者的在线 AI 视觉设计工具，通过文字提示或参考图生成游戏缩略图、GUI/HUD 界面、图标和头像，可下载游戏素材
+* :white_check_mark: [LyricVideoMaker](https://lyricvideomaker.app/)：在线歌词视频制作工具，上传歌曲或公开 Suno 链接，自动转录歌词后可调整逐行时间轴与字幕样式，导出歌词视频
+
 #### panzidila - [GitHub](https://github.com/panzidila)
 * :white_check_mark: [拾卷](https://37lh1eyl9pp3lgf5qvv.traesite.cn/)：Windows 教师组卷工具，把旧试卷中的题目和配图存到本机，按知识点选题，分别导出学生卷和含解析的教师版
-
-#### nico - [Github](https://github.com/nico267)
-* :white_check_mark: [LyricVideoMaker](https://lyricvideomaker.app/)：在线歌词视频制作工具，上传歌曲或公开 Suno 链接，自动转录歌词后可调整逐行时间轴与字幕样式，导出歌词视频
 
 #### clzttt - [GitHub](https://github.com/clzttt)
 * :white_check_mark: [打字赢](https://dazi.win)：在线打字速度测试，中文按「字/分」计速，拼音练习不打声调也算对；另有英文、繁体中文和 60 多种编程语言词库，计时、名句、禅模式等多种模式，免费无需注册，基于 Monkeytype 中文化改造并开源 - [GitHub 开源](https://github.com/clzttt/dazi.win)
