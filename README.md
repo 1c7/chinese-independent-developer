@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 19 号添加
 
+#### 曦微 - [GitHub](https://github.com/Xiwei753)
+* :white_check_mark: [素笺写作](https://github.com/Xiwei753/xiezuoruanjian)：面向长篇创作的开源写作软件，正文以纯文本保存在本地，提供 HarmonyOS 与 Linux/Windows 桌面客户端，可组织项目、卷和章节 - [下载](https://github.com/Xiwei753/xiezuoruanjian/releases/latest)
+
 #### makelifeasier - [GitHub](https://github.com/makelifeasier)
 * :white_check_mark: [超星学习通课件下载](https://makelifeasier.github.io/chaoxing-pdfdownloader-courseware/)：Chrome 和 Edge 扩展，最多 6 个课节并行扫描，跨章节预览 PDF、PPT，勾选后按类型打包，中途关页也能接着下
 * :white_check_mark: [Clash Kill Switch](https://makelifeasier.github.io/Clash-Kill-Switch-SuperPower/zh/)：Windows 11 上的 Clash Verge Rev 防直连工具，配套内核切换规则和全局保护时先断流再改路由，还能为指定应用核验出口 IP
