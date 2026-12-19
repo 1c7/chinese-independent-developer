@@ -32,19 +32,57 @@
 
 ### 2026 年 12 月 19 号添加
 
+#### makelifeasier - [GitHub](https://github.com/makelifeasier)
+* :white_check_mark: [超星学习通课件下载](https://makelifeasier.github.io/chaoxing-pdfdownloader-courseware/)：Chrome 和 Edge 扩展，最多 6 个课节并行扫描，跨章节预览 PDF、PPT，勾选后按类型打包，中途关页也能接着下
+* :white_check_mark: [Clash Kill Switch](https://makelifeasier.github.io/Clash-Kill-Switch-SuperPower/zh/)：Windows 11 上的 Clash Verge Rev 防直连工具，配套内核切换规则和全局保护时先断流再改路由，还能为指定应用核验出口 IP
+* :white_check_mark: [兰大课表](https://makelifeasier.github.io/LZU-timetable-manager/)：兰州大学非官方 Android 12+ 桌面小组件，用学校统一身份认证导入课表，在桌面查看下节课的时间和教室，临时调课可只改当天
+
+#### Yuzhang - [Github](https://github.com/yuzhang-zhong)
+* :white_check_mark: [像素斑斑 Pixel Banban](https://github.com/yuzhang-zhong/banban-desktop-releases)：Windows 10/11 像素风三花猫桌宠，会沿屏幕底边散步、爬窗口、玩逗猫棒和毛线球，偶尔触发可选分支的小故事，免费下载安装
+
+#### Andy - [GitHub](https://github.com/weichen2049)
+* :white_check_mark: [Nano Banana 3](https://nanobanana-3.me/)：在线 AI 图像生成与照片编辑工具，输入文字描述即可生成图片，也可以上传照片并用文字说明想要的修改，生成前可选画幅比例、输出分辨率和图片数量
+
+#### yaogengzhu(武汉) - [Github](https://github.com/yaogengzhu)
+* :white_check_mark: [漫页AI](https://manye.cc)：在线小说转漫画工作台，粘贴正文或导入 TXT 自动拆镜，内置 366 款原创漫画画风，支持角色定妆、单页重绘与顺序 ZIP 导出 - [更多介绍](https://manye.cc/learn)
+
+#### Mereithhh - [Github](https://github.com/Mereithhh)
+* :white_check_mark: [ChipRank](https://chiprank.mereith.com/)：显卡、CPU 和手机性能天梯图，可按型号或显存规格搜索，支持 MCP 查询，免费登录后能同时对比 4 款 - [对比示例](https://chiprank.mereith.com/?compare=nvidia-geforce-rtx-4090,nvidia-geforce-rtx-5090)
+
+#### AYUAN - [GitHub](https://github.com/834392934-create)
+* :white_check_mark: [生日夜班车](https://birthday-nightbus.deed.page/)：把三段回忆写成三张谜题车票，免费生成题卡和生日信两张图，先发题，猜对再发信，另可预约付费代写
+
+#### wmpeng - [Github](https://github.com/wmpeng)
+* :white_check_mark: [Coding Plan](https://codingplan.fyi/)：一站对比国内外 AI 编程订阅套餐的价格、模型支持和使用额度，支持按模型和预算筛选，提供额度实测与套餐选购参考 - [开源项目](https://github.com/wmpeng/codingplan)
+
+#### 1056572031-boop - [Github](https://github.com/1056572031-boop)
+* :white_check_mark: [Skyrocket](https://skyrocket-downloads.pages.dev/)：Mac 桌面股价小窗，常驻屏幕一角看价格和分时，到了自己设的价就发系统通知，不连券商、不能下单，开源免费 - [更多介绍](https://github.com/1056572031-boop/StockFloat-TargetPrice-Releases)
+
+#### Nick - [GitHub](https://github.com/litao82122911-glitch)
+* :white_check_mark: [PSL Score Test](https://faceanalysis.io/tools/psl-score)：可选完整报告解释七个面部区域的 40 多项测量，在免费评分区间所用的几何指标之外还能看更多面部指标
+
+#### Poppin Cue 团队
+* :white_check_mark: [Poppin Cue](https://www.igrowth.cc/cue)：iPhone 语音笔记，每晚 9 点把当天的记录串成一封信，也能跨日期提问、回听原声；支持中文，转写和 AI 需同意云端处理；含 30 分钟免费录音，可选订阅（仅美、英、加、澳、新西兰和新加坡区） - [App Store](https://apps.apple.com/us/app/poppin-cue-ai-voice-notes/id6845627477?ppid=c1964a31-b156-4a99-a27e-bb7b340c1188&pt=129966164&ct=CueOrganic1217&mt=8)
+
+#### 一码成名 - [Github](https://github.com/26IMT)
+* :white_check_mark: [一码成名](https://ymacm.cn)：独立开发者产品上架与发现平台，免费上架、不收佣金，新上架送 7 天助推，按推荐榜、新品榜、高分榜和热度榜展示产品
+
+#### tony-sha - [GitHub](https://github.com/tony-sha)
+* :white_check_mark: [OpenDive](https://tony-sha.github.io/opendive/?lang=zh)：Mac 桌面 AI 助手，能按指令打开应用和网页，也能录下常用操作反复执行，遇到高风险动作会在目标位置等你确认。适用于 macOS 14 及以上的 Apple Silicon Mac - [更多介绍](https://github.com/tony-sha/opendive)
+
 #### 吉训学 - [GitHub](https://github.com/jixunxue)
 * :white_check_mark: [天空云短链](https://06t.cn/)：免费无广告的短链与二维码工具，长链接一键缩成 6 位短链，可自定义后缀、设访问密码，带点击统计和批量二维码，另有 50 个免登录在线小工具
 * :white_check_mark: [06t 在线小工具](https://06t.cn/tools)：50 个打开就能用的网页工具，二维码生成与识别、Base64 与 URL 编解码、时间戳转换、JSON 格式化、MD5/SHA 哈希、图片压缩等，全部本地计算不上传数据
 
 #### Jacky(上海) - [GitHub](https://github.com/wujieli0207)
-* :white_check_mark: [interval timer](https://intervalcue.com)：intervalcue.com 免费在线间歇计时器，支持语音动作提示、倒计时提示音、屏幕保持常亮和无需器材的 HIIT 训练生成器，无需注册，打开即用
+* :white_check_mark: [interval timer](https://intervalcue.com)：免费在线间歇计时器，支持语音动作提示、倒计时提示音、屏幕保持常亮和无需器材的 HIIT 训练生成器，无需注册，打开即用
 
 ### 2026 年 12 月 18 号添加
 
 #### Horace - [Github](https://github.com/horace68)
 * :white_check_mark: [FreeVideoGenerator](https://freevideogenerator.app/zh)：浏览器端多模型 AI 短视频生成工作台，汇总 Seedance 2.5/2.0、Veo 3.1、Sora 2、Wan 3.0、Kling 3.0 等 36 条视频模型路线，提供永久不过期的一次性积分包（$4.90 试水包起，免订阅绑定），失败任务自动退还积分、导出 MP4 不加平台可见水印，并支持 Remote MCP 接入
 
-#### liu-cn
+#### liu-cn - [GitHub](https://github.com/liu-cn)
 * :white_check_mark: [恰研工具](https://tools.qiayanai.com/zh/)：无需注册，在浏览器里给 PDF 加密码、把图片压到指定大小，或检查字幕时间是否重叠
 
 #### jeffliu05042 - [Github](https://github.com/jeffliu05042)
@@ -202,7 +240,7 @@
 * :white_check_mark: [好AI导演](https://haoaicenter.com/)：Windows 短视频制作工具，导入朗读音频后按节奏拆分镜头，先看各镜头首帧和制作报价，再决定是否生成。标准版 39 元/月
 
 #### mark-timeless - [GitHub](https://github.com/mark-timeless)
-* :white_check_mark: [PredictScope](https://predictscope.app/)：在地球上点选城市，免登录查看 AI 榜单、央行决议等事件的预测概率和相关新闻，注册后可设置概率变动提醒
+* :white_check_mark: [PredictScope](https://predictscope.app/)：用 AI 研报读懂 Polymarket 和 Kalshi 事件的结算规则和正反证据，在「聪明钱」里查看 Polymarket 的大额交易和钱包持仓，登录后可关注事件并接收变动提醒
 
 #### iiwish - [GitHub](https://github.com/iiwish)
 * :white_check_mark: [SoloConvert](https://soloconvert.com/zh)：把 iPhone 的 HEIC 转成 JPG、从视频里提取 MP3、把图片压到 100 KB 以内，打开网页就能做，文件在自己电脑上处理、不上传，免注册，每天免费 5 次
@@ -796,6 +834,7 @@
 
 #### 海拔供应链团队 - [Github](https://github.com/KJAI123)
 * :white_check_mark: [众筹发货成本计算器](https://hbgsc.com/guides/kickstarter-us-fulfillment/)：给准备向美国支持者发货的众筹团队用，同一批订单下输入两条路线的固定费用、每单费用和可发单量，比较中国直发与美国仓派送的总成本和每单均摊，打开网页免费试算、无需注册
+* :white_check_mark: [众筹首批交仓对账工具](https://hbgsc.com/guides/kickstarter-first-batch-check/#reconcile-first-batch)：给 Kickstarter 实物项目做发货对账，填入同一时点的六个订单数，算出待放行、待拣配、待承运商接收和暂缓各有几单，无需上传订单明细
 
 ### 2026 年 12 月 4 号添加
 

@@ -2,6 +2,17 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 19 号添加
+
+#### Yuzhang - [Github](https://github.com/yuzhang-zhong)
+* :white_check_mark: [薯条建筑师 FriesCraft](https://yuzhang-zhong.github.io/mcd-fries-architect/)：浏览器 3D 物理堆叠小游戏，用薯条搭塔并在风里稳住 5 秒，Three.js + cannon-es，免安装免构建，开源 MIT - [源码](https://github.com/yuzhang-zhong/mcd-fries-architect)
+
+#### 卷死得了工作室 - [GitHub](https://github.com/Ryeblablabla)
+* :clock8: [口袋精灵·Click](https://koudaiclick.com/)：像素抓宠放置页游，手机和电脑均可游客试玩；支持画中画的电脑浏览器里能直接拖球抓宠，关页后有时长上限的离线巡游；免费删档内测，结束清档，正式开放重新开始，AI 辅助开发
+
+#### Anoxia Liu (Shanghai) - [GitHub](https://github.com/bobkingdom)
+* :white_check_mark: [NBA Krillion](https://nbakrillion.org/)：每日七道 NBA 球员竞猜题，为每条线索猜一名球员，答案越冷门得分越高，七次机会内争取拿到 12 分；浏览器内免费游玩，支持英文与简体中文，无需注册
+
 ### 2026 年 12 月 18 号添加
 
 #### itqzw - [GitHub](https://github.com/itqzw)
