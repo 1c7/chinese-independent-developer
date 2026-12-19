@@ -18,8 +18,8 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 20 号添加
 
-#### aether-quill05 - [GitHub](https://github.com/aether-quill05)
-* :white_check_mark: [TokenBigKing](https://tokenbigking.com)：AI 接口中转站比价，搜模型名就能找 GPT/Claude/Gemini/DeepSeek 等接口哪家便宜，收录 4417 家商家、28212 个模型、256404 条真实去重报价，每 6 小时自动采集更新，方便找接口、比价格 - [数据仓库](https://github.com/aether-quill05/tokenbigking-prices)
+#### weiyuan zhou - [GitHub](https://github.com/zhouweiyuan51-spec)
+* :white_check_mark: [KitKoi](https://kitkoi.com/)：面向 Claude Code、Codex 和 Cursor 的创意技能库，可先预览成品，再按指南安装技能，用于制作网站、演示文稿、图形和视频脚本，免费技能提供 ZIP 下载
 
 ### 2026 年 12 月 19 号添加
 
