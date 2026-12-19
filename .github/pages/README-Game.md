@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 19 号添加
 
+#### iCodeWoods - [GitHub](https://github.com/iCodeWoodsGames)
+* :white_check_mark: [三国·天下弈](https://zh.y8.com/games/three_kingdoms_grand_stratagem)：浏览器里玩的三国大战略游戏，在 Y8 上玩，国内可以打开；36 城九州沙盘、74 位名将、5 个史实剧本，城池内政加亲手指挥的实时会战和武将单挑；免费、含广告、无需注册，中英双语，请用电脑浏览器打开；武将立绘由 AI 生成，代码和文字由 AI 辅助编写
+
 #### Yuzhang - [Github](https://github.com/yuzhang-zhong)
 * :white_check_mark: [薯条建筑师 FriesCraft](https://yuzhang-zhong.github.io/mcd-fries-architect/)：浏览器 3D 物理堆叠小游戏，用薯条搭塔并在风里稳住 5 秒，Three.js + cannon-es，免安装免构建，开源 MIT - [源码](https://github.com/yuzhang-zhong/mcd-fries-architect)
 
