@@ -3889,6 +3889,9 @@
 #### jaychouchannel - [Github](https://github.com/jaychouchannel)
 * :white_check_mark: [拼图编辑器 Puzzle Builder](https://github.com/jaychouchannel/Front-Pattern)：纯前端零依赖的可视化拼图低代码编辑器，在画布上拖拽矩形即可创建文本/图片/视频/按钮/卡片，支持多页面与按钮跳转、撤销重做、本地保存及一键导出可独立部署的 HTML 文件
 
+#### Avrinkong - [GitHub](https://github.com/Avrinkong)
+* :white_check_mark: [aiclip](https://clippingaifree.com/)：无需上传、免登录、无水印的浏览器本地长视频切片工具，自动识别音量峰值与画面切换点，拖拽重构 9:16 竖屏 Shorts/Reels/TikTok 短片并生成 FFmpeg 批量命令
+
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 
 
