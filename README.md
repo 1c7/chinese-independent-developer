@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 19 号添加
 
+#### Horace - [Github](https://github.com/horace68)
+* :white_check_mark: [AppIconGenerator](https://appicongenerator.org/zh)：浏览器本地应用图标缩放与多平台打包工具，上传 PNG/JPG/WebP/SVG 即可在本地 Canvas 免费导出 iOS Xcode `AppIcon.appiconset`（含 `Contents.json`）、Android 自适应前景/背景 XML（`mipmap-anydpi-v26`）、macOS `.iconset`、watchOS、Chrome 扩展与 Favicon/PWA 资源包，原图不上传且免注册；另内置本地 SVG 编辑器与可选按积分 AI 图标/Logo 生成（免费账号每月赠 15 积分，一次性积分包 $4.90 起，失败自动退还积分）
+
 #### makelifeasier - [GitHub](https://github.com/makelifeasier)
 * :white_check_mark: [超星学习通课件下载](https://makelifeasier.github.io/chaoxing-pdfdownloader-courseware/)：Chrome 和 Edge 扩展，最多 6 个课节并行扫描，跨章节预览 PDF、PPT，勾选后按类型打包，中途关页也能接着下
 * :white_check_mark: [Clash Kill Switch](https://makelifeasier.github.io/Clash-Kill-Switch-SuperPower/zh/)：Windows 11 上的 Clash Verge Rev 防直连工具，配套内核切换规则和全局保护时先断流再改路由，还能为指定应用核验出口 IP
