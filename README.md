@@ -30,6 +30,11 @@
 
 ## 项目列表
 
+### 2026 年 12 月 19 号添加
+
+#### Jacky(上海) - [GitHub](https://github.com/wujieli0207)
+* :white_check_mark: [interval timer](https://intervalcue.com)：intervalcue.com 免费在线间歇计时器，支持语音动作提示、倒计时提示音、屏幕保持常亮和无需器材的 HIIT 训练生成器，无需注册，打开即用
+
 ### 2026 年 12 月 18 号添加
 
 #### Horace - [Github](https://github.com/horace68)
