@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 18 号添加
 
+#### leongaooo(北京) - [GitHub](https://github.com/leongaooo)
+* :white_check_mark: [码探 CodeDigger](https://codedigger.leongao.me/appraise/?src=github&via=1c7)：接手陌生仓库前先算一笔账——输入任意 GitHub 仓库，10 秒得到新人要读几小时、先看哪几个文件；附 78 个前端库实测读数可横向对比，免费免注册，浏览器直连 GitHub - [数据与方法](https://codedigger.leongao.me/dataset/)
+
 #### fly20160817 - [GitHub](https://github.com/fly20160817)
 * :white_check_mark: [译回 · Xcode 占位符检查](https://stringreturn-check.chalkyjuniper128.chatgpt.site/)：iOS 本地化检查工具，粘贴原文和译文，按参数编号核对类型、命名标记和换行，单条检查免费，在浏览器本地处理
 

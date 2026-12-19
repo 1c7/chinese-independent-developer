@@ -36,8 +36,16 @@
 * :white_check_mark: [天空云短链](https://06t.cn/)：免费无广告的短链与二维码工具，长链接一键缩成 6 位短链，可自定义后缀、设访问密码，带点击统计和批量二维码，另有 50 个免登录在线小工具
 * :white_check_mark: [06t 在线小工具](https://06t.cn/tools)：50 个打开就能用的网页工具，二维码生成与识别、Base64 与 URL 编解码、时间戳转换、JSON 格式化、MD5/SHA 哈希、图片压缩等，全部本地计算不上传数据
 
+#### Jacky(上海) - [GitHub](https://github.com/wujieli0207)
+* :white_check_mark: [interval timer](https://intervalcue.com)：intervalcue.com 免费在线间歇计时器，支持语音动作提示、倒计时提示音、屏幕保持常亮和无需器材的 HIIT 训练生成器，无需注册，打开即用
 
 ### 2026 年 12 月 18 号添加
+
+#### Horace - [Github](https://github.com/horace68)
+* :white_check_mark: [FreeVideoGenerator](https://freevideogenerator.app/zh)：浏览器端多模型 AI 短视频生成工作台，汇总 Seedance 2.5/2.0、Veo 3.1、Sora 2、Wan 3.0、Kling 3.0 等 36 条视频模型路线，提供永久不过期的一次性积分包（$4.90 试水包起，免订阅绑定），失败任务自动退还积分、导出 MP4 不加平台可见水印，并支持 Remote MCP 接入
+
+#### liu-cn
+* :white_check_mark: [恰研工具](https://tools.qiayanai.com/zh/)：无需注册，在浏览器里给 PDF 加密码、把图片压到指定大小，或检查字幕时间是否重叠
 
 #### jeffliu05042 - [Github](https://github.com/jeffliu05042)
 * :white_check_mark: [Dashboard Graph 周表试算器](https://jeffliu05042.github.io/research-chart-lab/?src=github&via=1c7)：期货研究画图工具，从 Excel 粘贴两周的库存、现货价和期货价，联动查看库存与基差两张图，免注册，可下载单文件离线用 - [更多介绍](https://github.com/jeffliu05042/research-chart-lab)
