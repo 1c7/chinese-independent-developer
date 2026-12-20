@@ -32,6 +32,10 @@
 
 ### 2026 年 12 月 20 号添加
 
+#### ByKite - [Github](https://github.com/ByKite)
+* :white_check_mark: [CivicsTutor](https://civicstutor.com/zh-Hans)：美国公民入籍考试双语备考网站，覆盖 2025 版 128 题与 2008 版 100 题、5 位美国邮编查当地官员和 50 句读写听写，支持中文等 17 种语言，题库免费无广告（可选 Pro 语音练习），开源 CC0 题库 - [开源数据集](https://github.com/ByKite/uscis-civics-test-dataset)
+* :white_check_mark: [ExtCrate](https://extcrate.com/zh-cn/)：Chrome 与 Edge Manifest V3 扩展权限查询目录，已审查 512 款扩展的宿主访问范围与数据去向，附不适合场景说明和浏览器本地 `.crx`/`.zip` 权限检测器，免费无 Cookie 追踪
+
 #### A1ecJ - [Github](https://github.com/A1ecJ)
 * :white_check_mark: [Shelfup](https://shelfup.fyi/)：搜索与 AI 可见度检查工具，分析网站和 iOS App 在 Google 与 ChatGPT、Perplexity、Gemini、Claude、DeepSeek、Qwen 等 AI 回答中的表现，支持与最多两个竞品对比并给出改进建议，可按全球、中国大陆、日本和韩国市场检查，提供免费单页检查
 
