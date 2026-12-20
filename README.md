@@ -61,6 +61,10 @@
 #### he-le-an - [GitHub](https://github.com/he-le-an)
 * :white_check_mark: [逐单核对](https://zhudan-check.normalcob64.chatgpt.site/)：订单回款核对工具。从 Excel 或 WPS 粘贴两张表，把同一订单的分笔回款与退款合并，找出总额相同却一单少结、另一单多结的情况
 
+
+#### Jacky(上海) - [GitHub](https://github.com/wujieli0207)
+* :white_check_mark: [DeliveryNote](https://deliverynote.io)：浏览器纯本地的免费送货单生成器与空白模板工具，可打印或导出 PDF/Excel/Word 送货单、装箱单和收货单（GRN），免注册、无水印、数据不上传，打开即用
+
 ### 2026 年 12 月 19 号添加
 
 #### nico - [Github](https://github.com/nico267)
