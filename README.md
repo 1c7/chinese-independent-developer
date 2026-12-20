@@ -32,6 +32,15 @@
 
 ### 2026 年 12 月 20 号添加
 
+#### Jacky(上海) - [GitHub](https://github.com/wujieli0207)
+* :white_check_mark: [DeliveryNote](https://deliverynote.io)：浏览器纯本地的免费送货单生成器与空白模板工具，可打印或导出 PDF/Excel/Word 送货单、装箱单和收货单（GRN），免注册、无水印、数据不上传，打开即用
+
+#### weiwangfds - [GitHub](https://github.com/weiwangfds)
+* :white_check_mark: [Waveform Viewer](https://github.com/weiwangfds/waveform-viewer)：开源离线示波器 CSV 波形查看器，流畅查看数十亿采样点，支持自动测量 / FFT / 触发搜索 / 标注
+
+#### Fann Hoo - [Github](https://github.com/hufanexplore)
+* :white_check_mark: [数据芝士](https://apps.apple.com/cn/app/id6456798232)：CDGA、CDGP 数据治理备考 iOS 应用，案例题可对照原稿补写漏掉的要点，也能从头重答，CDGP 有 25 道免费练习，完整题库与模考一次买断
+
 #### taibaosen - [Github](https://github.com/taibaosen)
 * :white_check_mark: [Editorial Doc Studio](https://taibaosen.github.io/editorial-doc-mcp/)：在线年终汇报与出版级图表工作台，内置 4 套无 AI 味色盘，浏览器本地免费导出 300 DPI PNG、16:9 PPTX 与带公式 Excel，配套 MIT 开源 MCP Server - [开源仓库](https://github.com/taibaosen/editorial-doc-mcp)
 * :white_check_mark: [EHS 年终汇报工作台 2026](https://taibaosen.github.io/ehs-yearend-studio/)：企业安全环保工程师免费工具，纯本地核算 TRIR/LTIR/隐患闭环率与 LEC 四色风险矩阵，一键导出述职 PPTX 和动态公式 Excel 台账 - [开源仓库](https://github.com/taibaosen/ehs-yearend-studio)
@@ -60,10 +69,6 @@
 
 #### he-le-an - [GitHub](https://github.com/he-le-an)
 * :white_check_mark: [逐单核对](https://zhudan-check.normalcob64.chatgpt.site/)：订单回款核对工具。从 Excel 或 WPS 粘贴两张表，把同一订单的分笔回款与退款合并，找出总额相同却一单少结、另一单多结的情况
-
-
-#### Jacky(上海) - [GitHub](https://github.com/wujieli0207)
-* :white_check_mark: [DeliveryNote](https://deliverynote.io)：浏览器纯本地的免费送货单生成器与空白模板工具，可打印或导出 PDF/Excel/Word 送货单、装箱单和收货单（GRN），免注册、无水印、数据不上传，打开即用
 
 ### 2026 年 12 月 19 号添加
 
