@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 20 号添加
 
+#### Avrinkong - [GitHub](https://github.com/Avrinkong)
+* :white_check_mark: [ReadHandwriting](https://readhandwriting.com/)：面向 10–100 页手写草稿、连笔家书与扫描 PDF 的批量手写转可编辑 Word（.docx）工具，本地分页去重、潦草处显式标注 `[unclear]` 防胡编并支持对照原图复核，边缘图片 24 小时删除；免登录每日可免费预览 1 页，100 页一次买断 $9.90 无订阅
+
 #### Jacky(上海) - [GitHub](https://github.com/wujieli0207)
 * :white_check_mark: [DeliveryNote](https://deliverynote.io)：浏览器纯本地的免费送货单生成器与空白模板工具，可打印或导出 PDF/Excel/Word 送货单、装箱单和收货单（GRN），免注册、无水印、数据不上传，打开即用
 
