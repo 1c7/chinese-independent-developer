@@ -22,7 +22,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 * :white_check_mark: [WorkLoop](https://skillpay.alipay.com/shelf/product?productId=P0806000217889268&merchantId=2088622216716821)：AI 任务交接 Skill，可在 Codex CLI 用 `/goal` 拆分制作和验收步骤，改稿时可撤销单项任务并拒收迟到的旧结果。需 Python 3.10+ 和兼容宿主，模型、调度和飞书另配，当前版本 9.90 元买断。
 
 #### Sepzok - [Github](https://github.com/Sepzok)
-* :white_check_mark: [随造社区版](https://github.com/Sepzok/sepzok)：用自然语言制作和修改轻应用。正在开发的语音账本能把一句话拆成多笔开销，核对后再保存。Android 增强版（X）提供实验功能，装好引擎和模型后，轻应用可在运行时调用手机上的语音识别和语言模型 - [版本说明](https://github.com/Sepzok/sepzok/blob/main/pocket-system/docs/DISTRIBUTION.md#android-oss-x-sideload)
+* :white_check_mark: [随造社区版](https://github.com/Sepzok/sepzok)：开源的 App 开发工具。装上 Android 增强版，一部手机就能用自然语言开发 App，边试边改，打包成独立 APK 并安装使用。自己做的 App 还能内置端侧 AI，调用本机的语音识别模型和语言模型（实验功能，需另装引擎和模型） - [版本说明](https://github.com/Sepzok/sepzok/blob/main/pocket-system/docs/DISTRIBUTION.md#android-oss-x-sideload)
 
 #### Dekan Technologies (香港) - [GitHub](https://github.com/dekantechnologies)
 * :white_check_mark: [WebShield Pro](https://dekantechnologies.github.io/webshield-pro/)：面向 Python 与 Next.js/TypeScript 网站的白武士防 AI 黑客离线符号污点审计与全球隐私合规套件，在 OWASP BenchmarkPython (1,230 用例) 取得 #1 排名 (F1 91.3%)，纯本地零入侵检测 SQL/SSRF/RCE 漏洞、前端 Bundle 密钥泄露与裸奔 LLM 接口，一键生成 Cloudflare 防 AI WAF 规则、Nginx/Vercel 安全头与 GDPR/香港私隐条例合规报告（核心 MIT 开源，提供浏览器免费评级器） - [开源仓库](https://github.com/dekantechnologies/webshield-pro)
