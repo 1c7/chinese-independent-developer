@@ -140,7 +140,7 @@
 * :white_check_mark: [PSL Score Test](https://faceanalysis.io/tools/psl-score)：可选完整报告解释七个面部区域的 40 多项测量，在免费评分区间所用的几何指标之外还能看更多面部指标
 
 #### Poppin Cue 团队
-* :white_check_mark: [Poppin Cue](https://www.igrowth.cc/cue)：iPhone 语音笔记，每晚 9 点把当天的记录串成一封信，也能跨日期提问、回听原声；支持中文，转写和 AI 需同意云端处理；含 30 分钟免费录音，可选订阅（仅美、英、加、澳、新西兰和新加坡区） - [App Store](https://apps.apple.com/us/app/poppin-cue-ai-voice-notes/id6845627477?ppid=c1964a31-b156-4a99-a27e-bb7b340c1188&pt=129966164&ct=CueOrganic1217&mt=8)
+* :white_check_mark: [Poppin Cue](https://www.igrowth.cc/cue)：iPhone 语音笔记，每晚 9 点把当天的记录串成一封信，也能跨日期提问、回听原声；支持中文，转写和 AI 需同意云端处理；含 30 分钟免费录音，可选订阅（仅美、英、加、澳、新西兰和新加坡区） - [App Store](https://apps.apple.com/us/app/poppin-cue-ai-voice-notes/id6845627477?ppid=77c5aeb6-fd6e-426c-bbf5-58b7ae7b7612&pt=129966164&ct=CueOrganic1217&mt=8)
 
 #### 一码成名 - [Github](https://github.com/26IMT)
 * :white_check_mark: [一码成名](https://ymacm.cn)：独立开发者产品上架与发现平台，免费上架、不收佣金，新上架送 7 天助推，按推荐榜、新品榜、高分榜和热度榜展示产品
