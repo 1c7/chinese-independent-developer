@@ -32,6 +32,20 @@
 
 ### 2026 年 12 月 21 号添加
 
+#### borrrrring - [Github](https://github.com/borrrrring)
+* :white_check_mark: [超慢跑节奏](https://appgallery.huawei.com/app/detail?id=com.j.slowjogging)：0.53MB 的超慢跑节拍器，180 步频可调、锁屏不断声、跑完自动记录看日历，离线无广告不注册，数据只存手机本地 - [更多介绍](https://japps.loc.cc/#slowjogging)
+* :white_check_mark: [格星仔舒尔特](https://appgallery.huawei.com/app/detail?id=com.j.flashbrain)：舒尔特方格专注力训练，多种规格计时挑战、记录进步曲线，离线无广告不注册 - [更多介绍](https://japps.loc.cc/#flashbrain)
+* :white_check_mark: [温故闪卡](https://appgallery.huawei.com/app/detail?id=com.j.wencue)：间隔重复闪卡背诵，自己建卡组按遗忘曲线复习，离线无广告不注册，数据只存手机本地 - [更多介绍](https://japps.loc.cc/#wencue)
+
+#### FreeAIGenerator.ai - [Github](https://github.com/YAN555999)
+* :white_check_mark: [FreeAIGenerator.ai](https://freeaigenerator.ai/zh-CN/ai-image-generator-no-signup/)：免费 AI 图片生成器，打开浏览器即可在线生成图片，无需注册登录，支持中文界面与多种模型
+
+#### 智核工坊 - [GitHub](https://github.com/superbigtomato)
+* :white_check_mark: [80 转 60 风道尺寸核对](https://gist.github.com/superbigtomato/7e7edc2a951f07508967451ff4fd5019)：把 80 mm 风扇换成 60 mm 时，输入两端孔距、中心偏移和机箱净高度，检查孔位能否对应 X6 转接件的四种安装方向，算出扣除转接件本体后剩余的高度；免费离线网页，附 A4 等比例孔位纸样，页面另列可选的付费模型 - [下载试配包](https://gist.github.com/superbigtomato/7e7edc2a951f07508967451ff4fd5019/archive/HEAD.zip)
+
+#### Ace Data Cloud - [GitHub](https://github.com/AceDataCloud)
+* :white_check_mark: [Ace Data Cloud Studio](https://studio.acedata.cloud/)：在浏览器用已有商品照片试做菜单海报，配置品牌子站后可让客户带着自己的照片试用，生成按用量计费 - [中文案例](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-studio-poster-workflow.mdx)
+
 #### ByKite - [Github](https://github.com/ByKite)
 * :white_check_mark: [CivicsTutor](https://civicstutor.com/zh-Hans)：美国公民入籍考试双语备考网站，覆盖 2025 版 128 题与 2008 版 100 题、5 位美国邮编查当地官员和 50 句读写听写，支持中文等 17 种语言，题库免费无广告（可选 Pro 语音练习），开源 CC0 题库 - [开源数据集](https://github.com/ByKite/uscis-civics-test-dataset)
 * :white_check_mark: [ExtCrate](https://extcrate.com/zh-cn/)：Chrome 与 Edge Manifest V3 扩展权限查询目录，已审查 512 款扩展的宿主访问范围与数据去向，附不适合场景说明和浏览器本地 `.crx`/`.zip` 权限检测器，免费无 Cookie 追踪

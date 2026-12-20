@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 21 号添加
 
+#### Atomheart-Father - [Github](https://github.com/Atomheart-Father)
+* :white_check_mark: [BoxZ Office](https://boxzstudio.xyz/projects/boxz-office/)：AI 编程工具协作 Mac App，让 Claude Code、Codex、OpenCode、Pi、Antigravity、DeepSeek Harness 互相写信派活，一张图看谁在做什么、用了多少 token，额度用完时把岗位交给另一个工具接着干，窗口和账号都用原来的，免费开源 - [更多介绍](https://github.com/Atomheart-Father/BOXZ-Office)
+
 #### ByKite - [Github](https://github.com/ByKite)
 * :white_check_mark: [DataToll](https://datatoll.app/zh)：商业数据实时 API 与远程 MCP 网关，免注册免 API Key，一条 URL 或 `npx -y datatoll-mcp` 接入查询 Google Ads 广告、四大 ATS 职位、Shopify 商品、YouTube 字幕、应用评论、Google 专利、Telegram 频道和英国公司注册记录 - [开源仓库](https://github.com/ByKite/datatoll-mcp)
 
