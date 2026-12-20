@@ -21,6 +21,7 @@
 
 #### iCodeWoods - [GitHub](https://github.com/iCodeWoodsGames)
 * :white_check_mark: [三国·天下弈](https://zh.y8.com/games/three_kingdoms_grand_stratagem)：浏览器里玩的三国大战略游戏，在 Y8 上玩，国内可以打开；36 城九州沙盘、74 位名将、5 个史实剧本，城池内政加亲手指挥的实时会战和武将单挑；免费、含广告、无需注册，中英双语，请用电脑浏览器打开；武将立绘由 AI 生成，代码和文字由 AI 辅助编写
+* :white_check_mark: [命运军团 Fate Legion](https://playgama.ai/play/bekt2bnfo3rbgc?ref=1c7)：浏览器里玩的单人肉鸽自走棋，在 Playgama 上玩，国内可以打开；不用匹配和注册，一局十几分钟；酒馆招募英雄、阵营羁绊、站位光环、Boss 战和无尽模式，像素奇幻画风，手机电脑都能玩；免费、含广告，游戏内中英等 5 种语言（Playgama 页面为英文）；像素画由 AI 辅助编写的代码绘制，代码和文字也由 AI 辅助编写
 
 ### 2026 年 12 月 19 号添加
 
