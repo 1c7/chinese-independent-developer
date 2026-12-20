@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 20 号添加
 
+#### 知悦游戏
+* :white_check_mark: [深圳模拟器 Online](https://shenzhen.seanyxie.com/)：3D 多人城市网页游戏，从深圳湾出发，沿深南大道开车接单，和朋友去蛇口海上世界看夜间喷泉 - [新手指南](https://shenzhen.seanyxie.com/guide)
+
 #### littlePig - [GitHub](https://github.com/littlePig-zzf)
 * :white_check_mark: [Color Matching Game](https://colormatchinggame.app/?utm_source=github)：网页调色谜题，用调色刀混合颜料，按与目标色的相似度得分，支持每日同题、五色挑战和自定义色卡，可把题目发给好友比拼，手机和桌面浏览器直接玩（免费）
 

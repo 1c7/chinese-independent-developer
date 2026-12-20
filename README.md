@@ -32,8 +32,25 @@
 
 ### 2026 年 12 月 20 号添加
 
+#### Mouren - [Github](https://github.com/holyeng)
+* :white_check_mark: [搬完没](https://github.com/holyeng/banwanmei)：离线文件夹核对工具，拷完照片或视频后按内容找出改名文件、少拷的副本和同名改动，基础版可免费导出 CSV，无需上传文件
+
+#### 纸上小铺
+* :white_check_mark: [选款册](https://paperdesk-studio.axjblyc.chatgpt.site/)：批发报价单和无价图册制作工具，粘贴 Excel 或 WPS 商品表，按货号配图，一次最多排 60 款，换客户可按折扣重新报价，网页可试排 6 款，Windows 离线版 79 元买断
+* :white_check_mark: [紫微星笺](https://paperdesk-studio.axjblyc.chatgpt.site/ziwei)：紫微斗数文化娱乐工具，用生日和时辰生成山水主星卡，支持十二宫趣读和双人互动，生辰留在本机，网页可看样张，Windows 离线版 19.90 元买断
+
 #### Avrinkong - [GitHub](https://github.com/Avrinkong)
 * :white_check_mark: [ReadHandwriting](https://readhandwriting.com/)：面向 10–100 页手写草稿、连笔家书与扫描 PDF 的批量手写转可编辑 Word（.docx）工具，本地分页去重、潦草处显式标注 `[unclear]` 防胡编并支持对照原图复核，边缘图片 24 小时删除；免登录每日可免费预览 1 页，100 页一次买断 $9.90 无订阅
+
+#### 轻舟效率工坊 - [GitHub](https://github.com/ylty1516)
+* :white_check_mark: [CineShot Studio](https://jungal.live/studio/)：面向 Windows 与浏览器的开源 Screen Studio 替代方案，支持阻尼弹簧自动缩放、动态模糊、多轨道剪辑与纯本地 WebCodecs 60fps H.264 MP4/GIF 导出，免登录零上传打开即用 - [开源源码](https://github.com/ylty1516/cineshot-studio)
+
+#### Flapflops3 - [GitHub](https://github.com/Flapflops3)
+* :white_check_mark: [AI Yearbook](https://github.com/Flapflops3/AI-Yearbook)：离线年报生成器，在浏览器里导入 ChatGPT 导出包，生成十页带配乐的互动网页，可查看常发短句、活跃时段并保存海报 - [更多介绍](https://flapflops3.github.io/AI-Yearbook/?lang=zh-CN)
+
+#### weiyuan zhou(Seattle) - [GitHub](https://github.com/ayithub)
+* :white_check_mark: [vaw.app](https://vaw.app/)：在浏览器里试听同一段文字的不同声音，免注册每次可免费朗读 500 个字符，还能按章节制作有声书和编排双人对话
+* :white_check_mark: [Dubelf](https://dubelf.com/)：网页版视频编辑器，可在浏览器里编辑带字幕的视频，并添加英语或西班牙语配音
 
 #### Jacky(上海) - [GitHub](https://github.com/wujieli0207)
 * :white_check_mark: [DeliveryNote](https://deliverynote.io)：浏览器纯本地的免费送货单生成器与空白模板工具，可打印或导出 PDF/Excel/Word 送货单、装箱单和收货单（GRN），免注册、无水印、数据不上传，打开即用
@@ -54,9 +71,6 @@
 
 #### kitesky - [GitHub](https://github.com/kitesky)
 * :white_check_mark: [IDCD](https://www.idcd.com/zh)：在浏览器里输入网址，对比各地的 Ping 延迟、DNS 解析、网页响应和 SSL 证书，排查为什么部分地区打不开，也能为网站和 API 设置定时监控与异常提醒
-
-#### weiyuan zhou(Seattle) - [GitHub](https://github.com/ayithub)
-* :white_check_mark: [Dubelf](https://dubelf.com/)：网页版视频编辑器，可在浏览器里编辑带字幕的视频，并添加英语或西班牙语配音
 
 #### aether-quill05 - [GitHub](https://github.com/aether-quill05)
 * :white_check_mark: [TokenBigKing](https://tokenbigking.com)：AI 接口中转站比价，搜模型名就能找 GPT/Claude/Gemini/DeepSeek 等接口哪家便宜，收录 4417 家商家、28212 个模型、256404 条真实去重报价，每 6 小时自动采集更新，方便找接口、比价格 - [数据仓库](https://github.com/aether-quill05/tokenbigking-prices)
@@ -104,7 +118,6 @@
 * :white_check_mark: [FrameMint](https://fsy1sfas.github.io/FrameMint/)：切片精灵帧对齐工具，自动按脚底/中心锚点把每张帧摆正，修掉走路动画的上下抖动，浏览器纯本地处理、免注册、零上传
 
 #### 轻舟效率工坊 - [GitHub](https://github.com/ylty1516)
-* :white_check_mark: [CineShot Studio](https://jungal.live/studio/)：面向 Windows 与浏览器的开源 Screen Studio 替代方案，支持阻尼弹簧自动缩放、动态模糊、多轨道剪辑与纯本地 WebCodecs 60fps H.264 MP4/GIF 导出，免登录零上传打开即用 - [开源源码](https://github.com/ylty1516/cineshot-studio)
 * :white_check_mark: [星耀年会 3D](https://jungal.live/lottery/)：离线 3D 球体年会大屏抽奖工具，支持 Excel/CSV 导入名单、防重复抽奖、3 套主题与 Web Audio 合成音效，30 人内免登录在线即用，支持中英切换 - [开源源码](https://github.com/ylty1516/xingyao-lottery-3d)
 * :white_check_mark: [票汇通](https://jungal.live/invoice/)：浏览器纯本地数电发票批量解析工具，零上传解析 PDF/OFD/XML 发票并导出带公式 Excel 报销汇总表，支持重复发票标红、规范重命名与 A4 二合一/四合一打印拼版 - [开源源码](https://github.com/ylty1516/piaohuitong-invoice-excel)
 * :white_check_mark: [极速离线办公箱](https://jungal.live/office/)：零上传的本地 PDF 与 Excel 批量处理工具箱，涵盖 PDF 合并拆分压缩中文水印，以及多表 Excel 合并、按列拆分和两表差异对账，打开即用不上传服务器 - [开源源码](https://github.com/ylty1516/local-office-toolbox)
