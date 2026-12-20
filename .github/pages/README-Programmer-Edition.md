@@ -18,6 +18,11 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 20 号添加
 
+#### Dekan Technologies (香港) - [GitHub](https://github.com/dekantechnologies)
+* :white_check_mark: [AgentGuard Pro](https://dekantechnologies.github.io/agentguard-pro/)：AI 编程 Agent 离线账单优化与密钥防漏工具，纯本地 80 ms 扫描 Claude Code、Cursor、Cline 与 MCP 会话日志定位未命中缓存税与工具重试循环，自动生成 `CLAUDE.md` / `.cursorrules` 省钱补丁并通过 `PreToolUse` 钩子拦截 API Key 外泄与高危命令，提供浏览器免登录本地免费测算器（核心 MIT 开源，团队 CI 包另售） - [开源仓库](https://github.com/dekantechnologies/agentguard-pro)
+
+### 2026 年 12 月 20 号添加
+
 #### seeyouwzy-sketch - [GitHub](https://github.com/seeyouwzy-sketch)
 * :white_check_mark: [听潮 Tingchao](https://tingchao.space.mcode.cn/)：免费开源的 Mac 菜单栏应用，等 Codex 跑测试时，当前对话的回复逐句浮在海面上，任务结束时日出，多屏只在一块屏幕显示文字，其他屏幕留给风景 - [开源仓库](https://github.com/seeyouwzy-sketch/tingchao)
 
