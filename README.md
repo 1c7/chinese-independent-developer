@@ -101,6 +101,7 @@
 * :white_check_mark: [FrameMint](https://fsy1sfas.github.io/FrameMint/)：切片精灵帧对齐工具，自动按脚底/中心锚点把每张帧摆正，修掉走路动画的上下抖动，浏览器纯本地处理、免注册、零上传
 
 #### 轻舟效率工坊 - [GitHub](https://github.com/ylty1516)
+* :white_check_mark: [CineShot Studio](https://jungal.live/studio/)：面向 Windows 与浏览器的开源 Screen Studio 替代方案，支持阻尼弹簧自动缩放、动态模糊、多轨道剪辑与纯本地 WebCodecs 60fps H.264 MP4/GIF 导出，免登录零上传打开即用 - [开源源码](https://github.com/ylty1516/cineshot-studio)
 * :white_check_mark: [星耀年会 3D](https://jungal.live/lottery/)：离线 3D 球体年会大屏抽奖工具，支持 Excel/CSV 导入名单、防重复抽奖、3 套主题与 Web Audio 合成音效，30 人内免登录在线即用，支持中英切换 - [开源源码](https://github.com/ylty1516/xingyao-lottery-3d)
 * :white_check_mark: [票汇通](https://jungal.live/invoice/)：浏览器纯本地数电发票批量解析工具，零上传解析 PDF/OFD/XML 发票并导出带公式 Excel 报销汇总表，支持重复发票标红、规范重命名与 A4 二合一/四合一打印拼版 - [开源源码](https://github.com/ylty1516/piaohuitong-invoice-excel)
 * :white_check_mark: [极速离线办公箱](https://jungal.live/office/)：零上传的本地 PDF 与 Excel 批量处理工具箱，涵盖 PDF 合并拆分压缩中文水印，以及多表 Excel 合并、按列拆分和两表差异对账，打开即用不上传服务器 - [开源源码](https://github.com/ylty1516/local-office-toolbox)
