@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 20 号添加
 
+#### A1ecJ - [Github](https://github.com/A1ecJ)
+* :white_check_mark: [Shelfup](https://shelfup.fyi/)：搜索与 AI 可见度检查工具，分析网站和 iOS App 在 Google 与 ChatGPT、Perplexity、Gemini、Claude、DeepSeek、Qwen 等 AI 回答中的表现，支持与最多两个竞品对比并给出改进建议，可按全球、中国大陆、日本和韩国市场检查，提供免费单页检查
+
 #### Heyian123 - [GitHub](https://github.com/Heyian123)
 * :white_check_mark: [逐单核对](https://zhudan-ledger-26.choicecrumb65.chatgpt.site)：网店对账工具，在浏览器本地按订单号比对两张表，找出多结、少结、单边记录和重复单，标出原表行号并导出差异。免费版每表 300 行，另有付费版，Codex 辅助开发
 
