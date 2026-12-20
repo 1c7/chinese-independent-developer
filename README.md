@@ -32,6 +32,11 @@
 
 ### 2026 年 12 月 20 号添加
 
+#### taibaosen - [Github](https://github.com/taibaosen)
+* :white_check_mark: [Editorial Doc Studio](https://taibaosen.github.io/editorial-doc-mcp/)：在线年终汇报与出版级图表工作台，内置 4 套无 AI 味色盘，浏览器本地免费导出 300 DPI PNG、16:9 PPTX 与带公式 Excel，配套 MIT 开源 MCP Server - [开源仓库](https://github.com/taibaosen/editorial-doc-mcp)
+* :white_check_mark: [EHS 年终汇报工作台 2026](https://taibaosen.github.io/ehs-yearend-studio/)：企业安全环保工程师免费工具，纯本地核算 TRIR/LTIR/隐患闭环率与 LEC 四色风险矩阵，一键导出述职 PPTX 和动态公式 Excel 台账 - [开源仓库](https://github.com/taibaosen/ehs-yearend-studio)
+* :white_check_mark: [2026 年终奖个税优化器](https://taibaosen.github.io/yearend-bonus-tax-optimizer/)：年终奖个税全局最优拆分计算器，对比单独计税、合并计税与最优拆分并可视化 6 大多发少拿断崖盲区，浏览器本地处理无需注册 - [开源仓库](https://github.com/taibaosen/yearend-bonus-tax-optimizer)
+
 #### weiyuan zhou(Seattle) - [GitHub](https://github.com/ayithub)
 * :white_check_mark: [Dubelf](https://dubelf.com/)：网页版视频编辑器，可在浏览器里编辑带字幕的视频，并添加英语或西班牙语配音
 
