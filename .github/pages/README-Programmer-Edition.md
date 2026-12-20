@@ -22,7 +22,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 * :white_check_mark: [Fruit bot](https://www.cscxigua.com/download.html)：桌面客户端，把写作、查资料和分析表格交给不同的 Bot，用商城账号登录，余额和账单自动同步，支持 macOS 与 Windows
 
 #### HuChengSheng - [GitHub](https://github.com/HuChengSheng)
-* :white_check_mark: [rfrp](https://github.com/HuChengSheng/rfrp)：开源内网穿透工具，可以保留原有 frps，只在一台内网设备上换用 Rust 客户端，也可以保留 frpc 单独替换网关。内置仪表盘可按端口查看连接和流量 - [中文文档](https://github.com/HuChengSheng/rfrp/blob/main/README_zh.md)
+* :white_check_mark: [rfrp](https://github.com/HuChengSheng/rfrp)：高性能内网穿透工具，用 Rust 重写 frp 核心功能，兼容模式支持与 frp 混合部署，原生模式优化传输性能与安全性，支持自动压缩、多用户管理和实时流量监控 - [中文文档](https://github.com/HuChengSheng/rfrp/blob/main/README_zh.md)
 
 #### Dekan Technologies (香港) - [GitHub](https://github.com/dekantechnologies)
 * :white_check_mark: [AgentGuard Pro](https://dekantechnologies.github.io/agentguard-pro/)：AI 编程 Agent 离线账单优化与密钥防漏工具，纯本地 80 ms 扫描 Claude Code、Cursor、Cline 与 MCP 会话日志定位未命中缓存税与工具重试循环，自动生成 `CLAUDE.md` / `.cursorrules` 省钱补丁并通过 `PreToolUse` 钩子拦截 API Key 外泄与高危命令，提供浏览器免登录本地免费测算器（核心 MIT 开源，团队 CI 包另售） - [开源仓库](https://github.com/dekantechnologies/agentguard-pro)
