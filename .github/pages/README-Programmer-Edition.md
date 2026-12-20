@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 20 号添加
 
+#### 一人工作室
+* :white_check_mark: [WorkLoop](https://skillpay.alipay.com/shelf/product?productId=P0806000217889268&merchantId=2088622216716821)：AI 任务交接 Skill，可在 Codex CLI 用 `/goal` 拆分制作和验收步骤，改稿时可撤销单项任务并拒收迟到的旧结果。需 Python 3.10+ 和兼容宿主，模型、调度和飞书另配，当前版本 9.90 元买断。
+
 #### Sepzok - [Github](https://github.com/Sepzok)
 * :white_check_mark: [随造社区版](https://github.com/Sepzok/sepzok)：用自然语言制作和修改轻应用。正在开发的语音账本能把一句话拆成多笔开销，核对后再保存。Android 增强版（X）提供实验功能，装好引擎和模型后，轻应用可在运行时调用手机上的语音识别和语言模型 - [版本说明](https://github.com/Sepzok/sepzok/blob/main/pocket-system/docs/DISTRIBUTION.md#android-oss-x-sideload)
 
