@@ -16,10 +16,12 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
-### 2026 年 12 月 20 号添加
+### 2026 年 12 月 21 号添加
 
 #### ByKite - [Github](https://github.com/ByKite)
 * :white_check_mark: [DataToll](https://datatoll.app/zh)：商业数据实时 API 与远程 MCP 网关，免注册免 API Key，一条 URL 或 `npx -y datatoll-mcp` 接入查询 Google Ads 广告、四大 ATS 职位、Shopify 商品、YouTube 字幕、应用评论、Google 专利、Telegram 频道和英国公司注册记录 - [开源仓库](https://github.com/ByKite/datatoll-mcp)
+
+### 2026 年 12 月 20 号添加
 
 #### 一人工作室
 * :white_check_mark: [WorkLoop](https://skillpay.alipay.com/shelf/product?productId=P0806000217889268&merchantId=2088622216716821)：AI 任务交接 Skill，可在 Codex CLI 用 `/goal` 拆分制作和验收步骤，改稿时可撤销单项任务并拒收迟到的旧结果。需 Python 3.10+ 和兼容宿主，模型、调度和飞书另配，当前版本 9.90 元买断。

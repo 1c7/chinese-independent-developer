@@ -30,14 +30,27 @@
 
 ## 项目列表
 
-### 2026 年 12 月 20 号添加
+### 2026 年 12 月 21 号添加
 
 #### ByKite - [Github](https://github.com/ByKite)
 * :white_check_mark: [CivicsTutor](https://civicstutor.com/zh-Hans)：美国公民入籍考试双语备考网站，覆盖 2025 版 128 题与 2008 版 100 题、5 位美国邮编查当地官员和 50 句读写听写，支持中文等 17 种语言，题库免费无广告（可选 Pro 语音练习），开源 CC0 题库 - [开源数据集](https://github.com/ByKite/uscis-civics-test-dataset)
 * :white_check_mark: [ExtCrate](https://extcrate.com/zh-cn/)：Chrome 与 Edge Manifest V3 扩展权限查询目录，已审查 512 款扩展的宿主访问范围与数据去向，附不适合场景说明和浏览器本地 `.crx`/`.zip` 权限检测器，免费无 Cookie 追踪
 
+#### TwinPet
+* :white_check_mark: [镜宠 TwinPet](https://twinpet.ai/zh-hans/)：用自家猫狗的照片做电脑桌宠。动作和过渡都是 AI 生成的视频。比如猫蜷着的时候让它挥爪，它会先坐起来，挥完再蜷回去。官网上点一下夹子就能玩，不用注册
+
+#### Victor Ho（重庆） - [GitHub](https://github.com/vvhh2002)
+* :white_check_mark: [全景丈量](https://panoramameasure.ioncreate.com/zh-hans/)：在 iPhone 或 iPad 的 360° 全景图上标尺寸、挂特写，离开现场后也能看清每个细节的位置
+* :white_check_mark: [扫描归档](https://scanarchive.ioncreate.com/)：扫描票据和合同，在本机按正文搜索，找到后可导出带文字层的 PDF
+* :white_check_mark: [图注](https://drawingmarkup.ioncreate.com/zh/)：在 PDF 图纸上校准比例、量尺寸，把现场照片附在对应的点位上并导出报告
+
+#### 微言 - [GitHub](https://github.com/lxshwyan)
+* :white_check_mark: [微言解压屋](https://wyanhub.com/relax/)：收集了 50 款互动解压小游戏的网站，可以给水豚洗澡、高压洗车、清洗地毯、捏史莱姆、切肥皂，也可以听雨、看海、玩物理玩具，支持中英文、立体声音效和离线游玩，手机电脑打开即玩，完全免费，无需注册，无广告
+
 #### A1ecJ - [Github](https://github.com/A1ecJ)
 * :white_check_mark: [Shelfup](https://shelfup.fyi/)：搜索与 AI 可见度检查工具，分析网站和 iOS App 在 Google 与 ChatGPT、Perplexity、Gemini、Claude、DeepSeek、Qwen 等 AI 回答中的表现，支持与最多两个竞品对比并给出改进建议，可按全球、中国大陆、日本和韩国市场检查，提供免费单页检查
+
+### 2026 年 12 月 20 号添加
 
 #### Heyian123 - [GitHub](https://github.com/Heyian123)
 * :white_check_mark: [逐单核对](https://zhudan-ledger-26.choicecrumb65.chatgpt.site)：网店对账工具，在浏览器本地按订单号比对两张表，找出多结、少结、单边记录和重复单，标出原表行号并导出差异。免费版每表 300 行，另有付费版，Codex 辅助开发
