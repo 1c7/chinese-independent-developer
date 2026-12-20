@@ -37,6 +37,12 @@
 * :white_check_mark: [EHS 年终汇报工作台 2026](https://taibaosen.github.io/ehs-yearend-studio/)：企业安全环保工程师免费工具，纯本地核算 TRIR/LTIR/隐患闭环率与 LEC 四色风险矩阵，一键导出述职 PPTX 和动态公式 Excel 台账 - [开源仓库](https://github.com/taibaosen/ehs-yearend-studio)
 * :white_check_mark: [2026 年终奖个税优化器](https://taibaosen.github.io/yearend-bonus-tax-optimizer/)：年终奖个税全局最优拆分计算器，对比单独计税、合并计税与最优拆分并可视化 6 大多发少拿断崖盲区，浏览器本地处理无需注册 - [开源仓库](https://github.com/taibaosen/yearend-bonus-tax-optimizer)
 
+#### 满堂彩 - [GitHub](https://github.com/zhanghonglinhust-png)
+* :white_check_mark: [满堂彩](https://mantangcai.sassythistle16.chatgpt.site/)：离线年会抽奖工具，按人数打印双联券或粘贴名单，支持主持人与观众分屏、缺席补抽和打印签收单，网页可用示例号码免费试抽，电脑离线版一次购买 9.90 元
+
+#### kitesky - [GitHub](https://github.com/kitesky)
+* :white_check_mark: [IDCD](https://www.idcd.com/zh)：在浏览器里输入网址，对比各地的 Ping 延迟、DNS 解析、网页响应和 SSL 证书，排查为什么部分地区打不开，也能为网站和 API 设置定时监控与异常提醒
+
 #### weiyuan zhou(Seattle) - [GitHub](https://github.com/ayithub)
 * :white_check_mark: [Dubelf](https://dubelf.com/)：网页版视频编辑器，可在浏览器里编辑带字幕的视频，并添加英语或西班牙语配音
 

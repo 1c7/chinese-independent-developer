@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 20 号添加
 
+#### seeyouwzy-sketch - [GitHub](https://github.com/seeyouwzy-sketch)
+* :white_check_mark: [听潮 Tingchao](https://tingchao.space.mcode.cn/)：免费开源的 Mac 菜单栏应用，等 Codex 跑测试时，当前对话的回复逐句浮在海面上，任务结束时日出，多屏只在一块屏幕显示文字，其他屏幕留给风景 - [开源仓库](https://github.com/seeyouwzy-sketch/tingchao)
+
 #### weiyuan zhou - [GitHub](https://github.com/zhouweiyuan51-spec)
 * :white_check_mark: [KitKoi](https://kitkoi.com/)：面向 Claude Code、Codex 和 Cursor 的创意技能库，可先预览成品，再按指南安装技能，用于制作网站、演示文稿、图形和视频脚本，免费技能提供 ZIP 下载
 
