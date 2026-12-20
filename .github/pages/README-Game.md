@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 20 号添加
 
+#### JiYe(上海) - [Github](https://github.com/chenminjie24)
+* :white_check_mark: [Smartest Contry](http://smartest-country.com/)：全球在线答题竞技小测试
+
 #### 向上研究所 - [网站](https://www.amazingindex.com/)
 * :white_check_mark: [西湖飞车 · 多人联机](https://www.amazingindex.com/race/multiplayer)：浏览器 3D 卡通多人联机赛车游戏，按杭州西湖实景浓缩 4.2 公里环湖赛道（龙翔桥起步，过断桥、白堤、杨公堤六连跳、三台山发卡弯与雷峰塔），支持 2～4 人游客免登录实时联机漂移集气喷氮气，也可单人对抗 AI 冲击排行榜；基于 Three.js + Colyseus + WebAudio 程序化配乐，手机和桌面浏览器免费直玩 - [单人赛与排行榜](https://www.amazingindex.com/race)
 

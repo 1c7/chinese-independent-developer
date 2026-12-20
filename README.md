@@ -32,6 +32,19 @@
 
 ### 2026 年 12 月 20 号添加
 
+#### Heyian123 - [GitHub](https://github.com/Heyian123)
+* :white_check_mark: [逐单核对](https://zhudan-ledger-26.choicecrumb65.chatgpt.site)：网店对账工具，在浏览器本地按订单号比对两张表，找出多结、少结、单边记录和重复单，标出原表行号并导出差异。免费版每表 300 行，另有付费版，Codex 辅助开发
+
+#### RowReceipt - [GitHub](https://github.com/a88132100)
+* :white_check_mark: [改到哪](https://a88132100.github.io/RowReceipt/repoint/)：视频改稿工具，用旧版留言的时间找出新版中的同一幕，逐项核对后导出文字清单，免费版每次 4 条、每段 60 秒以内 - [更多介绍](https://github.com/a88132100/RowReceipt/tree/main/docs/repoint)
+* :white_check_mark: [補拍簿](https://a88132100.github.io/RowReceipt/bupai/)：施工照片整理工具，按点位核对施工前、中、后的照片，免费版可整理 3 个点位、打印补拍单并下载 Word 报告 - [更多介绍](https://a88132100.github.io/RowReceipt/bupai/48/)
+
+#### Lucas67stark - [Github](https://github.com/Lucas67stark)
+* :white_check_mark: [LearnFlow AI](https://learn.sqzai.top)：面向大学生与考研党的交互式 AI 理科学习工作台，内置 2D 动态活板书、A4 考前速查册与 FSRS 复习 - [免登录理科微实验台](https://learn.sqzai.top/lab)
+
+#### youxingge（分类淘开发者） - [GitHub](https://github.com/youxingge)
+* :white_check_mark: [分类淘](https://apps.apple.com/cn/app/id1441423349)：购物优惠券与返利信息 App，供用户浏览商品及优惠信息
+
 #### 轻量办公工具箱 - [GitHub](https://github.com/q352814890-stack)
 * :white_check_mark: [图文店报价单](https://xiaostarfire.com/creators/lightdesk-tools/products/pdf/)：喷绘写真报价工具，最低计价面积可按张或整行起算，安装费可按件另计，在 Windows 上离线打印或存为 PDF，Codex 辅助开发，19.90 元一次购买
 * :white_check_mark: [Excel 订单合并与去重](https://xiaostarfire.com/creators/lightdesk-tools/products/excel/)：把最多 3 张同结构订单表合成一份核对报告，同号同额只算一次，同号不同额单列并标出原行号，Windows 离线使用，Codex 辅助开发，9.90 元一次购买
