@@ -32,6 +32,22 @@
 
 ### 2026 年 12 月 20 号添加
 
+#### 轻量办公工具箱 - [GitHub](https://github.com/q352814890-stack)
+* :white_check_mark: [图文店报价单](https://xiaostarfire.com/creators/lightdesk-tools/products/pdf/)：喷绘写真报价工具，最低计价面积可按张或整行起算，安装费可按件另计，在 Windows 上离线打印或存为 PDF，Codex 辅助开发，19.90 元一次购买
+* :white_check_mark: [Excel 订单合并与去重](https://xiaostarfire.com/creators/lightdesk-tools/products/excel/)：把最多 3 张同结构订单表合成一份核对报告，同号同额只算一次，同号不同额单列并标出原行号，Windows 离线使用，Codex 辅助开发，9.90 元一次购买
+* :white_check_mark: [商品图片批处理](https://xiaostarfire.com/creators/lightdesk-tools/products/squarephoto/)：商品主图制作工具，一批最多 30 张，可选白底留边或居中裁切，加店名水印后在 Windows 上离线打包成方形 JPG，Codex 辅助开发，9.90 元一次购买
+* :white_check_mark: [A4 商品价签排版](https://xiaostarfire.com/creators/lightdesk-tools/products/a4labels/)：从 Excel 或 WPS 粘贴商品清单，半张标签纸也能指定起印格，支持 3 种尺寸，每批最多 300 张，Windows 离线打印，Codex 辅助开发，9.90 元一次购买
+* :white_check_mark: [电商单品利润试算](https://xiaostarfire.com/creators/lightdesk-tools/products/itemmargin/)：单件订单定价工具，计入运费、投放、平台费和全额退货损耗，在 Windows 上离线比较两套方案的保本标价与投放上限，Codex 辅助开发，9.90 元一次购买
+
+#### 叶青 - [Github](https://github.com/timyefi)
+* :white_check_mark: [AI 投研家园](https://ai.researches.cn)：对话式投研 Agent，查数据、找 Skill、建 Skill；一站接入 520+ 个体系内 Skill、2.3 万+ 全球 Skill、70+ 个数据集与 1000 万+ 指标，支持 MCP 接入，已列入官方 MCP Registry
+
+#### JiYe(上海) - [Github](https://github.com/chenminjie24)
+* :white_check_mark: [Number Tells](https://number-tells.com/)：从你书写数字的方式猜你是什么地区的人
+
+#### 山隐观团队 - [Github](https://github.com/East-ES)
+* :white_check_mark: [山隐观 · 山中笺集](https://x-taoism.com/)：免费民俗工具集，按春节查生肖、按立春排年柱，交节当天时辰不详时可对照两组结果，另有七个离线 AI 技能 - [开源仓库](https://github.com/East-ES/shanyin-skills)
+
 #### Mouren - [Github](https://github.com/holyeng)
 * :white_check_mark: [搬完没](https://github.com/holyeng/banwanmei)：离线文件夹核对工具，拷完照片或视频后按内容找出改名文件、少拷的副本和同名改动，基础版可免费导出 CSV，无需上传文件
 
