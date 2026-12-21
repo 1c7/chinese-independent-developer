@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 21 号添加
 
+#### cpan42 - [GitHub](https://github.com/cpan42)
+* :white_check_mark: [末日之战：水滴](https://droplet2000.com/)：免费，打开浏览器就能玩，无需注册或安装。《三体Ⅱ：黑暗森林》同人即时策略游戏，可操控水滴追击，或指挥 2,000 艘战舰突围。原著里只有两艘逃了出去，你能救下第三艘吗？ - [源码与玩法](https://github.com/cpan42/droplet2000/blob/main/README.zh-CN.md)
+
 #### goo-yyh - [GitHub](https://github.com/goo-yyh)
 * :white_check_mark: [水果盒子 · Fruit Box](https://www.lvyouyou.dev/games/fruit-box)：限时凑十小游戏，用鼠标或手指框选数字之和为 10 的苹果就能消除，手机和电脑免登录游玩
 
