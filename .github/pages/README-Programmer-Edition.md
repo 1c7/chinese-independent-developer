@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 21 号添加
 
+#### gemron - [GitHub](https://github.com/gemron)
+* :white_check_mark: [Termexo](https://github.com/gemron/Termexo)：开源 AI 编程终端工作台，让 Claude Code 查错、Codex 接手复核。配置邮件提醒和 HTTPS 工作台后，出门也能从手机回到原终端，确认“跨月订单算哪天”这样的业务规则。支持 Windows、macOS 和 Linux - [更多介绍](https://www.termexo.com/#orders)
+
 #### goo-yyh - [GitHub](https://github.com/goo-yyh)
 * :white_check_mark: [fede.day](https://fede.day/zh/)：每天一道前端题和一道 Rust 后端题，可分文件对照源码、运行前端预览或查看 Rust 示例的实测输出
 * :white_check_mark: [DeepSeek Harness Docs](https://www.deepseek-harness-docs.com/start)：非官方文档检索站，按任务整理 DeepSeek Harness 官方文档，支持全文搜索和同一主题的多语言对照

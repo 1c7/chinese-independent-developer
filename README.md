@@ -32,6 +32,15 @@
 
 ### 2026 年 12 月 21 号添加
 
+#### AI987 - [GitHub](https://github.com/yiw58)
+* :white_check_mark: [AI987 照尺](https://ai987.my/photo-check/)：让你在浏览器本机核对报名照的像素、格式和实际字节数，分清“小于 50 KB”和“不超过 50 KB”，照片无需上传
+
+#### Hazen - [GitHub](https://github.com/yy-MAX-HUB)
+* :white_check_mark: [Duet 抖音小红书私信聚合](https://mrjuhe.cn)：面向自媒体运营和客服的网页端私信工作台，注册并绑定自己的抖音、小红书账号后，可在同一收件箱查看与回复两平台多账号私信，按平台、账号和未读状态筛选，现阶段免费开放体验 - [更多介绍及演示截图](https://github.com/yy-MAX-HUB/duet-showcase)
+
+#### 同款团队 - [GitHub](https://github.com/yes-this-app)
+* :white_check_mark: [同款 YesThis](https://tongkuan.app/)：从 1,200 多件作品里挑选海报、演示文稿或互动网页，换成自己的主题，复制创作说明给常用的 AI 助手，也可以按任务查找工具和插件
+
 #### goo-yyh - [GitHub](https://github.com/goo-yyh), [博客](https://www.aioff.dev/zh/products)
 * :white_check_mark: [FixMyPaste](https://fixmypaste.com/zh-cn)：文本清理工具，在浏览器本地修复从 PDF 复制时多出的换行、整理 Excel 单元格或去除富文本格式
 * :white_check_mark: [婚期计算 · Wedding Savior](https://www.weddingsavior.com/)：婚期对比工具，按酒店档期、家人时间和婚俗偏好筛选日期，可并排查看两天各自符合哪些条件
