@@ -30,10 +30,39 @@
 
 ## 项目列表
 
-### 2026 年 12 月 21 号添加
+### 2026 年 12 月 22 号添加
+
+#### tony-sha - [GitHub](https://github.com/tony-sha)
+* :white_check_mark: [PressPlot](https://tony-sha.github.io/pressplot/)：在浏览器本地粘贴或编辑 CSV，生成 17 类出版级 SVG 图表与 9 套视觉主题，零运行时依赖，MIT 开源，另提供 CLI / MCP / Agent Skill - [GitHub 仓库](https://github.com/tony-sha/pressplot)
+
+#### Floatr
+* :white_check_mark: [Floatr](https://floatr.buzzegg.cn/)：iPhone 悬浮翻译 App，看外语直播和视频时，在其他 App 上方显示实时翻译字幕；Basic 模型在手机上识别和翻译，Pro 模型支持 31 种语言互译，能区分说话人，也能识别多语言混说 - [App Store](https://apps.apple.com/cn/app/id6836658695)
+
+#### 小鹿游学开发者（杭州） - [GitHub](https://github.com/rujianfang-cpu)
+* :white_check_mark: [小鹿游学](https://apps.apple.com/cn/app/id6758926919)：给亲子出游做的 iPhone 语音导览，逛西湖、浙博时可以边走边听故事，孩子对眼前的景物有疑问还能接着问 AI（可免费试听，含内购）
+
+#### Aurevior - [Github](https://github.com/Aurevior)
+* :white_check_mark: [逐票核对](https://check-waybills.pretty-elm-5270.chatgpt.site/)：电商快递费对账工具，在浏览器本地复算首续重和体积重，免费导出 Excel 复核清单，账单无需上传
+
+#### 冰河 - [GitHub](https://github.com/binghe1980)
+* :white_check_mark: [CapyMD](https://capymd.flowlab.im/)：Mac 上的 Markdown 写作工具，用浏览器扩展把网页选段存进本地文库，边写边预览，再排成微信公众号图文（基础编辑免费） - [剪藏实战](https://capymd.flowlab.im/web-clipper/)
+
+#### kaixiaohuo2026-afk - [GitHub](https://github.com/kaixiaohuo2026-afk)
+* :white_check_mark: [抖点红工具箱](https://doudianhong.pages.dev)：本地商家获客工具箱（微信小程序）
+
+#### 徐结华 - [GitHub](https://github.com/allimg9988-creator)
+* :white_check_mark: [xu219.cn](https://xu219.cn)：苹果风 WordPress 个人站，起始页、四张桌面卡片、朋友圈、访客记录一套齐全，单人模式，精心打磨
+
+#### Yong Peng - [GitHub](https://github.com/pybest-ops)
+* :white_check_mark: [CamFaceSwap](https://camfaceswap.com/)：浏览器实时 AI 摄像头换脸工具，无需安装客户端或本地 GPU，可预览摄像头、替换角色、虚拟试穿及风格重绘，支持本地音画同步录制；符合条件的新用户登录后可试用 15 秒，之后按使用时长购买积分
 
 #### 码背单词 - [GitHub](https://github.com/mabeidanci)
 * :white_check_mark: [码背单词](https://www.mabeidanci.com)：面向编程初学者、计算机学生与开发者的编程英语背单词 App（iOS / Android），打通选书、学词、练习与复习完整闭环。收录 420 本词书（覆盖 Python、Java、JS、Git、SQL、AI 等方向，去重 42,283 词），将日常义与程序员释义分层对照，配 14 万+ 多语言代码片段、编程例句朗读及拼写/听力/填空/代码选择练习，支持桌面小组件与睡前听词；提供 16 本免费词书与基础词条内容，完整深度内容可选会员或永久买断 - [420 本词书目录与详细说明](https://github.com/mabeidanci/mabeidanci)
+
+#### niuma - [GitHub](https://github.com/zhangchao3456)
+* :white_check_mark: [墨阵合兵录 · 一弓守三关](https://mozhen-archer.sublimelarch.chatgpt.site/)：汉字塔防小游戏，网页上选一格放弓兵、挑战三张地图，微信完整版还能合兵、拼字请武将
+
+### 2026 年 12 月 21 号添加
 
 #### Bowen Tu - [GitHub](https://github.com/tuwenbo0120)
 * :white_check_mark: [HtmlDrag](https://htmldrag.com/zh/)：打开即用的在线可视化网页与 HTML 编辑器，直接拖拽、选中并修改现有或 AI 生成的网页内容，支持针对选中区块做局部 AI 精修并导出干净 HTML；同时内置 100 多个免登录免费网页与邮件实用小工具（邮件暗黑模式预览、Gmail 102KB 截断检查、HTML 无障碍检测、CSS 内联化等）。免费可体验，提供按需点数
@@ -114,9 +143,6 @@
 
 #### A1ecJ - [Github](https://github.com/A1ecJ)
 * :white_check_mark: [Shelfup](https://shelfup.fyi/)：搜索与 AI 可见度检查工具，分析网站和 iOS App 在 Google 与 ChatGPT、Perplexity、Gemini、Claude、DeepSeek、Qwen 等 AI 回答中的表现，支持与最多两个竞品对比并给出改进建议，可按全球、中国大陆、日本和韩国市场检查，提供免费单页检查
-
-#### kaixiaohuo2026-afk - [GitHub](https://github.com/kaixiaohuo2026-afk)
-* :white_check_mark: [抖点红工具箱](https://doudianhong.pages.dev)：本地商家获客工具箱（微信小程序）
 
 ### 2026 年 12 月 20 号添加
 
