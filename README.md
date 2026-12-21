@@ -32,6 +32,15 @@
 
 ### 2026 年 12 月 22 号添加
 
+#### Jerry Zhang
+* :white_check_mark: [Muse2Video](https://muse2video.ai/)：AI 视频生成网站，在浏览器里运行 Meta 的 Muse Video 2 模型，输入文字、照片、音频或自己的视频片段，一次渲染就能生成 4 到 30 秒、720p 24fps 的多镜头视频，画面、对口型对白、音效和配乐同步生成；支持文生视频、图生视频、改视频、延长视频四种模式，9:16 到 21:9 六种画幅。登录前可免费生成 1 条 5 秒视频
+
+#### Daniel Gross
+* :white_check_mark: [EtSnap](https://etsnap.com/)：Etsy 卖家浏览器扩展，一键保存原图、完整视频和评论到 Excel，并用 AI 分析评论情感、生成 13 个标签建议和 SEO 评分
+
+#### BigTiger - [GitHub](https://github.com/BigTiger12688)
+* :white_check_mark: [BatteryHub](https://bigtiger12688.github.io/BatteryHub/zh/)：在 Windows 托盘查看蓝牙和 2.4 GHz 键鼠、耳机、无线麦克风的电量，支持分设备提醒，免费开源 - [开源仓库](https://github.com/BigTiger12688/BatteryHub)
+
 #### tony-sha - [GitHub](https://github.com/tony-sha)
 * :white_check_mark: [PressPlot](https://tony-sha.github.io/pressplot/)：在浏览器本地粘贴或编辑 CSV，生成 17 类出版级 SVG 图表与 9 套视觉主题，零运行时依赖，MIT 开源，另提供 CLI / MCP / Agent Skill - [GitHub 仓库](https://github.com/tony-sha/pressplot)
 
