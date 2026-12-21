@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 21 号添加
 
+#### 码背单词 - [GitHub](https://github.com/mabeidanci)
+* :white_check_mark: [码背单词](https://www.mabeidanci.com)：面向编程初学者、计算机学生与开发者的编程英语背单词 App（iOS / Android），打通选书、学词、练习与复习完整闭环。收录 420 本词书（覆盖 Python、Java、JS、Git、SQL、AI 等方向，去重 42,283 词），将日常义与程序员释义分层对照，配 14 万+ 多语言代码片段、编程例句朗读及拼写/听力/填空/代码选择练习，支持桌面小组件与睡前听词；提供 16 本免费词书与基础词条内容，完整深度内容可选会员或永久买断 - [420 本词书目录与详细说明](https://github.com/mabeidanci/mabeidanci)
+
 #### Bowen Tu - [GitHub](https://github.com/tuwenbo0120)
 * :white_check_mark: [HtmlDrag](https://htmldrag.com/zh/)：打开即用的在线可视化网页与 HTML 编辑器，直接拖拽、选中并修改现有或 AI 生成的网页内容，支持针对选中区块做局部 AI 精修并导出干净 HTML；同时内置 100 多个免登录免费网页与邮件实用小工具（邮件暗黑模式预览、Gmail 102KB 截断检查、HTML 无障碍检测、CSS 内联化等）。免费可体验，提供按需点数
 
