@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 21 号添加
 
+#### RockDesk 磐石远控 - [GitHub](https://github.com/rockdesk-io)
+* :white_check_mark: [RockDesk 磐石远控](https://rockdesk.cn/)：给 AI agent 用的远程控制，每台电脑一个 9 位 ID，Claude Code、Codex 这类 agent 装上 skill，就能去你别的电脑上跑命令、传文件、挂目录、看屏幕点鼠标；给人用的远程桌面也有，支持 Windows / macOS / Linux / 安卓 / iOS
+
 #### Atomheart-Father - [Github](https://github.com/Atomheart-Father)
 * :white_check_mark: [BoxZ Office](https://boxzstudio.xyz/projects/boxz-office/)：AI 编程工具协作 Mac App，让 Claude Code、Codex、OpenCode、Pi、Antigravity、DeepSeek Harness 互相写信派活，一张图看谁在做什么、用了多少 token，额度用完时把岗位交给另一个工具接着干，窗口和账号都用原来的，免费开源 - [更多介绍](https://github.com/Atomheart-Father/BOXZ-Office)
 

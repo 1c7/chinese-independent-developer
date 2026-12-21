@@ -32,7 +32,26 @@
 
 ### 2026 年 12 月 21 号添加
 
-- [0717法律帮](https://0717law.cn/)：免费法律计算器与法规查询，诉讼费、工伤赔偿、经济补偿金在线测算，附智能助手与合同审查 - [Github](https://github.com/edica02)
+#### 阿凡 - [GitHub](https://github.com/2514026577-byte)
+* :white_check_mark: [先算交期](https://print-shift-check.poetic-snipe-7857.chatgpt.site/?from=list)：3D 打印单机插单计算器，填入两盘的打印时长、换盘用时和上下班时间，对比两种顺序下急单几点能取、旧单是否会迟交，免费免注册，工时在浏览器本地计算
+
+#### Edica Gao - [GitHub](https://github.com/edica02)
+* :white_check_mark: [0717法律帮](https://0717law.cn/)：免费法律计算器与法规查询，提供诉讼费、工伤赔偿、经济补偿金在线测算，并附智能助手与合同审查
+
+#### Caleb-LYU - [GitHub](https://github.com/Caleb-LYU)
+* :white_check_mark: [运单尺](https://yundanchi.caleb-y-lyu.chatgpt.site/check#demo)：帮代发仓在本机按运单号核对出库、快递成本和货主账单，附 13 票模拟数据供复算（AI 辅助开发）
+
+#### Jackie (见兰知微) - [GitHub](https://github.com/JackieJLZW)
+* :white_check_mark: [Jamlo（ジャムロ）](https://jamlo.app/zh/)：本地离线音乐练琴与扒谱工具，打开浏览器免登录即可 0.25x-2.0x 变速不变调、±12 半音与 ±50 音分微调、端侧离线 AI 四轨分离和 A-B 循环加速，音频全程不上传，支持 Web / macOS / Windows / Android - [实测基准与更多介绍](https://jamlo.app/benchmarks/)
+
+#### jyjyxt - [Github](https://github.com/jyjyxt)
+* :white_check_mark: [PaneTool](https://panetool.com)：免费、MIT 开源的在线工具箱，收录 324 款图片、视频、音频、PDF、文本/数据和开发者工具，全部在浏览器本地处理，文件不会上传，无需注册，无水印。支持任意页面 `⌘V` 粘贴或拖放文件/文件夹即用，提供 5 套视觉主题和 AirPane 跨设备 P2P 互传，界面支持简体中文、英文和日文 - [源码](https://github.com/jyjyxt/pane-tool)
+
+#### Human Friendly AI - [网站](https://humanfriendlyai.com)
+* :white_check_mark: [Astra 聊天截图去马赛克](https://astra.fyi.md/)：聊天截图去马赛克工具，上传打了码的聊天截图，AI 根据字形长度和上下文推测被遮住的字，每处标出模型自己估的把握；是推测不是还原，猜不出也不代表打码安全。提交后可以关掉网页，好了发邮件；预览免费，看全文单次 $1.99
+
+#### Guang Ji - [GitHub](https://github.com/indielucas)
+* :white_check_mark: [MiniMax3](https://minimax3.ai/)：独立运营的 MiniMax H3 浏览器视频工作室，支持文生视频、首尾帧图生视频和 Omni-Reference 参考素材生视频，可选 768P 或 2K、4-15 秒时长与画幅比例，可开 32 kHz 立体声；只做单段渲染，不含多场景时间线剪辑；验证邮箱送 50 积分（5 秒 768P 需 50 积分），订阅 $15/月起或购买不过期积分包，渲染失败退还积分
 
 #### borrrrring - [Github](https://github.com/borrrrring)
 * :white_check_mark: [超慢跑节奏](https://appgallery.huawei.com/app/detail?id=com.j.slowjogging)：0.53MB 的超慢跑节拍器，180 步频可调、锁屏不断声、跑完自动记录看日历，离线无广告不注册，数据只存手机本地 - [更多介绍](https://japps.loc.cc/#slowjogging)
