@@ -420,7 +420,7 @@
 * :white_check_mark: [慢识](https://meta.appinn.net/t/topic/98529)：微信小程序，答 30 道生活题看自己的六维雷达图，双方同意后还能把两个人的相处习惯画在同一张图上对照，文末有小程序码
 
 #### pkuhanchao-lgtm - [Github](https://github.com/pkuhanchao-lgtm)
-* :white_check_mark: [碳基生存指南](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/)：免费双语交互指南，47 条分级策略教你牵稳绳子驾驭 AI、留住肉身爽感，含免登录页内自查与不插电抽卡 - [更多介绍](https://github.com/pkuhanchao-lgtm/Carbon-Survival-Guide)
+* :white_check_mark: [碳基生存指南](https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/)：AI 时代的中英双语生活手册，320 个问题可离线查，能填路线卡、算小摊保本单量、用五个黑键写旋律，免费免登录 - [更多介绍](https://github.com/pkuhanchao-lgtm/Carbon-Survival-Guide)
 
 #### Weekend 项目 - [GitHub](https://github.com/zhangwen9229)
 * :white_check_mark: [Weekend 周末](https://weekend.my-ai.club/)：不用登录就能按区、日期、年龄和费用找北京亲子活动，查看场馆公告和官方预约入口；站内也可以切换到展览
