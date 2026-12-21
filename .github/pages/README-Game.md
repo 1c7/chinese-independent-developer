@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 21 号添加
 
+#### goo-yyh - [GitHub](https://github.com/goo-yyh)
+* :white_check_mark: [水果盒子 · Fruit Box](https://www.lvyouyou.dev/games/fruit-box)：限时凑十小游戏，用鼠标或手指框选数字之和为 10 的苹果就能消除，手机和电脑免登录游玩
+
 #### borrrrring - [Github](https://github.com/borrrrring)
 * :white_check_mark: [迷你数独](https://appgallery.huawei.com/app/detail?id=com.j.minisudoku)：极简数独，打开就能玩、自动存档续玩，离线无广告不注册 - [更多介绍](https://japps.loc.cc/#minisudoku)
 
