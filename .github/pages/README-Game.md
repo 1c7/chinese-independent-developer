@@ -5,7 +5,7 @@
 ### 2026 年 12 月 21 号添加
 
 #### cpan42 - [GitHub](https://github.com/cpan42)
-* :white_check_mark: [末日之战：水滴](https://droplet2000.com/)：《三体Ⅱ：黑暗森林》同人即时策略网页游戏。操控水滴追击，或指挥 2,000 艘战舰突围。原著里只有两艘逃了出去，你能救下第三艘吗？ - [源码与玩法](https://github.com/cpan42/droplet2000/blob/main/README.zh-CN.md)
+* :white_check_mark: [末日之战：水滴](https://droplet2000.com/)：免费，打开浏览器就能玩，无需注册或安装。《三体Ⅱ：黑暗森林》同人即时策略游戏，可操控水滴追击，或指挥 2,000 艘战舰突围。原著里只有两艘逃了出去，你能救下第三艘吗？ - [源码与玩法](https://github.com/cpan42/droplet2000/blob/main/README.zh-CN.md)
 
 #### borrrrring - [Github](https://github.com/borrrrring)
 * :white_check_mark: [迷你数独](https://appgallery.huawei.com/app/detail?id=com.j.minisudoku)：极简数独，打开就能玩、自动存档续玩，离线无广告不注册 - [更多介绍](https://japps.loc.cc/#minisudoku)
