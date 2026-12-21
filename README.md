@@ -112,6 +112,9 @@
 #### A1ecJ - [Github](https://github.com/A1ecJ)
 * :white_check_mark: [Shelfup](https://shelfup.fyi/)：搜索与 AI 可见度检查工具，分析网站和 iOS App 在 Google 与 ChatGPT、Perplexity、Gemini、Claude、DeepSeek、Qwen 等 AI 回答中的表现，支持与最多两个竞品对比并给出改进建议，可按全球、中国大陆、日本和韩国市场检查，提供免费单页检查
 
+#### kaixiaohuo2026-afk - [GitHub](https://github.com/kaixiaohuo2026-afk)
+* :white_check_mark: [抖点红工具箱](https://doudianhong.pages.dev)：本地商家获客工具箱（微信小程序）
+
 ### 2026 年 12 月 20 号添加
 
 #### Heyian123 - [GitHub](https://github.com/Heyian123)
