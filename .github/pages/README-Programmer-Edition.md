@@ -18,6 +18,10 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 21 号添加
 
+#### goo-yyh - [GitHub](https://github.com/goo-yyh)
+* :white_check_mark: [fede.day](https://fede.day/zh/)：每天一道前端题和一道 Rust 后端题，可分文件对照源码、运行前端预览或查看 Rust 示例的实测输出
+* :white_check_mark: [DeepSeek Harness Docs](https://www.deepseek-harness-docs.com/start)：非官方文档检索站，按任务整理 DeepSeek Harness 官方文档，支持全文搜索和同一主题的多语言对照
+
 #### RockDesk 磐石远控 - [GitHub](https://github.com/rockdesk-io)
 * :white_check_mark: [RockDesk 磐石远控](https://rockdesk.cn/)：给 AI agent 用的远程控制，每台电脑一个 9 位 ID，Claude Code、Codex 这类 agent 装上 skill，就能去你别的电脑上跑命令、传文件、挂目录、看屏幕点鼠标；给人用的远程桌面也有，支持 Windows / macOS / Linux / 安卓 / iOS
 

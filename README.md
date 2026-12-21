@@ -32,6 +32,14 @@
 
 ### 2026 年 12 月 21 号添加
 
+#### goo-yyh - [GitHub](https://github.com/goo-yyh), [博客](https://www.aioff.dev/zh/products)
+* :white_check_mark: [FixMyPaste](https://fixmypaste.com/zh-cn)：文本清理工具，在浏览器本地修复从 PDF 复制时多出的换行、整理 Excel 单元格或去除富文本格式
+* :white_check_mark: [婚期计算 · Wedding Savior](https://www.weddingsavior.com/)：婚期对比工具，按酒店档期、家人时间和婚俗偏好筛选日期，可并排查看两天各自符合哪些条件
+* :white_check_mark: [孝心事](https://xiaoxinshi.com/)：家庭日历微信小程序，扫码后可记录陪伴、安排家庭待办和设置家人的农历生日
+* :white_check_mark: [Deputy GOAT](https://deputy-goat.com/zh)：足球和篮球历史球员票选，排出心中的前三名，查看谁拿到的第二名选票最多
+* :white_check_mark: [Goatdor](https://goatdor.com/zh)：年度足球和篮球球员评选，球迷分别选出两个项目的前三名，榜单合计球迷和评审积分
+* :white_check_mark: [zihAI](https://www.zihai.dev/)：独立 AI 产品展示平台，可按截图和简介挑选产品，直接打开网站、代码仓库或小程序码
+
 #### ikunjun - [GitHub](https://github.com/ikunjun)
 * :white_check_mark: [BakePrice](https://bakeprice.top/)：面向家庭烘焙者和小型烘焙店的蛋糕定价计算器，输入原料、工时、包装和目标利润率，可查看建议售价、每份价和预计利润，计算器可免费使用
 * :white_check_mark: [RadicStep](https://radicstep.com/)：在线化简数值平方根表达式，展示提取完全平方因子、合并同类根式等步骤，适合代数练习，可直接在浏览器中使用
