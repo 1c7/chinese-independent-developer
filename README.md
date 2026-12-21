@@ -32,6 +32,8 @@
 
 ### 2026 年 12 月 21 号添加
 
+- [0717法律帮](https://0717law.cn/)：免费法律计算器与法规查询，诉讼费、工伤赔偿、经济补偿金在线测算，附智能助手与合同审查 - [Github](https://github.com/edica02)
+
 #### borrrrring - [Github](https://github.com/borrrrring)
 * :white_check_mark: [超慢跑节奏](https://appgallery.huawei.com/app/detail?id=com.j.slowjogging)：0.53MB 的超慢跑节拍器，180 步频可调、锁屏不断声、跑完自动记录看日历，离线无广告不注册，数据只存手机本地 - [更多介绍](https://japps.loc.cc/#slowjogging)
 * :white_check_mark: [格星仔舒尔特](https://appgallery.huawei.com/app/detail?id=com.j.flashbrain)：舒尔特方格专注力训练，多种规格计时挑战、记录进步曲线，离线无广告不注册 - [更多介绍](https://japps.loc.cc/#flashbrain)
