@@ -27,6 +27,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 #### ByKite - [Github](https://github.com/ByKite)
 * :white_check_mark: [DataToll](https://datatoll.app/zh)：商业数据实时 API 与远程 MCP 网关，免注册免 API Key，一条 URL 或 `npx -y datatoll-mcp` 接入查询 Google Ads 广告、四大 ATS 职位、Shopify 商品、YouTube 字幕、应用评论、Google 专利、Telegram 频道和英国公司注册记录 - [开源仓库](https://github.com/ByKite/datatoll-mcp)
 
+#### Answer159 - [GitHub](https://github.com/Answer159)
+* :white_check_mark: [MixAI](https://imixai.xyz)：多模型 API 网关，开发者可以按分组比较同一模型的报价，再用 OpenAI 兼容客户端调用 DeepSeek、Qwen 或 Claude，按量付费
+
 ### 2026 年 12 月 20 号添加
 
 #### 一人工作室
