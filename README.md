@@ -33,7 +33,10 @@
 ### 2026 年 12 月 21 号添加
 
 #### Bowen Tu - [GitHub](https://github.com/tuwenbo0120)
-* :white_check_mark: [HtmlDrag](https://htmldrag.com/zh/)：打开即用的在线可视化网页与 HTML 编辑器，直接拖拽、选中并修改现有或 AI 生成的网页内容，支持针对选中区块做局部 AI 精修并导出干净 HTML；同时内置 100 多个免登录免费网页与邮件实用小工具（邮件暗黑模式预览、Gmail 102KB 截断检查、HTML 无障碍检测、CSS 内联化等）。免费可体验，提供按需点数。
+* :white_check_mark: [HtmlDrag](https://htmldrag.com/zh/)：打开即用的在线可视化网页与 HTML 编辑器，直接拖拽、选中并修改现有或 AI 生成的网页内容，支持针对选中区块做局部 AI 精修并导出干净 HTML；同时内置 100 多个免登录免费网页与邮件实用小工具（邮件暗黑模式预览、Gmail 102KB 截断检查、HTML 无障碍检测、CSS 内联化等）。免费可体验，提供按需点数
+
+#### 小川 - [GitHub](https://github.com/qq664663000)
+* :white_check_mark: [免费AI额度雷达](https://free-quota-radar.pages.dev/)：汇总免绑卡免费 AI API 额度清单，逐家标注实测可用或官方证实，写明是否绑卡、重置时间、Base URL 与避坑提示（如默认勾选自动转付费、需先开「免费额度用完即停」），打开即用、无需注册
 
 #### AI987 - [GitHub](https://github.com/yiw58)
 * :white_check_mark: [AI987 照尺](https://ai987.my/photo-check/)：让你在浏览器本机核对报名照的像素、格式和实际字节数，分清“小于 50 KB”和“不超过 50 KB”，照片无需上传
