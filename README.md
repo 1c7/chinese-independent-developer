@@ -32,6 +32,10 @@
 
 ### 2026 年 12 月 21 号添加
 
+#### ikunjun - [GitHub](https://github.com/ikunjun)
+* :white_check_mark: [BakePrice](https://bakeprice.top/)：面向家庭烘焙者和小型烘焙店的蛋糕定价计算器，输入原料、工时、包装和目标利润率，可查看建议售价、每份价和预计利润，计算器可免费使用
+* :white_check_mark: [RadicStep](https://radicstep.com/)：在线化简数值平方根表达式，展示提取完全平方因子、合并同类根式等步骤，适合代数练习，可直接在浏览器中使用
+
 #### 阿凡 - [GitHub](https://github.com/2514026577-byte)
 * :white_check_mark: [先算交期](https://print-shift-check.poetic-snipe-7857.chatgpt.site/?from=list)：3D 打印单机插单计算器，填入两盘的打印时长、换盘用时和上下班时间，对比两种顺序下急单几点能取、旧单是否会迟交，免费免注册，工时在浏览器本地计算
 
