@@ -71,6 +71,9 @@
 #### niuma - [GitHub](https://github.com/zhangchao3456)
 * :white_check_mark: [墨阵合兵录 · 一弓守三关](https://mozhen-archer.sublimelarch.chatgpt.site/)：汉字塔防小游戏，网页上选一格放弓兵、挑战三张地图，微信完整版还能合兵、拼字请武将
 
+#### Jacky(上海) - [GitHub](https://github.com/wujieli0207)
+* :white_check_mark: [PicBrisk](https://picbrisk.com)：浏览器里的免费 AI 图片编辑器，不用登录就能裁剪、标注、模糊和打码并导出；登录后用一句话描述修改，AI 直接改图（去物、换背景、修旧照），新账号送 4 个积分，一次性积分包不过期也不用订阅
+
 ### 2026 年 12 月 21 号添加
 
 #### Bowen Tu - [GitHub](https://github.com/tuwenbo0120)
