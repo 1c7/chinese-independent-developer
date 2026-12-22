@@ -16,6 +16,11 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 22 号添加
+
+#### z850672062 - [GitHub](https://github.com/z850672062)
+* :white_check_mark: [OpsDock 运维码头](https://github.com/z850672062/opsdock)：开源自托管的运维统一工作台，面向个人与小型团队，把平台入口导航、网络拓扑、17+ 常用小工具、设备命令生成、一键巡检和 AI 助手集中在一个界面；支持 URL/TCP/SSH/SNMP 巡检并导出 HTML/Excel 报告，Docker 一键部署，数据保存在自己的机器，MIT 开源
+
 ### 2026 年 12 月 21 号添加
 
 #### gemron - [GitHub](https://github.com/gemron)
