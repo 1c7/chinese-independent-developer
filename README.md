@@ -32,6 +32,21 @@
 
 ### 2026 年 12 月 22 号添加
 
+#### fantasyfancy - [GitHub](https://github.com/fantasyfancy)
+* :white_check_mark: [用AI的](https://yongai.de)：每日 AI 实战阅读榜，从 Hacker News、Reddit、博客和 X 挑选讲清方法、实测和结果的一线经验，全文译成中文，并提炼评论区里的支持、反驳和踩坑；不搬新闻，免费免登录，支持 RSS - [更多介绍](https://yongai.de/about)
+
+#### 19941111 - [GitHub](https://github.com/19941111)
+* :white_check_mark: [小店对账台](https://shopcheck-cn.zhanghuilong0419.chatgpt.site/)：小店交班用的免费对账工具，从 Excel 粘贴订单和收款流水，按单号合并分次付款与退款，找出合计相等时互相抵消的少收和多收。无需登录，数据在浏览器本地计算 - [交班案例](https://shopcheck-cn.zhanghuilong0419.chatgpt.site/note)
+
+#### PeekPin - [GitHub](https://github.com/PeekPin)
+* :white_check_mark: [PeekPin](https://peekpin.com/)：Mac 窗口置顶工具，把任意应用或网页的一块内容钉成实时小窗，源窗口被挡住或隐藏也照常刷新；适合盯终端里的 Claude Code、行情和聊天，还能钉另一台 Mac 的窗口；免费版可钉 1 个，Pro 一次性 $9.90，支持 macOS 14 及以上 - [更多介绍](https://peekpin.com/features/)
+
+#### w331405750 - [GitHub](https://github.com/w331405750)
+* :white_check_mark: [悦听朗读](https://yueting.site/)：从微信聊天选取文字版 PDF 或 PPTX，按页听演讲备注，没听清的段落可以单独循环。微信小程序，提供免费额度和付费听读包
+
+#### 智核工坊 - [GitHub](https://github.com/superbigtomato)
+* :white_check_mark: [四孔定位纸样](https://gist.github.com/superbigtomato/71a6492e2edcf07b42963fc725ec3c75)：四个等径圆孔排成矩形时，量孔边就能算出横纵中心距，并生成带两条 50 mm 校准线的 1∶1 A4 打印纸样；工具和纸样免费，说明页另有可选的付费底板模型及制图服务
+
 #### Jilong Jia - [GitHub](https://github.com/jilongjia)
 * :white_check_mark: [Seek Returns](https://seekreturns.com/zh)：美股对比网站，把两只股票的回报、风险、盈利、成长和估值放在一起看，还能看一只股票在同行里排第几；覆盖 3,000 多只美股，中英双语，免费，不用注册
 
