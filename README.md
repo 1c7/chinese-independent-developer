@@ -35,6 +35,12 @@
 #### Jilong Jia - [GitHub](https://github.com/jilongjia)
 * :white_check_mark: [Seek Returns](https://seekreturns.com/zh)：美股对比网站，把两只股票的回报、风险、盈利、成长和估值放在一起看，还能看一只股票在同行里排第几；覆盖 3,000 多只美股，中英双语，免费，不用注册
 
+#### 沉墨的夜(北京) - [Github](https://github.com/yifanyunchuang)
+* :white_check_mark: [易简历](https://toolxx.cn/)：在线简历制作工具，填好基本信息、教育与工作经历后直接导出 PDF/Word，无需注册、无水印，内容保存在本地浏览器
+* :white_check_mark: [松鼠管家](https://songshugj.cn/)：在线生活财务计算器合集，覆盖房贷月供、税后工资、装修预算、车贷与存款利息等场景，带结果明细和使用说明，无需注册
+* :white_check_mark: [知我测评](https://zhiwoce.com/)：在线人格测评站，16 型人格（93 题完整版）、九型、大五、情商、霍兰德职业兴趣等 16 套测评，答题免费、深度报告付费解锁
+* :white_check_mark: [嘉名阁](https://jiamingge.com/)：宝宝起名工具，不用大模型：名字按音律、字形、字义和诗词典籍出处生成并排序，引文可核对，输入姓+名就能查不雅谐音和多音字
+
 #### Terenzzzz(广州) - [Github](https://github.com/terenzzzz), [网站](https://www.terenzzzz.cn/)
 * :white_check_mark: [Tappy](https://tappy.terenzzzz.cn/)：跨端输入统计：macOS / Windows 客户端本地计数按键与鼠标，可选同步到云端；Web 仪表盘查看趋势、汇总，并支持按日期与设备筛选 - [更多介绍](https://github.com/terenzzzz/Tappy)
 
