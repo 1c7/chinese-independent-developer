@@ -32,6 +32,12 @@
 
 ### 2026 年 12 月 22 号添加
 
+#### Makur - [GitHub](https://github.com/makur6371)
+* :white_check_mark: [Vectrail](https://makur.top/vectrail/)：免费开源的 Windows 视频剪辑软件，可手动剪辑多轨时间线、添加字幕及动效，也支持连接 Codex / Claude Code 自动剪辑，编辑结果仍可继续修改 - [源码与下载](https://github.com/makur6371/Vectrail)
+
+#### Joey - [GitHub](https://github.com/joey-goodjob)
+* :white_check_mark: [EveryGen AI](https://everygen-ai.co/)：浏览器 AI 视频工作室，支持图片或文字生成视频、生成前比较模型和积分报价、视频模板、多镜头创作，并提供可在本地免费裁剪和调整画幅的视频编辑器
+
 #### Chris - [GitHub](https://github.com/beibianyang886)
 * :white_check_mark: [取件通](https://github.com/beibianyang886/pickup-codes)：不用站在驿站翻短信，复制短信或配好快捷指令，取件码自动收进大字列表；小组件点一下核销，灵动岛看待取件；iOS 开源免费（MIT），下载 IPA 自行签名安装 - [夸克下载](https://pan.quark.cn/s/b902ed5881bf)
 
