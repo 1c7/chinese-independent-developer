@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 22 号添加
 
+#### Jilong Jia - [GitHub](https://github.com/jilongjia)
+* :white_check_mark: [Seek Returns](https://seekreturns.com/zh)：美股对比网站，把两只股票的回报、风险、盈利、成长和估值放在一起看，还能看一只股票在同行里排第几；覆盖 3,000 多只美股，中英双语，免费，不用注册
+
 #### 沉墨的夜(北京) - [Github](https://github.com/yifanyunchuang)
 * :white_check_mark: [易简历](https://toolxx.cn/)：在线简历制作工具，填好基本信息、教育与工作经历后直接导出 PDF/Word，无需注册、无水印，内容保存在本地浏览器
 * :white_check_mark: [松鼠管家](https://songshugj.cn/)：在线生活财务计算器合集，覆盖房贷月供、税后工资、装修预算、车贷与存款利息等场景，带结果明细和使用说明，无需注册
