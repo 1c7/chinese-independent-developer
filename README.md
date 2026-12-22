@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 22 号添加
 
+#### 洪峰（杭州） - [GitHub](https://github.com/spinodehong-web)
+* :white_check_mark: [开口闯关 - 零基础英语口语练习](https://spinodehong-web.github.io/daily-speaking-showcase/)：给英语零基础和初学者的免费 iPhone 口语练习 App，走进生活实景地图，听英文、开口回答，可跟读并自查发音；720 关全部免费，无广告、无内购，可离线练习 - [App Store](https://apps.apple.com/cn/app/id6831185032)
+
 #### Jerry Zhang
 * :white_check_mark: [Muse2Video](https://muse2video.ai/)：AI 视频生成网站，在浏览器里运行 Meta 的 Muse Video 2 模型，输入文字、照片、音频或自己的视频片段，一次渲染就能生成 4 到 30 秒、720p 24fps 的多镜头视频，画面、对口型对白、音效和配乐同步生成；支持文生视频、图生视频、改视频、延长视频四种模式，9:16 到 21:9 六种画幅。登录前可免费生成 1 条 5 秒视频
 
