@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 22 号添加
 
+#### kongxiaoan - [GitHub](https://github.com/kongxiaoan)
+* :white_check_mark: [kdev](https://github.com/kongxiaoan/kdev)：让人重新 review 得动 Agent 写的 App 代码，Android、iOS、Flutter、React Native 用同一套架构和类名，用你最熟悉的那套架构就能看懂所有平台；接上 Claude Code、Codex 后先审方案再写代码，一条命令定位一个类在四端的位置；MCP server + 命令行，本地运行无需注册，Apache-2.0 开源（早期预览版） - [更多介绍](https://kongxiaoan.github.io/kdev/)
+
 #### z850672062 - [GitHub](https://github.com/z850672062)
 * :white_check_mark: [OpsDock 运维码头](https://github.com/z850672062/opsdock)：开源自托管的运维统一工作台，面向个人与小型团队，把平台入口导航、网络拓扑、17+ 常用小工具、设备命令生成、一键巡检和 AI 助手集中在一个界面；支持 URL/TCP/SSH/SNMP 巡检并导出 HTML/Excel 报告，Docker 一键部署，数据保存在自己的机器，MIT 开源
 
