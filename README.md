@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 22 号添加
 
+#### Chris - [GitHub](https://github.com/beibianyang886)
+* :white_check_mark: [取件通](https://github.com/beibianyang886/pickup-codes)：不用站在驿站翻短信，复制短信或配好快捷指令，取件码自动收进大字列表；小组件点一下核销，灵动岛看待取件；iOS 开源免费（MIT），下载 IPA 自行签名安装 - [夸克下载](https://pan.quark.cn/s/b902ed5881bf)
+
 #### fantasyfancy - [GitHub](https://github.com/fantasyfancy)
 * :white_check_mark: [用AI的](https://yongai.de)：每日 AI 实战阅读榜，从 Hacker News、Reddit、博客和 X 挑选讲清方法、实测和结果的一线经验，全文译成中文，并提炼评论区里的支持、反驳和踩坑；不搬新闻，免费免登录，支持 RSS - [更多介绍](https://yongai.de/about)
 
