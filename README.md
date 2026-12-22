@@ -32,6 +32,18 @@
 
 ### 2026 年 12 月 22 号添加
 
+#### OniScholar - [GitHub](https://github.com/onischolar)
+* :white_check_mark: [OniScholar](https://onischolar.com/zh/desktop)：为 AI 智能体打造的文献管理软件，读、写、引、排一处完成；文献库就是一个文件夹，对 Codex、Claude Code 说一句话就能找文献、读全文、整理笔记；Zotero 一键迁移，拖入 PDF 自动识别文献信息，双栏 PDF 重排后中英对照阅读；Word / WPS 直接插入引用，支持 GB/T 7714 等一万多种样式；1000 多套期刊和学位论文模板，覆盖国内 200 多所高校，写完直接排版成 PDF；macOS / Windows 免费下载 - [模板库](https://github.com/onischolar/templates) - [智能体 Skill](https://github.com/onischolar/skills)
+
+#### ikunjun - [GitHub](https://github.com/ikunjun)
+* :white_check_mark: [LayerApart](https://layerapart.com/)：适合手里只剩一张平面图、需要继续编辑素材的设计师；可通过官网案例查看拆分前后的区别，输出为 SVG，便于继续处理单独元素；成品处理为付费功能，当前界面为英语
+
+#### ShawnPuth - [Github](https://github.com/ShawnPuth)
+* :white_check_mark: [Reel Memes](https://reelmemes.app)：面向 TikTok/Reels/Shorts 创作者的网页端 AI 梗视频生成工具，不用写提示词，上传 1–2 张照片即可生成带声 9:16 热门竖屏 MP4（一次性付费无订阅），另附 5 个免费免登录创作者小工具
+
+#### Jacky(上海) - [GitHub](https://github.com/wujieli0207)
+* :white_check_mark: [PicBrisk](https://picbrisk.com)：浏览器里的免费 AI 图片编辑器，不用登录就能裁剪、标注、模糊和打码并导出；登录后用一句话描述修改，AI 直接改图（去物、换背景、修旧照），新账号送 4 个积分，一次性积分包不过期也不用订阅
+
 #### 洪峰（杭州） - [GitHub](https://github.com/spinodehong-web)
 * :white_check_mark: [开口闯关 - 零基础英语口语练习](https://spinodehong-web.github.io/daily-speaking-showcase/)：给英语零基础和初学者的免费 iPhone 口语练习 App，走进生活实景地图，听英文、开口回答，可跟读并自查发音；720 关全部免费，无广告、无内购，可离线练习 - [App Store](https://apps.apple.com/cn/app/id6831185032)
 
@@ -73,9 +85,6 @@
 
 #### niuma - [GitHub](https://github.com/zhangchao3456)
 * :white_check_mark: [墨阵合兵录 · 一弓守三关](https://mozhen-archer.sublimelarch.chatgpt.site/)：汉字塔防小游戏，网页上选一格放弓兵、挑战三张地图，微信完整版还能合兵、拼字请武将
-
-#### Jacky(上海) - [GitHub](https://github.com/wujieli0207)
-* :white_check_mark: [PicBrisk](https://picbrisk.com)：浏览器里的免费 AI 图片编辑器，不用登录就能裁剪、标注、模糊和打码并导出；登录后用一句话描述修改，AI 直接改图（去物、换背景、修旧照），新账号送 4 个积分，一次性积分包不过期也不用订阅
 
 ### 2026 年 12 月 21 号添加
 
@@ -297,6 +306,7 @@
 
 #### Yuzhang - [Github](https://github.com/yuzhang-zhong)
 * :white_check_mark: [像素斑斑 Pixel Banban](https://github.com/yuzhang-zhong/banban-desktop-releases)：Windows 10/11 像素风三花猫桌宠，会沿屏幕底边散步、爬窗口、玩逗猫棒和毛线球，偶尔触发可选分支的小故事，免费下载安装
+* :white_check_mark: [高性价比关系指南](https://yuzhang-zhong.github.io/HowToGetAlong/)：吵架停不下来、不好意思拒绝亲戚借钱、被催婚时，输入眼下的处境就能翻到一条有研究出处的沟通做法，每条写明要多难受、花多少时间、证据有多扎实；全书 274 条免费在线检索，也能下载离线版 - [开源仓库](https://github.com/yuzhang-zhong/HowToGetAlong)
 
 #### Andy - [GitHub](https://github.com/weichen2049)
 * :white_check_mark: [Nano Banana 3](https://nanobanana-3.me/)：在线 AI 图像生成与照片编辑工具，输入文字描述即可生成图片，也可以上传照片并用文字说明想要的修改，生成前可选画幅比例、输出分辨率和图片数量
