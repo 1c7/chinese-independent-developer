@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 23 号添加
 
+#### shiyue1250 - [GitHub](https://github.com/shiyue1250)
+* :white_check_mark: [囤囤鼠](https://tuntunshu.cn/)：个人数据中心，边用边把看过的帖子和评论、群聊、视频转写稿、邮件收进自己电脑里的资料库，随时能搜；内置 Bot 或 Claude Code 据此写出周报和文章，每条结论都能点回原话。支持 macOS 和 Windows，桌面端功能不用登录，开源 - [海外版 Nuttle](https://nuttle.dev/en/)
+
 #### kitesky - [GitHub](https://github.com/kitesky)
 * :white_check_mark: [帮个忙](https://www.19981.com/)：把扫描件识别成文字、合并或拆分 PDF、压缩图片，也能在线换算单位和格式化 JSON
 * :white_check_mark: [ResumeB](https://www.resumeb.com/)：选好简历模板，填入教育和工作经历，在线预览分页后导出 PDF，保存的简历可以继续修改
