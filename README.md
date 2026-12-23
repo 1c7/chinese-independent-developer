@@ -42,7 +42,7 @@
 * :white_check_mark: [取件通](https://github.com/beibianyang886/pickup-codes)：不用站在驿站翻短信，复制短信或配好快捷指令，取件码自动收进大字列表；小组件点一下核销，灵动岛看待取件；iOS 开源免费（MIT），下载 IPA 自行签名安装 - [夸克下载](https://pan.quark.cn/s/b902ed5881bf)
 
 #### fantasyfancy - [GitHub](https://github.com/fantasyfancy)
-* :white_check_mark: [用AI的](https://yongai.de)：每日 AI 实战阅读榜，从 Hacker News、Reddit、博客和 X 挑选讲清方法、实测和结果的一线经验，全文译成中文，并提炼评论区里的支持、反驳和踩坑；不搬新闻，免费免登录，支持 RSS - [更多介绍](https://yongai.de/about)
+* :white_check_mark: [用AI的](https://yongai.de)：每日 AI 实战阅读榜，从 Hacker News、Reddit、博客和 X 挑选讲清方法、实测和结果的一线经验，全文译成中文，并提炼评论区里的支持、反驳和踩坑；不搬新闻，免费免登录，支持 RSS - [每日焦点](https://yongai.de/spotlight)
 
 #### 19941111 - [GitHub](https://github.com/19941111)
 * :white_check_mark: [小店对账台](https://shopcheck-cn.zhanghuilong0419.chatgpt.site/)：小店交班用的免费对账工具，从 Excel 粘贴订单和收款流水，按单号合并分次付款与退款，找出合计相等时互相抵消的少收和多收。无需登录，数据在浏览器本地计算 - [交班案例](https://shopcheck-cn.zhanghuilong0419.chatgpt.site/note)
