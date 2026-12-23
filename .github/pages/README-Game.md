@@ -2,6 +2,11 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 23 号添加
+
+#### Feivora - [GitHub](https://github.com/feivora)
+* :white_check_mark: [刚落地](https://esim.feivora.com/play/?ref=1c7)：每日猜目的地小游戏，看插座、时差和 10GB 流量价格，六次机会猜手机落在哪；每天一题，免费免登录；由旅行 eSIM 店 Feivora 制作，AI 协助开发
+
 ### 2026 年 12 月 21 号添加
 
 #### cpan42 - [GitHub](https://github.com/cpan42)

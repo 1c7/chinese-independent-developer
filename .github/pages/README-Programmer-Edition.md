@@ -16,6 +16,14 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 23 号添加
+
+#### junjunup - [GitHub](https://github.com/junjunup)
+* :white_check_mark: [Claude 限额体检](https://junjunup.github.io/token-usage-assistant/)：给 Claude Code 用户的免费网页，把日志文件夹拖进去，就画出过去 30 天被 5 小时上限和每周上限拦下的每一次；日志只在浏览器里读、不上传，断网也能用，无需注册。同一作者的开源桌面应用（Windows / Mac）把 Claude、Codex、GLM、Kimi、MiniMax、DeepSeek 等套餐的剩余额度放在一个窗口里看，网页下方可以试用 - [源码与下载](https://github.com/junjunup/token-usage-assistant)
+
+#### Xiao(上海) - [Github](https://github.com/417294448)
+* :white_check_mark: [d2graph-skill](https://github.com/417294448/d2graph-skill)：可移植画图 Skill：遵循 Agent Skills 标准，内置 13 套模板，把系统或代码库变成可离线 HTML 图并支持多格式导出
+
 ### 2026 年 12 月 22 号添加
 
 #### kongxiaoan - [GitHub](https://github.com/kongxiaoan)

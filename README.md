@@ -30,6 +30,30 @@
 
 ## 项目列表
 
+### 2026 年 12 月 23 号添加
+
+#### bujidaoa - [GitHub](https://github.com/bujidaoa)
+* :white_check_mark: [纸上鸭 PaperDuck](https://paperduck.net/zh)：在线手写模拟器，粘贴文字或上传 Word/PDF/图片生成真实感手写稿，36 款手写字体、61 种纸张，可调潦草度和涂改，免注册、无水印、不限字数，导出 PNG/PDF/Word，浏览器本地处理
+* :white_check_mark: [FossNest](https://fossnest.org/zh-CN)：GitHub 开源软件下载站，592 款软件的中文介绍、各平台安装包、SHA256 校验与镜像加速下载，不用去 Releases 里翻文件
+
+#### MarcWHY - [GitHub](https://github.com/MarcWHY)
+* :white_check_mark: [棋课纸](https://qikezhi.yummy-tapir-5137.chatgpt.site/)：围棋复盘出题工具，选 SGF 手数，分开打印练习与讲解，棋谱留在本机
+
+#### 可道书院 - [GitHub](https://github.com/batcatchina)
+* :white_check_mark: [《智》AI 给了答案，我怎么判断？](https://lianzi.zheng-he.top/zhi)：一分钟互动练习，从两张海报的报名人数出发，选一句追问，再翻开签到表判断 AI 的建议是否可靠，试题免费免登录，另有付费图文课
+
+#### Feivora - [GitHub](https://github.com/feivora)
+* :white_check_mark: [出国上网工具箱](https://esim.feivora.com/tools/?ref=1c7)：查手机支不支持 eSIM、估算旅行要多少流量，免费免登录；本站也卖 eSIM，不买也能用 - [源码](https://github.com/feivora/esim-travel-tools)
+
+#### AI987 - [GitHub](https://github.com/yiw58)
+* :white_check_mark: [AI987 数独拍照解题器](https://ai987.my/sudoku/)：把做了一半的九宫格截图拖进浏览器，即使行列宫都没重数，也能检查撤回哪些格子后有解，只想看下一步时不会揭开整盘答案
+
+#### Evan - [GitHub](https://github.com/EvanProgramming)
+* :white_check_mark: [OverflowBar](https://overflowbar.top/zh/)：免费开源的 Mac 菜单栏工具，把不常点的图标拖到第二排，需要时点一下图标就能打开 App 原来的菜单 - [源码与下载](https://github.com/EvanProgramming/OverflowBar)
+
+#### AI Photo Retouching AI - [GitHub](https://github.com/danaflatley100-lang)
+* :white_check_mark: [AI Photo Retouching](https://aiphotoretouching.com)：在线人像修饰工具，可用文字描述想改的细节，也可直接选择祛瑕、平滑皮肤、眼镜反光去除或头像修饰
+
 ### 2026 年 12 月 22 号添加
 
 #### Makur - [GitHub](https://github.com/makur6371)
