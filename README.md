@@ -32,6 +32,12 @@
 
 ### 2026 年 12 月 23 号添加
 
+#### 一卖 ERP 团队 - [GitHub](https://github.com/kevindeng1989)
+* :white_check_mark: [一卖 ERP（OneSell ERP）](https://onesellerp.com/?utm_source=chinese-independent-developer&utm_medium=directory&utm_campaign=tk-multishop-1223)：东南亚 TikTok Shop 卖家用一个后台管多家店，绑店免费且数量不限，手动上架、处理订单、管库存和打单发货也免费，可选 AI 另计
+
+#### Andy Wang
+* :white_check_mark: [Muse Video 2](https://musevideo-2.net/)：支持从文本描述或图片生成 4–30 秒带对话、音效与镜头控制的 AI 短视频工具
+
 #### bujidaoa - [GitHub](https://github.com/bujidaoa)
 * :white_check_mark: [纸上鸭 PaperDuck](https://paperduck.net/zh)：在线手写模拟器，粘贴文字或上传 Word/PDF/图片生成真实感手写稿，36 款手写字体、61 种纸张，可调潦草度和涂改，免注册、无水印、不限字数，导出 PNG/PDF/Word，浏览器本地处理
 * :white_check_mark: [FossNest](https://fossnest.org/zh-CN)：GitHub 开源软件下载站，592 款软件的中文介绍、各平台安装包、SHA256 校验与镜像加速下载，不用去 Releases 里翻文件
@@ -44,6 +50,7 @@
 
 #### Feivora - [GitHub](https://github.com/feivora)
 * :white_check_mark: [出国上网工具箱](https://esim.feivora.com/tools/?ref=1c7)：查手机支不支持 eSIM、估算旅行要多少流量，免费免登录；本站也卖 eSIM，不买也能用 - [源码](https://github.com/feivora/esim-travel-tools)
+* :white_check_mark: [旅行地球](https://esim.feivora.com/globe/?ref=1c7-indie)：3D 旅行足迹地球（网页），选旅行照片、登机牌截图，或打一行行程，去过的城市就亮起来，可导出竖版视频；免费、无需注册，照片和票不上传，开发有 AI 协助
 
 #### AI987 - [GitHub](https://github.com/yiw58)
 * :white_check_mark: [AI987 数独拍照解题器](https://ai987.my/sudoku/)：把做了一半的九宫格截图拖进浏览器，即使行列宫都没重数，也能检查撤回哪些格子后有解，只想看下一步时不会揭开整盘答案

@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 23 号添加
 
+#### gpt63games - [GitHub](https://github.com/gpt63games)
+* :white_check_mark: [GPT-6.3 游戏合集](https://gpt63games.pages.dev/)：83 款 AI 浏览器游戏精选，全部站内直接玩、免费无需注册，手机电脑都能打开
+
 #### Feivora - [GitHub](https://github.com/feivora)
 * :white_check_mark: [刚落地](https://esim.feivora.com/play/?ref=1c7)：每日猜目的地小游戏，看插座、时差和 10GB 流量价格，六次机会猜手机落在哪；每天一题，免费免登录；由旅行 eSIM 店 Feivora 制作，AI 协助开发
 

@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 23 号添加
 
+#### yuzhang-zhong - [GitHub](https://github.com/yuzhang-zhong)
+* :white_check_mark: [每日 AI 安全教练](https://github.com/yuzhang-zhong/everyday-AIsafety-advisor)：装进个人 Agent 的 Skill，每天提一件几分钟能做完的安全小事，比如先给主邮箱开两步验证、把银行真正的客服电话存进通讯录、写一封藏着指令的邮件试试 Agent 会不会上当；一共 100 条，记得你做到哪一条，开源 MIT
+
 #### junjunup - [GitHub](https://github.com/junjunup)
 * :white_check_mark: [Claude 限额体检](https://junjunup.github.io/token-usage-assistant/)：给 Claude Code 用户的免费网页，把日志文件夹拖进去，就画出过去 30 天被 5 小时上限和每周上限拦下的每一次；日志只在浏览器里读、不上传，断网也能用，无需注册。同一作者的开源桌面应用（Windows / Mac）把 Claude、Codex、GLM、Kimi、MiniMax、DeepSeek 等套餐的剩余额度放在一个窗口里看，网页下方可以试用 - [源码与下载](https://github.com/junjunup/token-usage-assistant)
 
