@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 23 号添加
 
+#### RogueAI2077 - [GitHub](https://github.com/RogueAI2077)
+* :white_check_mark: [AI多多网](https://aiduoduo.cc)：ChatGPT、Claude、Gemini、Grok 订阅比价与费用测算网站，支持多地区官方价对照、年付回本与加购临界点计算、AI 使用教程与 IP 连通性检测，免登录直接使用；核心测算逻辑与本机 API/SSE 延迟检测 CLI 已开源 - [开源仓库](https://github.com/RogueAI2077/aiduoduo)
+
 #### kitesky - [GitHub](https://github.com/kitesky)
 * :white_check_mark: [帮个忙](https://www.19981.com/)：把扫描件识别成文字、合并或拆分 PDF、压缩图片，也能在线换算单位和格式化 JSON
 * :white_check_mark: [ResumeB](https://www.resumeb.com/)：选好简历模板，填入教育和工作经历，在线预览分页后导出 PDF，保存的简历可以继续修改
