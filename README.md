@@ -35,6 +35,18 @@
 #### RogueAI2077 - [GitHub](https://github.com/RogueAI2077)
 * :white_check_mark: [AI多多网](https://aiduoduo.cc)：ChatGPT、Claude、Gemini、Grok 订阅比价与费用测算网站，支持多地区官方价对照、年付回本与加购临界点计算、AI 使用教程与 IP 连通性检测，免登录直接使用；核心测算逻辑与本机 API/SSE 延迟检测 CLI 已开源 - [开源仓库](https://github.com/RogueAI2077/aiduoduo)
 
+#### 2092372408-pixel - [GitHub](https://github.com/2092372408-pixel)
+* :white_check_mark: [Orikite 知鸢](https://edupilot.online/?lang=zh)：自学工具，把 PDF 讲义拆成小节，读完一节就能做题看解析。内置 13 门中英双语课，免登录试学 - [更多介绍](https://github.com/2092372408-pixel/Orikite)
+
+#### hantanyany - [GitHub](https://github.com/hantanyany)
+* :white_check_mark: [iYoo 心视界 Lab](https://www.iyoo.org/all)：汇总 18 项中文在线测评，涵盖人格、亲密关系、认知能力和天赋潜能等主题。付费报告支持支付宝，结果仅供自我探索参考
+
+#### 超级清单团队 - [GitHub](https://github.com/MILESMAKMAK/hyperlist-releases)
+* :white_check_mark: [超级清单](https://hyperlist.top/zh/)：Mac 和 Windows 上的 AI 待办清单，从飞书、企业微信、钉钉、邮件和会议里自动收进别人交代的事，报价、周报、回复邮件由 AI 先写好，你看过再发；数据存在自己电脑上，免费版手动新建不限条数 - [使用指南](https://hyperlist.top/zh/guides/)
+
+#### shiyue1250 - [GitHub](https://github.com/shiyue1250)
+* :white_check_mark: [囤囤鼠](https://tuntunshu.cn/)：个人数据中心，边用边把看过的帖子和评论、群聊、视频转写稿、邮件收进自己电脑里的资料库，随时能搜；内置 Bot 或 Claude Code 据此写出周报和文章，每条结论都能点回原话。支持 macOS 和 Windows，桌面端功能不用登录，开源 - [海外版 Nuttle](https://nuttle.dev/en/)
+
 #### kitesky - [GitHub](https://github.com/kitesky)
 * :white_check_mark: [帮个忙](https://www.19981.com/)：把扫描件识别成文字、合并或拆分 PDF、压缩图片，也能在线换算单位和格式化 JSON
 * :white_check_mark: [ResumeB](https://www.resumeb.com/)：选好简历模板，填入教育和工作经历，在线预览分页后导出 PDF，保存的简历可以继续修改
