@@ -32,6 +32,12 @@
 
 ### 2026 年 12 月 23 号添加
 
+#### Mereithhh - [Github](https://github.com/Mereithhh)
+* :white_check_mark: [SingBar](https://mereithhh.github.io/SingBar/)：开源 Mac 菜单栏代理客户端，按应用看实时网速，拖回下载峰值查连接，换线后核对新连接的实际出口 - [源码与安装说明](https://github.com/Mereithhh/SingBar)
+
+#### clzttt - [GitHub](https://github.com/clzttt)
+* :white_check_mark: [ThreadToPDF](https://threadtopdf.app/zh)：粘贴公开的 X 长文、Thread 链接或一段 Markdown，自动排成好读的 PDF、图片或 Markdown，文字可选中、链接可点击；免登录，A4 基础主题免费导出，Pro 版另有更多主题、适合在微信里读的整页手机版和中英对照 - [Chrome 插件](https://chromewebstore.google.com/detail/piamkmchcelneijpmpjmolpoggnemdeo)
+
 #### 轻画 AI 团队 - [GitHub](https://github.com/wanggeorge978-web)
 * :white_check_mark: [轻画 AI（LightCanvas AI）](https://lightcanvasai.com/zh-hans/?utm_source=indiecn)：免费 AI 生图网站，免注册，15 个样例可改中文提示词、画风和比例，支持透明背景和无水印 PNG 下载
 
