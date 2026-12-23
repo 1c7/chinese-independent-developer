@@ -100,6 +100,9 @@
 #### AI Photo Retouching AI - [GitHub](https://github.com/danaflatley100-lang)
 * :white_check_mark: [AI Photo Retouching](https://aiphotoretouching.com)：在线人像修饰工具，可用文字描述想改的细节，也可直接选择祛瑕、平滑皮肤、眼镜反光去除或头像修饰
 
+#### Jacky(上海) - [GitHub](https://github.com/wujieli0207)
+* :white_check_mark: [Map Poster Generator](https://mappostergenerator.com)：免费浏览器在线制作真实 OpenStreetMap 街道的城市地图海报和手机壁纸，10 款配色、4 种版式，可加标题和坐标，免注册、无水印，直接下载高清 PNG 或印刷用 PDF
+
 ### 2026 年 12 月 22 号添加
 
 #### Makur - [GitHub](https://github.com/makur6371)
