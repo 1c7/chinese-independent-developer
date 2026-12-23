@@ -18,6 +18,12 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 23 号添加
 
+#### stillcuriouscat - [GitHub](https://github.com/stillcuriouscat), [博客](https://stillcuriouscat.com)
+* :white_check_mark: [orchplay](https://github.com/stillcuriouscat/orchplay)：编程 agent 的总管，让一个 Claude Code 替你管其他 Claude Code、Codex 和 omp，派活、收结果，要你决定的事在 Slack 上用编号问你，手机上一行字就能回；开源免费，需要 Linux 和 Herdr TUI - [更多介绍](https://stillcuriouscat.com/orchplay/)
+
+#### Fruit(长沙) - [Github](https://github.com/cscxigua)
+* :white_check_mark: [水果 AI 中转站](https://www.cscxigua.com/pricing.html)：大模型 API 中转站，OpenAI 兼容，一个 Key 调 Claude、GPT、Gemini、DeepSeek；预付按量计费、余额不过期，充值 ¥6.8 / ¥34 / ¥68 / ¥136 / ¥340 五档（¥6.8 = $1），新注册不赠送额度
+
 #### yuzhang-zhong - [GitHub](https://github.com/yuzhang-zhong)
 * :white_check_mark: [每日 AI 安全教练](https://github.com/yuzhang-zhong/everyday-AIsafety-advisor)：装进个人 Agent 的 Skill，每天提一件几分钟能做完的安全小事，比如先给主邮箱开两步验证、把银行真正的客服电话存进通讯录、写一封藏着指令的邮件试试 Agent 会不会上当；一共 100 条，记得你做到哪一条，开源 MIT
 

@@ -32,6 +32,15 @@
 
 ### 2026 年 12 月 23 号添加
 
+#### 轻画 AI 团队 - [GitHub](https://github.com/wanggeorge978-web)
+* :white_check_mark: [轻画 AI（LightCanvas AI）](https://lightcanvasai.com/zh-hans/?utm_source=indiecn)：免费 AI 生图网站，免注册，15 个样例可改中文提示词、画风和比例，支持透明背景和无水印 PNG 下载
+
+#### Guolin Wan - [GitHub](https://github.com/wanguolin)
+* :white_check_mark: [AQ 时间岛](https://time.aqualiz.art/)：iPhone 手绘专注计时器，在咖啡小屋累计专注 5 分钟就能收集寻星罗盘，每满 1 分钟得到 1 颗星，提前结束也保留记录。免注册、无广告，支持离线使用 - [App Store](https://apps.apple.com/cn/app/aq-%E6%97%B6%E9%97%B4%E5%B2%9B/id6785180336)
+
+#### YoLens - [GitHub](https://github.com/shunFSKi)
+* :white_check_mark: [喔喔漫画（Wovum）](https://www.superwao.cn/apps/wowomanga)：跨 iOS 与 Android 的本地与 NAS/网盘漫画阅读器，原生直解 CBZ/RAR5/7Z/PDF/EPUB/MOBI/AZW3，支持 3D 实景书脊墙、五大网盘直连、100% 本机离线三档 AI 全彩上色与去中心化跨端进度同步；本地阅读与 1 个云存储源永久免费免登录，一次开通 iOS 与 Android 双平台权益通用（最多 3 台） - [更多介绍](https://zhuanlan.zhihu.com/p/2119079349878002526) · [公开手册](https://github.com/shunFSKi/wovum-handbook)
+
 #### 一卖 ERP 团队 - [GitHub](https://github.com/kevindeng1989)
 * :white_check_mark: [一卖 ERP（OneSell ERP）](https://onesellerp.com/?utm_source=chinese-independent-developer&utm_medium=directory&utm_campaign=tk-multishop-1223)：东南亚 TikTok Shop 卖家用一个后台管多家店，绑店免费且数量不限，手动上架、处理订单、管库存和打单发货也免费，可选 AI 另计
 
