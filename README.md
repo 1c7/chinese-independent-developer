@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 23 号添加
 
+#### RogueAI2077 - [GitHub](https://github.com/RogueAI2077)
+* :white_check_mark: [AI多多网](https://aiduoduo.cc)：ChatGPT、Claude、Gemini、Grok 订阅比价与费用测算网站，支持多地区官方价对照、年付回本与加购临界点计算、AI 使用教程与 IP 连通性检测，免登录直接使用；核心测算逻辑与本机 API/SSE 延迟检测 CLI 已开源 - [开源仓库](https://github.com/RogueAI2077/aiduoduo)
+
 #### 2092372408-pixel - [GitHub](https://github.com/2092372408-pixel)
 * :white_check_mark: [Orikite 知鸢](https://edupilot.online/?lang=zh)：自学工具，把 PDF 讲义拆成小节，读完一节就能做题看解析。内置 13 门中英双语课，免登录试学 - [更多介绍](https://github.com/2092372408-pixel/Orikite)
 
