@@ -32,6 +32,14 @@
 
 ### 2026 年 12 月 23 号添加
 
+#### kitesky - [GitHub](https://github.com/kitesky)
+* :white_check_mark: [帮个忙](https://www.19981.com/)：把扫描件识别成文字、合并或拆分 PDF、压缩图片，也能在线换算单位和格式化 JSON
+* :white_check_mark: [ResumeB](https://www.resumeb.com/)：选好简历模板，填入教育和工作经历，在线预览分页后导出 PDF，保存的简历可以继续修改
+* :white_check_mark: [Pixel Image](https://www.ppimage.com/)：不用注册就能给照片去背景、放大和裁剪，再按发布需要压缩图片或转换格式
+
+#### hhtower - [GitHub](https://github.com/hhtower)
+* :white_check_mark: [知途 · 拾价](https://price.yufu.pub/)：AI 订阅怎么买更划算？聚合 ChatGPT、Claude、Gemini、Cursor 等热门 AI 服务报价，支持全站比价、历史价格查询，还能让你的 AI 助手帮你货比三家 - [更多介绍](https://github.com/hhtower/price-comparison)
+
 #### Mereithhh - [Github](https://github.com/Mereithhh)
 * :white_check_mark: [SingBar](https://mereithhh.github.io/SingBar/)：开源 Mac 菜单栏代理客户端，按应用看实时网速，拖回下载峰值查连接，换线后核对新连接的实际出口 - [源码与安装说明](https://github.com/Mereithhh/SingBar)
 
@@ -59,6 +67,7 @@
 
 #### MarcWHY - [GitHub](https://github.com/MarcWHY)
 * :white_check_mark: [棋课纸](https://qikezhi.yummy-tapir-5137.chatgpt.site/)：围棋复盘出题工具，选 SGF 手数，分开打印练习与讲解，棋谱留在本机
+* :white_check_mark: [Q4 纯弯曲实验台](https://q4-bending.yummy-tapir-5137.chatgpt.site/)：四节点有限元纯弯曲演示，换一组网格，对比三种积分的应变能，直接看见寄生剪切
 
 #### 可道书院 - [GitHub](https://github.com/batcatchina)
 * :white_check_mark: [《智》AI 给了答案，我怎么判断？](https://lianzi.zheng-he.top/zhi)：一分钟互动练习，从两张海报的报名人数出发，选一句追问，再翻开签到表判断 AI 的建议是否可靠，试题免费免登录，另有付费图文课
@@ -262,8 +271,8 @@
 #### Lucas67stark - [Github](https://github.com/Lucas67stark)
 * :white_check_mark: [LearnFlow AI](https://learn.sqzai.top)：面向大学生与考研党的交互式 AI 理科学习工作台，内置 2D 动态活板书、A4 考前速查册与 FSRS 复习 - [免登录理科微实验台](https://learn.sqzai.top/lab)
 
-#### youxingge（分类淘开发者） - [GitHub](https://github.com/youxingge)
-* :white_check_mark: [分类淘](https://apps.apple.com/cn/app/id1441423349)：购物优惠券与返利信息 App，供用户浏览商品及优惠信息
+#### 天明(上海) - [Github](https://github.com/youxingge)
+* :white_check_mark: [分类淘](https://chabijia.com/app.html?from=1c7)：网购前查隐藏优惠券、返利和外卖红包的工具，支持淘宝/天猫、京东、拼多多；免注册，淘宝账号一键授权；新人免单限首单、有金额上限和指定品类，规则以活动页为准，返利比例与到账规则以 App 内页面明示为准
 
 #### 轻量办公工具箱 - [GitHub](https://github.com/q352814890-stack)
 * :white_check_mark: [图文店报价单](https://xiaostarfire.com/creators/lightdesk-tools/products/pdf/)：喷绘写真报价工具，最低计价面积可按张或整行起算，安装费可按件另计，在 Windows 上离线打印或存为 PDF，Codex 辅助开发，19.90 元一次购买

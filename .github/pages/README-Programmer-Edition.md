@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 23 号添加
 
+#### tszones - [GitHub](https://github.com/tszones)
+* :white_check_mark: [heroui-editor](https://heroui-editor.tszones.com)：开源 React 富文本编辑器，工具栏和菜单由 HeroUI v3 组件构成，底层基于 Lexical，支持表格、评论、修改建议和 Markdown；MIT 协议，`npm install heroui-editor` 安装 - [源码](https://github.com/tszones/heroui-editor)
+
 #### stillcuriouscat - [GitHub](https://github.com/stillcuriouscat), [博客](https://stillcuriouscat.com)
 * :white_check_mark: [orchplay](https://github.com/stillcuriouscat/orchplay)：编程 agent 的总管，让一个 Claude Code 替你管其他 Claude Code、Codex 和 omp，派活、收结果，要你决定的事在 Slack 上用编号问你，手机上一行字就能回；开源免费，需要 Linux 和 Herdr TUI - [更多介绍](https://stillcuriouscat.com/orchplay/)
 
