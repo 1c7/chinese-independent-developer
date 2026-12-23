@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 23 号添加
 
+#### kuaifan - [GitHub](https://github.com/kuaifan)
+* :white_check_mark: [DooTask](https://www.dootask.com/)：开源可私有化部署的团队协作与 AI 员工工作台（5.6k+ Stars，Docker Compose 5 容器），集成看板、甘特图、加密聊天、协同文档与脑图，支持权限隔离 AI 员工与 MCP 应用调用 - [开源仓库](https://github.com/kuaifan/dootask)
+
 #### RogueAI2077 - [GitHub](https://github.com/RogueAI2077)
 * :white_check_mark: [AI多多网](https://aiduoduo.cc)：ChatGPT、Claude、Gemini、Grok 订阅比价与费用测算网站，支持多地区官方价对照、年付回本与加购临界点计算、AI 使用教程与 IP 连通性检测，免登录直接使用；核心测算逻辑与本机 API/SSE 延迟检测 CLI 已开源 - [开源仓库](https://github.com/RogueAI2077/aiduoduo)
 
