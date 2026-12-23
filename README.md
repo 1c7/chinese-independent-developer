@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 23 号添加
 
+#### 超级清单团队 - [GitHub](https://github.com/MILESMAKMAK/hyperlist-releases)
+* :white_check_mark: [超级清单](https://hyperlist.top/zh/)：Mac 和 Windows 上的 AI 待办清单，从飞书、企业微信、钉钉、邮件和会议里自动收进别人交代的事，报价、周报、回复邮件由 AI 先写好，你看过再发；数据存在自己电脑上，免费版手动新建不限条数 - [使用指南](https://hyperlist.top/zh/guides/)
+
 #### shiyue1250 - [GitHub](https://github.com/shiyue1250)
 * :white_check_mark: [囤囤鼠](https://tuntunshu.cn/)：个人数据中心，边用边把看过的帖子和评论、群聊、视频转写稿、邮件收进自己电脑里的资料库，随时能搜；内置 Bot 或 Claude Code 据此写出周报和文章，每条结论都能点回原话。支持 macOS 和 Windows，桌面端功能不用登录，开源 - [海外版 Nuttle](https://nuttle.dev/en/)
 
