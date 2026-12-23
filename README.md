@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 23 号添加
 
+#### RunWhere 团队 - [GitHub](https://github.com/runwhere-org)
+* :white_check_mark: [RunWhere（润哪儿）](https://runwhere.org/)：32 国官方签证、居留与移民政策数据查询站，提供 22 国工签/欧盟蓝卡法定薪资门槛对比、32 国永居与入籍基线表、75 项 2026–2029 政策生效日历（支持 .ics 订阅）及 1,166 条一手政府来源指南，免费免登录 - [开源数据集](https://github.com/runwhere-org/global-immigration-index)
+
 #### 一卖 ERP 团队 - [GitHub](https://github.com/kevindeng1989)
 * :white_check_mark: [一卖 ERP（OneSell ERP）](https://onesellerp.com/?utm_source=chinese-independent-developer&utm_medium=directory&utm_campaign=tk-multishop-1223)：东南亚 TikTok Shop 卖家用一个后台管多家店，绑店免费且数量不限，手动上架、处理订单、管库存和打单发货也免费，可选 AI 另计
 
