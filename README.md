@@ -35,6 +35,9 @@
 #### kuaifan - [GitHub](https://github.com/kuaifan)
 * :white_check_mark: [DooTask](https://www.dootask.com/)：开源可私有化部署的团队协作与 AI 员工工作台（5.6k+ Stars，Docker Compose 5 容器），集成看板、甘特图、加密聊天、协同文档与脑图，支持权限隔离 AI 员工与 MCP 应用调用 - [开源仓库](https://github.com/kuaifan/dootask)
 
+#### ivyduan - [GitHub](https://github.com/ivyduan)
+* :white_check_mark: [PrintColoringSheets](https://printcoloringsheets.com/)：可打印涂色页图库与在线填色工具，提供 166 张零广告免登录的 300 DPI 纯白底分龄涂色 PDF（幼儿粗线、儿童与成人解压曼陀罗）、适配 iPad 与 Chromebook 的双层防吃线在线填色画布、免费英文名字泡泡字涂色页与餐垫生成器及酒精马克笔色卡模板，另支持 AI 照片转涂色线稿
+
 #### RogueAI2077 - [GitHub](https://github.com/RogueAI2077)
 * :white_check_mark: [AI多多网](https://aiduoduo.cc)：ChatGPT、Claude、Gemini、Grok 订阅比价与费用测算网站，支持多地区官方价对照、年付回本与加购临界点计算、AI 使用教程与 IP 连通性检测，免登录直接使用；核心测算逻辑与本机 API/SSE 延迟检测 CLI 已开源 - [开源仓库](https://github.com/RogueAI2077/aiduoduo)
 
@@ -102,6 +105,9 @@
 
 #### AI Photo Retouching AI - [GitHub](https://github.com/danaflatley100-lang)
 * :white_check_mark: [AI Photo Retouching](https://aiphotoretouching.com)：在线人像修饰工具，可用文字描述想改的细节，也可直接选择祛瑕、平滑皮肤、眼镜反光去除或头像修饰
+
+#### Jacky(上海) - [GitHub](https://github.com/wujieli0207)
+* :white_check_mark: [Map Poster Generator](https://mappostergenerator.com)：免费浏览器在线制作真实 OpenStreetMap 街道的城市地图海报和手机壁纸，10 款配色、4 种版式，可加标题和坐标，免注册、无水印，直接下载高清 PNG 或印刷用 PDF
 
 ### 2026 年 12 月 22 号添加
 
