@@ -7,6 +7,10 @@
 #### Avrinkong - [GitHub](https://github.com/Avrinkong)
 * :white_check_mark: [进化卡包 Card Evolution Game](https://cardevolutiongame.com/)：免费在线宇宙进化题材挂机撕卡包卡牌游戏（支持[简体中文](https://cardevolutiongame.com/zh)），共 122 种原创物种、94 条合成配方、488 项变体图鉴与 6→18 格生态羁绊，含服务端校验每日挑战与纯文字无图模式；无氪金卡包、无需下载，攻略免登录公开查阅，实际游玩需联网并登录免费账号
 
+#### FrameSprite - [GitHub](https://github.com/famattalundeen-netizen)
+* :clock8: [怪物商店 Monster Mart](https://www.taptap.io/tw/app/34358141)：怪物守店策略手游，开局用 20 枚金币招店员、买遗物，开战后点按指挥全队集火，双击让店员各自选敌。开发中，链接为 TapTap 国际站资料页 - [开发记与开局实机图](https://www.bilibili.com/opus/1285438021841190937)
+* :clock8: [魔王城 Dark Lord’s Castle](https://www.bilibili.com/opus/1285438021841190937)：像素守城手游，开战前给六个哨岗挑守卫，开战后不能换人，但可以按住拖动魔焰，在半空拦下飞箭。开发中，链接为 B 站开发记 - [双游实机，下半屏为魔王城](https://www.bilibili.com/video/BV1HdS4zWEqd/)
+
 ### 2026 年 12 月 24 号添加
 
 #### Marco - [GitHub](https://github.com/ACCSCI)

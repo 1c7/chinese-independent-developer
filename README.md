@@ -35,10 +35,10 @@
 #### BeterXie - [GitHub](https://github.com/BeterXie)
 * :white_check_mark: [AI Price Memory](https://ai.pricememo.cn/?utm_source=cn_indie)：AI 订阅公开比价与 API 中转站实测雷达，聚合 1,055+ 店铺的 4.3 万+ 条 ChatGPT / Claude / Gemini / Cursor 实时报价并区分直充与成品号，每小时探活 35+ 中转站可用率、Prompt Cache 命中率与「鹈鹕测智」SVG，免登录可查 - [开源代码](https://github.com/BeterXie/ai_price_radar)
 
-### 2026 年 12 月 24 号添加
-
 #### bingoYB - [GitHub](https://github.com/bingoYB)
 * :white_check_mark: [仙人指路](https://nav.imbingo.top/?ref=1c7)：山水画风格的网址导航，天色随当地时间变化；收录 700 多个实用网站，每天自动检查失效链接，免费、无需注册
+
+### 2026 年 12 月 24 号添加
 
 #### lixunemail-svg - [GitHub](https://github.com/lixunemail-svg)
 * :white_check_mark: [LiveFaceSwapAI](https://livefaceswapai.app)：无需本地 GPU 和 OBS 的云端实时 AI 摄像头工作台，支持实时换脸、风格化与虚拟试穿（X2.2 1080p、X2.2-Flash 720p 与 Vidu S3），可在浏览器内与 AI 角色实时语音视频通话；提供已上架 Chrome Web Store 与 Edge Add-ons 的虚拟摄像头插件及 macOS / Windows 桌面端，另有发布到官方 MCP Registry 的远程 MCP Server，注册送 60 秒免费体验额度，不录制不保存摄像头视频

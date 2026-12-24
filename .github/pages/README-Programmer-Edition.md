@@ -16,6 +16,14 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 25 号添加
+
+#### ZEVIN17 - [GitHub](https://github.com/ZEVIN17)
+* :white_check_mark: [洞见 · Insight](https://github.com/ZEVIN17/Insight-skill)：Codex / Claude Code 的开源只读项目复盘 Skill，结合设计记录、日志、数据和反馈，寻找被沿用的旧前提、被忽略的证据及值得深挖的新问题；提供 CI 排队和 SQL 学习两套可复算模拟示例，MIT 开源 - [使用说明](https://github.com/ZEVIN17/Insight-skill/blob/main/README.md)
+
+#### ayoporridge - [GitHub](https://github.com/ayoporridge)
+* :white_check_mark: [单号校对台](https://skillpay.alipay.com/shelf/product?productId=P0806000219805404&merchantCode=sheet-check)：本地核对两版发货表的 Skill，按明细 ID 找出运单号变化（如 000082 变成 82），导出带原行号的 Excel 复核单。需 Python 3.9+，AI 开发，9.90 元买断
+
 ### 2026 年 12 月 24 号添加
 
 #### nativeidea-dev - [GitHub](https://github.com/nativeidea-dev)
