@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 24 号添加
 
+#### yinvoke - [GitHub](https://github.com/yinvoke)
+* :white_check_mark: [AirPords](https://github.com/yinvoke/airpords)：让安卓手机也能像 iPhone 一样管理 AirPods，支持连接弹窗、电量显示、降噪切换、均衡器、手势设置和桌面小组件。免费、开源、无广告、无需 root（完整控制功能需要 Android 17+，视设备兼容性而定）。
+
 #### landy20xx-design - [GitHub](https://github.com/landy20xx-design)
 * :white_check_mark: [拾片](https://picksheet-raw.aliveeave512.chatgpt.site/?src=tools)：摄影师选片核对工具，粘贴客户报号，在本机匹配 RAW 和 JPG，双机重号手动选机位，漏号和重复号分开列出，免注册 - [离线版与使用说明](https://github.com/landy20xx-design/picksheet-lite)
 
