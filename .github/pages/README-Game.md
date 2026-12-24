@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 25 号添加
 
+#### 本山德彪 - [X](https://x.com/benshandebiao)
+* :white_check_mark: [小游戏厅](https://littlegamehall.com/zh/)：免费网页小游戏站，益智、街机、棋类都有，点开就玩，不用下载、不用注册，手机电脑都能玩；有排行榜，支持中英日韩等 5 种语言；做网页游戏的人也可以免费投稿上架，游戏页会写明作者并放上作者的链接
+
 #### Avrinkong - [GitHub](https://github.com/Avrinkong)
 * :white_check_mark: [进化卡包 Card Evolution Game](https://cardevolutiongame.com/)：免费在线宇宙进化题材挂机撕卡包卡牌游戏（支持[简体中文](https://cardevolutiongame.com/zh)），共 122 种原创物种、94 条合成配方、488 项变体图鉴与 6→18 格生态羁绊，含服务端校验每日挑战与纯文字无图模式；无氪金卡包、无需下载，攻略免登录公开查阅，实际游玩需联网并登录免费账号
 
