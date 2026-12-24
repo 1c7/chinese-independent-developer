@@ -32,6 +32,22 @@
 
 ### 2026 年 12 月 24 号添加
 
+#### landy20xx-design - [GitHub](https://github.com/landy20xx-design)
+* :white_check_mark: [拾片](https://picksheet-raw.aliveeave512.chatgpt.site/?src=tools)：摄影师选片核对工具，粘贴客户报号，在本机匹配 RAW 和 JPG，双机重号手动选机位，漏号和重复号分开列出，免注册 - [离线版与使用说明](https://github.com/landy20xx-design/picksheet-lite)
+
+#### 剪辑师工具箱 - [GitHub](https://github.com/Tahoe0412)
+* :white_check_mark: [短视频报价台](https://clip-quote-studio.ztq20050412.chatgpt.site/)：剪辑报价计算器，按预算和目标时薪反推可用的改稿分钟数，生成可复制的客户沟通示例。网页免费免登录，另有 19.90 元的电脑离线版可导出正式报价单
+
+#### lizhengbio - [GitHub](https://github.com/lizhengbio)
+* :white_check_mark: [Adobe Alternatives](https://adobealternatives.com/)：开源创意软件目录，可按用途、支持平台和开发阶段对比 7 款工具，涵盖修图、矢量绘图、PDF 处理等工作，免费免登录浏览
+
+#### ll848388618-web - [GitHub](https://github.com/ll848388618-web)
+* :white_check_mark: [选片对单助手](https://zhuankuai.com/o/bread/uLVmF8LbO)：给摄影师用的离线工具，双人版免费合并两份数字片号，完整版 9.90 元买断，可核对最多 12 人的选片清单、标出重号和漏片、估算加选费并生成客户确认单（AI 辅助开发）
+
+#### Lyra Wang - [Github](https://github.com/Lyrapower)
+* :white_check_mark: [RELAE](https://lyrapower.github.io/bodymap/)：三维人体疼痛记录工具，转动人体点出疼的位置，逐层看皮肤、肌肉和骨骼，复诊时生成一页给医生看的摘要；免注册，记录只存在本机，断网可用，只做记录不做诊断 - [源码](https://github.com/Lyrapower/bodymap)
+* :white_check_mark: [地球Online 玩家指南](https://lyrapower.github.io/Lyrapower/earth-online-guide/)：七本古籍的手机阅读器，收《道德经》《孙子兵法》《山海经》《庄子》等原文，部分有英译对照和朗读，可配雨声定时关闭；免注册，可离线 - [源码](https://github.com/Lyrapower/earth-online-guide)
+* :white_check_mark: [Voice Garden](https://lyrapower.github.io/voice-garden/)：声音可视化网页，十万个粒子跟着你的声音或音乐流动，可以存成一张明信片；在浏览器里运行，声音不上传 - [源码](https://github.com/Lyrapower/voice-garden)
 
 #### Huangtao Drama - [GitHub](https://github.com/huangtaolive)
 * :white_check_mark: [Awesome AI Short Drama](https://huangtaolive.github.io/awesome-ai-short-drama/)：2026 中文 AI 短剧与入画动态漫开源导览站，按科幻末世、东方仙侠、都市逆袭整理百集片单并提供简/繁/英三语及 llms.txt 检索，打开即看免注册

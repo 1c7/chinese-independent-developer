@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 24 号添加
 
+#### Lyra Wang - [Github](https://github.com/Lyrapower)
+* :white_check_mark: [蟒行记](https://lyrapower.github.io/Lyrapower/mangxingji/)：手机上练 Python 的小游戏，看一眼代码猜输出，327 张卡的答案都用真 Python 跑过；答错的过几张会再出现，免注册，可离线 - [源码](https://github.com/Lyrapower/mangxingji)
+
 #### leontloveless - [GitHub](https://github.com/leontloveless)
 * :white_check_mark: [Battle Cats Data](https://www.battlecatsdata.com/)：免费非官方猫咪大战争敌人数据库，支持查敌人的血量、攻击力、射程、属性、出现关卡及倍率换算，当前日版 v16.0 数据
 
