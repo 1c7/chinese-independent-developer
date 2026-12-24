@@ -28,6 +28,10 @@
 
 </details>
 
+
+#### Lynx - [GitHub](https://github.com/Lxcardoza993), [博客](https://blog.lynxflow.co)
+
+* :white_check_mark: [LynxFlow](https://www.lynxflow.co)：人工精选 410 款中英双语 AI 工具导航与模型价格索引（20 个分类、每日链接巡检、开放 JSON 数据接口、免登录零付费墙），配套双语技术与深度研究博客。
 ## 项目列表
 
 ### 2026 年 12 月 23 号添加
