@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 24 号添加
 
+#### Marco - [GitHub](https://github.com/ACCSCI)
+* :white_check_mark: [VibeHub](https://gamesvibe.app)：AI 网页游戏与 Web 应用分发平台，所有作品浏览器点开即玩、免下载安装，支持联机房间、云存档、创意工坊 Mod 与 CLI/Agent 一键发布 - [开发文档](https://gamesvibe.app/docs)
+
 #### Lyra Wang - [Github](https://github.com/Lyrapower)
 * :white_check_mark: [蟒行记](https://lyrapower.github.io/Lyrapower/mangxingji/)：手机上练 Python 的小游戏，看一眼代码猜输出，327 张卡的答案都用真 Python 跑过；答错的过几张会再出现，免注册，可离线 - [源码](https://github.com/Lyrapower/mangxingji)
 

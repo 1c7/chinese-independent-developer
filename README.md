@@ -32,6 +32,30 @@
 
 ### 2026 年 12 月 24 号添加
 
+#### lixunemail-svg - [GitHub](https://github.com/lixunemail-svg)
+* :white_check_mark: [LiveFaceSwapAI](https://livefaceswapai.app)：无需本地 GPU 和 OBS 的云端实时 AI 摄像头工作台，支持实时换脸、风格化与虚拟试穿（X2.2 1080p、X2.2-Flash 720p 与 Vidu S3），可在浏览器内与 AI 角色实时语音视频通话；提供已上架 Chrome Web Store 与 Edge Add-ons 的虚拟摄像头插件及 macOS / Windows 桌面端，另有发布到官方 MCP Registry 的远程 MCP Server，注册送 60 秒免费体验额度，不录制不保存摄像头视频
+
+#### 小龙 - [GitHub](https://github.com/haoxiaolong1102)
+* :white_check_mark: [合流](https://heliuai.com/?utm_source=cn_indie&utm_medium=referral&utm_campaign=heliu_1224)：为 AI 创作者按设备整理软件和开源 Skills，支持发布项目、邀请搭档，在共享工作室分工和验收作品 - [更多介绍](https://heliuai.com/about)
+
+#### HiferAI - [GitHub](https://github.com/HiferAI)
+* :white_check_mark: [HIFER 霍兰德职业兴趣工作表](https://fermatmind.hifer.ai/career/interest-worksheet/)：输入六项兴趣分数生成三字代码，对照两个职业的日常任务，制定一份试做计划。无需注册，可在本地导出文本或保存为 PDF
+
+#### 轻简工具实验室 - [GitHub](https://github.com/zll1159073975-beep)
+* :white_check_mark: [一图多版](https://qingjian-yitu-demo.fruitycanal64.chatgpt.site/)：免安装的离线图片批量处理工具，在浏览器本地多规格裁切与补边，支持 JPG、PNG、WebP 和 ZIP 打包导出，不上传图片。V0.1 桌面离线版一次购买 ¥29.90，AI 辅助开发
+
+#### zhangglnuo-art(香港) - [Github](https://github.com/zhangglnuo-art)
+* :white_check_mark: [AllSwap Address Validator](https://allswap.io/tools/address-validator)：纯浏览器端多链加密地址与 Memo/Tag 格式校验工具，支持 EVM (EIP-55)、BTC、TRON、Solana、TON、XRP 等 12 条主网链的本地校验与跨链地址防碰撞检测，免登录零网络请求 - [开源代码](https://github.com/allswapio/multichain-memo-address-validator)
+
+#### qtxsnwwb - [GitHub](https://github.com/qtxsnwwb)
+* :white_check_mark: [山河岁时](https://shanhesuishi.pages.dev)：中国历史时间轴配历史地图，能一步步推演 143 场战役，还能走进长安、汴京等九座古都逛街；免费，不用注册 - [源码](https://github.com/qtxsnwwb/shanhesuishi)
+
+#### Linky-AIinlink - [GitHub](https://github.com/Linky-AIinlink)
+* :white_check_mark: [Surprise Gifty](https://surprisegifty.com/)：在线惊喜礼物服务平台，可挑选鲜花、泰迪熊、巧克力、圣诞树等虚拟礼物，添加个性化文字和照片精美包装后生成私密链接发给对方
+
+#### 星幕礼台 - [GitHub](https://github.com/yitiaodayu8885)
+* :white_check_mark: [星幕礼台](https://zhuankuai.com/o/bread/uBDPtS5JA)：Windows 离线年会抽奖工具，支持 1–2000 人、双联号码券和按编号核对领奖，固定 12 人示例可免费试用，标准版 19.90 元（AI 辅助开发）
+
 #### yinvoke - [GitHub](https://github.com/yinvoke)
 * :white_check_mark: [AirPords](https://github.com/yinvoke/airpords)：让安卓手机也能像 iPhone 一样管理 AirPods，支持连接弹窗、电量显示、降噪切换、均衡器、手势设置和桌面小组件。免费、开源、无广告、无需 root（完整控制功能需要 Android 17+，视设备兼容性而定）。
 
