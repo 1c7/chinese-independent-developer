@@ -2,6 +2,11 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 24 号添加
+
+#### leontloveless - [GitHub](https://github.com/leontloveless)
+* :white_check_mark: [Battle Cats Data](https://www.battlecatsdata.com/)：免费非官方猫咪大战争敌人数据库，支持查敌人的血量、攻击力、射程、属性、出现关卡及倍率换算，当前日版 v16.0 数据
+
 ### 2026 年 12 月 23 号添加
 
 #### gpt63games - [GitHub](https://github.com/gpt63games)

@@ -28,13 +28,57 @@
 
 </details>
 
-
-#### Lynx - [GitHub](https://github.com/Lxcardoza993), [博客](https://blog.lynxflow.co)
-
-* :white_check_mark: [LynxFlow](https://www.lynxflow.co)：人工精选 410 款中英双语 AI 工具导航与模型价格索引（20 个分类、每日链接巡检、开放 JSON 数据接口、免登录零付费墙），配套双语技术与深度研究博客。
 ## 项目列表
 
 ### 2026 年 12 月 24 号添加
+
+#### Xin - [Github](https://github.com/xinest)
+* :white_check_mark: [Partial Quote Approval](https://scope-change-decision-builder.pages.dev/partial-approval/?utm_source=cn_indie&utm_medium=referral&utm_campaign=freelance_tools&utm_content=cn_indie_approval)：客户只同意部分报价时，逐项标记已同意、已拒绝和待确认的工作，自动算出可以开工的金额并生成英文确认邮件，免费免注册
+
+#### 天正 - [GitHub](https://github.com/aitianzheng)
+* :white_check_mark: [AiMinecraftSkinGenerator](https://aiminecraftskingenerator.app/)：在线 Minecraft 皮肤生成与编辑工具，提供文字或照片 AI 生成、Classic/Slim 模型、3D 预览及 64×64 像素编辑；手绘编辑器免费免登录，AI 生成需 Google 登录。非官方工具，与 Mojang 或 Microsoft 无关联
+
+#### leontloveless - [GitHub](https://github.com/leontloveless)
+* :white_check_mark: [FunVideo](https://video.funsites.app/)：AI 视频人物替换和照片动作演绎工具，可使用一至两张照片体验内置短视频场景，生成前确认积分报价，按预付积分消耗
+* :white_check_mark: [We Used This](https://weusedthis.com/zh/)：AI 产品停服档案，按产品和时间浏览关闭或已公告停服的记录，保留公告来源和使用者的回忆
+
+#### liukaixuan1163523145-web - [GitHub](https://github.com/liukaixuan1163523145-web)
+* :white_check_mark: [算力灯塔](https://tokenbeacon.mapletrailnotes.com/calculator?utm_source=indiecn)：粘贴一段提示词，在浏览器里估算用量，按公开价比较一次请求和一个月的开支，无需注册或配置 API Key
+
+#### 席间 - [GitHub](https://github.com/qiudingqiuye)
+* :white_check_mark: [席间桌签](https://xijian-desk.energeticfacet16.chatgpt.site/)：免费会议桌牌制作工具，一张 A4 纸单面打印两张双面可读的桌牌，可保存为 PDF。无需登录，姓名和部门仅在浏览器本地处理 - [更多介绍](https://xijian-desk.energeticfacet16.chatgpt.site/guide/)
+
+#### 页序工具 - [GitHub](https://github.com/MicHrrrD)
+* :white_check_mark: [早市报单簿](https://zhuankuai.com/o/bread/uRgdyXvoB)：多店文字报单汇总工具，在本地浏览器区分“再加两袋”和“改成两袋”，把疑似重复的消息单列复核，导出 Excel 采购表。AI 辅助开发，1.0 离线版一次买断 9.90 元，本轮试售最迟于 2026 年 12 月 31 日结束
+
+#### CoderAha - [GitHub](https://github.com/CoderAha)
+* :white_check_mark: [字幕快照](https://shot.o9k.cn/)：在线视频字幕拼图工具，支持导入 B 站和抖音视频，按大意找台词，勾选几句对话，保留首帧画面并拼接后续字幕。公开播客可免登录试拼，导出需登录并使用积分
+* :white_check_mark: [KKB.ai](https://kkb.ai/zh)：中英日三语 AI 工具导航，按用途和价格筛选工具，登录后可收藏或免费提交作品供编辑审核，目前仅前端开源 - [更多介绍](https://github.com/CoderAha/kkb-ai)
+
+#### ryan129-dev - [GitHub](https://github.com/ryan129-dev)
+* :white_check_mark: [MixByPic 混搭](https://mixbypic.com/)：AI 写真提示词工具，能保留一张图里的动作，换上另一张图的衣服和场景，免登录复制中文提示词 - [更多介绍](https://mixbypic.com/examples/)
+
+#### Isabelle Chevalier - [GitHub](https://github.com/bghdhdjf-max)
+* :white_check_mark: [Nano Banana 3](https://nanobanana-3.io/)：浏览器端 AI 图像生成与照片编辑工具，基于 Google Nano Banana 3 模型；只修改指定对象而保留面部、光线和背景，可将平面图拆成 3–6 个可编辑图层或透明贴纸，支持带命名字体与精确 HEX 颜色的文字渲染与翻译，最多可上传 14 张参考图保持风格一致，导出最高 8K、14 种画幅比例且无水印；Google 登录即送 15 个免费额度
+
+#### EFANCY LLC - [GitHub](https://github.com/efancyllc)
+* :white_check_mark: [Photo Time Check](https://photo-time-check.reassuringpineapple64.chatgpt.site/google-takeout-json-zh)：Google 相册搬家检查工具，在浏览器本地配对照片与 JSON，标出同名冲突，对照 19 个城市的日期变化
+* :white_check_mark: [美国礼卡折扣计算器](https://bonus-card-calendar.reassuringpineapple64.chatgpt.site/gift-card-discount-zh)：买礼卡前算算实际几折，把没用完的余额、手续费和过期赠额算进去，还能看信用卡返现没到账时要多付多少
+
+#### Morrowind-Free - [GitHub](https://github.com/Morrowind-Free)
+* :white_check_mark: [肺境 PulmoStudio](https://morrowind-free.github.io/PulmoStudio/)：Windows 肺部 CT 三维可视化工具，点选肺段候选区即可同步查看三个方向的 CT 切片，内置公开示例可免费体验，导入自备 DICOM 需付费授权，仅供个人研究，不用于诊断或手术规划 - [图解教程](https://github.com/Morrowind-Free/PulmoStudio/blob/main/lung-ct-guide.md)
+
+#### CraftLeaf & Stardust Studio - [GitHub](https://github.com/963239327)
+* :white_check_mark: [PasteShield](https://963239327.github.io/craftleaf-studio/extensions/pasteshield/?ref=1c7)：把代码、日志或 .env 发给 ChatGPT、Claude、DeepSeek、Cursor 之前，在本机把 API Key、令牌、数据库连接串换成 `<OPENAI_KEY_1>` 这样的占位符，AI 回复里再还原真实值；VS Code / Cursor 扩展、浏览器插件、CLI 和 MCP，开源（MIT）、纯本地处理、无遥测；核心功能免费，Pro 一次买断 $9 - [VS Code 市场](https://marketplace.visualstudio.com/items?itemName=craftleaf-studio.pasteshield-ai-secret-sanitizer&utm_source=1c7&utm_medium=social&utm_campaign=launch) - [Edge 扩展商店](https://microsoftedge.microsoft.com/addons/detail/ffeejigoapcghpmgmenjmkgomhljignc?utm_source=1c7&utm_medium=social&utm_campaign=launch) - [Chrome 应用商店](https://chromewebstore.google.com/detail/ijnbemfmajeojenchanlfcjkgoaidnde?utm_source=1c7&utm_medium=social&utm_campaign=launch)
+
+#### ivyduan - [GitHub](https://github.com/ivyduan)
+* :white_check_mark: [PrintColoringSheets](https://printcoloringsheets.com/)：可打印涂色页图库与在线填色工具，提供 166 张零广告免登录的 300 DPI 纯白底分龄涂色 PDF（幼儿粗线、儿童与成人解压曼陀罗）、适配 iPad 与 Chromebook 的双层防吃线在线填色画布、免费英文名字泡泡字涂色页与餐垫生成器及酒精马克笔色卡模板，另支持 AI 照片转涂色线稿
+
+#### Jacky(上海) - [GitHub](https://github.com/wujieli0207)
+* :white_check_mark: [Map Poster Generator](https://mappostergenerator.com)：免费浏览器在线制作真实 OpenStreetMap 街道的城市地图海报和手机壁纸，10 款配色、4 种版式，可加标题和坐标，免注册、无水印，直接下载高清 PNG 或印刷用 PDF
+
+#### Lynx - [GitHub](https://github.com/Lxcardoza993), [博客](https://blog.lynxflow.co)
+* :white_check_mark: [LynxFlow](https://www.lynxflow.co)：人工精选 410 款中英双语 AI 工具导航与模型价格索引（20 个分类、每日链接巡检、开放 JSON 数据接口、免登录零付费墙），配套双语技术与深度研究博客
 
 #### langgoo5249-a11y - [GitHub](https://github.com/langgoo5249-a11y)
 * :white_check_mark: [号码通查](https://zangxixitech.cn)：输入手机号免费查是否被标记为骚扰、推销或诈骗电话，误标了有清除入口指引
@@ -42,12 +86,6 @@
 * :white_check_mark: [号通查](https://524900.xyz)：号码二要素与法人号码核验的提交前预检工具，检查姓名、手机号及法人核验资料格式并提供核验指引（不做姓名与号码一致性核验结论）
 
 ### 2026 年 12 月 23 号添加
-
-#### kuaifan - [GitHub](https://github.com/kuaifan)
-* :white_check_mark: [DooTask](https://www.dootask.com/)：开源可私有化部署的团队协作与 AI 员工工作台（5.6k+ Stars，Docker Compose 5 容器），集成看板、甘特图、加密聊天、协同文档与脑图，支持权限隔离 AI 员工与 MCP 应用调用 - [开源仓库](https://github.com/kuaifan/dootask)
-
-#### ivyduan - [GitHub](https://github.com/ivyduan)
-* :white_check_mark: [PrintColoringSheets](https://printcoloringsheets.com/)：可打印涂色页图库与在线填色工具，提供 166 张零广告免登录的 300 DPI 纯白底分龄涂色 PDF（幼儿粗线、儿童与成人解压曼陀罗）、适配 iPad 与 Chromebook 的双层防吃线在线填色画布、免费英文名字泡泡字涂色页与餐垫生成器及酒精马克笔色卡模板，另支持 AI 照片转涂色线稿
 
 #### RogueAI2077 - [GitHub](https://github.com/RogueAI2077)
 * :white_check_mark: [AI多多网](https://aiduoduo.cc)：ChatGPT、Claude、Gemini、Grok 订阅比价与费用测算网站，支持多地区官方价对照、年付回本与加购临界点计算、AI 使用教程与 IP 连通性检测，免登录直接使用；核心测算逻辑与本机 API/SSE 延迟检测 CLI 已开源 - [开源仓库](https://github.com/RogueAI2077/aiduoduo)
@@ -116,9 +154,6 @@
 
 #### AI Photo Retouching AI - [GitHub](https://github.com/danaflatley100-lang)
 * :white_check_mark: [AI Photo Retouching](https://aiphotoretouching.com)：在线人像修饰工具，可用文字描述想改的细节，也可直接选择祛瑕、平滑皮肤、眼镜反光去除或头像修饰
-
-#### Jacky(上海) - [GitHub](https://github.com/wujieli0207)
-* :white_check_mark: [Map Poster Generator](https://mappostergenerator.com)：免费浏览器在线制作真实 OpenStreetMap 街道的城市地图海报和手机壁纸，10 款配色、4 种版式，可加标题和坐标，免注册、无水印，直接下载高清 PNG 或印刷用 PDF
 
 ### 2026 年 12 月 22 号添加
 
