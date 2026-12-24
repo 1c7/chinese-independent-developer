@@ -32,6 +32,27 @@
 
 ### 2026 年 12 月 25 号添加
 
+#### mic-david - [Github](https://github.com/mic-david)
+* :white_check_mark: [ExportFerry Desk](https://exportferry.com/)：Zoho Desk 备份阅读器，在本机按工单 ID 合并分散在多份 CSV 里的公开回复，标出行数对不上的工单，免费试读，完整版买断 39 美元（适用税另计）
+* :white_check_mark: [ExportFerry Bills](https://exportferry.com/odoo-vendor-bill-pdfs/#zh)：Odoo 采购账单附件导出工具，用同一份备份里的 dump.sql 和 filestore 找到已过账账单直接关联的 PDF，按公司、供应商和账单分开保存同名文件，免费试查，批量导出买断 19 美元（适用税另计）
+
+#### weiyuan zhou - [GitHub](https://github.com/zhouweiyuan51-spec)
+* :white_check_mark: [HiHD](https://hihd.io/)：在线 AI 视觉创作工具，可根据上传的商品参考图生成商品摄影图、服装模特图和短视频，并保持商品外形与标签一致；同时支持图生视频、PNG 背景移除和文生图；适合电商卖家、品牌方与营销人员快速制作风格统一的商品视觉素材；英文界面，订阅制，Starter 每月 8.90 美元起（含 400 积分）
+
+#### Shaolong (AITinyApps) - [GitHub](https://github.com/SnapTidyAPP)
+* :white_check_mark: [My Money（每日预算记账）](https://aitinyapps.com/mymoney/)：把月预算拆成首页唯一数字「今天还能花多少」的纯本地 iPhone 记账 App，免注册、不连银行卡，支持敲两下手机背面、账单截图或语音 3 秒记一笔，基础记账免费 - [App Store](https://apps.apple.com/cn/app/id6792258828)
+* :white_check_mark: [旅清相册 SnapTidy](https://aitinyapps.com/snaptidy/)：100% 端侧本地处理的 iPhone/iPad 相册整理工具，每天滑动清理一小批并配 6 种解压特效与端侧 AI 挑片建议，滑动仅标记、复查确认后才真正删除，防误删不传云端 - [App Store](https://apps.apple.com/cn/app/id6780214942)
+* :white_check_mark: [PixelFocus 像素专注](https://aitinyapps.com/pixelfocus/timer/)：免注册免费在线像素风番茄钟，另有买断制无订阅的 iOS 横屏桌搭时钟（16 个随专注从 Lv.1 进化到 Lv.5 的像素世界、64 件窗台摆件、31 种白噪音，100% 离线；注：iOS 版仅海外区 App Store 上架，网页版国内可直接打开体验） - [产品介绍](https://aitinyapps.com/pixelfocus/)
+
+#### zhengsk - [Github](https://github.com/zhengsk)
+* :white_check_mark: [Kopit](https://kopit.app/zh-cn)：Mac 剪贴板历史工具，复制过的文字、图片、文件都能搜到，还带截图标注和录屏，有 iPhone / iPad 版
+* :white_check_mark: [Overlay](https://overlay.top/zh-CN)：Mac 悬浮网页工作台，按一个快捷键就能把 AI 聊天、文档等网页浮在当前 App 上面，全屏时也能用
+* :white_check_mark: [Markit](https://markit.kopit.app/zh-cn)：Markdown 编辑和阅读器，边写边渲染，划线批注不改动原文件，支持 Mac、iPhone 和 iPad
+* :white_check_mark: [Framit](https://framit.kopit.app/zh-cn/mac)：Mac 截图录屏工具，支持滚动长截图、标注和导出 GIF（免费）
+* :white_check_mark: [Pinit](https://pinit.kopit.app/zh-cn)：Mac 贴图工具，把图片、便签、PDF 和网页钉在所有窗口上面，重启后还在（免费）
+* :white_check_mark: [Eyeit](https://eyeit.kopit.app/zh-cn)：Mac 看图工具，打开一张就能翻完整个文件夹，一万张图也不卡（免费）
+* :white_check_mark: [历历](https://cal.kopit.app/zh-cn/mac)：Mac 菜单栏日历，农历、节气、调休、日程、提醒和倒数日都在一个面板里，有 iPhone / iPad 版
+
 #### BeterXie - [GitHub](https://github.com/BeterXie)
 * :white_check_mark: [AI Price Memory](https://ai.pricememo.cn/?utm_source=cn_indie)：AI 订阅公开比价与 API 中转站实测雷达，聚合 1,055+ 店铺的 4.3 万+ 条 ChatGPT / Claude / Gemini / Cursor 实时报价并区分直充与成品号，每小时探活 35+ 中转站可用率、Prompt Cache 命中率与「鹈鹕测智」SVG，免登录可查 - [开源代码](https://github.com/BeterXie/ai_price_radar)
 
