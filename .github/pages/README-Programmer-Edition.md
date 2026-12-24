@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 24 号添加
 
+#### XFeedAPI - [GitHub](https://github.com/xfeedapi)
+* :white_check_mark: [XFeedAPI](https://xfeedapi.com/zh)：面向开发者与 AI Agent 的公开 X（Twitter）只读数据 API 与托管 MCP 服务，1 行修改 base_url 兼容 37 条 `/twitter/*` 路由，永不过期按量积分（标准推文 `$0.12/千条`、缓存 5 折、失败与公平空结果 `$0`），支持 REST、Streamable HTTP MCP、n8n/Dify 插件与免注册 x402 Base USDC 结算 - [更多介绍](https://xfeedapi.com/zh/docs/twitterapi-io-migration)
+
 #### Vooqi API Team - [GitHub](https://github.com/feng2026-3)
 * :white_check_mark: [Vooqi（伍六七API）](https://vooqi.xyz/)：面向开发者的多模型 API 服务，兼容 OpenAI 接口格式，提供 GPT、Claude、Gemini、Grok 等文本与图像模型访问；预付按量计费，最低充值 1 元
 
