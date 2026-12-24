@@ -34,6 +34,13 @@
 * :white_check_mark: [LynxFlow](https://www.lynxflow.co)：人工精选 410 款中英双语 AI 工具导航与模型价格索引（20 个分类、每日链接巡检、开放 JSON 数据接口、免登录零付费墙），配套双语技术与深度研究博客。
 ## 项目列表
 
+### 2026 年 12 月 24 号添加
+
+#### langgoo5249-a11y - [GitHub](https://github.com/langgoo5249-a11y)
+* :white_check_mark: [号码通查](https://zangxixitech.cn)：输入手机号免费查是否被标记为骚扰、推销或诈骗电话，误标了有清除入口指引
+* :white_check_mark: [练学宝](https://skillxm.cn)：小学语文数学在线练习与出题组卷工具，老师家长打开就能给孩子布置练习，月卡 2.9 元起
+* :white_check_mark: [号通查](https://524900.xyz)：号码二要素与法人号码核验的提交前预检工具，检查姓名、手机号及法人核验资料格式并提供核验指引（不做姓名与号码一致性核验结论）
+
 ### 2026 年 12 月 23 号添加
 
 #### kuaifan - [GitHub](https://github.com/kuaifan)
