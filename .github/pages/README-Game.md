@@ -2,6 +2,11 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 25 号添加
+
+#### Avrinkong - [GitHub](https://github.com/Avrinkong)
+* :white_check_mark: [进化卡包 Card Evolution Game](https://cardevolutiongame.com/)：免费在线宇宙进化题材挂机撕卡包卡牌游戏（支持[简体中文](https://cardevolutiongame.com/zh)），共 122 种原创物种、94 条合成配方、488 项变体图鉴与 6→18 格生态羁绊，含服务端校验每日挑战与纯文字无图模式；无氪金卡包、无需下载，攻略免登录公开查阅，实际游玩需联网并登录免费账号
+
 ### 2026 年 12 月 24 号添加
 
 #### Marco - [GitHub](https://github.com/ACCSCI)
