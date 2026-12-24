@@ -32,6 +32,10 @@
 
 ### 2026 年 12 月 24 号添加
 
+
+#### Huangtao Drama - [GitHub](https://github.com/huangtaolive)
+* :white_check_mark: [Awesome AI Short Drama](https://huangtaolive.github.io/awesome-ai-short-drama/)：2026 中文 AI 短剧与入画动态漫开源导览站，按科幻末世、东方仙侠、都市逆袭整理百集片单并提供简/繁/英三语及 llms.txt 检索，打开即看免注册
+
 #### Xin - [Github](https://github.com/xinest)
 * :white_check_mark: [Partial Quote Approval](https://scope-change-decision-builder.pages.dev/partial-approval/?utm_source=cn_indie&utm_medium=referral&utm_campaign=freelance_tools&utm_content=cn_indie_approval)：客户只同意部分报价时，逐项标记已同意、已拒绝和待确认的工作，自动算出可以开工的金额并生成英文确认邮件，免费免注册
 
