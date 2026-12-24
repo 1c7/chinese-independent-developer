@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 24 号添加
 
+#### yinvoke - [GitHub](https://github.com/yinvoke)
+* :white_check_mark: [Foxlet Translate](https://github.com/yinvoke/foxlet-translate)：面向 Android 的高性能离线翻译 SDK，支持 54 种语言、106 个翻译语向，为 ARM64 优化，SDK 仅约 2.8 MB（模型按需下载），提供 Kotlin API，免费开源。
+
 #### XFeedAPI - [GitHub](https://github.com/xfeedapi)
 * :white_check_mark: [XFeedAPI](https://xfeedapi.com/zh)：面向开发者与 AI Agent 的公开 X（Twitter）只读数据 API 与托管 MCP 服务，1 行修改 base_url 兼容 37 条 `/twitter/*` 路由，永不过期按量积分（标准推文 `$0.12/千条`、缓存 5 折、失败与公平空结果 `$0`），支持 REST、Streamable HTTP MCP、n8n/Dify 插件与免注册 x402 Base USDC 结算 - [更多介绍](https://xfeedapi.com/zh/docs/twitterapi-io-migration)
 
