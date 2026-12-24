@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 23 号添加
 
+#### kuaifan - [GitHub](https://github.com/kuaifan)
+* :white_check_mark: [DooTask](https://www.dootask.com/)：开源可私有化部署的团队协作与 AI 员工工作台（5.6k+ Stars，Docker Compose 5 容器），集成看板、甘特图、加密聊天、协同文档与脑图，支持权限隔离 AI 员工与 MCP 应用调用 - [开源仓库](https://github.com/kuaifan/dootask)
+
 #### ivyduan - [GitHub](https://github.com/ivyduan)
 * :white_check_mark: [PrintColoringSheets](https://printcoloringsheets.com/)：可打印涂色页图库与在线填色工具，提供 166 张零广告免登录的 300 DPI 纯白底分龄涂色 PDF（幼儿粗线、儿童与成人解压曼陀罗）、适配 iPad 与 Chromebook 的双层防吃线在线填色画布、免费英文名字泡泡字涂色页与餐垫生成器及酒精马克笔色卡模板，另支持 AI 照片转涂色线稿
 
