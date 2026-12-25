@@ -6,6 +6,7 @@
 
 #### EFANCY Studio - [GitHub](https://github.com/efancyllc)
 * :white_check_mark: [同桌默契大考验 One or Two?](https://betterthanhtml.com/workshop/a6o19428)：3–10 人围着一部手机猜家人的偏好，主角默选、其他人猜，倒数后一起伸一根或两根手指；英文配简体或繁体中文，有团圆饭和节日聚会两组题，免费免注册，游戏内另有可选的收费定制题卡（EFANCY Studio 制作，使用 Codex 开发和 Claude 辅助审阅）
+* :white_check_mark: [同桌默契大考验 One or Two? 婚宴打印版](https://betterthanhtml.com/workshop/x31ndln5)：婚宴同桌用的可打印题卡，一页纸三道题、3–10 位宾客围桌玩，一人默选其他人猜，倒数后一起伸一根或两根手指；英文配简体或繁体中文，提供 A4 与美式信纸 PDF 下载，也可直接在浏览器按屏幕玩（免费打印，另有 US$29 的婚宴定制题卡）
 
 #### 本山德彪 - [X](https://x.com/benshandebiao)
 * :white_check_mark: [小游戏厅](https://littlegamehall.com/zh/)：免费网页小游戏站，益智、街机、棋类都有，点开就玩，不用下载、不用注册，手机电脑都能玩；有排行榜，支持中英日韩等 5 种语言；做网页游戏的人也可以免费投稿上架，游戏页会写明作者并放上作者的链接
