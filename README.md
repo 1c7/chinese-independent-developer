@@ -32,6 +32,12 @@
 
 ### 2026 年 12 月 25 号添加
 
+#### qiaoke203 - [GitHub](https://github.com/qiaoke203)
+* :white_check_mark: [搜盘岛考勤表](https://soupandao.top/r/attendance-2027)：选好月份就能免费打印 15 人考勤空表，上午和下午分开记，无需登录。2027 年全年 Excel 通过夸克网盘领取，可能需要登录，站方可能获得推广收益
+
+#### zdfgu113 - [GitHub](https://github.com/zdfgu113)
+* :white_check_mark: [Keelquota 账单核对试用](https://keelquota-pilot.thanhthiet51.chatgpt.site/?lang=zh)：免费对账练习，用两轮各 12 笔模拟账单对比手动核对和工具提示下的用时、漏查与误报，无需登录或上传公司资料
+
 #### Mirai - [GitHub](https://github.com/mikuairai)
 * :white_check_mark: [挺靠谱](https://tingkaopu.com)：按任务挑 AI 工具的推荐站，收录 689 个工具（181 个国内可直连），28 个常见任务各给首选和备选，标明收费与国内能否直接打开，免登录免费浏览
 
