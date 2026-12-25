@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 25 号添加
 
+#### CallMeMing(上海) - [Github](https://github.com/CallMeMing)
+* :white_check_mark: [有回响 Echo](https://chromewebstore.google.com/detail/%E6%9C%89%E5%9B%9E%E5%93%8D-echo/lkidlbamflbofgpdhblnmbbnkiagihjp)：为小宇宙播客创作者提供数据归档、播放与订阅趋势分析的浏览器插件，支持单集数据导出、订阅统计归档和每日数据对比，另有单日/区间/总览与月度报告、运营记事和 JSON 备份恢复
+
 #### AIHuiKe - [Github](https://github.com/laoxiaolin)
 * :white_check_mark: [AI汇客-公司制度文档问答助手（RAG）](https://www.aihkjz.com/products/raglib)：支持离线部署的高精度本地 RAG 知识库与智能检索工具。支持 PDF、Word、Markdown 等多格式文档秒级切片与向量化，无需上传云端即可实现高准确率语义搜索与私有大模型问答，保障核心数据绝对安全
 
