@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 25 号添加
 
+#### Mirai - [GitHub](https://github.com/mikuairai)
+* :white_check_mark: [挺靠谱](https://tingkaopu.com)：按任务挑 AI 工具的推荐站，收录 689 个工具（181 个国内可直连），28 个常见任务各给首选和备选，标明收费与国内能否直接打开，免登录免费浏览
+
 #### jordanxjason08-ironman - [GitHub](https://github.com/jordanxjason08-ironman)
 * :white_check_mark: [黑客松日历](https://hackathon.51winwin.com/)：中文黑客松赛事目录，可筛选国内和全球线上比赛，查看报名截止日、作品提交时间及官方入口，免费浏览无需注册 - [GitHub 源码](https://github.com/jordanxjason08-ironman/Hackathon)
 
