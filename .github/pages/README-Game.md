@@ -2,6 +2,11 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 26 号添加
+
+#### EFANCY Studio - [GitHub](https://github.com/efancyllc)
+* :white_check_mark: [听牌对照室 Wait Shift](https://betterthanhtml.com/workshop/y4prnn2r)：日麻听牌练习，先猜两种打法哪边剩的和牌张数多，再看场上亮出的牌会不会让答案反转。内置四题，也能自填牌例、打印题目和答案。支持中英日三语，免费免注册
+
 ### 2026 年 12 月 25 号添加
 
 #### EFANCY Studio - [GitHub](https://github.com/efancyllc)
