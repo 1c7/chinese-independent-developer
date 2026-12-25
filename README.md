@@ -683,8 +683,6 @@
 * :white_check_mark: [出图台](https://mi9-tools.deed.page/#photo)：商品图批处理工具，一次最多处理 60 张静态图，可批量留边、加文字水印、按序号命名并打包下载（在线示例，电脑离线版 9.90 元买断）
 * :white_check_mark: [折一封生日信](https://mi9-tools.deed.page/#gift)：生日贺卡制作工具，把合照和祝福做成能拆信、点按吹蜡烛的 HTML 贺卡，也可导出 PNG 分享（在线示例，电脑离线版 9.90 元买断）
 
-#### 饭团 - [GitHub](https://github.com/fantuan-lab)
-* :white_check_mark: [LarkSIM](https://larksim.com/)：面向中国大陆用户的海外电话卡和 eSIM 网站，提供英国 giffgaff、Lebara、美国号码卡和新西兰 One NZ，附中文激活、充值与保号教程
 
 #### lemoncn - [GitHub](https://github.com/lemoncn)
 * :white_check_mark: [脉高 mindGo](https://www.mindgoai.com/discover/)：区别于 WorkBuddy 等通用智能体，独创内置「星鉴台」多维质量雷达（自动诊断短板、交前自检）、科研工作流与成果网盘的桌面 AI 智能体——在本地工作区跑完 PRISMA 系统综述、样本量计算、Meta 分析，直接产出可交付的 DOCX/XLSX/PDF 与可复现脚本，数据不离开本机；桌面版免费（macOS Apple Silicon / Windows x64，预览版）
