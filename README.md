@@ -32,6 +32,12 @@
 
 ### 2026 年 12 月 25 号添加
 
+#### AIHuiKe - [Github](https://github.com/laoxiaolin)
+* :white_check_mark: [AI汇客-公司制度文档问答助手（RAG）](https://www.aihkjz.com/products/raglib)：支持离线部署的高精度本地 RAG 知识库与智能检索工具。支持 PDF、Word、Markdown 等多格式文档秒级切片与向量化，无需上传云端即可实现高准确率语义搜索与私有大模型问答，保障核心数据绝对安全
+
+#### Ethan Wood - [Northleaf Studio](https://northleafstudio.com/)
+* :white_check_mark: [CrawlRoute](https://crawlroute.com/zh/)：爬虫与数据采集工具导航，按「写代码自建爬虫 / 不写代码采集 / 给 AI 接网页数据」三类场景整理开源框架、浏览器自动化、无代码采集、抓取 API 与代理等 98 个工具与资源，可搜索、分类筛选和本地收藏，中英双语，免费无需注册
+
 #### tancheng33 - [GitHub](https://github.com/tancheng33)
 * :white_check_mark: [Tingo 听过](https://tancheng33.github.io/tingo/)：AI 会议纪要桌面应用，纪要里的时间戳点一下就能回听原话；录音和转写都在本机完成，不上传录音，支持 Windows x64 和 Apple 芯片 Mac，免费开源 - [GitHub 源码](https://github.com/tancheng33/tingo)
 
