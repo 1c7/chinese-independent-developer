@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 25 号添加
 
+#### Volta - [Github](https://github.com/VOLTASerena)
+* :white_check_mark: [Miracle Tools](https://miracletools.studio/free/)：自由职业者与跨境卖家的免费在线工具站，定金比例、逾期滞纳金、1688 采购到岸成本等 9 个计算器与催款话术打开即用、免注册，另有可选的付费模板包
+
 #### ijuaner(芜湖) - [GitHub](https://github.com/ijuaner)
 * :white_check_mark: [标检通 BidCheck](https://bid.newidea.top)：政采与工程标书交标前防废标自查工具，核对报价大小写与分项算术、旧模板残留、暗标作者与修订痕迹，免费版在浏览器本机直接跑无需注册也不上传文件，完整六项深度体检按次 ¥49 起 - [开源清单与离线脚本](https://github.com/ijuaner/bid-rejection-checklist-kit)
 
