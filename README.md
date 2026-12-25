@@ -32,6 +32,18 @@
 
 ### 2026 年 12 月 25 号添加
 
+#### Funovate - [GitHub](https://github.com/Funovate)
+* :white_check_mark: [NeverUpload](https://neverupload.ai/zh)：免费 AI 工具，文件从不上传。在浏览器里转换、剪切音视频，把录音转成文字和字幕，给 PDF 和图片打码，去掉照片里的位置等信息；处理完一个文件后断网也能接着用，单个文件不用注册
+
+#### witte - [GitHub](https://github.com/witttpeter)
+* :white_check_mark: [Looksmax Scale](https://looksmaxscale.com)：面向普通用户的面部几何比例测量网站，通过 478 个面部关键点与固定公式计算协调度、对称性、眼部区域和下颌比例，同一张照片每次得分一致并给出原始比值，免费扫描直接在浏览器本地完成
+
+#### 溯元见理 - [GitHub](https://github.com/xiaoli1115)
+* :white_check_mark: [SciPlot Pro](https://lz1115-sciplot-pro.static.hf.space)：科研作图网站，上传 Excel/CSV 即可画多组统计图、酶动力学曲线、火山图和聚类热图，浏览器本地处理，无需注册
+
+#### 贺洋 - [GitHub](https://github.com/a3152557994-ship-it)
+* :white_check_mark: [点练 ClickDrill](https://wang-builds.github.io/clickdrill/#zh)：软件操作练习工具，框选截图就能做成离线练习，收回学员自愿分享的记录，找出常点错的步骤单独补练，免费免登录 - [更多介绍](https://github.com/wang-builds/clickdrill)
+
 #### Fann Hoo - [Github](https://github.com/hufanexplore)
 * :white_check_mark: [ProfitSearcher](https://www.profitsearcher.com/zh)：网站和 App 调研工具，对照同类产品的公开标价和套餐限制，从案例里找出一个值得先问潜在客户的问题
 * :white_check_mark: [Trusty Calculator](https://trustycalculator.com/zh-cn)：日常计算器合集，比如一件商品打八折再加税，折扣、税额和实付金额分开列，还能核对公式
