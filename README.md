@@ -1375,6 +1375,7 @@
 #### 海拔供应链团队 - [Github](https://github.com/KJAI123)
 * :white_check_mark: [众筹发货成本计算器](https://hbgsc.com/guides/kickstarter-us-fulfillment/)：给准备向美国支持者发货的众筹团队用，同一批订单下输入两条路线的固定费用、每单费用和可发单量，比较中国直发与美国仓派送的总成本和每单均摊，打开网页免费试算、无需注册
 * :white_check_mark: [众筹首批交仓对账工具](https://hbgsc.com/guides/kickstarter-first-batch-check/#reconcile-first-batch)：给 Kickstarter 实物项目做发货对账，填入同一时点的六个订单数，算出待放行、待拣配、待承运商接收和暂缓各有几单，无需上传订单明细
+* :white_check_mark: [美国退货翻新成本计算器](https://hbgsc.com/guides/returns-refurbishment-costs/#returns-comparison)：给跨境卖家和众筹硬件团队用，填入同一批退件的预计回款、工时费、配件费和运费，比较直接分级与翻新后的净回收，附 20 台设备试修算例，无需注册或上传订单
 
 ### 2026 年 12 月 4 号添加
 
