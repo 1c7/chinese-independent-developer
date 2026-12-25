@@ -32,6 +32,12 @@
 
 ### 2026 年 12 月 25 号添加
 
+#### jordanxjason08-ironman - [GitHub](https://github.com/jordanxjason08-ironman)
+* :white_check_mark: [黑客松日历](https://hackathon.51winwin.com/)：中文黑客松赛事目录，可筛选国内和全球线上比赛，查看报名截止日、作品提交时间及官方入口，免费浏览无需注册 - [GitHub 源码](https://github.com/jordanxjason08-ironman/Hackathon)
+
+#### rgsix - [GitHub](https://github.com/rgsix)
+* :white_check_mark: [窗渡 PaneFerry](https://rgsix.github.io/pane-ferry/)：局域网远程应用工具，在 Mac、Windows 和 Ubuntu 之间单独操作另一台电脑上已打开的应用窗口，断开后程序仍在原机运行 - [更多介绍](https://github.com/rgsix/pane-ferry)
+
 #### Volta - [Github](https://github.com/VOLTASerena)
 * :white_check_mark: [Miracle Tools](https://miracletools.studio/free/)：自由职业者与跨境卖家的免费在线工具站，定金比例、逾期滞纳金、1688 采购到岸成本等 9 个计算器与催款话术打开即用、免注册，另有可选的付费模板包
 
