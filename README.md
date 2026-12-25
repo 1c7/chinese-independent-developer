@@ -35,6 +35,18 @@
 #### Sirius(香港) - [Github](https://github.com/MrZone)
 * :white_check_mark: [TextRemover.video](https://textremover.video/)：浏览器里的 AI 视频去文字工具，可去除视频中的文字、字幕和硬字幕，支持框选区域、字幕或全部文字
 
+#### hldqiuye123 - [Github](https://github.com/hldqiuye123)
+* :white_check_mark: [选导师对照表](https://hldqiuye123.github.io/mentor-shortlist/)：考研、保研和申博的导师比较工具，对照个人研究问题与各组近期论文，跟进联系进度，免费免登录，记录保存在本机，可导出 CSV 或打印
+
+#### 馨升软件工作室 - [GitHub](https://github.com/zhengfeng7777777)
+* :white_check_mark: [拼豆工作室三单备料](https://github.com/zhengfeng7777777/xinsheng-tools-demos)：拼豆手作订单备料工具，免费演示用三个原创示意图与四种示意色计算多单共享库存、逐单分袋和缺料，下载 HTML 用浏览器离线打开，无需注册；付费完整版支持自定义矩阵、更多订单、分板和制作进度 - [免费在线体验（0元领取，可能需平台登录）](https://zhuankuai.com/o/bread/uUgf1ZUs) · [付费完整版（6.9 元）](https://zhuankuai.com/o/bread/uAf5qhc23)
+
+#### 袁淘 - [Github](https://github.com/gityuantao)
+* :white_check_mark: [知根](https://zhigen.qingqingai.cn/cuoti)：小学初中数学错题自查网页，做 5 道同类题看错在哪一步，不用注册；题目由程序生成并自动校验，没有老师审核；另有收费会员
+
+#### ayoporridge - [Github](https://github.com/ayoporridge)
+* :white_check_mark: [Nib & Rule](https://nib-and-rule.mighty-dill-8092.chatgpt.site/zh/)：手写纸生成器，选行距后把两张 A5 排进一张 A4，也能打印试墨卡和随身墨水清单；浏览器本地生成 PDF，免登录，AI 辅助开发（免费）
+
 #### mic-david - [Github](https://github.com/mic-david)
 * :white_check_mark: [ExportFerry Desk](https://exportferry.com/)：Zoho Desk 备份阅读器，在本机按工单 ID 合并分散在多份 CSV 里的公开回复，标出行数对不上的工单，免费试读，完整版买断 39 美元（适用税另计）
 * :white_check_mark: [ExportFerry Bills](https://exportferry.com/odoo-vendor-bill-pdfs/#zh)：Odoo 采购账单附件导出工具，用同一份备份里的 dump.sql 和 filestore 找到已过账账单直接关联的 PDF，按公司、供应商和账单分开保存同名文件，免费试查，批量导出买断 19 美元（适用税另计）

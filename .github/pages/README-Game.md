@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 25 号添加
 
+#### EFANCY Studio - [GitHub](https://github.com/efancyllc)
+* :white_check_mark: [同桌默契大考验 One or Two?](https://betterthanhtml.com/workshop/a6o19428)：3–10 人围着一部手机猜家人的偏好，主角默选、其他人猜，倒数后一起伸一根或两根手指；英文配简体或繁体中文，有团圆饭和节日聚会两组题，免费免注册，游戏内另有可选的收费定制题卡（EFANCY Studio 制作，使用 Codex 开发和 Claude 辅助审阅）
+
 #### 本山德彪 - [X](https://x.com/benshandebiao)
 * :white_check_mark: [小游戏厅](https://littlegamehall.com/zh/)：免费网页小游戏站，益智、街机、棋类都有，点开就玩，不用下载、不用注册，手机电脑都能玩；有排行榜，支持中英日韩等 5 种语言；做网页游戏的人也可以免费投稿上架，游戏页会写明作者并放上作者的链接
 
