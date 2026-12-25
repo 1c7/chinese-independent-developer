@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 25 号添加
 
+#### hgcsama - [GitHub](https://github.com/hgcsama-ctrl)
+* :white_check_mark: [splitclip](https://github.com/hgcsama-ctrl/splitclip)：长视频剪短片工具，选片段、改字幕、选画面、导出共四步，自动听写字幕，支持双语排版，一次导出抖音、小红书、B 站的尺寸；Windows 解压双击即用，免费开源，无需注册，视频不上传 - [演示视频](https://www.bilibili.com/video/BV18MSYzSEx2/)
+
 #### CallMeMing(上海) - [Github](https://github.com/CallMeMing)
 * :white_check_mark: [有回响 Echo](https://chromewebstore.google.com/detail/%E6%9C%89%E5%9B%9E%E5%93%8D-echo/lkidlbamflbofgpdhblnmbbnkiagihjp)：为小宇宙播客创作者提供数据归档、播放与订阅趋势分析的浏览器插件，支持单集数据导出、订阅统计归档和每日数据对比，另有单日/区间/总览与月度报告、运营记事和 JSON 备份恢复
 
