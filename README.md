@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 25 号添加
 
+#### Volta - [Github](https://github.com/VOLTASerena)
+* :white_check_mark: [Miracle Tools](https://miracletools.studio/free/)：自由职业者与跨境卖家的免费在线工具站，定金比例、逾期滞纳金、1688 采购到岸成本等 9 个计算器与催款话术打开即用、免注册，另有可选的付费模板包
+
 #### Funovate - [GitHub](https://github.com/Funovate)
 * :white_check_mark: [NeverUpload](https://neverupload.ai/zh)：免费 AI 工具，文件从不上传。在浏览器里转换、剪切音视频，把录音转成文字和字幕，给 PDF 和图片打码，去掉照片里的位置等信息；处理完一个文件后断网也能接着用，单个文件不用注册
 
