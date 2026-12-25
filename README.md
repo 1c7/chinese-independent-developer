@@ -1052,10 +1052,6 @@
 #### sheldonix - [GitHub](https://github.com/sheldonix)
 * :white_check_mark: [TikAce](https://tikace.com/zh-cn)：TikTok 作品备份工具，粘贴自己或获授权的公开作品链接，按需勾选图集照片并按原顺序打包成 ZIP，也可从视频导出 MP3，免注册
 
-#### setro1403 - [GitHub](https://github.com/setro1403)
-* :white_check_mark: [Kismets AI · 紫微](https://ziwei.fatehash.com/zh?utm_source=github&utm_medium=referral&utm_campaign=ziwei_entry&utm_content=indiecn)：紫微斗数排盘工具，选出生城市后可看真太阳时校准前后是否跨时辰；登录后可免费排盘和查看性格速览，深入解读需积分，仅供成年人娱乐参考
-* :white_check_mark: [坐一会儿](https://kismets.ai/zuo/?room=rain&from=indiecn)：免注册的在线打坐房间，听雨坐三分钟，也可以建一间小院发给朋友，各自决定何时开始、坐多久，不用开摄像头或聊天
-
 #### 微言 - [GitHub](https://github.com/lxshwyan)
 * :white_check_mark: [造物主](https://wyanhub.com/godmode/)：互动星空创作工具，用鼠标或摄像头手势点亮星星，把一句话写进星空，再将这片星空保存为 PNG 星图
 * :white_check_mark: [万物像素化](https://wyanhub.com/pixel-studio/)：像素画与拼豆图纸制作工具，把照片转成像素画，逐格修改颜色，再导出带色号和用量清单的拼豆图纸，照片全程在浏览器本地处理
