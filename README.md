@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 26 号添加
 
+#### Rei82101105 - [GitHub](https://github.com/Rei82101105)
+* :white_check_mark: [Panora](https://github.com/Rei82101105/PanoraSearch-Extension)：Chrome / Edge 开源搜索扩展，让必应、Google 和百度的结果统一居中，宽屏最多排四列，竖屏可用单列，支持自动翻页和快捷域名拦截 - [下载与安装](https://github.com/Rei82101105/PanoraSearch-Extension#安装到-edge-或-chrome)
+
 #### seansongx - [Github](https://github.com/seansongx)
 * :white_check_mark: [悠米X](https://umix.xiaofany.com/?from=github-1c7)：视频批量下载工具，贴一个博主主页链接就能把全部作品存到电脑，支持抖音、小红书、B 站等 13 个平台，可以订阅博主自动采集新作品、把视频里的话提取成文字；单个作品解析免费，批量解析需要会员，支持 Windows 和 Mac
 
