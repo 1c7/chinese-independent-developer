@@ -32,6 +32,17 @@
 
 ### 2026 年 12 月 26 号添加
 
+#### Fileverity(多伦多) - [GitHub](https://github.com/Fileverity)
+* :white_check_mark: [Fileverity](https://fileverity.com/zh)：文件真伪核验工具，查银行流水、工资单、发票等 PDF 和 Word 文件有没有被伪造或改过，每项发现都指向具体页面和位置；也能检测图片、文字和语音是不是 AI 生成的，第一份文件报告免费
+* :white_check_mark: [照片元数据查看器](https://fileverity.com/zh/photo-metadata-viewer)：查看照片的相机型号、镜头、拍摄时间、GPS 位置和软件，照片只在浏览器本地读取、不上传，免费无需注册
+* :white_check_mark: [PDF 元数据查看器](https://fileverity.com/zh/pdf-metadata-viewer)：查看 PDF 的作者、创建软件、创建和修改时间、保存版本数和数字签名数量，文件只在浏览器本地读取、不上传，免费无需注册
+
+#### langstonluo - [GitHub](https://github.com/langstonluo)
+* :white_check_mark: [折行尺](https://langstonluo.github.io/wrap-gauge/)：面向编辑的中英混排校样工具，输入一条标题就能预览 241 种栏宽，找出行首标点、落单的汉字和拆开的数字与单位，免费离线使用（由 AI 开发） - [更多介绍](https://github.com/langstonluo/wrap-gauge)
+
+#### 天正 - [GitHub](https://github.com/aitianzheng)
+* :white_check_mark: [Mutant Powers](https://mutantpowers.com/)：独立 X-Men 漫画资料与角色能力指南，收录 Earth-616 角色战绩和漫画期号，支持筛选、角色对比及自定义 Tier List；非 Marvel 或 Disney 官方站
+
 #### sunly93 - [GitHub](https://github.com/sunly93)
 * :white_check_mark: [Tabry](https://tabry.maxoneai.com)：在 iPhone、iPad 与 Mac 的 Safari 里拦截广告、运行油猴脚本、保存网页视频并生成端侧离线双语字幕，全本机运行零追踪
 
