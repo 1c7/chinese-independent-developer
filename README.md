@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 25 号添加
 
+#### hgcsama - [GitHub](https://github.com/hgcsama-ctrl)
+* :white_check_mark: [splitclip](https://github.com/hgcsama-ctrl/splitclip)：长视频剪短片工具，选片段、改字幕、选画面、导出共四步，自动听写字幕，支持双语排版，一次导出抖音、小红书、B 站的尺寸；Windows 解压双击即用，免费开源，无需注册，视频不上传 - [演示视频](https://www.bilibili.com/video/BV18MSYzSEx2/)
+
 #### OtterPier - [GitHub](https://github.com/relaxcloud-cn/otterpier)
 * :white_check_mark: [寻獭](https://www.otterpier.com/otterseek/)：文件搜索工具，移动硬盘拔下后也能搜到里面的文件，并告诉你该接哪块盘，支持 Mac 和 Windows，离线搜索免费
 * :white_check_mark: [归港](https://www.otterpier.com/armoredvehicle/)：照片和文件备份工具，把安卓手机和电脑里的内容备份到自己的 NAS，误删或改过的旧版本都能取回，备份和取回免费
