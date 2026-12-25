@@ -22,7 +22,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 * :white_check_mark: [洞见 · Insight](https://github.com/ZEVIN17/Insight-skill)：Codex / Claude Code 的开源只读项目复盘 Skill，结合设计记录、日志、数据和反馈，寻找被沿用的旧前提、被忽略的证据及值得深挖的新问题；提供 CI 排队和 SQL 学习两套可复算模拟示例，MIT 开源 - [使用说明](https://github.com/ZEVIN17/Insight-skill/blob/main/README.md)
 
 #### ayoporridge - [GitHub](https://github.com/ayoporridge)
-* :white_check_mark: [单号校对台](https://skillpay.alipay.com/shelf/product?productId=P0806000219805404&merchantCode=sheet-check)：本地核对两版发货表的 Skill，按明细 ID 找出运单号变化（如 000082 变成 82），导出带原行号的 Excel 复核单。需 Python 3.9+，AI 开发，9.90 元买断
+* :white_check_mark: [单号校对台](https://skillpay.alipay.com/shelf/product?productId=P0806000219805404&merchantCode=sheet-check)：按明细 ID 核对两版发货表，导出带原行号的 Excel 复核单。电脑浏览器版无需安装 Python，脚本版需 Python 3.9+。本地处理，AI 开发，9.90 元买断 - [免费试用](https://shipment-id-check.mighty-dill-8092.chatgpt.site/#keys)
 
 ### 2026 年 12 月 24 号添加
 
