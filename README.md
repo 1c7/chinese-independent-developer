@@ -32,6 +32,10 @@
 
 ### 2026 年 12 月 25 号添加
 
+#### OtterPier - [GitHub](https://github.com/relaxcloud-cn/otterpier)
+* :white_check_mark: [寻獭](https://www.otterpier.com/otterseek/)：文件搜索工具，移动硬盘拔下后也能搜到里面的文件，并告诉你该接哪块盘，支持 Mac 和 Windows，离线搜索免费
+* :white_check_mark: [归港](https://www.otterpier.com/armoredvehicle/)：照片和文件备份工具，把安卓手机和电脑里的内容备份到自己的 NAS，误删或改过的旧版本都能取回，备份和取回免费
+
 #### CallMeMing(上海) - [Github](https://github.com/CallMeMing)
 * :white_check_mark: [有回响 Echo](https://chromewebstore.google.com/detail/%E6%9C%89%E5%9B%9E%E5%93%8D-echo/lkidlbamflbofgpdhblnmbbnkiagihjp)：为小宇宙播客创作者提供数据归档、播放与订阅趋势分析的浏览器插件，支持单集数据导出、订阅统计归档和每日数据对比，另有单日/区间/总览与月度报告、运营记事和 JSON 备份恢复
 
