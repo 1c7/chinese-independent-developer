@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 25 号添加
 
+#### tancheng33 - [GitHub](https://github.com/tancheng33)
+* :white_check_mark: [Tingo 听过](https://tancheng33.github.io/tingo/)：AI 会议纪要桌面应用，纪要里的时间戳点一下就能回听原话；录音和转写都在本机完成，不上传录音，支持 Windows x64 和 Apple 芯片 Mac，免费开源 - [GitHub 源码](https://github.com/tancheng33/tingo)
+
 #### qiaoke203 - [GitHub](https://github.com/qiaoke203)
 * :white_check_mark: [搜盘岛考勤表](https://soupandao.top/r/attendance-2027)：选好月份就能免费打印 15 人考勤空表，上午和下午分开记，无需登录。2027 年全年 Excel 通过夸克网盘领取，可能需要登录，站方可能获得推广收益
 
