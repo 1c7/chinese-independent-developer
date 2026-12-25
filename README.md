@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 26 号添加
 
+#### seansongx - [Github](https://github.com/seansongx)
+* :white_check_mark: [悠米X](https://umix.xiaofany.com/?from=github-1c7)：视频批量下载工具，贴一个博主主页链接就能把全部作品存到电脑，支持抖音、小红书、B 站等 13 个平台，可以订阅博主自动采集新作品、把视频里的话提取成文字；单个作品解析免费，批量解析需要会员，支持 Windows 和 Mac
+
 #### Titanicccc - [GitHub](https://github.com/Titanicccc)
 * :white_check_mark: [StorySongGift](https://storysonggift.com/)：把个人故事与回忆做成定制礼物歌与可扫码数字黑胶礼卡；先免费生成并编辑歌词、标注人名发音，确认满意后再一次性买断（$14.99 起，无订阅），支持生日、婚礼、纪念日等场景（AI 辅助生成，仅供个人礼赠）
 
