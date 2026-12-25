@@ -32,6 +32,14 @@
 
 ### 2026 年 12 月 25 号添加
 
+#### Fann Hoo - [Github](https://github.com/hufanexplore)
+* :white_check_mark: [ProfitSearcher](https://www.profitsearcher.com/zh)：网站和 App 调研工具，对照同类产品的公开标价和套餐限制，从案例里找出一个值得先问潜在客户的问题
+* :white_check_mark: [Trusty Calculator](https://trustycalculator.com/zh-cn)：日常计算器合集，比如一件商品打八折再加税，折扣、税额和实付金额分开列，还能核对公式
+* :white_check_mark: [AQI 转香烟计算器](https://www.aqitocigarettescalculator.org/zh)：空气质量科普工具，输入实测 PM2.5 浓度，比较通勤 1 小时和户外 8 小时的暴露差异，只作群体层面的粗略比较，不预测个人健康风险
+
+#### sora - [GitHub](https://github.com/Peternil91)
+* :white_check_mark: [MakeVTuber](https://makevtuber.com)：面向个人主播与创作者的 2D VTuber 在线工作台，支持生成纯白底角色立绘、制作 4 态透明 PNGTuber 动图包，以及把平面立绘拆成 20+ 规范命名图层的 Live2D Cubism PSD
+
 #### violetlmy - [GitHub](https://github.com/violetlmy)
 * :white_check_mark: [智途 Tour AI](https://travai.cn)：面向旅行社（地接、组团门店、专线批发）的 AI 旅游业务系统，支持文档拆行程报价、导游拍票报账与单团毛利核算
 
