@@ -30,6 +30,10 @@
 
 ## 项目列表
 
+### 2026 年 12 月 26 号添加
+#### sunly93 - [GitHub](https://github.com/sunly93)
+* :white_check_mark: [Tabry](https://tabry.maxoneai.com)：在 iPhone、iPad 与 Mac 的 Safari 里拦截广告、运行油猴脚本、保存网页视频并生成端侧离线双语字幕，全本机运行零追踪
+
 ### 2026 年 12 月 25 号添加
 
 #### OtterPier - [GitHub](https://github.com/relaxcloud-cn/otterpier)
