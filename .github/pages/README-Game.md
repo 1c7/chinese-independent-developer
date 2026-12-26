@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 26 号添加
 
+#### bartender - [Github](https://github.com/thedogb)
+* :white_check_mark: [PlayRetroHub](https://playretrohub.com/)：在浏览器里免费游玩 14,000+ 款经典复古游戏（NES、SNES、GBA、Mega Drive、Game Boy、N64 等），无需下载或注册，支持存档与双人游玩
+
 #### 犀利豆 - [Github](https://github.com/diaozxin007)
 * :white_check_mark: [Bookillion](https://bookillion.app/)：英文文学问答游戏，每天 7 道题，每题 25 秒，按提示填写书名或角色名，答案越少见，火箭飞得越远，支持无限练习（免费）
 

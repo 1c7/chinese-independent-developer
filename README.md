@@ -32,6 +32,12 @@
 
 ### 2026 年 12 月 26 号添加
 
+#### zfz-star - [GitHub](https://github.com/zfz-star)
+* :white_check_mark: [箱算簿](https://xiangsuanbu.joviallobster1024.chatgpt.site/)：装箱报价工具，输入商品尺寸、重量和件数，按纸箱内外尺寸与限重组合选箱，逐箱比较运费和包材费，生成不含成本的客户报价。单品免费免登录，本地计算，另有付费离线批量版（AI 辅助开发）
+
+#### xiba778-cell - [GitHub](https://github.com/xiba778-cell)
+* :white_check_mark: [小炉账](https://zhuankuai.com/o/bread/u8V6Y9Pyp)：私房烘焙团单离线工具，按配方与库存算出要买几包原料，区分采购支出和实际耗用，导出不含成本的客户报价图。电脑端买断 6.90 元，Codex 协助开发与投稿
+
 #### huanghe0932-rgb - [Github](https://github.com/huanghe0932-rgb)
 * :white_check_mark: [Superstorm 字幕](https://huanghe0932-rgb.github.io/superstorm-subtitle/)：在浏览器本地将起点对齐的中英文 LRC 和 SRT 合成双语字幕，去重、修剪重叠并导出 SRT - [更多介绍](https://github.com/huanghe0932-rgb/superstorm-subtitle)
 * :white_check_mark: [Superstorm PSD](https://huanghe0932-rgb.github.io/superstorm-psd/)：下载分层海报模板直接改字，或用 Windows 免安装版替换文案并导出 PSD 和 PNG - [更多介绍](https://github.com/huanghe0932-rgb/superstorm-psd)
