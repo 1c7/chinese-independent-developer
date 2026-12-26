@@ -35,9 +35,6 @@
 #### yygmind - [GitHub](https://github.com/yygmind)
 * :white_check_mark: [AIGC Ultra Prompt](https://prompts.aigcultra.com/)：AI 视频提示词工具，收录 167 条图生视频样片，支持用相同起始图和提示词对比 56 组多模型结果，免登录即可复制和改写提示词
 
-#### SongXing920 - [GitHub](https://github.com/SongXing920)
-* :white_check_mark: [VoloReel](https://voloreel.com/zh)：在一个工作区内使用多款 AI 模型创作图片与首帧视频，提交前实时显示积分报价，结果私密保存并支持直接下载
-
 #### xujinlong76-star - [Github](https://github.com/xujinlong76-star)
 * :white_check_mark: [山羊胡导航 58q8.com](https://www.58q8.com/?utm_source=chinese-indie-list&utm_medium=referral&utm_campaign=batch1)：AI 工具选型站，价格、免费额度、国内直连、商用、水印逐字段核验并标注官网出处与核验日期（深核验 30 个工具、10 个确认国内直连），按 24 个场景工作流一步步选齐工具，16 维对比不打分、不卖排名，免费无需注册浏览 - [国内直连已核验清单](https://www.58q8.com/cn-direct?utm_source=chinese-indie-list&utm_medium=referral&utm_campaign=batch1)
 
