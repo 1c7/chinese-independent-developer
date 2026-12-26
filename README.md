@@ -32,6 +32,10 @@
 
 ### 2026 年 12 月 26 号添加
 
+#### langgoo5249-a11y - [GitHub](https://github.com/langgoo5249-a11y)
+* :white_check_mark: [瞎搜](https://xiasousou.pages.dev/)：免费中文 Telegram 搜索机器人，搜公开群组、频道、视频、音乐、新闻，支持内联搜索 @xiasousouBot
+
+
 #### dingzhengyuan5-design - [GitHub](https://github.com/dingzhengyuan5-design)
 * :white_check_mark: [改片对照](https://zhuankuai.com/o/bread/uz3GlRglg)：做了个给剪辑师用的离线小工具。比如旧稿第18秒的镜头挪到了新稿第12秒，不用再反复拖进度条找，可以把两版对应的时间点、截图和修改结果记在一起，下次打开保存的项目接着复验，也能导出图文回执、CSV 和 JSON。视频不上传，免费试玩，完整版 6.9 元买断（AI 辅助开发）
 
