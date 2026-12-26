@@ -18,6 +18,10 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 26 号添加
 
+#### wlgljh - [GitHub](https://github.com/wlgljh)
+* :white_check_mark: [Usage Receipt](https://wlgljh.github.io/usage-receipt/#zh)：API 用量核算工具，粘贴脱敏的 OpenAI 或 Claude 用量回执，在本地比较两份报价，试算缓存少命中多少会抵消价差 - [中文说明](https://github.com/wlgljh/usage-receipt/blob/main/README.zh.md)
+* :white_check_mark: [Route Canvas](https://github.com/wlgljh/route-canvas)：Windows 上的 SQLite 查询工作台，把请求参数连到表里的列，预览返回的 JSON，还能导出只用 Python 标准库的单文件接口 - [双仓库存示例](https://github.com/wlgljh/route-canvas/blob/main/GUIDE.md)
+
 #### hakuitachi - [GitHub](https://github.com/hakuitachi)
 * :white_check_mark: [Worktree Workbench](https://jetbrains-workbench.vercel.app/worktree-workbench/)：IntelliJ 平台的 git worktree 管理插件，在一个工具窗口列出每个 worktree 的分支、路径、未提交改动数和领先/落后提交数，可在新窗口打开；本地运行，无遥测，核心功能免费下载，Pro 一次性 $29 - [下载 v0.2.0](https://github.com/hakuitachi/worktree-workbench/releases/tag/v0.2.0)
 * :white_check_mark: [Sheet Bench](https://jetbrains-workbench.vercel.app/sheet-bench/)：在 IntelliJ 平台 IDE 里打开 Excel .xlsx/.xlsm 工作簿的插件，每个工作表一个标签页，支持分页表格、合并单元格、日期与数字格式和搜索；本地运行，无遥测，核心功能免费下载，Pro 一次性 $39 - [下载 v0.2.0](https://github.com/hakuitachi/sheet-bench/releases/tag/v0.2.0)
