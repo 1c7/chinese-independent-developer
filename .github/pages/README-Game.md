@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 26 号添加
 
+#### 犀利豆 - [Github](https://github.com/diaozxin007)
+* :white_check_mark: [Bookillion](https://bookillion.app/)：英文文学问答游戏，每天 7 道题，每题 25 秒，按提示填写书名或角色名，答案越少见，火箭飞得越远，支持无限练习（免费）
+
 #### Utopia - [GitHub](https://github.com/yiqin-CodeWizard)
 * :white_check_mark: [Fire Talk with Me](https://firetalk.utopia-ft.com/)：灵感来自 David Lynch《Twin Peaks》（《双峰》）中的 Red Room。用一部手机轮流录音、模仿倒放，再听还原音猜原句。支持中英文，也能发链接挑战好友
 
