@@ -16,6 +16,11 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 26 号添加
+
+#### Taste Stack team
+* :white_check_mark: [Taste Stack](https://tastestack.dev/)：给 Claude Code、Codex 和 Cursor 用的网页与视频创意技能库，可用 Midnight 统一网页排版，再用 Close-Up 把三张真实界面截图做成带点击和缩放的产品短片，网页技能有免费款，视频技能可单独购买 - [截图与 21 秒成片](https://github.com/WYSIATI/taste-stack-examples)
+
 ### 2026 年 12 月 25 号添加
 
 #### ZEVIN17 - [GitHub](https://github.com/ZEVIN17)
