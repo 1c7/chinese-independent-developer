@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 26 号添加
 
+#### dingzhengyuan5-design - [GitHub](https://github.com/dingzhengyuan5-design)
+* :white_check_mark: [改片对照](https://zhuankuai.com/o/bread/uz3GlRglg)：做了个给剪辑师用的离线小工具。比如旧稿第18秒的镜头挪到了新稿第12秒，不用再反复拖进度条找，可以把两版对应的时间点、截图和修改结果记在一起，下次打开保存的项目接着复验，也能导出图文回执、CSV 和 JSON。视频不上传，免费试玩，完整版 6.9 元买断（AI 辅助开发）
+
 #### RogueAI2077 - [GitHub](https://github.com/RogueAI2077)
 * :white_check_mark: [IsIPOK](https://isipok.com)：多源交叉排查真假住宅 IP 与服务器信誉的在线工具，把多家 IP 归属库、BGP 上游机房占比、跨区广播声明、PTR 反向解析与 15 源公开黑名单摊在一页，支持一次对比 20 个 IP、全球测速与截图前一键隐藏 IP，不保存查询记录；零依赖 Node.js 命令行版已开源 - [开源 CLI](https://github.com/RogueAI2077/isipok)
 
