@@ -32,6 +32,19 @@
 
 ### 2026 年 12 月 26 号添加
 
+#### huanghe0932-rgb - [Github](https://github.com/huanghe0932-rgb)
+* :white_check_mark: [Superstorm 字幕](https://huanghe0932-rgb.github.io/superstorm-subtitle/)：在浏览器本地将起点对齐的中英文 LRC 和 SRT 合成双语字幕，去重、修剪重叠并导出 SRT - [更多介绍](https://github.com/huanghe0932-rgb/superstorm-subtitle)
+* :white_check_mark: [Superstorm PSD](https://huanghe0932-rgb.github.io/superstorm-psd/)：下载分层海报模板直接改字，或用 Windows 免安装版替换文案并导出 PSD 和 PNG - [更多介绍](https://github.com/huanghe0932-rgb/superstorm-psd)
+
+#### dmx12138 - [GitHub](https://github.com/dmx12138)
+* :white_check_mark: [库存贴纸助手](https://sku-label-print.grey-bud-2177.chatgpt.site/)：库存标签排版工具，按表格里的件数生成条码和二维码，保留货号前导零。网页可免费试印 6 张样标，离线版支持导入自己的表格和检查重复货号，支付宝 SkillPay 一次买断 9.90 元（AI 辅助开发）
+
+#### 2011185725jk-ctrl - [GitHub](https://github.com/2011185725jk-ctrl)
+* :white_check_mark: [竞赛助手](https://2011185725jk-ctrl.github.io/write-competition-application/)：按选题查挑战杯、国创赛和数学建模获奖作品，对照同一团队的答辩 PPT 和技术文档，核对奖项出处 - [更多介绍](https://github.com/2011185725jk-ctrl/write-competition-application)
+
+#### aurthur - [GitHub](https://github.com/aurthur)
+* :white_check_mark: [Decorate My Birthday Cake](https://decoratemybirthdaycake.com/)：异地好友可以用同一个链接接力装饰生日蛋糕，把祝福藏进礼物，等寿星生日当天吹灭蜡烛、逐个拆开
+
 #### GuoxiangZu - [GitHub](https://github.com/GuoxiangZu)
 * :white_check_mark: [小猫地图](https://xiaomaoditu.tora2-9536.chatgpt.site/)：微信小程序，在地图上记录街头遇见的小猫，给自家猫建档，在猫圈分享日常。微信搜「小猫地图」即可使用
 * :white_check_mark: [拾光年会抽奖工具](https://shiguang-events.tora2-9536.chatgpt.site/)：年会离线大屏抽奖工具，从 Excel 导入名单，缺席可补抽，换电脑可用备份接着抽，结束导出领奖表。网页可用虚构名单免费试抽，电脑基础版 39 元（AI 辅助开发）
