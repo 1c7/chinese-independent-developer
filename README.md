@@ -37,7 +37,7 @@
 * :white_check_mark: [拾光年会抽奖工具](https://shiguang-events.tora2-9536.chatgpt.site/)：年会离线大屏抽奖工具，从 Excel 导入名单，缺席可补抽，换电脑可用备份接着抽，结束导出领奖表。网页可用虚构名单免费试抽，电脑基础版 39 元（AI 辅助开发）
 
 #### JiuYue0820 - [Github](https://github.com/JiuYue0820)
-* :white_check_mark: [Aelunae](https://jiuyue0820.github.io/Aelunae/)：能听你改主意的 AI 桌面助手，操作指定窗口时可以开口纠正，任务交到后台后还能接着聊。支持 Windows、Mac 和 Linux，桌面语音需另配本地模型 - [更多介绍](https://github.com/JiuYue0820/Aelunae/blob/main/README.zh-CN.md)
+* :white_check_mark: [Aelunae](https://aelunae.com/)：能听你改主意的 AI 桌面助手，操作指定窗口时可以开口纠正，任务交到后台后还能接着聊。支持 Windows、Mac 和 Linux，桌面语音需另配本地模型 - [更多介绍](https://github.com/JiuYue0820/Aelunae/blob/main/README.zh-CN.md)
 
 #### junjunup - [GitHub](https://github.com/junjunup)
 * :white_check_mark: [榫卯](https://junjunup.github.io/sunmao/)：在浏览器里亲手拆开一把明式圈椅和 22 种中国榫卯，可以剖开看里面，也能下载 3D 打印文件，中英双语，不用注册 - [更多介绍](https://github.com/junjunup/sunmao)
