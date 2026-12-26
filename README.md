@@ -32,6 +32,16 @@
 
 ### 2026 年 12 月 26 号添加
 
+#### junjunup - [GitHub](https://github.com/junjunup)
+* :white_check_mark: [榫卯](https://junjunup.github.io/sunmao/)：在浏览器里亲手拆开一把明式圈椅和 22 种中国榫卯，可以剖开看里面，也能下载 3D 打印文件，中英双语，不用注册 - [更多介绍](https://github.com/junjunup/sunmao)
+
+#### Farrahli88 - [GitHub](https://github.com/Farrahli88)
+* :white_check_mark: [谈话吧](https://www.tanhuaba.com)：AI 陪你聊天的倾听陪伴网站，也叫 AI 树洞。有 18 位 AI 陪聊员，可一对一聊天，也可进入聊天室；还能按聊天心情写原创歌曲，或把对话整理成小品。全站付费，聊天按分钟计费，也可选月卡、半年或包年
+* :white_check_mark: [映潮AI](https://aizaizheli.com)：面向运营的推广文案工具，输入产品网址或产品介绍，或上传产品图片、视频，按抖音、小红书、微信视频号、快手、哔哩哔哩分别生成推广文案和短视频脚本草稿，并附合规自检
+
+#### aiSearchHQ - [GitHub](https://github.com/aiSearchHQ)
+* :white_check_mark: [NanoBananaGen](https://nanobananagen.com)：把 Nano Banana 3、Pro 和 2.1 放在同一个浏览器工作区的 AI 图片工作室，支持只替换或调整画面中的单个对象而保留其余部分、把图片拆成对齐的透明 PNG 图层导出到 Figma / Photoshop、生成原生 RGBA 透明抠图、编辑 SVG 模板并最高导出 8K；Google 登录送 6 个免费体验积分，$19/月起含商用授权，生成失败自动退积分
+
 #### q1402345770-design - [Github](https://github.com/q1402345770-design)
 * :white_check_mark: [词境 LexVerse](https://www.hsyserp.com/)：听音看中文逐词敲英文，零基础到雅思G类的免费闯关练习
 
