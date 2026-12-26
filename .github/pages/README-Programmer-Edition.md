@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 26 号添加
 
+#### zhuwenq - [GitHub](https://github.com/Leonezz)
+* :white_check_mark: [Token Island](https://tokens.zhuwenq.cc/zh/)：开源的 Mac 灵动岛用量统计工具，在本地汇总 Claude Code、Codex 等编程助手的 Token 用量，点选近 14 天中的任意一天，就能按项目和模型查看用量与预估费用 - [源码与下载](https://github.com/Leonezz/token-island)
+
 #### Taste Stack team
 * :white_check_mark: [Taste Stack](https://tastestack.dev/)：给 Claude Code、Codex 和 Cursor 用的网页与视频创意技能库，可用 Midnight 统一网页排版，再用 Close-Up 把三张真实界面截图做成带点击和缩放的产品短片，网页技能有免费款，视频技能可单独购买 - [截图与 21 秒成片](https://github.com/WYSIATI/taste-stack-examples)
 
