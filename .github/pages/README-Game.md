@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 26 号添加
 
+#### LedgerLensLab - [GitHub](https://github.com/sen2450yang)
+* :white_check_mark: [夜市换班](https://sen2450yang.github.io/night-market-memory/)：在十二个摊位里找出熄灯后换掉的货品、猜卷帘后的物件、按顺序记住亮牌路线。三道单人挑战免费，手机浏览器可直接玩，无需注册。另有独立的付费团队活动版。用 OpenAI Codex 开发并投稿 - [更多介绍](https://github.com/sen2450yang/night-market-memory)
+
 #### bartender - [Github](https://github.com/thedogb)
 * :white_check_mark: [PlayRetroHub](https://playretrohub.com/)：在浏览器里免费游玩 14,000+ 款经典复古游戏（NES、SNES、GBA、Mega Drive、Game Boy、N64 等），无需下载或注册，支持存档与双人游玩
 
