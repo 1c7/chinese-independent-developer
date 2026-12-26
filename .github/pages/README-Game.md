@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 26 号添加
 
+#### Utopia - [GitHub](https://github.com/yiqin-CodeWizard)
+* :white_check_mark: [Fire Talk with Me](https://firetalk.utopia-ft.com/)：灵感来自 David Lynch《Twin Peaks》（《双峰》）中的 Red Room。用一部手机轮流录音、模仿倒放，再听还原音猜原句。支持中英文，也能发链接挑战好友
+
 #### Shengteng Hou - [GitHub](https://github.com/shengtenghou4-star)
 * :white_check_mark: [万物工坊](https://shengtenghou4-star.github.io/matter-workshop/)：在像素世界里用 86 种材料做实验，挖开山坡让湖水改道，观察水、热和电如何传播 - [演示](https://shengtenghou4-star.github.io/stories/sandbox-zh.html)
 * :white_check_mark: [云岬飞行](https://shengtenghou4-cape-flight.static.hf.space/)：用键盘飞过海湾的五个光环并降落，也可以切换自动驾驶练习进场 - [源码和离线版](https://github.com/shengtenghou4-star/cape-flight)
