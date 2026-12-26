@@ -63,6 +63,9 @@
 * :white_check_mark: [核价台](https://zhuankuai.com/o/bread/u9u9GOEuE)：离线报价单核对工具，从 Excel 或 WPS 粘贴两版明细，按固定编号查增删、改价和换规格，逐行复算小计并标出错额，导出三页 Excel 报表。每版最多 3000 行，6.90 元买断
 * :white_check_mark: [回棚单](https://zhuankuai.com/o/bread/u25OR4wDQ)：配音台本核对工具，按固定编号对比两版台词，标出改词、换角和标点变化。即使行数不变也能找出一删一增，逐句确认后分角色导出补录清单。电脑浏览器离线使用，内置示例免费体验，自带台本版 9.90 元买断。使用 OpenAI Codex 开发并投稿
 
+#### Miofly - [GitHub](https://github.com/Miofly)
+* :white_check_mark: [萤炬工具箱](https://tools.wflynn.cn/)：免费在线工具箱，图片压缩、PDF 合并拆分、音视频剪辑、文本与 JSON 处理、加密与开发者工具，多数在浏览器本地计算，免登录 - [更多介绍](https://tools.wflynn.cn/about)
+
 ### 2026 年 12 月 26 号添加
 
 #### LedgerLensLab - [GitHub](https://github.com/sen2450yang)
