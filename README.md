@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 26 号添加
 
+#### neulume - [GitHub](https://github.com/neulume)
+* :white_check_mark: [NeuLume OCR](https://ocr.neulume.ai/)：上传视频即可识别画面硬字幕并导出 SRT / WebVTT，支持按时间戳搜索画面文字；也可批量识别截图和图片（最多 1,000 个文件）导出 Excel / JSONL；免登录免费试用，按量积分包无订阅，另提供 MCP 服务和 Agent Skills，不解析 PDF、不做音频转写 - [MCP 服务](https://github.com/neulume/neulume-ocr-mcp)
+
 #### Celve - [GitHub](https://github.com/celve)
 * :white_check_mark: [uvim](https://www.uvim.app/)：Mac 菜单栏工具，为文本输入框提供系统级 Vim 模式，在备忘录、浏览器网页等处按 Esc 就能用 `ciw`、`dd`、`.` 等命令编辑文字，不用逐个应用装插件；免费开源，只需辅助功能权限，支持 macOS 14 及以上 - [源码](https://github.com/celve/uvim)
 
@@ -650,6 +653,8 @@
 #### Yuzhang - [Github](https://github.com/yuzhang-zhong)
 * :white_check_mark: [像素斑斑 Pixel Banban](https://github.com/yuzhang-zhong/banban-desktop-releases)：Windows 10/11 像素风三花猫桌宠，会沿屏幕底边散步、爬窗口、玩逗猫棒和毛线球，偶尔触发可选分支的小故事，免费下载安装
 * :white_check_mark: [高性价比关系指南](https://yuzhang-zhong.github.io/HowToGetAlong/)：吵架停不下来、不好意思拒绝亲戚借钱、被催婚时，输入眼下的处境就能翻到一条有研究出处的沟通做法，每条写明要多难受、花多少时间、证据有多扎实；全书 274 条免费在线检索，也能下载离线版 - [开源仓库](https://github.com/yuzhang-zhong/HowToGetAlong)
+* :white_check_mark: [红楼梦大观园情绪地图](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/)：把 120 回放到大观园的地图上，拖动回目条，看潇湘馆、怡红院这些院落每一回亮起来、暗下去，人物在哪儿出现；情绪强度按回目人工标注，不是自动情感分析，有完整剧透，开源 MIT - [开源仓库](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map)
+* :white_check_mark: [词渡 Passage of Meaning](https://yuzhang-zhong.github.io/passage-of-meaning/)：挑一个词，比如「平台」「同志」「粉丝」，按年份看它在报纸、书信、课本里的例句，每句都能回到出处看上下文；界面和语料检索用了 AI 辅助，词义归类和年份核对是人工做的，开源 MIT - [开源仓库](https://github.com/yuzhang-zhong/passage-of-meaning)
 
 #### Andy - [GitHub](https://github.com/weichen2049)
 * :white_check_mark: [Nano Banana 3](https://nanobanana-3.me/)：在线 AI 图像生成与照片编辑工具，输入文字描述即可生成图片，也可以上传照片并用文字说明想要的修改，生成前可选画幅比例、输出分辨率和图片数量

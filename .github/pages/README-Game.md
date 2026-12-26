@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 26 号添加
 
+#### dustss - [GitHub](https://github.com/dustss)
+* :white_check_mark: [鹿途桌游](https://climbing.dusts.me/party/)：中文在线桌游平台，可以约好友开房联机，也可以一个人和电脑玩
+
 #### WordJump (Ryan) - [X](https://x.com/mon_YST)
 * :white_check_mark: [WordJump](https://wordjump.fun/)：免费每日词梯网页游戏，一次改一个字母、从起始词爬到目标词，尽量少步数，每道题有 par 可对比；每天两道新题，另有无限练习、词梯求解器和可打印题纸。英文界面，浏览器直接玩，免费免注册（在 AI 辅助下完成）
 
