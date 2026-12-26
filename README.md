@@ -55,6 +55,9 @@
 #### sunly93 - [GitHub](https://github.com/sunly93)
 * :white_check_mark: [Tabry](https://tabry.maxoneai.com)：在 iPhone、iPad 与 Mac 的 Safari 里拦截广告、运行油猴脚本、保存网页视频并生成端侧离线双语字幕，全本机运行零追踪
 
+#### Jacky(上海) - [GitHub](https://github.com/wujieli0207)
+* :white_check_mark: [animate drawings](https://animatedrawings.app)：把孩子或自己的蜡笔、铅笔、水彩手绘拍照上传，选 Auto / Dance / Wave / Walk / Fly / Jump 动作预设，几分钟内在浏览器生成 5 秒 720p 方图 MP4；一次性积分包（animatedrawings.app）无需订阅、积分不过期，新 Google 账号送 16 积分，只收手绘图、不处理真人照片
+
 ### 2026 年 12 月 25 号添加
 
 #### OtterPier - [GitHub](https://github.com/relaxcloud-cn/otterpier)
