@@ -38,6 +38,9 @@
 #### 知数 AI - [GitHub](https://github.com/clj53214-sketch)
 * :white_check_mark: [回棚单](https://zhuankuai.com/o/bread/u25OR4wDQ)：配音台本核对工具，按固定编号对比两版台词，标出改词、换角和标点变化。即使行数不变也能找出一删一增，逐句确认后分角色导出补录清单。电脑浏览器离线使用，内置示例免费体验，自带台本版 9.90 元买断。使用 OpenAI Codex 开发并投稿
 
+#### Maffiay - [GitHub](https://github.com/Maffiay)
+* :white_check_mark: [2027 年终奖盲区·电商ROAS·春招Offer 精算台](https://maffiay.github.io/cn-2027-finance-career-toolkit/)：免登录纯本地浏览器精算工具，一次涵盖 2027 年终奖 6 档计税盲区最优拆分、7 大电商平台含退货率悬崖的真实保本 ROAS 曲线，以及北上广深杭等 9 城多 Offer 五险一金税后总包对比；核心网页版与 Node.js CLI 按 MIT 开源永久免费，数据不出浏览器，另有可选离线 Excel 增强套件 - [开源仓库](https://github.com/Maffiay/cn-2027-finance-career-toolkit)
+
 ### 2026 年 12 月 26 号添加
 
 #### LedgerLensLab - [GitHub](https://github.com/sen2450yang)
