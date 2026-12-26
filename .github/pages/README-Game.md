@@ -7,7 +7,6 @@
 #### WordJump (Ryan) - [X](https://x.com/mon_YST)
 * :white_check_mark: [WordJump](https://wordjump.fun/)：免费每日词梯网页游戏，一次改一个字母、从起始词爬到目标词，尽量少步数，每道题有 par 可对比；每天两道新题，另有无限练习、词梯求解器和可打印题纸。英文界面，浏览器直接玩，免费免注册（在 AI 辅助下完成）
 
-
 #### EFANCY Studio - [GitHub](https://github.com/efancyllc)
 * :white_check_mark: [听牌对照室 Wait Shift](https://betterthanhtml.com/workshop/y4prnn2r)：日麻听牌练习，先猜两种打法哪边剩的和牌张数多，再看场上亮出的牌会不会让答案反转。内置四题，也能自填牌例、打印题目和答案。支持中英日三语，免费免注册
 
