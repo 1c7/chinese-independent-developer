@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 26 号添加
 
+#### Celve - [GitHub](https://github.com/celve)
+* :white_check_mark: [uvim](https://www.uvim.app/)：Mac 菜单栏工具，为文本输入框提供系统级 Vim 模式，在备忘录、浏览器网页等处按 Esc 就能用 `ciw`、`dd`、`.` 等命令编辑文字，不用逐个应用装插件；免费开源，只需辅助功能权限，支持 macOS 14 及以上 - [源码](https://github.com/celve/uvim)
+
 #### Jacky(上海) - [GitHub](https://github.com/wujieli0207)
 * :white_check_mark: [animate drawings](https://animatedrawings.app)：把孩子或自己的蜡笔、铅笔、水彩手绘拍照上传，选 Auto / Dance / Wave / Walk / Fly / Jump 动作预设，几分钟内在浏览器生成 5 秒 720p 方图 MP4；一次性积分包（animatedrawings.app）无需订阅、积分不过期，新 Google 账号送 16 积分，只收手绘图、不处理真人照片
 
