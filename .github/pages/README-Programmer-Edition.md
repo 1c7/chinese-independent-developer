@@ -18,14 +18,14 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 27 号添加
 
-#### Evilpeach1 - [GitHub](https://github.com/Evilpeach1)
-* :white_check_mark: [Blind Fate](https://github.com/Evilpeach1/Blind-Fate)：给用 AI 写软件、自己看不懂代码的人做的 Python 内核。换个 AI 接手，可以把新功能单独写成插件，再拿以前跑过的例子，看看老功能还对不对 - [为什么做这个项目](https://github.com/Evilpeach1/Blind-Fate/blob/main/README.zh-CN.md)
-
 #### Maffiay - [GitHub](https://github.com/Maffiay)
 * :white_check_mark: [AgentTraceLab](https://maffiay.github.io/agent-tracelab/)：零依赖 Node.js 24 AI Agent 可观测性基准与故障复现工具，复现死循环重复扣款、提示注入等 5 类静默生产故障，内置 Sentry `gen_ai.*` / OpenTelemetry OTLP 追踪导出与 5 套确定性运行时护栏，MIT 开源免费 - [开源仓库](https://github.com/Maffiay/agent-tracelab)
 * :white_check_mark: [MetricGuard](https://github.com/Maffiay/metricguard)：零依赖离线可观测性 FinOps 静态检查 CLI（v1.1.0），在 PR 合入前扫描 OpenTelemetry、Prometheus、Datadog、CloudWatch 与 Sentry 的 16 类高基数标签爆炸隐患并估算月度账单冲击，支持 SARIF 输出，MIT 开源
 * :white_check_mark: [BackupGrid](https://github.com/Maffiay/backupgrid)：零外部依赖、单容器自托管多厂商备份审计看板（Node 24 + 原生 SQLite），内置 SMTP 端口解析 Veeam、Proxmox、群晖、TrueNAS、Restic、Borg 与 `pg_dump` 备份邮件，专抓退出码为 0 却体积骤降的静默坏备份，MIT 开源
 * :white_check_mark: [ChronoLedger](https://github.com/Maffiay/chronoledger-vscode)：100% 本地离线、零后台守护进程的 VS Code / Cursor / Windsurf 编码工时与 Git 分支可计费工时单插件，按 MIT 开源免费提供 `.vsix` 安装包
+
+#### Evilpeach1 - [GitHub](https://github.com/Evilpeach1)
+* :white_check_mark: [Blind Fate](https://github.com/Evilpeach1/Blind-Fate)：给用 AI 写软件、自己看不懂代码的人做的 Python 内核。换个 AI 接手，可以把新功能单独写成插件，再拿以前跑过的例子，看看老功能还对不对 - [为什么做这个项目](https://github.com/Evilpeach1/Blind-Fate/blob/main/README.zh-CN.md)
 
 ### 2026 年 12 月 26 号添加
 
