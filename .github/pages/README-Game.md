@@ -4,6 +4,10 @@
 
 ### 2026 年 12 月 26 号添加
 
+#### Shengteng Hou - [GitHub](https://github.com/shengtenghou4-star)
+* :white_check_mark: [万物工坊](https://shengtenghou4-star.github.io/matter-workshop/)：在像素世界里用 86 种材料做实验，挖开山坡让湖水改道，观察水、热和电如何传播 - [演示](https://shengtenghou4-star.github.io/stories/sandbox-zh.html)
+* :white_check_mark: [云岬飞行](https://shengtenghou4-cape-flight.static.hf.space/)：用键盘飞过海湾的五个光环并降落，也可以切换自动驾驶练习进场 - [源码和离线版](https://github.com/shengtenghou4-star/cape-flight)
+
 #### dustss - [GitHub](https://github.com/dustss)
 * :white_check_mark: [鹿途桌游](https://climbing.dusts.me/party/)：中文在线桌游平台，可以约好友开房联机，也可以一个人和电脑玩
 
