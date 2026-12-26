@@ -18,6 +18,10 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 26 号添加
 
+#### hakuitachi - [GitHub](https://github.com/hakuitachi)
+* :white_check_mark: [Worktree Workbench](https://jetbrains-workbench.vercel.app/worktree-workbench/)：IntelliJ 平台的 git worktree 管理插件，在一个工具窗口列出每个 worktree 的分支、路径、未提交改动数和领先/落后提交数，可在新窗口打开；本地运行，无遥测，核心功能免费下载，Pro 一次性 $29 - [下载 v0.2.0](https://github.com/hakuitachi/worktree-workbench/releases/tag/v0.2.0)
+* :white_check_mark: [Sheet Bench](https://jetbrains-workbench.vercel.app/sheet-bench/)：在 IntelliJ 平台 IDE 里打开 Excel .xlsx/.xlsm 工作簿的插件，每个工作表一个标签页，支持分页表格、合并单元格、日期与数字格式和搜索；本地运行，无遥测，核心功能免费下载，Pro 一次性 $39 - [下载 v0.2.0](https://github.com/hakuitachi/sheet-bench/releases/tag/v0.2.0)
+
 #### vika2603 - [GitHub](https://github.com/vika2603)
 * :white_check_mark: [Insights 洞察](https://github.com/vika2603/magpie-insights)：AI 编程用量分析插件，预测哪个订阅账号会先用完，按模型和项目拆开 Claude Code、Codex 花的钱，请求失败会说明原因和要不要处理，也可以直接问 AI。需先安装本地网关 magpie，MIT 开源免费 - [一键安装](https://usemagpie.ai/p/magpie-insights)
 
