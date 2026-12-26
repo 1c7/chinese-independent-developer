@@ -32,14 +32,36 @@
 
 ### 2026 年 12 月 27 号添加
 
+#### Maffiay - [GitHub](https://github.com/Maffiay)
+* :white_check_mark: [2027 年终奖盲区·电商ROAS·春招Offer 精算台](https://maffiay.github.io/cn-2027-finance-career-toolkit/)：免登录纯本地浏览器精算工具，一次涵盖 2027 年终奖 6 档计税盲区最优拆分、7 大电商平台含退货率悬崖的真实保本 ROAS 曲线，以及北上广深杭等 9 城多 Offer 五险一金税后总包对比；核心网页版与 Node.js CLI 按 MIT 开源永久免费，数据不出浏览器，另有可选离线 Excel 增强套件 - [开源仓库](https://github.com/Maffiay/cn-2027-finance-career-toolkit)
+
+#### Map of Dishes 团队
+* :white_check_mark: [Map of Dishes 世界美食地图](https://mapofdishes.com/zh/)：出发前按城市找特色菜，点开看当地写法、主要食材和来历，到了餐馆可以对着菜单认菜。已整理 183 个国家和地区的 3,218 道菜，网页版免登录、免费浏览。由项目方授权，使用 Codex 辅助整理和投稿
+
+#### LiveGen 团队
+* :white_check_mark: [LiveGen VTuber Maker](https://livegen.ai/tools/live-vtuber-maker)：主播在浏览器里选好内置 Live2D 角色，打开摄像头就能用表情驱动角色，再用 OBS 窗口采集开播。内置角色免费，画面带水印，定制角色按积分收费
+
+#### AprogrammingEnthusiast - [GitHub](https://github.com/AprogrammingEnthusiast)
+* :white_check_mark: [X破茧（xdeCocoon）](https://xdecocoon.com/)：X 长文阅读导航，免登录按行业找文章，查看中英文摘要，比较累计收藏与每日净增。由开发者使用 Codex 辅助开发并投稿
+
+#### 点齐工具
+* :white_check_mark: [点齐](https://dianqitools.snappy-grape-3368.chatgpt.site/)：文件编号查漏工具，输入应有范围和收到的编号，即使文件总数没少，也能列出缺号和重号。网页免费免登录，每次最多试算 30 个编号，可复制结果。Windows 离线版可按文件名批量清点，1.0 版计划售价 9.90 元，暂未开售。由 OpenAI Codex 协助开发并投稿
+
+#### Nuff5a1d - [GitHub](https://github.com/Nuff5a1d)
+* :white_check_mark: [大千羊毛](https://kamisama.si/)：午饭选餐微信小程序，把附近愿意吃的几道菜填进菜单，投一镖或转动滚轮选一道，无需下单，另有餐饮、出行等优惠推广入口。开发者授权 OpenAI Codex 协助投稿
+
+#### ymh3077158041-bot
+* :white_check_mark: [合单](https://github.com/ymh3077158041-bot/shop-order-check)：门店交班 CSV 离线核对工具。比如两张表把同一单记成 18.90 元和 19.90 元，工具会同时标出两条记录的文件名和行号，这两条都暂不计入合计。支持 20 份文件，区分跨店同号、重复和退款。下载单个 HTML 即可免费使用，可另行委托适配收银系统导出格式。由 OpenAI Codex 辅助开发并投稿
+
+#### Wen - [Github](https://github.com/coderWenzi)
+* :white_check_mark: [Genjutsu AI](https://genjutsu.video)：AI 视频人物与物体替换工具，上传原视频和参考图即可替换人物、服装或产品，同时保留原有动作与镜头；按次购买积分包、无订阅，积分不过期，生成失败自动退回积分
+
 #### 2548203147-debug - [GitHub](https://github.com/2548203147-debug)
 * :white_check_mark: [运费核对台](https://waybill-audit.cappedwalrus128.chatgpt.site/)：电商快递运费核对工具，按协议价算首重、续重和账单差额，能看出 1.50 kg 和 1.51 kg 为什么可能差一档续重费，可复制明细与快递公司复核。单票网页免费免登录，数据在浏览器本地计算。电脑批量对账版 29.90 元买断。由 OpenAI Codex 辅助开发并投稿
 
 #### 知数 AI - [GitHub](https://github.com/clj53214-sketch)
+* :white_check_mark: [核价台](https://zhuankuai.com/o/bread/u9u9GOEuE)：离线报价单核对工具，从 Excel 或 WPS 粘贴两版明细，按固定编号查增删、改价和换规格，逐行复算小计并标出错额，导出三页 Excel 报表。每版最多 3000 行，6.90 元买断
 * :white_check_mark: [回棚单](https://zhuankuai.com/o/bread/u25OR4wDQ)：配音台本核对工具，按固定编号对比两版台词，标出改词、换角和标点变化。即使行数不变也能找出一删一增，逐句确认后分角色导出补录清单。电脑浏览器离线使用，内置示例免费体验，自带台本版 9.90 元买断。使用 OpenAI Codex 开发并投稿
-
-#### Maffiay - [GitHub](https://github.com/Maffiay)
-* :white_check_mark: [2027 年终奖盲区·电商ROAS·春招Offer 精算台](https://maffiay.github.io/cn-2027-finance-career-toolkit/)：免登录纯本地浏览器精算工具，一次涵盖 2027 年终奖 6 档计税盲区最优拆分、7 大电商平台含退货率悬崖的真实保本 ROAS 曲线，以及北上广深杭等 9 城多 Offer 五险一金税后总包对比；核心网页版与 Node.js CLI 按 MIT 开源永久免费，数据不出浏览器，另有可选离线 Excel 增强套件 - [开源仓库](https://github.com/Maffiay/cn-2027-finance-career-toolkit)
 
 ### 2026 年 12 月 26 号添加
 

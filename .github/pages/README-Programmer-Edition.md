@@ -16,6 +16,11 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 27 号添加
+
+#### Evilpeach1 - [GitHub](https://github.com/Evilpeach1)
+* :white_check_mark: [Blind Fate](https://github.com/Evilpeach1/Blind-Fate)：给用 AI 写软件、自己看不懂代码的人做的 Python 内核。换个 AI 接手，可以把新功能单独写成插件，再拿以前跑过的例子，看看老功能还对不对 - [为什么做这个项目](https://github.com/Evilpeach1/Blind-Fate/blob/main/README.zh-CN.md)
+
 ### 2026 年 12 月 26 号添加
 
 #### wlgljh - [GitHub](https://github.com/wlgljh)
