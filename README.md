@@ -31,6 +31,8 @@
 ## 项目列表
 
 ### 2026 年 12 月 26 号添加
+#### xpanagix - [GitHub](https://github.com/xpanagix)
+* :white_check_mark: [Star Bot](https://github.com/xpanagix/harness-bot)：把几个 AI 拉进一个群开圆桌讨论，有人查资料、有人写代码、有人挑毛病，最后自动汇总成报告；支持宠物外观与人设长期记忆、定时任务自动把结果推到手机。Flutter + FastAPI 开发，安卓开源（MIT），填入自己的模型 API Key 即可用
 
 #### snail - [GitHub](https://github.com/snaillu)
 * :white_check_mark: [水景集（AquaFolio）](https://www.ibenkuo.com/pc)：在线水族箱规划工具，提供 3D 布局、物种资料和水族指南
