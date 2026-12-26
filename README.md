@@ -31,6 +31,13 @@
 ## 项目列表
 
 ### 2026 年 12 月 26 号添加
+
+#### LedgerLensLab - [GitHub](https://github.com/sen2450yang)
+* :white_check_mark: [MatchSheet](https://sen2450yang.github.io/matchsheet-local/)：在浏览器里按编号核对两份 CSV，点开差异就能查回原表行号。自带两边合计都是 388.50 元却有 4 个编号对不上的样例。免注册、免费，可下载单文件离线用，另有付费批量版。用 OpenAI Codex 开发并投稿 - [更多介绍](https://github.com/sen2450yang/matchsheet-local)
+
+#### ringer520 - [GitHub](https://github.com/ringer520)
+* :white_check_mark: [小聚AA账本](https://ringer520.github.io/xiaoju-aa-ledger/)：免登录聚餐出游 AA 记账微信小程序，支持按金额分摊、拼单满减按比例折算、AI 小票识图、多账本跨局互抵与锯齿票据对账长图，永久免费无需注册 - [产品主页与截图](https://github.com/ringer520/xiaoju-aa-ledger)
+
 #### xpanagix - [GitHub](https://github.com/xpanagix)
 * :white_check_mark: [Star Bot](https://github.com/xpanagix/harness-bot)：把几个 AI 拉进一个群开圆桌讨论，有人查资料、有人写代码、有人挑毛病，最后自动汇总成报告；支持宠物外观与人设长期记忆、定时任务自动把结果推到手机。Flutter + FastAPI 开发，安卓开源（MIT），填入自己的模型 API Key 即可用
 
@@ -218,6 +225,8 @@
 #### mic-david - [Github](https://github.com/mic-david)
 * :white_check_mark: [ExportFerry Desk](https://exportferry.com/)：Zoho Desk 备份阅读器，在本机按工单 ID 合并分散在多份 CSV 里的公开回复，标出行数对不上的工单，免费试读，完整版买断 39 美元（适用税另计）
 * :white_check_mark: [ExportFerry Bills](https://exportferry.com/odoo-vendor-bill-pdfs/#zh)：Odoo 采购账单附件导出工具，用同一份备份里的 dump.sql 和 filestore 找到已过账账单直接关联的 PDF，按公司、供应商和账单分开保存同名文件，免费试查，批量导出买断 19 美元（适用税另计）
+* :white_check_mark: [ExportFerry Conversations](https://exportferry.com/osticket-export-replies/#zh)：osTicket 工单对话导出工具，在本机从 SQL 备份提取来信和回复，按消息导出 CSV 或按工单导出 JSONL，不含附件。免费导出最早两张符合条件的工单，批量版一次性 12 美元（适用税另计）
+* :white_check_mark: [ExportFerry Vendor](https://exportferry.com/vendor-bill-file-matching/#zh)：采购发票原件核对工具，用账单 CSV 和 PDF 目录，或用 ERPNext 15 或 16 的同批备份，在本机按路径区分不同供应商的同名 PDF。免费预览清单前三条，批量版一次性 29 美元（适用税另计）
 
 #### weiyuan zhou - [GitHub](https://github.com/zhouweiyuan51-spec)
 * :white_check_mark: [HiHD](https://hihd.io/)：在线 AI 视觉创作工具，可根据上传的商品参考图生成商品摄影图、服装模特图和短视频，并保持商品外形与标签一致；同时支持图生视频、PNG 背景移除和文生图；适合电商卖家、品牌方与营销人员快速制作风格统一的商品视觉素材；英文界面，订阅制，Starter 每月 8.90 美元起（含 400 积分）
