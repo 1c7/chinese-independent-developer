@@ -32,6 +32,12 @@
 
 ### 2026 年 12 月 26 号添加
 
+#### snail - [GitHub](https://github.com/snaillu)
+* :white_check_mark: [水景集（AquaFolio）](https://www.ibenkuo.com/pc)：在线水族箱规划工具，提供 3D 布局、物种资料和水族指南
+
+#### ifer47 - [GitHub](https://github.com/ifer47)
+* :white_check_mark: [MarkerOn](https://markeron.cn/)：共享屏幕讲课时，直接在网页上圈出重点，按 X 保留圈画并继续操作网页。支持 Windows 和 macOS，免费开源 - [更多介绍](https://github.com/ifer47/markeron)
+
 #### zfz-star - [GitHub](https://github.com/zfz-star)
 * :white_check_mark: [箱算簿](https://xiangsuanbu.joviallobster1024.chatgpt.site/)：装箱报价工具，输入商品尺寸、重量和件数，按纸箱内外尺寸与限重组合选箱，逐箱比较运费和包材费，生成不含成本的客户报价。单品免费免登录，本地计算，另有付费离线批量版（AI 辅助开发）
 

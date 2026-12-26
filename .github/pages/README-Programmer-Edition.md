@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 26 号添加
 
+#### vika2603 - [GitHub](https://github.com/vika2603)
+* :white_check_mark: [Insights 洞察](https://github.com/vika2603/magpie-insights)：AI 编程用量分析插件，预测哪个订阅账号会先用完，按模型和项目拆开 Claude Code、Codex 花的钱，请求失败会说明原因和要不要处理，也可以直接问 AI。需先安装本地网关 magpie，MIT 开源免费 - [一键安装](https://usemagpie.ai/p/magpie-insights)
+
 #### zhuwenq - [GitHub](https://github.com/Leonezz)
 * :white_check_mark: [Token Island](https://tokens.zhuwenq.cc/zh/)：开源的 Mac 灵动岛用量统计工具，在本地汇总 Claude Code、Codex 等编程助手的 Token 用量，点选近 14 天中的任意一天，就能按项目和模型查看用量与预估费用 - [源码与下载](https://github.com/Leonezz/token-island)
 
