@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 26 号添加
 
+#### q1402345770-design - [Github](https://github.com/q1402345770-design)
+* :white_check_mark: [词境 LexVerse](https://www.hsyserp.com/)：听音看中文逐词敲英文，零基础到雅思G类的免费闯关练习
+
 #### yygmind - [GitHub](https://github.com/yygmind)
 * :white_check_mark: [AIGC Ultra Prompt](https://prompts.aigcultra.com/)：AI 视频提示词工具，收录 167 条图生视频样片，支持用相同起始图和提示词对比 56 组多模型结果，免登录即可复制和改写提示词
 
