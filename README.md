@@ -3603,48 +3603,6 @@
 #### zhtyyx(上海) - [Github](https://github.com/zhtyyx)
 * :white_check_mark: [ioe](https://ioea.xianist.com/)：面向零售门店的网页进销存，统一管理商品、库存、收银和会员；托管版提供 14 天试用，之后付费，MIT 开源版可自行部署 - [源码与部署说明](https://github.com/zhtyyx/ioe)
 
-### 2026 年 10 月 5 号添加
-
-#### Ethan Lian(上海) - [Github](https://github.com/lianyixin)
-* :white_check_mark: [问迹 wenjiAI](https://wenjiai.cn)：AI 原生创投情报站，按问题找赛道，给出赛道分析、赛道榜单和商业速览，并追踪热点事件与论文，帮创业者和投资人找准方向
-
-#### xianyu110 - [Github](https://github.com/xianyu110)
-* :white_check_mark: [InkDoo](https://inkdoo.app/zh)：贴一篇文章或链接，AI 自动挑出该配图的段落，用同一个手绘小角色画出整套配图，支持上传自己的 IP 形象；注册送免费额度，按张一次性付费 - [更多介绍](https://github.com/xianyu110/inkdoo-ai-illustration)
-* :white_check_mark: [HallowPaws](https://hallowpaws.com)：上传一张猫狗照片，选 16 款万圣节造型之一，约 30 秒生成保留品种、毛色和五官的高清变装照；免费带水印预览无需注册，注册后可保存高清图，高清包 $1.99 起一次性付费无订阅 - [更多介绍](https://github.com/xianyu110/hallowpaws-ai-pet-halloween)
-
-#### Harry Jia - [Github](https://github.com/thefakearchitectstudio-oss)
-* :white_check_mark: [摊账](https://tanzhang-market-kit.hypebeast2k17.chatgpt.site/)：面向市集摊主的免费单场经营结余试算网页，扣除售出货品成本、损耗和活动费用后计算结余；无需注册，金额按人民币展示，提供中英文界面
-
-#### weidacn - [Github](https://github.com/weidacn)
-* :white_check_mark: [Gas Station Dance](https://gasstationdance.pro)：上传一到三张照片生成加油站日落前的潮流短视频，跳舞、自拍、下车三段镜头逐个换上你和朋友的脸，场景与运镜固定不变，输出 10 秒 9:16 无声 MP4；按积分计费
-* :white_check_mark: [Raindance AI](https://raindance-ai.pro/)：上传两人各一张照片生成日落码头与海滩的多机位潮流短视频，整段镜头的两位表演者换成你们，保留原始运镜与配音，输出 28 秒 MP4；按积分计费
-* :white_check_mark: [AI Hair Color Changer](https://aihaircolorchanger.im)：上传自拍选一个发色即可预览换色效果，只改头发，脸、发型和背景保持原样；内置 20 种发色与 5 种染法，可自定义颜色，基于 Ideogram 4.5 Edit，新账号首次免费，之后按积分计费
-* :white_check_mark: [AI Video Extender](https://ai-videoextender.pro/)：上传一段视频并描述后续情节，在片段结尾续上 5 到 15 秒并合成一个 MP4；可选 MiniMax H3 Max、H3 Max Turbo 或 Veo 3.1 Fast 三种模型，Veo 保持同一镜头、H3 换新机位，按积分计费，新账号送 6 积分
-* :white_check_mark: [South Park Test](https://southparktest.pro/)：回答 35 道简短陈述题，测出你最像《南方公园》里的哪个角色；非官方粉丝测试，无需注册
-* :white_check_mark: [Attractiveness Test](https://attractivenesstest.pro)：上传一张照片，用 478 个面部特征点算出 0 到 100 的对称性与比例评分并逐项解释；浏览器内运行，照片不出设备
-* :white_check_mark: [Flow AI Video](https://flowaivideo.im)：输入文字或上传单张图片生成几秒带同步音效的动态视频，画面保持原图风格；可选 Gemini Omni 1.1 Flash 等模型，有免费额度
-* :white_check_mark: [Unblur Video](https://unblurvideo.pro)：上传一段模糊视频，修复手抖、过度放大和弱光拍摄造成的画面，输出带原音频的清晰 MP4；首帧还原免费预览，无需安装软件
-* :white_check_mark: [AI Zombie](https://aizombie.pro/)：上传本人或宠物的两张照片，生成一段 AI 僵尸潮流短视频，人物转身变成僵尸后切到最快乐的回忆镜头；固定场景与运镜，按积分计费
-
-### 2026 年 10 月 4 号添加
-
-#### James Parker - [Github](https://github.com/paidx2006)
-* :white_check_mark: [Decisions API](https://decisionapi.net/)：决策模型对比与调用平台，在同一个在线 Playground 里比较 Jev、Laya、Kev、Solar、Span 等多种模型，用「状态 + 问题」的结构一次提出最多 8 个类型化问题，返回带概率的选择、评分与是非判断；Playground 不限量免费，接入后端用统一 REST API 与积分计费
-
-#### 王潇 - [Github](https://github.com/0603wangxiao)
-* :white_check_mark: [生命之祭 · 地缘风险沙盘](https://0603wangxiao.github.io/geosandbox/)：战争伤亡数据网站，每个数字都标出信源和统计口径，并写明这是「经核实的最低确证数」；已核实事实与推演情景分成两栏，推演一律加标签
-* :white_check_mark: [《三变·六反》知识图谱](https://0603wangxiao.github.io/36wx/kg/)：网页版知识图谱，把一套自创分析框架画成可缩放的节点图，三章、六反、卦象与偈文依序展开，点开每个节点能看到释义和出处；整个图谱是单个 HTML 文件，无任何外部依赖
-* :white_check_mark: [三变·六反 · 投资策略图谱](https://0603wangxiao.github.io/36wx/invest/)：投资研究知识图谱，把同一套分析框架用在投资上的展开，讲的是概念关系与操作次序，不含任何具体标的或买卖建议
-
-#### 今日宜运营团队 - [Github](https://github.com/homily-qq)
-* :white_check_mark: [今日宜](https://github.com/ljinkai/weekly/issues/386)：微信小程序，测星座、双人趣味匹配、周公解梦与周易摇卦体验；目前已开放功能免费，仅供民俗文化与休闲娱乐参考
-
-#### Ryan Zhu - [Github](https://github.com/GODGOD126)
-* :white_check_mark: [「自听」MyListen](https://apps.apple.com/cn/app/id6790382144)：把 AI 长文和读书笔记在 iPhone/iPad 本地变成音频节目，支持锁屏播放与断点续听；可试用，完整功能需 App 内解锁，无订阅、无广告 - [更多介绍](https://mylisten.vibestation.cn/)
-
-#### hiyufan - [Github](https://github.com/hiyufan)
-* :white_check_mark: [求原图](https://ynvan.com)：抖音、小红书、快手、B站、YouTube 等 30 多个平台的无水印视频和原图提取，实况图能打包成 iPhone 实况或安卓动态照片，视频可截一段转 GIF 或实况；免费不用登录，MIT 开源 - [GitHub](https://github.com/hiyufan/shizhen)
-
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 
 
