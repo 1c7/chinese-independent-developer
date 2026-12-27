@@ -32,6 +32,20 @@
 
 ### 2026 年 12 月 28 号添加
 
+#### 方格与刻度 - [Github](https://github.com/ZoeWang1024)
+* :white_check_mark: [小店每日收支与月结](https://zhuankuai.com/o/bread/uiPVjCHA)：在无宏 Excel 中区分顾客退款和进货退款，按日期、项目和渠道汇总，空白版和模拟版共 4.90 元 - [免费试算](https://grid-and-dial-studio.quartzember1024.chatgpt.site/#cashbook)
+* :white_check_mark: [离线对账台](https://zhuankuai.com/o/bread/ulqTpDfls)：按单号定位漏单、重单和互相抵消的差额，网页免费核对，可导出 Excel 的离线版 9.90 元 - [试试两笔相抵的 24 元](https://grid-and-dial-studio.quartzember1024.chatgpt.site/530)
+
+#### Sloan Yang - [GitHub](https://github.com/Sloan-Yang)
+* :white_check_mark: [PactLock](https://sloan-yang.com/application/PactLock)：免费开源的应用锁。你在电脑上锁住游戏，朋友用手机就能同意或拒绝解锁。支持 Windows、macOS 和 Android，可以先试配对，不用真锁程序 - [开源仓库](https://github.com/Sloan-Yang/PactLock)
+
+#### Vanilla99 - [GitHub](https://github.com/Vanilla99)
+* :white_check_mark: [小事存根](https://vanilla99.github.io/little-receipt/)：插画小票生成器，给朋友、家人、搭档或自己写一句话，按下打印机的红按钮就能免费保存成图片
+* :white_check_mark: [上场](https://vanilla99.github.io/cut/awards/)：年会颁奖视频制作工具，导入 Excel 名单和照片，在电脑浏览器里生成横屏视频，姓名相同也能按照片文件名配对
+
+#### clj53214-sketch
+* :white_check_mark: [青图](https://zhuankuai.com/o/bread/u1OJYVqpL)：Mac 本地 CAD 看图工具，隐藏不需要的图层，捕捉端点量尺寸，把选区和测量标记一起导出 PDF，图纸不用上传。仅支持 Apple 芯片、macOS 15 及以上，单机激活 19.90 元。应用暂未公证，请先确认能启动至激活窗口再购买 - [下载与使用说明](https://github.com/clj53214-sketch/QingTu-Mac-Releases/releases/tag/v0.1.2)
+
 #### emperorduck88
 * :white_check_mark: [MortisBox](https://emperorduck88.github.io/MortisBox/)：Windows 和 macOS 上的开源桌面工具箱，可以把截图贴在窗口旁离线提取文字，把录屏剪成 GIF，或把剪贴板里的内容存成备忘录和提醒 - [开源仓库](https://github.com/emperorduck88/MortisBox)
 
