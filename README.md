@@ -31,6 +31,8 @@
 ## 项目列表
 
 ### 2026 年 12 月 27 号添加
+#### 雪鉴憬潜 - [GitHub](https://github.com/lhjyxy)
+* :white_check_mark: [GitApps](https://github.com/lhjyxy/GitApps)：不用 VPN 打开 GitHub 的 Android 开源应用商店，中文搜英文应用、全界面自动翻译，下载安装更新一条龙，支持 Shizuku 静默安装（GPL-3.0，Android 9+，最新正式版 v1.6.3.0；个性化推荐开发中）
 
 #### Yen-Chieh Chen - [GitHub](https://github.com/yenchieh)
 * :white_check_mark: [漫译 Manyi](https://manyi.ai)：日文漫画翻译工具，上传图片就能翻成简体或繁体中文，自动去字、嵌字，翻得不顺的地方可以直接在网页上改。试一页免注册，注册后每周免费 20 页，专业版每月 US$8
