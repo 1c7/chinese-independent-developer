@@ -32,6 +32,23 @@
 
 ### 2026 年 12 月 27 号添加
 
+#### will21133 - [GitHub](https://github.com/will21133), [网站](https://will21133.github.io/zh/)
+* :white_check_mark: [Plotsmith](https://will21133.github.io/zh/plotsmith/)：论文配图软件，粘贴 Excel 数据画误差棒和拟合曲线，按期刊尺寸导出矢量 PDF，中文不乱码
+* :white_check_mark: [Qualsmith](https://will21133.github.io/zh/qualsmith/)：访谈编码软件，给转录稿贴码、归主题、导出引文到 Word，可以算两位编码者的一致性，资料只存在本机
+* :white_check_mark: [Semsmith](https://will21133.github.io/zh/semsmith/)：结构方程模型软件，画路径图就能看到估计值和拟合指标，支持中介和多组比较，能读 SPSS 文件
+* :white_check_mark: [DOEsmith](https://will21133.github.io/zh/doesmith/)：试验设计软件，用尽量少的试验找最佳条件，支持 Box-Behnken 和正交试验，带三维响应面
+* :white_check_mark: [Effismith](https://will21133.github.io/zh/effismith/)：DEA 效率分析软件，比较企业、银行、地区谁更有效率，支持超效率 SBM、Malmquist 指数和三阶段 DEA
+* :white_check_mark: [Powersmith](https://will21133.github.io/zh/powersmith/)：样本量计算器，算出研究需要多少人，画功效曲线，写好方法部分的文字
+* :white_check_mark: [Tidysmith](https://will21133.github.io/zh/tidysmith/)：表格清洗工具，统一写法、日期和数字，每一步都能预览和撤销，步骤可以重复用在新数据上
+* :white_check_mark: [Tracesmith](https://will21133.github.io/zh/tracesmith/)：图表取数工具，把论文图片里的曲线和散点还原成数字，离线使用
+* :white_check_mark: [Phylo Studio](https://will21133.github.io/zh/phylo-studio/)：系统发育树软件，从序列到论文树图在一个窗口完成，已内置 MAFFT、IQ-TREE 和 trimAl
+* :white_check_mark: [Maestro](https://will21133.github.io/zh/maestro/)：游戏配乐工具，AI 写乐谱，软件用乐器采样演奏，导出混音、分轨、MIDI 和五线谱
+
+#### Terry Hank - [GitHub](https://github.com/TerryHank), [作品集](https://terryhank-studio.tender-mole-7796.chatgpt.site/)
+* :white_check_mark: [小店核对台](https://terryhank-check.tender-mole-7796.chatgpt.site/)：订单与收款核对工具，从 Excel 或 WPS 粘贴两列，按单号找出漏单、重号和金额差异，可导出带原行号的 CSV，浏览器本地计算
+* :white_check_mark: [重试实验室](https://terryhank-lab.tender-mole-7796.chatgpt.site/)：互动科普网页，模拟一台丢了回执的贴纸打印机。切换两种编号方式再点重试，看看同一张贴纸为什么会排两次队
+
+
 #### dixiatielu - [GitHub](https://github.com/dixiatielu)
 * :white_check_mark: [秋月 OS](https://qiuyue-os.github.io/)：开源数字生命操作系统。在不同应用里陪你的始终是同一个 AI 伙伴，TA 也会自己读文章、画画、写日记。 - [更多介绍](https://github.com/Qiuyue-OS/Qiuyue)
 
