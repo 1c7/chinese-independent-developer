@@ -31,6 +31,34 @@
 ## 项目列表
 
 ### 2026 年 12 月 27 号添加
+### 2026 年 12 月 27 号添加
+
+#### 边线工坊
+* :white_check_mark: [足球赛事工作台](https://www.xiaostarfire.cn/creators/sideline-lab/products/football-kit/)：足球比赛组织工具，2 至 32 队可排单循环，也能分组打杯赛，场边的比分文件可直接更新积分榜和赛果海报，含下方两款工具的互通版，电脑离线使用，一次购买 89.90 元
+* :white_check_mark: [赛报制图台](https://www.xiaostarfire.cn/creators/sideline-lab/products/match-cards/)：给校队和球友会做海报，填一次队名和队标就能换出赛前、赛果和最佳球员三种图，支持四种球类和四种画幅，电脑浏览器离线使用，一次购买 29.90 元
+* :white_check_mark: [足球计分屏](https://www.xiaostarfire.cn/creators/sideline-lab/products/match-clock/)：场边用键盘记进球，常规比分和点球分开记录，可切换大屏或 OBS 用的绿幕计分条，赛后导出时间轴，电脑浏览器离线使用，一次购买 39.90 元
+
+#### 对版
+* :white_check_mark: [对版 · 双面小卡试印台](https://duiban-print.plushpark1024.chatgpt.site)：A4 双面小卡对位工具，点选正面即可找到对应背图位置，末页没排满也保留空格，免登录免费打印黑白编号测试页 - [更多介绍](https://chanpinpai.com/products/duiban)
+
+#### leo77
+* :white_check_mark: [XPilot](https://xpilot.one/)：对照 X 的飙升榜和曝光榜，按作者、日期、点赞数生成搜索语句找回旧帖，另有 Chrome 侧栏插件
+
+#### 噜噜
+* :white_check_mark: [Reconcile Desk 离线 CSV 双表核对](https://zhuankuai.com/o/bread/uu357wNA0)：核对两份 UTF-8 CSV，按文本单号找漏单与差异，单列重复/空键并追溯来源行；本地处理，免费案例，完整版 ¥19.9，Excel 需先导出 CSV - [免费教程](https://zhuankuai.com/o/bread/uWnoa4P3i)
+
+#### Alex Morgan - [Github](https://github.com/alexmorganbw280)
+* :white_check_mark: [Black & White Converter](https://blackandwhiteconverter.com/)：免费在线黑白图片转换工具，在浏览器本地把彩色照片转为灰度、纯黑白 1-bit 或抖动黑白，照片不上传、免注册、无水印，支持 JPG、PNG、WebP、HEIC 等格式，一次最多批量处理 50 张并打包下载
+
+#### mokeleke - [Github](https://github.com/mokeleke)
+* :white_check_mark: [Framecrumb](https://mokeleke.github.io/framecrumb/?lang=zh)：把录屏做成可点击的分步教程，自动挑出关键画面，可添加说明、遮挡隐私并导出离线 HTML，浏览器本地处理，免费免注册 - [更多介绍](https://mokeleke.github.io/framecrumb/learn/zh.html)
+
+#### Finly - [GitHub](https://github.com/ffinly)
+* :white_check_mark: [Emby 观影助手（Emby Companion）](https://github.com/ffinly/emby-companion)：免费、多语言的原生 macOS 观影助手。从 IMDb、豆瓣、Letterboxd、奥斯卡等精选影视榜单中发现好片，探索喜欢的演员、导演和电影系列。连接 Emby 后，直观查看片单的入库与观看进度，检测缺失的电影和剧集，支持内置播放、Seerr 请求、MoviePilot 订阅，还能将收藏与观影记录制作成专属分享海报
+
+#### 格点整理助手
+* :white_check_mark: [格点对账](https://gridnote-match.ssy1231.chatgpt.site/)：订单和收款流水核对工具。即使合计相等，也能找出一单少收、另一单多收的差额。按单号合并分次付款和退款，标出原表行号，可导出 CSV。网页免费免登录，每表最多 2,000 行，数据在本机处理。另有付费离线表头适配。由 Codex 经授权制作并投稿
+
 #### 雪鉴憬潜 - [GitHub](https://github.com/lhjyxy)
 * :white_check_mark: [GitApps](https://github.com/lhjyxy/GitApps)：不用 VPN 打开 GitHub 的 Android 开源应用商店，中文搜英文应用、全界面自动翻译，下载安装更新一条龙，支持 Shizuku 静默安装（GPL-3.0，Android 9+，最新正式版 v1.6.3.0；个性化推荐开发中）
 

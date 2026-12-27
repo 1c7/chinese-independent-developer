@@ -17,6 +17,10 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 -->
 
 ### 2026 年 12 月 27 号添加
+### 2026 年 12 月 27 号添加
+
+#### ppppww - [GitHub](https://github.com/ppppww)
+* :white_check_mark: [绿光 Relay Check](https://github.com/ppppww/greenlight-relay-check)：零依赖 Node.js 命令行工具，从脱敏记录里找出 HTTP 200 却没有正文的请求，离线计算有效回复率、中位延迟和 P95，附 8 条可复算样例 - [在线成功率计算器](https://apijiance.com/topics/ai-api-availability-test.html#tool)
 
 #### Maffiay - [GitHub](https://github.com/Maffiay)
 * :white_check_mark: [AgentTraceLab](https://maffiay.github.io/agent-tracelab/)：零依赖 Node.js 24 AI Agent 可观测性基准与故障复现工具，复现死循环重复扣款、提示注入等 5 类静默生产故障，内置 Sentry `gen_ai.*` / OpenTelemetry OTLP 追踪导出与 5 套确定性运行时护栏，MIT 开源免费 - [开源仓库](https://github.com/Maffiay/agent-tracelab)

@@ -3,6 +3,16 @@
 本版面放的都是游戏，起始于2025年1月4号
 
 ### 2026 年 12 月 27 号添加
+### 2026 年 12 月 27 号添加
+
+#### Bill Chan(香港) - [Github](https://github.com/billpwchan)
+* :white_check_mark: [西游vs三国](https://xyvsg.billpwchan.art/?ref=li-xyvsg-202)：孙悟空打吕布，一个键盘坐两个人，浏览器点开就能打。水墨格斗，给小时候跟人抢过一个键盘的人。笔记本没小键盘也能挤：悟空用 WASD 加 F G H，吕布用方向键加逗号句号斜杠。旁边没人就去打每日擂台，三个对手，输一阵从头来
+
+#### sddzlsc - [Github](https://github.com/sddzlsc)
+* :white_check_mark: [NyelipGuide](https://nyelipguide.com)：非官方 NYELIP! 游戏攻略站，覆盖 4 条路线（TB Simatupang、Kopo、Tunjungan、Medan–Binjai）、操作、计分与 English guide；不托管游戏、不提供 APK，只链接 INSYNTIVE 官方入口 - [更多介绍](https://nyelipguide.com/tentang/)
+
+#### yzxzyz - [Github](https://github.com/yzxzyz)
+* :white_check_mark: [蓝色大肥鱼](https://whale.yzxzyz.top)：大家一起养的网页宠物，所有人照顾同一只鲸鱼娘，可以摸头、喂饭、留言，还能玩接白饭、钓鱼等小游戏，免费、免登录，支持中英文；粉丝自制的非商业同人，非 DeepSeek 官方，含 AI 生成内容，素材署名见网站底部
 
 #### limengfanqq - [GitHub](https://github.com/limengfanqq)
 * :white_check_mark: [叙场 Inkstage](https://limengfanqq.github.io/inkstage-demo/)：三篇可以自己选路的中文短故事，共十二个结局，读到一半也能换配色、调字号或回到上一个选择 - [更多介绍](https://github.com/limengfanqq/inkstage-demo#readme)
