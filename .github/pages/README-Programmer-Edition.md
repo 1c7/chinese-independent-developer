@@ -23,6 +23,12 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 27 号添加
 
+#### AthrunChen - [GitHub](https://github.com/AthrunChen)
+* :white_check_mark: [Ainestra Cloud](https://ainestracloud.com/zh-hans/)：AI 多协议与多模态统一网关，一个 API Key 原生透传 OpenAI Chat/Responses、Anthropic Messages 与 Gemini 协议及生图、异步视频、音乐和 3D 接口，兼容 Claude Code、Codex CLI、DeepChat、ComfyUI 与 Dify，免登录可查实时公开价目表 - [价格与模型](https://ainestracloud.com/zh-hans/pricing/)
+* :white_check_mark: [Prompt Cache Radar](https://github.com/AthrunChen/prompt-cache-radar)：零依赖本地代理与 MCP 诊断工具，实时统计 Claude Code、Codex 与 Cursor 的 Prompt Cache 命中率并定位破坏前缀缓存的动态字段，已上架全球官方 MCP 注册表，MIT 开源免费 - [实测基准站](https://athrunchen.github.io/ai-api-pricing-and-coding-agent-handbook/zh/)
+* :white_check_mark: [MCP Tool Token Budget](https://github.com/AthrunChen/mcp-tool-token-budget)：离线 MCP 工具定义 Token 预算审计 CLI 与 MCP 服务，统计多组 MCP Server 每轮静默注入的 JSON Schema Token 开销并支持 CI 阈值门禁，已上架全球官方 MCP 注册表，MIT 开源免费 - [MCP 基准页](https://athrunchen.github.io/mcp-and-agent-gateway-field-guide/zh/)
+* :white_check_mark: [Ainestra Multimodal MCP](https://github.com/AthrunChen/ainestra-multimodal-mcp)：面向 Claude Code、Cursor 与 Codex 的多模态 MCP 服务（v1.4.0，MIT 开源），内置生图、异步视频先估价再提交、音乐与 3D 资产等 10 个工具，提供多架构 Docker 镜像与 `.mcpb` 桌面扩展，已上架全球官方 MCP 注册表 - [多模态实战手册](https://athrunchen.github.io/multimodal-ai-workflow-playbook/zh/)
+
 #### ppppww - [GitHub](https://github.com/ppppww)
 * :white_check_mark: [绿光 Relay Check](https://github.com/ppppww/greenlight-relay-check)：零依赖 Node.js 命令行工具，从脱敏记录里找出 HTTP 200 却没有正文的请求，离线计算有效回复率、中位延迟和 P95，附 8 条可复算样例 - [在线成功率计算器](https://apijiance.com/topics/ai-api-availability-test.html#tool)
 
