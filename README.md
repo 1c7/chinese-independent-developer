@@ -30,6 +30,26 @@
 
 ## 项目列表
 
+### 2026 年 12 月 28 号添加
+
+#### Bryce Yu - [GitHub](https://github.com/BryceYuuu)
+* :white_check_mark: [MySkyWish（灵感星球）](https://myskywish.com/)：免费免登录的 3D 城市夜景与在线放孔明灯互动网页，覆盖全球 234 座城市（含南京秦淮河 / 杭州西湖 / 爱丁堡王子街 / 上海黄浦江等手绘地标），打开直接进入所在或最近城市夜景，可自由切城虚拟夜游、写心愿放灯或回应陌生人，代码 AGPL-3.0 开源 - [开源仓库](https://github.com/BryceYuuu/myskywish)
+
+#### Zeus-Athena - [GitHub](https://github.com/Zeus-Athena)
+* :white_check_mark: [CleanerPix](https://cleanerpix.com/zh)：在线图片清理工具，涂掉照片里的杂物、路人、文字或贴纸，自动补全背景；也能直接改图片里的文字、修复老照片、给黑白照片上色。免注册每天免费 2 次，无水印，有中文界面
+
+#### hanxianqing - [GitHub](https://github.com/hanxianqing)
+* :white_check_mark: [出海羊毛周刊](https://worthit.cv/weekly/)：免费额度与 Agent 用例数据库，已收录 600 条免费 API 额度、服务器域名与出海工具条目，逐条标注到期和验证日期并附可复制提示词，支持按分类与问题筛选 - [更多介绍](https://worthit.cv/weekly/)
+
+#### 拼板酥
+* :white_check_mark: [拼板酥 · 单规格快算](https://pinbansu.gardenhatch.chatgpt.site/calculator)：矩形展板用料计算器，输入尺寸、留边和间距，查看首张与末张排法，算出用板张数与板材费（免费免登录，尺寸和单价在浏览器本地计算） - [多规格示例](https://pinbansu.gardenhatch.chatgpt.site/#demo)
+
+#### 纸上小铺
+* :white_check_mark: [请上台 · 轻量版](https://paperpantry-stage.workspace-779197.chatgpt.site)：免费投屏点名工具，粘贴 2–30 个昵称，用空格键逐轮揭晓，每轮一人、全场不重样，名单仅在本页处理
+
+#### 星幕
+* :white_check_mark: [星幕 · 年会离线抽奖大屏](https://xingmu-draw.constantfinch256.chatgpt.site)：面向年会组织者的名单抽取工具，网页使用虚构名单演示缺席补抽，离线版支持彩排隔离和进度恢复
+
 ### 2026 年 12 月 27 号添加
 
 #### 小栈效率工具箱
