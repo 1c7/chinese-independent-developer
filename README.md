@@ -31,6 +31,8 @@
 ## 项目列表
 
 ### 2026 年 12 月 27 号添加
+#### 雪鉴憬潜 - [GitHub](https://github.com/lhjyxy)
+* :white_check_mark: [GitApps](https://github.com/lhjyxy/GitApps)：不用 VPN 打开 GitHub 的 Android 开源应用商店，中文搜英文应用、全界面自动翻译，下载安装更新一条龙，支持 Shizuku 静默安装（GPL-3.0，Android 9+，最新正式版 v1.6.3.0；个性化推荐开发中）
 
 #### gusye1234 - [GitHub](https://github.com/gusye1234)
 * :white_check_mark: [Alook](https://alook.ai)：开源（Apache-2.0）本地优先的多人协同与社区 IM，成员免配 Agent 即可直接加入团队群聊，开发者可将本机 Claude Code、Codex、OpenCode 等接入同一频道共享协作并用手机/网页远程操控，人类零席位税、零模型抽水 - [开源仓库](https://github.com/alookai/alook)
