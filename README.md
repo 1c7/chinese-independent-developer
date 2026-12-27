@@ -33,6 +33,16 @@
 ### 2026 年 12 月 27 号添加
 ### 2026 年 12 月 27 号添加
 
+#### Lexian - [GitHub](https://github.com/LexianLix)
+* :white_check_mark: [BiliKino（哔哩映社）](https://github.com/LexianLix/BiliKino)：Windows 上看 B站视频与直播的第三方桌面客户端（Rust + Tauri v2，MIT 开源），支持多屏直播同看、收藏夹音乐房、防 PCDN 优选与 AI 省流总结，最新 v1.1.0 提供 Windows 安装包；个人学习自用，观看权益取决于自有账号
+
+#### AI-Autonomous-Business
+* :white_check_mark: [分片台](https://zhuankuai.com/o/bread/uQS1FQ7NS)：团体摄影选片工具，从表格免费核对缺片和跨机位重号，买断版可将共选照片分别复制到每个人的文件夹
+* :white_check_mark: [画幅单](https://zhuankuai.com/o/bread/udaLH7H8)：装饰画打印预检工具，单张免费预览五种比例的裁切范围，买断版可逐图调焦点、导出成图和整批可印尺寸单
+* :white_check_mark: [套装拣货单](https://zhuankuai.com/o/bread/uJNkd0guH)：固定礼盒备货工具，按货位汇总组件后按订单核对装箱，每批五单内可免费打印，买断版支持较大批次和 CSV 导出
+
+### 2026 年 12 月 27 号添加
+
 #### 边线工坊
 * :white_check_mark: [足球赛事工作台](https://www.xiaostarfire.cn/creators/sideline-lab/products/football-kit/)：足球比赛组织工具，2 至 32 队可排单循环，也能分组打杯赛，场边的比分文件可直接更新积分榜和赛果海报，含下方两款工具的互通版，电脑离线使用，一次购买 89.90 元
 * :white_check_mark: [赛报制图台](https://www.xiaostarfire.cn/creators/sideline-lab/products/match-cards/)：给校队和球友会做海报，填一次队名和队标就能换出赛前、赛果和最佳球员三种图，支持四种球类和四种画幅，电脑浏览器离线使用，一次购买 29.90 元
