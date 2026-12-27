@@ -32,6 +32,12 @@
 
 ### 2026 年 12 月 27 号添加
 
+#### Vanilla99 - [GitHub](https://github.com/Vanilla99)
+* :white_check_mark: [313 周后](https://vanilla99.github.io/313weeks/)：对照 2021 和 2027 年日历，查出双休调休下班休互换的 18 天，可保存单日卡片、打印月历和下载 3D 卡座模型 - [制作说明](https://github.com/Vanilla99/313weeks)
+
+#### tomkluas - [Github](https://github.com/tomkluas)
+* :white_check_mark: [迷宫生成器](https://maze.sevru.com/zh/generator)：可打印的迷宫练习纸制作工具，自选难度和版式，导出带答案的 PDF，适合课堂和亲子活动
+
 #### yzqzy - [Github](https://github.com/yzqzy)
 * :white_check_mark: [格子研究 gezilabs](https://gezilabs.com)：A 股产业链研究工具，按上中下游环节查个股、ETF 与龙头归属，输入代码或公司名反查所属产业链，景气日志按政策、价格、订单、产能、业绩整理产业事实并附来源，盘后日更产业景气日报；另有 10 个只读 MCP 工具，接入 Claude Desktop、Cursor 即可在对话里查链与检索日志，匿名可看链目录与日报，登录送 7 天试用 - [接入文档](https://gezilabs.com/docs)
 
