@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 27 号添加
 
+#### zuythu3-sudo - [Github](https://github.com/zuythu3-sudo)
+* :white_check_mark: [SlidePeel](https://zuythu3-sudo.github.io/slidepeel/?mode=single&lang=zh)：在课件截图、PDF 或图片型 PPT 里点选一行改字，导出后还能在 PowerPoint 里继续编辑。免费开源，浏览器本地处理 - [源码和示例](https://github.com/zuythu3-sudo/slidepeel/blob/main/README.zh-CN.md)
+
 #### Vanilla99 - [GitHub](https://github.com/Vanilla99)
 * :white_check_mark: [313 周后](https://vanilla99.github.io/313weeks/)：对照 2021 和 2027 年日历，查出双休调休下班休互换的 18 天，可保存单日卡片、打印月历和下载 3D 卡座模型 - [制作说明](https://github.com/Vanilla99/313weeks)
 
