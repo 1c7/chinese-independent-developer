@@ -2,6 +2,14 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 28 号添加
+
+#### xianliflc - [GitHub](https://github.com/xianliflc)
+* :white_check_mark: [移植游戏](https://xianliflc.github.io/java_port_games/)：老 Java 手机游戏的非官方移植版，浏览器里直接玩，免费免注册，含原版素材 - [更多介绍](https://github.com/xianliflc/java_port_games)
+
+#### 小蚁搬搬队
+* :white_check_mark: [小蚁搬搬队](https://www.bilibili.com/video/BV1kX27zXEcN/)：微信益智小游戏，在五个槽位里安排蚂蚁搬走同色像素方块，闯过海岛十二关可寄出灯塔明信片。链接为玩法演示，在微信搜「小蚁搬搬队」即可游玩，含可选激励视频广告
+
 ### 2026 年 12 月 27 号添加
 
 #### WalkeYu

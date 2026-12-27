@@ -32,6 +32,29 @@
 
 ### 2026 年 12 月 28 号添加
 
+#### emperorduck88
+* :white_check_mark: [MortisBox](https://emperorduck88.github.io/MortisBox/)：Windows 和 macOS 上的开源桌面工具箱，可以把截图贴在窗口旁离线提取文字，把录屏剪成 GIF，或把剪贴板里的内容存成备忘录和提醒 - [开源仓库](https://github.com/emperorduck88/MortisBox)
+
+#### Von
+* :white_check_mark: [Excel订单合并去重练习](https://von-shop-tools.pages.dev/excel/)：用 6 行模拟订单免费试选去重列，保留同单不同商品，找出实收冲突，可下载两份 CSV。处理自己的多张表可选 WorkBuddy 批量版，买断 9 元
+* :white_check_mark: [整箱补货计算器](https://von-shop-tools.pages.dev/)：输入销量、可用库存、预计到货和每箱件数，免费试算单品缺口与整箱数。多款商品可选 WorkBuddy 批量版，买断 29 元
+
+#### omask - [GitHub](https://github.com/omaskcom)
+* :white_check_mark: [omask](https://omask.com/zh/)：AI 聊天脱敏工具，把文字发给 ChatGPT、DeepSeek 之前，自动把姓名、手机号、地址、身份证号和密码换成标记，AI 的回复贴回来一键还原。在浏览器本地处理不上传，网页版免费、不用注册，扩展每天免费 10 次 - [浏览器扩展](https://chromewebstore.google.com/detail/cnoggcbiancnbdblgblnkdohgnakfbki)
+* :white_check_mark: [身份证照片加水印](https://omask.com/zh/watermark/)：给证件照片铺满“仅供……使用，他用无效”和当天日期，同一页还能用黑块盖住对方用不到的号码。支持照片和 PDF，免费、不限次数、不用注册，照片不上传
+* :white_check_mark: [PDF 打码体检](https://omask.com/zh/check/)：PDF 涂黑检查工具，列出黑框下面、白色文字和隐藏图层里还能读到的内容，点“掀开黑框”就能看到下面是什么。检查免费、数量不限，文件不上传，另存安全副本是付费功能
+
+#### Yusen - [GitHub](https://github.com/yusen-dev)
+* :white_check_mark: [Musepool](https://musepool.art/zh)：给设计师用的本地图库，Mac 和 Windows 都能用。网上看到的图片、视频、网页一键存到自己电脑，不打标签，写一句「逆光、白裙子、海边」就能搜到；还能讲清一张图的构图、光线和配色，Claude、ChatGPT 也能直接读你的图库。图库免费，不限数量
+
+#### xuxizhen - [GitHub](https://github.com/xuxizhen)
+* :white_check_mark: [500 Miles](https://500miles.app/)：成年人用一个问题认识附近的人，授权定位后按双方设定的距离匹配，接受邀请就能一对一文字聊天，离开当地也能接着聊
+* :white_check_mark: [SymboPop](https://symbopop.com/)：给讲义或表格编号时，输入“带圈数字21到50”就能整串复制㉑到㊿，支持每行一个，也可以按 Unicode 码位查符号
+* :white_check_mark: [PixBento](https://pixbento.com/)：在浏览器本机批量转换 HEIC、调整图片尺寸或按目标 KB 压缩报名照，处理后的图片可以打包下载
+
+#### traxy111 - [GitHub](https://github.com/traxy111)
+* :white_check_mark: [Practice Exam Lab](https://practiceexamlab.com/)：美国护理入学考试 TEAS 7 英文练习网站，数学、科学、阅读和英语共 110 道免费题，免登录交卷后可查看得分和逐题解析，完整计时模拟考另收费
+
 #### Bryce Yu - [GitHub](https://github.com/BryceYuuu)
 * :white_check_mark: [MySkyWish（灵感星球）](https://myskywish.com/)：免费免登录的 3D 城市夜景与在线放孔明灯互动网页，覆盖全球 234 座城市（含南京秦淮河 / 杭州西湖 / 爱丁堡王子街 / 上海黄浦江等手绘地标），打开直接进入所在或最近城市夜景，可自由切城虚拟夜游、写心愿放灯或回应陌生人，代码 AGPL-3.0 开源 - [开源仓库](https://github.com/BryceYuuu/myskywish)
 
