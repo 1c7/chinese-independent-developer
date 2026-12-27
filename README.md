@@ -32,6 +32,10 @@
 
 ### 2026 年 12 月 27 号添加
 
+#### youyinian288 - [GitHub](https://github.com/youyinian288)
+* :white_check_mark: [Easy Seal 电子印章与 PDF 盖章工坊](https://seal.oncebench.com/)：浏览器本地离线电子印章制作与 PDF 骑缝章工具，支持 7 语种模板、实拍红章抠图、1:1 毫米 DXF 矢量导出与 MCP 接入，免登录、文件绝不上传服务器，核心代码 MIT 开源 - [开源仓库](https://github.com/youyinian288/easy-seal-opensource)
+* :white_check_mark: [EasySeal（电子公章大师 iOS / iPad / Mac）](https://apps.apple.com/cn/app/id1539241240)：纯本地离线运行的原生电子印章与 PDF 签章 App，支持拍照抠取实体印章、多页骑缝章与 Apple Pencil 手写签名，核心代码 GPL-3.0 开源可审计 - [开源仓库](https://github.com/youyinian288/EasySeal-ios-opensource)
+
 #### zuythu3-sudo - [Github](https://github.com/zuythu3-sudo)
 * :white_check_mark: [SlidePeel](https://zuythu3-sudo.github.io/slidepeel/?mode=single&lang=zh)：在课件截图、PDF 或图片型 PPT 里点选一行改字，导出后还能在 PowerPoint 里继续编辑。免费开源，浏览器本地处理 - [源码和示例](https://github.com/zuythu3-sudo/slidepeel/blob/main/README.zh-CN.md)
 
