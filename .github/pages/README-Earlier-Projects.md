@@ -6,6 +6,91 @@
 
 ---
 
+### 2026 年 9 月 29 号添加
+
+#### TaiMaBenJi - [Github](https://github.com/TaiMaBenJi)
+* :white_check_mark: [知识公社](https://taimabenji.github.io/knowledge-commons/)：完全离线的免费学习平台，竞赛真题、公考题库、毛选全文、世界技能大赛一站学，断网可用，浏览器打开即学
+
+#### lumian2015 - [Github](https://github.com/lumian2015)
+* :white_check_mark: [Claude Imagine](https://claudeimagine.com)：AI 图片和视频生成工具，网页上直接用，也能作为 MCP 连接器接入 Claude（claude.ai、Claude Desktop、Claude Code）在对话里出图出视频，支持 Nano Banana 2、GPT Image 2.5、Seedream 4.5、Flux 2 Pro 和 Veo 3.1 Fast，注册送免费额度；独立产品，与 Anthropic 无关
+
+#### honghui - [Github](https://github.com/honghui)
+* :white_check_mark: [Visual Timer](https://visualtimer.org/)：可视化倒计时工具，红色圆盘随时间缩小，投屏给孩子和课堂一眼就知道还剩多久；附带弹跳小球 [课堂噪音计](https://visualtimer.org/classroom-noise-meter/) 和 [圣诞倒计时](https://visualtimer.org/christmas-countdown/)，免费无需注册
+* :white_check_mark: [Name Tracing](https://nametracing.org/)：名字描红练习纸生成器，粘贴全班名单一次生成每人一页，支持印刷体和草书，浏览器本地生成 PDF，名字不上传
+* :white_check_mark: [Free Graph Paper](https://freegraphpaper.org/)：可打印坐标纸生成器，30 多种纸型（坐标纸、点阵纸、五线谱、康奈尔笔记），自定义格子大小后下载矢量 PDF
+* :white_check_mark: [Free Bubble Letters](https://freebubbleletters.org/)：泡泡字生成器，输入文字生成可打印的空心大字，一个字母占满一页，适合涂色和布置教室，免费无需注册
+* :white_check_mark: [DIY Calculator](https://diycalculator.org/)：家装和园艺材料计算器，算碎石、覆盖物、表土、混凝土、瓷砖、铺路石要买多少，边输入边出立方码、吨数、袋数和费用，带示意图，免费无需注册
+
+#### mikewaynecn-cell - [Github](https://github.com/mikewaynecn-cell)
+* :white_check_mark: [Morse Code](https://www.morsecodes.org/)：英语摩斯密码翻译与学习网站，输入即时双向互译，附可打印对照表、字母逐个讲解和 SOS 求救信号介绍，符合国际电联 ITU 标准，免费无需注册
+* :white_check_mark: [Código Morse](https://www.codigomorse.com/)：葡语（巴西）摩斯密码网站，文字与摩斯码双向翻译，支持电报音三档速度播放和 WAV 音频下载，附完整字母表点击试听与七天学习计划，免费无需注册
+
+#### Zhang-MQ - [Github](https://github.com/Zhang-MQ)
+* :white_check_mark: [拼豆岛](https://pindoudao.xyz/)：拼豆图纸创作工具，把照片或 AI 灵感转换成可编辑、可打印的 MARD / Hama 拼豆图纸，自动统计色号和豆子用量（免费）
+* :white_check_mark: [哪天加油](https://picui.ogmua.cn/s1/2026/09/29/6abb810780125.webp)：查找附近加油站优惠、收藏常用油站并接收优惠提醒 — 微信小程序
+
+#### mo-wei-lai - [Github](https://github.com/mo-wei-lai)
+* :white_check_mark: [Flow AI Video](https://www.flowaivideo.org/)：输入文字或图片，选择画幅与时长生成 AI 视频
+* :white_check_mark: [Dola AI](https://www.dolai.video/)：用文字提示或照片生成视频，也可在站内编辑和生成图片
+* :white_check_mark: [Upscayl AI](https://www.upscayl.app/)：在线放大低分辨率图片，并用 AI 增强清晰度
+* :white_check_mark: [Cleanup Pictures](https://www.cleanuppictures.pro/)：上传照片并涂选区域，用 AI 移除不需要的物体、人物或文字
+* :white_check_mark: [Photo Tea](https://www.phototea.art/)：通过文字提示编辑照片或生成新图片
+
+#### 萝卜(杭州) - [WheelPage](https://wheelpage.com/)（作者本人补充）
+* :white_check_mark: [随机转盘](https://wheelpage.com/zh/)：自定义多个选项的随机选择工具，适合抽签、随机选择和解决日常选择困难
+* :white_check_mark: [抛硬币](https://wheelpage.com/zh/coin-flip/)：模拟正反面抛硬币，适合二选一和快速随机决定，并记录近期结果和累计次数
+* :white_check_mark: [石头剪刀布](https://wheelpage.com/zh/rock-paper-scissors/)：打开即可玩的石头剪刀布，支持快速对局和三局两胜
+
+### 2026 年 9 月 27 号添加
+
+#### Z-Banana - [Github](https://github.com/Z-Banana)
+* :white_check_mark: [春林冷知](https://cold.sylveris.top)：冷静地知道一点没用的东西。每日更新冷知识、冷笑话和废话文学，让你在繁忙的生活中静下心，刷一些带一丝幽默、又有些莫名其妙的知识
+
+### 2026 年 9 月 26 号添加
+
+#### openmind - [Github](https://github.com/openmindim)
+* :white_check_mark: [Countdown Timer](https://countdown.im/)：极简全屏倒计时工具，支持按天、小时、分钟设置倒计时，也提供节日与活动倒计时，包括 [万圣节](https://countdown.im/halloween)、[双十一](https://countdown.im/singles-day) 和 [新年](https://countdown.im/new-year) 倒计时
+* :white_check_mark: [Online Ruler](https://ruler.im/)：极简全屏在线尺子工具，除了屏幕尺和直尺外，还支持 [量角器](https://ruler.im/protractor)、[中心象限尺](https://ruler.im/quadrant) 和 [靶心尺](https://ruler.im/concentric-circle)
+
+#### klinkmannistref-blip - [Github](https://github.com/klinkmannistref-blip)
+* :white_check_mark: [Professional-Headshot.ai](https://professional-headshot.ai/)：AI 职业头像生成器，上传一张自拍，由 AI 自动挑好服装、背景与打光，并筛掉眼镜变形、眼睛和牙齿失真等瑕疵，每个场景只给你 1 张推荐加 2 张备选；无需注册即可免费预览 1 张（带水印），去水印下载与反复修改为一次性付费
+
+#### WZZNNE - [Github](https://github.com/WZZNNE)
+* :white_check_mark: [AI 共振](https://wzznne.github.io/AI-Resonance/)：每日 AI 雷达，把 GitHub、arXiv、Hacker News、社区讨论和 AI 厂商动态排成五个榜单，评分公式公开可查，多平台同时出现的内容自动归组，打开即读无需注册 - [更多介绍](https://github.com/WZZNNE/AI-Resonance)
+
+### 2026 年 9 月 25 号添加
+
+#### hwlvipone - [Github](https://github.com/hwlvipone)
+* :white_check_mark: [WearToday](https://weartoday.io/)：AI 个人造型师，结合当地天气、当天场合和你衣橱里实际有的衣物给出穿搭建议，并记住你的颜色、版型与搭配偏好；网页版免安装，可免费开始使用
+
+### 2026 年 9 月 24 号添加
+
+#### Yuxino - [Github](https://github.com/yuxino)
+* :white_check_mark: [Mimi](https://mimi.yuxino.cn/)：实时字幕翻译工具，把电脑播放的外语视频、直播声音转成悬浮字幕；免费开源，支持 Apple 芯片 macOS 13+ 和 Windows x64，需要自备云服务 API 凭证 - [源码与下载](https://github.com/yuxino/mimi)
+
+#### jnMetaCode - [Github](https://github.com/jnMetaCode)
+* :white_check_mark: [OpenShorts 开片](https://os.aiolaola.com/)：给一个话题就写脚本、找画面、配音、烧字幕、出成片和发布文案，默认零成本跑通第一条
+
+### 2026 年 9 月 23 号添加
+
+#### Maaaaph - [Github](https://github.com/Maaaaph)
+* :white_check_mark: [Instagram Transcript](https://ins-transcript.com)：Instagram 视频转文字工具，粘贴 Reel / 视频链接即可免注册提取带时间戳的逐字稿，支持 SRT/VTT 字幕导出、多语种翻译与 AI 爆款钩子提炼，内存即时转录不存源视频
+
+#### Linhao Cui - [Github](https://github.com/cuilinhao)
+* :white_check_mark: [ShortsMonkey](https://www.shortsmonkey.com/)：YouTube 爆款选题工具，每天发现低订阅频道中播放量远超订阅量的 Shorts 和长视频，按播放量/订阅数比值筛选，帮助创作者寻找内容灵感
+
+#### 夜猫子小强(XiaoQiangDev) - [Github](https://github.com/aks-666888)
+* :white_check_mark: [本地工作控制台 lwc](https://github.com/aks-666888/local-work-console)：无需联网、无需注册，双击单文件即用的本地待办与计划管理台，数据全留在自己电脑
+
+#### 一箭(杭州) - [Github](https://github.com/whattobuildtoday), [博客](https://x.com/zhngcho130830)
+* :white_check_mark: [What To Build](https://whattobuild.today/)：独立开发机会发现站，从新上线网站的订单增长、流量趋势和真实搜索需求中，筛选已被市场验证的 SaaS 与 AI 工具方向
+
+#### StrokMitream - [Github](https://github.com/StrokMitream)
+* :white_check_mark: [Video to URL](https://videotourl.net/)：视频转链接工具（免费），上传视频文件后生成可分享链接，无需注册、无水印，源文件不重新编码
+
+#### yvonuk - [Github](https://github.com/yvonuk), [推特](https://x.com/mcwangcn)
+* :white_check_mark: [Jev.StockAI.Trade](https://jev.stockai.trade/)：基于 Jev 模型的 AI 选股工具，专注中国 A 股，免费无广告
+
 ### 2026 年 9 月 22 号添加
 
 #### xiaoyaohou19910610-bit - [Github](https://github.com/xiaoyaohou19910610-bit)
