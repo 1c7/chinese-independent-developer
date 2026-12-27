@@ -2369,7 +2369,7 @@
 * :white_check_mark: [kling](https://www.kling4.co?utm_source=github&utm_medium=description&utm_campaign=kling4)：AI 生成视频，支持多种 kling 模型
 
 #### yzqzy - [Github](https://github.com/yzqzy)
-* :white_check_mark: [交易信标 | TradeSignal](https://tradersignal.org/)：A 股投资分析桌面工具，价值为基、趋势为策。盘后复盘看板、智能筛选、个股深度分析、交易计划与组合管理；集成 AI 股票分析（多模板多数据源），支持 14 天免费体验 - [更多介绍](https://tradersignal.org/signal-client)
+* :x: [交易信标 | TradeSignal](https://tradersignal.org/)：A 股投资分析桌面工具，价值为基、趋势为策。盘后复盘看板、智能筛选、个股深度分析、交易计划与组合管理；集成 AI 股票分析（多模板多数据源），支持 14 天免费体验 - [更多介绍](https://tradersignal.org/signal-client)
 
 #### Gingiris - [Github](https://github.com/Gingiris), [博客](https://gingiris.com)
 * :white_check_mark: [AI 产品全球发布行动指南](https://github.com/Gingiris/gingiris-launch)：基于 AFFiNE 等现象级产品实战复盘，含 Product Hunt 发布 SOP、KOL 合作、UGC 增长策略
@@ -2783,7 +2783,7 @@
 
 ### 2026 年 1 月 7 号添加
 #### yzqzy - [Github](https://github.com/yzqzy)
-* :white_check_mark: [TradeSignal](https://tradersignal.org/)：AI 股票分析 + 专业盘后复盘工具｜价值为基、趋势为策
+* :x: [TradeSignal](https://tradersignal.org/)：AI 股票分析 + 专业盘后复盘工具｜价值为基、趋势为策
 
 #### Mr-ZhangBo - [Github](https://github.com/Mr-ZhangBo)
 * :white_check_mark: [Easydown](https://www.easydown.org/en)：下载 TikTok、YouTube、Twitter 视频
@@ -5470,7 +5470,7 @@
 * :x: [原色](https://r0jo31c9rsb.feishu.cn/docx/YcSzdcXkGoymXbxsJIAcWB7ZnwU)：简洁的颜色查询工具，基于中国传统色
 
 #### yzqzy - [Github](https://github.com/yzqzy)
-* :white_check_mark: [微信助手](https://github.com/yzqzy/wechat-assistant)：支持群发消息、定时任务、消息防撤回、聊天记录备份等功能 - [更多介绍](https://yzqzy.github.io/wechat-assistant/features.html)
+* :x: [微信助手](https://github.com/yzqzy/wechat-assistant)：支持群发消息、定时任务、消息防撤回、聊天记录备份等功能 - [更多介绍](https://yzqzy.github.io/wechat-assistant/features.html)
 
 
 ### 2024年5月28号添加
