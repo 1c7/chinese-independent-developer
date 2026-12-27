@@ -16,6 +16,12 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 28 号添加
+
+#### sunsiyuan - [GitHub](https://github.com/sunsiyuan)
+* :white_check_mark: [HaryAI](https://haryai.com/zh)：视频、图片和对话模型的 API，有 Seedance、可灵、Wan、DeepSeek、Claude 等，预充值、按用量扣费，能在 Claude Code、Codex、ComfyUI、n8n 里用 - [接口文档](https://haryai.com/zh/docs/api)
+* :white_check_mark: [comfyui-haryai](https://github.com/haryai-com/comfyui-haryai)：ComfyUI 节点包，在工作流里调用 HaryAI 的视频、图片和 DeepSeek 对话模型，附示例工作流，代码开源
+
 ### 2026 年 12 月 27 号添加
 
 #### kkm6744 - [GitHub](https://github.com/kkm6744)
