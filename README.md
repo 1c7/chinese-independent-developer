@@ -31,6 +31,10 @@
 ## 项目列表
 
 ### 2026 年 12 月 27 号添加
+
+#### WalkeYu
+* :white_check_mark: [Aisle Hours](https://aislehours.jimyu925.com/)：澳洲超市假期营业时间查询，输入邮编或城区可查五个州共 20 家 Woolworths 的跨年安排，来源有冲突时标出待确认的门店
+
 ### 2026 年 12 月 27 号添加
 
 #### Lexian - [GitHub](https://github.com/LexianLix)

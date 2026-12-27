@@ -3,6 +3,11 @@
 本版面放的都是游戏，起始于2025年1月4号
 
 ### 2026 年 12 月 27 号添加
+
+#### WalkeYu
+* :white_check_mark: [Channel 90](https://sitcomjobs.jimyu925.com/)：英文美剧问答游戏，根据职业线索猜 90 年代情景喜剧，两轮共 20 题，可只重做错题，另有三道看剧名猜职业的独立小测
+* :white_check_mark: [Tes Reaksi](https://lajurkota.jimyu925.com/tes-reaksi)：印尼语反应小游戏，看到箭头才按，遇到叉号别按，计满五次后看中位用时，抢按和按错分开统计
+
 ### 2026 年 12 月 27 号添加
 
 #### Bill Chan(香港) - [Github](https://github.com/billpwchan)
