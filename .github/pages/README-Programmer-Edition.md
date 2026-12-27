@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 28 号添加
 
+#### TranscriptFeed - [GitHub](https://github.com/transcriptfeed)
+* :white_check_mark: [TranscriptFeed](https://transcriptfeed.com)：YouTube 字幕与视频数据 API，支持 REST 与 9 个只读工具的 Streamable HTTP MCP，返回 JSON、Markdown、SRT、纯文本与章节感知 RAG 分块；提供 90 天 100 积分免卡试用，正式包为永不过期按量积分（`$10/5K` 至 `$450/500K`，实时 `$0.90–$2.00/1K`、缓存 `0.5` 积分、确认错误与直连 RSS 为 `0` 积分） - [接口文档](https://transcriptfeed.com/docs)
+
 #### sunsiyuan - [GitHub](https://github.com/sunsiyuan)
 * :white_check_mark: [HaryAI](https://haryai.com/zh)：视频、图片和对话模型的 API，有 Seedance、可灵、Wan、DeepSeek、Claude 等，预充值、按用量扣费，能在 Claude Code、Codex、ComfyUI、n8n 里用 - [接口文档](https://haryai.com/zh/docs/api)
 * :white_check_mark: [comfyui-haryai](https://github.com/haryai-com/comfyui-haryai)：ComfyUI 节点包，在工作流里调用 HaryAI 的视频、图片和 DeepSeek 对话模型，附示例工作流，代码开源
