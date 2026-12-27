@@ -32,6 +32,24 @@
 
 ### 2026 年 12 月 27 号添加
 
+#### bsou911
+* :white_check_mark: [懒得记账 Landeji](https://www.landeji.com.cn/)：免费 AI 记账工具，语音或文字说一句话可生成多笔待确认账目，支持账单截图、家庭账本、项目开支、垫付报销及周期记账，确认后才入账，网页可免登录体验文字记账，支持安卓 APK 和微信小程序
+
+#### Sherrytang-AI
+* :white_check_mark: [Mochi Hoppe Maker](https://mochihoppemaker.xyz/)：照片动图制作工具，涂选局部后拖动、松手即可录制回弹 GIF，浏览器本地处理，免费免注册 - [画笔与循环录制指南](https://mochihoppemaker.xyz/guide)
+
+#### CraftLeaf & Stardust Studio - [GitHub](https://github.com/963239327)
+* :white_check_mark: [华州驾考 · Washington Permit Prep](https://963239327.github.io/wa-permit-prep/?ref=1c7)：在美国华盛顿州考驾照笔试的人，用手机就能做中英双语练习题，简体、繁體、English 和中英对照随时切换；每道题答完显示答案、每个错项为什么错和华州驾驶手册页码，另有「和国内开车习惯不同」专项和 40 题模拟考；免注册，200 道题免费，完整 831 道 $3.99 一次买断
+
+#### 图序工坊
+* :white_check_mark: [图序 · 图纸交付核对台](https://cosmic-memoir-zh65.here.now/?via=indie)：发图前从 Excel 粘贴清单，按文件名核对漏图、重号和修订版次，导出改名副本 ZIP 与交付清册，免登录，图纸留在本机，每批 10 份免费
+
+#### Shengteng Hou - [GitHub](https://github.com/shengtenghou4-star)
+* :white_check_mark: [复核排班台 PaymentIntegrity](https://shengtenghou4-star.github.io/payment-integrity/)：给定工时和复核名额，对比按风险排序与按预估净值选单的两份清单，可用内置合成样例或导入 ClaimForge 评分表，在浏览器本地计算并导出 CSV - [更多介绍](https://github.com/shengtenghou4-star/payment-integrity/blob/main/CLAIMFORGE.md)
+
+#### fuxiaoai - [GitHub](https://github.com/fuxiaoai)
+* :white_check_mark: [DirDeck](https://dirdeck.com/)：新一代 Mac 文件管理器，四栏挑文件、搜外接盘、改压缩包、合并 PDF 等 24 项能力开箱即用，无需另装插件，官网版 2.5 预览还支持自定义插件 - [更多介绍](https://github.com/fuxiaoai/dirdeck-community)
+
 #### WalkeYu
 * :white_check_mark: [Aisle Hours](https://aislehours.jimyu925.com/)：澳洲超市假期营业时间查询，输入邮编或城区可查五个州共 20 家 Woolworths 的跨年安排，来源有冲突时标出待确认的门店
 
