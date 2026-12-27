@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 27 号添加
 
+#### dixiatielu - [GitHub](https://github.com/dixiatielu)
+* :white_check_mark: [秋月 OS](https://qiuyue-os.github.io/)：开源数字生命操作系统。在不同应用里陪你的始终是同一个 AI 伙伴，TA 也会自己读文章、画画、写日记。 - [更多介绍](https://github.com/Qiuyue-OS/Qiuyue)
+
 #### bsou911
 * :white_check_mark: [懒得记账 Landeji](https://www.landeji.com.cn/)：免费 AI 记账工具，语音或文字说一句话可生成多笔待确认账目，支持账单截图、家庭账本、项目开支、垫付报销及周期记账，确认后才入账，网页可免登录体验文字记账，支持安卓 APK 和微信小程序
 
