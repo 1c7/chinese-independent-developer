@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 27 号添加
 
+#### gusye1234 - [GitHub](https://github.com/gusye1234)
+* :white_check_mark: [Alook](https://alook.ai)：开源（Apache-2.0）本地优先的多人协同与社区 IM，成员免配 Agent 即可直接加入团队群聊，开发者可将本机 Claude Code、Codex、OpenCode 等接入同一频道共享协作并用手机/网页远程操控，人类零席位税、零模型抽水 - [开源仓库](https://github.com/alookai/alook)
+
 #### Yen-Chieh Chen - [GitHub](https://github.com/yenchieh)
 * :white_check_mark: [漫译 Manyi](https://manyi.ai)：日文漫画翻译工具，上传图片就能翻成简体或繁体中文，自动去字、嵌字，翻得不顺的地方可以直接在网页上改。试一页免注册，注册后每周免费 20 页，专业版每月 US$8
 
