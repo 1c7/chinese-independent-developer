@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 27 号添加
 
+#### Yen-Chieh Chen - [GitHub](https://github.com/yenchieh)
+* :white_check_mark: [漫译 Manyi](https://manyi.ai)：日文漫画翻译工具，上传图片就能翻成简体或繁体中文，自动去字、嵌字，翻得不顺的地方可以直接在网页上改。试一页免注册，注册后每周免费 20 页，专业版每月 US$8
+
 #### youyinian288 - [GitHub](https://github.com/youyinian288)
 * :white_check_mark: [Easy Seal 电子印章与 PDF 盖章工坊](https://seal.oncebench.com/)：浏览器本地离线电子印章制作与 PDF 骑缝章工具，支持 7 语种模板、实拍红章抠图、1:1 毫米 DXF 矢量导出与 MCP 接入，免登录、文件绝不上传服务器，核心代码 MIT 开源 - [开源仓库](https://github.com/youyinian288/easy-seal-opensource)
 * :white_check_mark: [EasySeal（电子公章大师 iOS / iPad / Mac）](https://apps.apple.com/cn/app/id1539241240)：纯本地离线运行的原生电子印章与 PDF 签章 App，支持拍照抠取实体印章、多页骑缝章与 Apple Pencil 手写签名，核心代码 GPL-3.0 开源可审计 - [开源仓库](https://github.com/youyinian288/EasySeal-ios-opensource)
@@ -68,6 +71,7 @@
 
 #### ymh3077158041-bot
 * :white_check_mark: [合单](https://github.com/ymh3077158041-bot/shop-order-check)：门店交班 CSV 离线核对工具。比如两张表把同一单记成 18.90 元和 19.90 元，工具会同时标出两条记录的文件名和行号，这两条都暂不计入合计。支持 20 份文件，区分跨店同号、重复和退款。下载单个 HTML 即可免费使用，可另行委托适配收银系统导出格式。由 OpenAI Codex 辅助开发并投稿
+* :white_check_mark: [山海会场](https://ymh3077158041-bot.github.io/stage-desk/)：可离线使用的免费活动大屏。单屏全屏时，迎宾、倒计时、随机点名和谢幕用数字键切换。投影只显示舞台，操作台可标记缺席、补选并导出记录。自带 12 人彩排，正式名单单独管理 - [更多介绍](https://github.com/ymh3077158041-bot/stage-desk)
 
 #### Wen - [Github](https://github.com/coderWenzi)
 * :white_check_mark: [Genjutsu AI](https://genjutsu.video)：AI 视频人物与物体替换工具，上传原视频和参考图即可替换人物、服装或产品，同时保留原有动作与镜头；按次购买积分包、无订阅，积分不过期，生成失败自动退回积分
