@@ -18,10 +18,16 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 27 号添加
 
+#### kkm6744 - [GitHub](https://github.com/kkm6744)
+* :white_check_mark: [Git by Rail](https://kkm6744.github.io/git-by-rail/?lang=zh&theme=aurora&strip=1)：把 GitHub 贡献图画成像素火车，每节车厢代表一周，七扇窗按每天的贡献亮灯，能导出 README 动画和单周截图 - [源码](https://github.com/kkm6744/git-by-rail)
+* :white_check_mark: [RowVista](https://github.com/kkm6744/rowvista)：给每天导出的 CSV 留本地版本，按主键追查某条记录哪天消失、哪次改动第一次超限 - [交互样表](https://kkm6744.github.io/rowvista/?lang=zh)
+
+#### DemoAtlas
+* :white_check_mark: [DemoAtlas](https://show.mashangjia.com/zh/)：开源项目演示图鉴，安装前先看 30 个实用项目的官方演示、GitHub 核实数据与真实 Release 下载形态，提供任务指南、组合专题与公开口径榜单，中英日韩西五语、免注册无广告 - [榜单](https://show.mashangjia.com/zh/charts/)
+
+
 #### MiraPhase - [GitHub](https://github.com/MiraPhase)
 * :white_check_mark: [ResumeLens](https://resumelens.xstephenmoody1982x.chatgpt.site/)：Codex 长会话用量自查工具，在浏览器本地读取一条 JSONL，按未缓存输入量找出续聊后命中率骤降的请求，免费版无需登录、可断网运行 - [单文件下载与统计口径](https://github.com/MiraPhase/ResumeLens)
-
-### 2026 年 12 月 27 号添加
 
 #### AthrunChen - [GitHub](https://github.com/AthrunChen)
 * :white_check_mark: [Ainestra Cloud](https://ainestracloud.com/zh-hans/)：AI 多协议与多模态统一网关，一个 API Key 原生透传 OpenAI Chat/Responses、Anthropic Messages 与 Gemini 协议及生图、异步视频、音乐和 3D 接口，兼容 Claude Code、Codex CLI、DeepChat、ComfyUI 与 Dify，免登录可查实时公开价目表 - [价格与模型](https://ainestracloud.com/zh-hans/pricing/)

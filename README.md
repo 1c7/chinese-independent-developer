@@ -32,6 +32,30 @@
 
 ### 2026 年 12 月 27 号添加
 
+#### 小栈效率工具箱
+* :white_check_mark: [拾光批量桌牌](https://zhuankuai.com/o/bread/us34QAv4o)：Windows 离线桌牌排版，填 3,7 只补印第 3 和第 7 位，标准款排一页 A4，虚构名单可免费预览，换自己的名单用 ¥19.90 买断版
+* :white_check_mark: [拾光年会抽奖大屏](https://zhuankuai.com/o/bread/upwrb1B)：离线双屏抽奖，3 个名额抽满后若有 1 人缺席，可只补 1 人并保留原记录，支持导出 CSV，¥29.90 买断
+* :white_check_mark: [帧尺字幕校对台](https://zhuankuai.com/o/bread/u51dDSX7v)：Windows 离线校对 SRT，预览并批量修正相邻字幕重叠，能分段调时、导出 CSV 问题清单，¥24.90 买断
+
+#### Charles-sys185 - [GitHub](https://github.com/Charles-sys185)
+* :white_check_mark: [锦上抽奖](https://zhuankuai.com/o/bread/uALeI3T0f)：年会大屏离线抽奖，确认入册后跨轮防重。可免费试抽 36 个虚构姓名，个人自用完整版 9.90 元买断，支持粘贴名单和导出中奖记录 - [在线试抽](https://jinshang-try-tools.zestytetra5.chatgpt.site/)
+* :white_check_mark: [简报台](https://zhuankuai.com/o/bread/utK3V23zU)：电脑离线 CSV 分组汇总、趋势和异常复核，252 条模拟交易免费试用，个人自用完整版 12.90 元买断 - [在线试算](https://jinshang-try-tools.zestytetra5.chatgpt.site/report/)
+
+#### parseLong - [GitHub](https://github.com/parseLong)
+* :white_check_mark: [收件核对台](https://zhuankuai.com/o/bread/ueGfTcIpd)：离线收件核对工具，从 Excel 粘贴名单，按编号查漏交和重复提交，手选修订稿后导出核对表和分组 ZIP。每批 10 项内免费，2000 项版单人买断 10.90 元
+
+#### 运费核对台 · 电脑工具集
+* :white_check_mark: [两表查漏台](https://sheet-check.cappedwalrus128.chatgpt.site/)：粘贴两份清单，按编号找漏单、重复和金额差异。两边顺序不同也能定位，差一分钱可看出在哪一行。免费试核每表 30 行，可复制复核单。电脑批量版 8.90 元买断
+* :white_check_mark: [述职放映室](https://briefing-metric.cappedwalrus128.chatgpt.site/)：输入一组前后指标，分清百分点和相对增幅，免费生成 16∶9 单页图片和讲稿。电脑多页 PPT 版 9.90 元买断
+* :white_check_mark: [年会排桌簿](https://banquet-tables.cappedwalrus128.chatgpt.site/)：输入已确认人数、待定人数和每桌席位，免费算出先订几桌、何时加桌，生成可发给酒店的询桌文字和图片。电脑分桌排座版 7.90 元买断
+
+#### Lz020316 - [GitHub](https://github.com/Lz020316)
+* :white_check_mark: [Order Check](https://lz020316.github.io/order-check/)：跨境网店发货核对工具，从 Excel 粘贴订单和仓库发货明细，按单号和 SKU 合并分批发货，导出带原表行号的差异清单。中英双语，数据在浏览器本地处理
+
+#### kkm6744 - [GitHub](https://github.com/kkm6744)
+* :white_check_mark: [ShutterSplit](https://kkm6744.github.io/shutter-split/?lang=zh)：图片对比工具，把两张图做成能拖动的离线网页。放大到想让人看的地方再导出，对方打开就能看到那处细节 - [源码](https://github.com/kkm6744/shutter-split)
+
+
 #### will21133 - [GitHub](https://github.com/will21133), [网站](https://will21133.github.io/zh/)
 * :white_check_mark: [Plotsmith](https://will21133.github.io/zh/plotsmith/)：论文配图软件，粘贴 Excel 数据画误差棒和拟合曲线，按期刊尺寸导出矢量 PDF，中文不乱码
 * :white_check_mark: [Qualsmith](https://will21133.github.io/zh/qualsmith/)：访谈编码软件，给转录稿贴码、归主题、导出引文到 Word，可以算两位编码者的一致性，资料只存在本机
@@ -165,7 +189,7 @@
 * :white_check_mark: [Genjutsu AI](https://genjutsu.video)：AI 视频人物与物体替换工具，上传原视频和参考图即可替换人物、服装或产品，同时保留原有动作与镜头；按次购买积分包、无订阅，积分不过期，生成失败自动退回积分
 
 #### 2548203147-debug - [GitHub](https://github.com/2548203147-debug)
-* :white_check_mark: [运费核对台](https://waybill-audit.cappedwalrus128.chatgpt.site/)：电商快递运费核对工具，按协议价算首重、续重和账单差额，能看出 1.50 kg 和 1.51 kg 为什么可能差一档续重费，可复制明细与快递公司复核。单票网页免费免登录，数据在浏览器本地计算。电脑批量对账版 29.90 元买断。由 OpenAI Codex 辅助开发并投稿
+* :white_check_mark: [运费核对台](https://waybill-audit.cappedwalrus128.chatgpt.site/)：电商快递运费核对工具，按协议价算首重、续重和账单差额，能看出 1.50 kg 和 1.51 kg 为什么可能差一档续重费，可复制明细与快递公司复核。单票网页免费免登录，数据在浏览器本地计算。电脑批量对账版 14.90 元买断。由 OpenAI Codex 辅助开发并投稿
 
 #### 知数 AI - [GitHub](https://github.com/clj53214-sketch)
 * :white_check_mark: [核价台](https://zhuankuai.com/o/bread/u9u9GOEuE)：离线报价单核对工具，从 Excel 或 WPS 粘贴两版明细，按固定编号查增删、改价和换规格，逐行复算小计并标出错额，导出三页 Excel 报表。每版最多 3000 行，6.90 元买断
