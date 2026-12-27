@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 28 号添加
 
+#### Titanicccc - [GitHub](https://github.com/Titanicccc)
+* :white_check_mark: [Luvslip](https://luvslip.com)：免费免登录的 2027 情人节互动热敏小票生成器，10 秒从 5 种恋爱状态与 32 条自嘲吐槽里随机打印小票，分享一条链接即可让好友匿名盖章补刀（24 条预设或自写短句），一键导出无水印 9:16 竖图 PNG 发社交动态
+
 #### 方格与刻度 - [Github](https://github.com/ZoeWang1024)
 * :white_check_mark: [小店每日收支与月结](https://zhuankuai.com/o/bread/uiPVjCHA)：在无宏 Excel 中区分顾客退款和进货退款，按日期、项目和渠道汇总，空白版和模拟版共 4.90 元 - [免费试算](https://grid-and-dial-studio.quartzember1024.chatgpt.site/#cashbook)
 * :white_check_mark: [离线对账台](https://zhuankuai.com/o/bread/ulqTpDfls)：按单号定位漏单、重单和互相抵消的差额，网页免费核对，可导出 Excel 的离线版 9.90 元 - [试试两笔相抵的 24 元](https://grid-and-dial-studio.quartzember1024.chatgpt.site/530)
