@@ -18,6 +18,11 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 28 号添加
 
+#### XKX - [GitHub](https://github.com/S1e1K)
+* :white_check_mark: [Countersign](https://github.com/S1e1K/countersign)：需求改到一半时只重派受影响的任务。与 Superpowers 并行调度技能用同一款 GPT-6.3 Astra 跑打包和修复两道模拟题，12 对都通过验收，每对都更快、含缓存的 Token 更少 - [打包数据](https://github.com/S1e1K/countersign/tree/main/benchmarks/packing) · [修复数据](https://github.com/S1e1K/countersign/tree/main/benchmarks/repairs)
+* :white_check_mark: [Catchword](https://github.com/S1e1K/catchword)：按出处和读者权限交接 AI 记忆，[120 轮权限切换测试](https://github.com/S1e1K/catchword/blob/main/tests/test_memory.py)中，获授权者每次都读到最新决定，另一人的定向查询全部被拒
+* :white_check_mark: [Colophon](https://github.com/S1e1K/colophon)：发网站 ZIP 前核对验收清单，[9 个测试包](https://github.com/S1e1K/colophon/blob/main/tests/test_release.py)都能正常解压，8 个交付错误全部被拦下，只改打包顺序的正确版本通过
+
 #### kevinflynn0503 - [Github](https://github.com/kevinflynn0503)
 * :white_check_mark: [Align](https://align-site.pages.dev/)：Apple 芯片 Mac 上的编程助手工作台，用独立的 Git 工作树并行运行本机 Claude Code 和 Codex，合并前逐项查看改动 - [更多介绍](https://github.com/kevinflynn0503/align)
 

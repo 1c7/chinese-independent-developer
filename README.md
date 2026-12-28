@@ -32,6 +32,30 @@
 
 ### 2026 年 12 月 28 号添加
 
+#### 开场有礼
+* :white_check_mark: [开场有礼·年会离线工具箱](https://kaichangyouli-live.lfio298971.chatgpt.site/)：年会抽奖网页，用 60 个虚构号码试抽，三位中一位缺席就只补一位，免费打印主持词和双联券样张，电脑离线版 39.90 元（图文含 AI 生成内容）
+
+#### Mujing Chen
+* :white_check_mark: [Mangic](https://mangic.app/)：iPhone 和 iPad 漫画翻译阅读器，支持日漫、韩漫气泡原位翻译、日语竖排识别、Safari 网页翻译和 CBZ/PDF 文件导入，长按即可对照原文，免注册，支持免费试用（仅海外及港澳台区）
+
+#### amlun(北京) - [Github](https://github.com/amlun), [博客](https://www.amlun.com)
+* :white_check_mark: [心记](https://www.heartnoteapp.com)：记小事的，敷面膜、和朋友吃饭、练瑜伽，做一次点一下，次数就记上了，也能写日记，忘了当天记，过后还能补
+* :white_check_mark: [留这张](https://keepthis.amlun.com/zh/)：iPhone 上挑照片用的，相似的照片放一起看，不想留的先标出来，确认之前不会删（中国区 App Store 还没有，香港等地区可以下载）
+* :white_check_mark: [墙上的 BMI](https://mybmi.amlun.com)：记体重的，称完记一下，BMI 会一起算出来，漏了一天可以补，也能看这一周或这个月怎么变的
+
+#### Hresh赫什 - [GitHub](https://github.com/Acorn2), [网站](https://hreshhao.com/)
+* :white_check_mark: [儿童 3D 自然博物馆](https://naturemuseum.top/)：面向 2–10 岁孩子的互动科普网站，可拖动 3D 模型观察恐龙、动物与植物并听讲解，中英双语，59 个展品中 34 个免注册免费看
+* :white_check_mark: [伪装阅读器 / ReadCover](https://www.readcover.cn/)：网页电子书阅读器，把小说伪装成 Word 或 VS Code 分屏界面，支持本地 TXT/EPUB 导入和快捷键收起，进度保存在当前浏览器
+* :white_check_mark: [通辽宇宙知识库](https://www.tongliaouniverse.cn/)：小约翰可汗视频的非官方资料回查网站，搜索人名、地名或梗即可找回对应视频和配乐，含国家与人物档案，公益免费
+* :white_check_mark: [云上花火 / 云烟花](https://www.yunyanhua.top/)：互动烟花网页，手机或电脑点按夜空即可燃放，也可写烟花信预约拆信时间并生成带二维码的分享图送给朋友
+* :white_check_mark: [羊毛线报站](https://bank.siftday.cn/)：银行与消费优惠查询站，按银行、卡种、地区和支付方式筛立减、返现及品牌会员日，核对门槛与官方参与步骤，同步提供微信小程序
+
+#### 逐票清
+* :white_check_mark: [逐票清](https://zhupiaoqing.mccray7.chatgpt.site/)：电商快递费对账工具，按运单号比对发货表与月结账单，查重复、漏单和运费差额，可按省份首重续重重算并导出 Excel 复核报告，表格在本机处理，免登录免费试用，每表最多 100 行
+
+#### Ray
+* :white_check_mark: [inPhotos](https://apps.apple.com/cn/app/id6737150431)：iPhone 和 iPad 相册工具，能在设备上搜索截图文字、按相机和焦距筛选照片，也能把常用筛选存成智能相簿，免费下载，部分高级功能需内购
+
 #### StructLab - [GitHub](https://github.com/wc360020144)
 * :white_check_mark: [StructKit 本地效率工具箱](https://tools.structlab.cn/)：13 款免费在线工具（PDF 合并拆分/加水印、图片压缩、截图美化、长图九宫格、Excel 清洗脱敏、视频抽帧、3D 模型预览与格式互转），文件只在浏览器本地处理、零上传，不用注册打开即用
 
@@ -39,6 +63,7 @@
 * :white_check_mark: [DoodleShift](https://zevin17.github.io/DoodleShift/zh.html)：网页涂鸦创作工具，随手画一个角色就能让它陪你专注、从自写菜单钓午饭、录制五秒换角动画，也可导出 Codex 宠物包；免费免登录，支持离线，MIT 开源 - [开源仓库](https://github.com/ZEVIN17/DoodleShift)
 
 #### 七格纸
+* :white_check_mark: [保号表 IDSheet](https://qige-idsheet.arphyiii.workers.dev/)：表格转 Excel 工具，粘贴清单或导入 CSV、TSV，保留前导零和长编号，浏览器本地转换，无需注册 - [离线版](https://github.com/arphyiii-hub/id-sheet)
 * :white_check_mark: [齐图](https://github.com/arphyiii-hub/qitu-sku)：电商商品图核对工具，按货号找缺图、重名和尺寸异常，预览改名并导出 CSV，离线网页应用，图片在本机处理 - [在线试用](https://qitu-sku.arphyiii.workers.dev/)
 
 #### A-harshwinter - [Github](https://github.com/A-harshwinter)
