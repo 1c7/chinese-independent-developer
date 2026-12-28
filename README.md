@@ -32,6 +32,25 @@
 
 ### 2026 年 12 月 28 号添加
 
+#### Qingdui
+* :white_check_mark: [清对表](https://qingdui-order-check.workspace-080544.chatgpt.site/)：帮网店卖家核对分笔回款，试算扣除退款和手续费后还差多少，可展开样例追查重复流水，免费下载无宏 Excel 样表
+
+#### kiya0908 - [Github](https://github.com/kiya0908)
+* :white_check_mark: [Huss Huss Huss Video Generator](https://husshusshuss.top)：AI 照片转梗视频工具，上传一张人像照片，可选健身房、球场或厨房场景，生成 9:16 竖屏 Huss Huss Huss 视频并下载
+* :white_check_mark: [I Love The Smiths AI Video Generator](https://ilovethesmiths.pro)：用两张照片生成 I Love The Smiths AI 视频，把你和朋友放进 (500) Days of Summer 电梯场景，导出适合 TikTok 和 Reels 的 9:16 视频
+* :white_check_mark: [AI Santa Video](https://aisantavideo.video)：免费圣诞老人视频生成器，输入名字和一句祝福，把北极雪地来信变成 12 秒竖屏圣诞视频。免费，无需注册，不上传照片
+* :white_check_mark: [AI Tiny Desk Generator](https://ai-tiny-desk.net)：用一张成年人肖像生成 15 秒 AI Tiny Desk 风格演唱会视频，可选再上传照片安排四个乐队角色
+
+#### SV Number
+* :white_check_mark: [短信接码号码（SMS Verification Number）](https://sms-verification-number.com/)：注册账号时自动在表单中填入临时手机号和短信验证码，号码需付费 - [Chrome Web Store](https://chromewebstore.google.com/detail/hideihfncekabkmpilfonfanhjbdjmhh)
+
+#### Yiyi Xu - [GitHub](https://github.com/jazzending)
+* :white_check_mark: [后会有信](https://onemoreletter.web.app/)：免费的中文互动书信网页，可以给久未联系的人写一封信，也可以用一句俏皮话表达不好开口的心意，带有昼夜两种视觉主题
+
+#### yibing1996
+* :white_check_mark: [商家报价复核助手](https://zhuankuai.com/o/bread/u4iOQWlHN)：粘贴两张指定格式的报价表，查出小计没变但数量或单价变了的商品，分别下载顾客单和店内留底，固定样例免费，完整版 9.90 元买断
+* :white_check_mark: [台词核对](https://zhuankuai.com/o/bread/u9lVIEmyy)：将标好角色的台本按角色导出 CSV，单稿免费，双稿版按角色和整句核对重复次数，列出待回听的候选句，9.90 元买断
+
 #### CyberTvod - [Github](https://github.com/CyberTvod)
 * :white_check_mark: [TVOD 全能播放器](https://cybertvod.github.io/TVOD/)：免费无广告的影视播放器，电影、电视剧、短剧和电视直播一个软件看完，支持 Windows、Android 手机与电视。电视版安装后即可看央视、卫视，最低支持 Android 5.0 的老电视，无需注册 - [更多介绍](https://github.com/CyberTvod/TVOD)
 
@@ -648,6 +667,7 @@
 #### EFANCY LLC - [GitHub](https://github.com/efancyllc)
 * :white_check_mark: [Photo Time Check](https://photo-time-check.reassuringpineapple64.chatgpt.site/google-takeout-json-zh)：Google 相册搬家检查工具，在浏览器本地配对照片与 JSON，标出同名冲突，对照 19 个城市的日期变化
 * :white_check_mark: [美国礼卡折扣计算器](https://bonus-card-calendar.reassuringpineapple64.chatgpt.site/gift-card-discount-zh)：买礼卡前算算实际几折，把没用完的余额、手续费和过期赠额算进去，还能看信用卡返现没到账时要多付多少
+* :white_check_mark: [供应商交期确认](https://invoice-row-check.reassuringpineapple64.chatgpt.site/)：外贸跟单工具，填两次回复的日期和含义，都是发货日或都是到货日时计算提前或推迟几天，一次说发货、一次说到货时生成中英文邮件让你问清楚，免费免注册 - [工具直达](https://invoice-row-check.reassuringpineapple64.chatgpt.site/po-date-check-zh)
 
 #### Morrowind-Free - [GitHub](https://github.com/Morrowind-Free)
 * :white_check_mark: [肺境 PulmoStudio](https://morrowind-free.github.io/PulmoStudio/)：Windows 肺部 CT 三维可视化工具，点选肺段候选区即可同步查看三个方向的 CT 切片，内置公开示例可免费体验，导入自备 DICOM 需付费授权，仅供个人研究，不用于诊断或手术规划 - [图解教程](https://github.com/Morrowind-Free/PulmoStudio/blob/main/lung-ct-guide.md)

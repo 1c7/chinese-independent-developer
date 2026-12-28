@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 28 号添加
 
+#### Qingdui
+* :white_check_mark: [潮汐邮船](https://wakeward-mail.workspace-080544.chatgpt.site/)：24 关的航线解谜游戏，收走信件后小船就不能再停在原处，得借浮标和水流规划返航路线
+
 #### Neivewang
 * :white_check_mark: [有空马聚一起](https://youkongma-redblack.neive.chatgpt.site/)：多人聚会游戏小程序，用 6 位号码加入同一局，手机同步出牌、猜数和揭晓结果。网页可先玩一局红黑牌猜人挑战，还有 18 道聚会破冰题
 
