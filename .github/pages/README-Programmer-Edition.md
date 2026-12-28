@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 29 号添加
 
+#### kyle641320 - [GitHub](https://github.com/kyle641320)
+* :white_check_mark: [TMF（True Memory Fragments）](https://github.com/kyle641320/true-memory-fragments)：开源的 AI 编程辅助工具，OpenClaw 插件能在写入前指出读过的依赖源码哪里变了，让助手先重读，再决定是否改稿。另提供本地 MCP 检索 - [中文演示](https://github.com/kyle641320/true-memory-fragments/blob/master/README.zh-CN.md)
+
 #### Quei
 * :white_check_mark: [QuoteMem](https://quotemem.github.io/QuoteMem/zh/)：本地记忆工具，让 Claude Code 和 Codex 共用记忆，每条都能查到原话，修改后保留旧版；需配置对话模型 API 密钥
 

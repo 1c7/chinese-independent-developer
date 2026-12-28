@@ -32,6 +32,12 @@
 
 ### 2026 年 12 月 29 号添加
 
+#### Muse AI Video Labs
+* :white_check_mark: [Muse AI Video](https://museaivideo.com/)：Meta Muse Video 发布指南，追踪模型更新、讲解原生音频提示词，并提供带已上线模型清单的 AI 视频草稿工具，免费公开上线
+
+#### CerealAxis - [GitHub](https://github.com/CerealAxis)
+* :white_check_mark: [Nola Translator](https://github.com/CerealAxis/Nola-Translator)：开源实时翻译软件，将电脑音频转为双语字幕，支持会议口译、游戏和屏幕翻译，可配置本地或云端模型，Windows x64 核心功能免费 - [功能演示](https://github.com/CerealAxis/Nola-Translator/blob/v1.3.2/README.zh-CN.md)
+
 #### Kabe 团队
 * :white_check_mark: [Kabe](https://apps.apple.com/cn/app/id6763714399)：骚扰电话总换尾号？输入开头几位，一条规则最多拦下 10 万个号码，还能过滤诈骗短信，这两项永久免费、无广告（iPhone） - [更多介绍](https://kabe-app.com/index-zh.html)
 
