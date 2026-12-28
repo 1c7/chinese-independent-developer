@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 28 号添加
 
+#### DannysLiu - [GitHub](https://github.com/DannysLiu)
+* :white_check_mark: [TinyGIF](https://tinygif.app)：免费免登录的浏览器本地 GIF 压缩与表情缩放工具，基于 WebAssembly 运行、文件不上传服务器，一键适配 Discord（256 KB）、Slack（128 KB）、Twitch、Kick 和 Steam 动态表情体积限制，并支持视频/WebP/APNG 转 GIF 与 GIF 转 MP4
+
 #### passmetheplay(深圳) - [GitHub](https://github.com/passmetheplay)
 * :white_check_mark: [小妙打字通网页版](https://typing.englishserver.cloud/)：小学生与零基础成人的免费拼音盲打练习站，292 关中文拼音与 26 键指法、ü/平翘舌易错专项、小学与中考英语单词打字默写及 60 秒测速，免注册无广告，数据存本地
 * :white_check_mark: [听写神器官网](https://tingxie.englishserver.cloud/)：同步 12 册小学语文与 8 册人教 PEP 英语词表的在线报听写工具，支持单字带组词防听混播报、自定义词表、本机错字本与无水印 A4 看拼音写词语田字格打印，网页端免费免登录
