@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 28 号添加
 
+#### Neivewang
+* :white_check_mark: [有空马聚一起](https://youkongma-redblack.neive.chatgpt.site/)：多人聚会游戏小程序，用 6 位号码加入同一局，手机同步出牌、猜数和揭晓结果。网页可先玩一局红黑牌猜人挑战，还有 18 道聚会破冰题
+
 #### Charbo - [GitHub](https://github.com/Charbo23)
 * :white_check_mark: [火花](https://spark.charbos.com/?utm_source=1c7)：装在火柴盒里的网页小游戏，一盒一世界，划一根火柴打开一盒；现有弹珠台、玩具滑雪、圣诞木头人三盒，手机电脑都能玩，免费免登录，更多游戏持续开发中
 

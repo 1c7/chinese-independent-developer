@@ -32,6 +32,12 @@
 
 ### 2026 年 12 月 28 号添加
 
+#### CyberTvod - [Github](https://github.com/CyberTvod)
+* :white_check_mark: [TVOD 全能播放器](https://cybertvod.github.io/TVOD/)：免费无广告的影视播放器，电影、电视剧、短剧和电视直播一个软件看完，支持 Windows、Android 手机与电视。电视版安装后即可看央视、卫视，最低支持 Android 5.0 的老电视，无需注册 - [更多介绍](https://github.com/CyberTvod/TVOD)
+
+#### 清单印社
+* :white_check_mark: [清单印社 · 补货计算器](https://paperquote-studio.subtlehinny65.chatgpt.site/)：粘贴库存和销量，按预算、箱规和起订量算补货件数，按供应商分单，6 款以内免费，免登录，本地计算 - [补货计算器直达](https://paperquote-studio.subtlehinny65.chatgpt.site/restock-zh)
+
 #### 开场有礼
 * :white_check_mark: [开场有礼·年会离线工具箱](https://kaichangyouli-live.lfio298971.chatgpt.site/)：年会抽奖网页，用 60 个虚构号码试抽，三位中一位缺席就只补一位，免费打印主持词和双联券样张，电脑离线版 39.90 元（图文含 AI 生成内容）
 

@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 28 号添加
 
+#### BulkMail - [Github](https://github.com/bulkmail-dev)
+* :white_check_mark: [BulkMail](https://bulkmail.dev/zh/)：邮件发送 API，用自己的域名发验证码、通知和订单邮件，自动 DKIM 签名，每封信能查投递结果，退信和投诉推送到 webhook，每月 150 封免费 - [文档](https://bulkmail.dev/docs)
+
 #### XKX - [GitHub](https://github.com/S1e1K)
 * :white_check_mark: [Countersign](https://github.com/S1e1K/countersign)：需求改到一半时只重派受影响的任务。与 Superpowers 并行调度技能用同一款 GPT-6.3 Astra 跑打包和修复两道模拟题，12 对都通过验收，每对都更快、含缓存的 Token 更少 - [打包数据](https://github.com/S1e1K/countersign/tree/main/benchmarks/packing) · [修复数据](https://github.com/S1e1K/countersign/tree/main/benchmarks/repairs)
 * :white_check_mark: [Catchword](https://github.com/S1e1K/catchword)：按出处和读者权限交接 AI 记忆，[120 轮权限切换测试](https://github.com/S1e1K/catchword/blob/main/tests/test_memory.py)中，获授权者每次都读到最新决定，另一人的定向查询全部被拒
