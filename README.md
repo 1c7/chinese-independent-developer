@@ -32,6 +32,12 @@
 
 ### 2026 年 12 月 28 号添加
 
+#### AI星码 - [Github](https://github.com/qq8099)
+* :white_check_mark: [KixPDF](https://pdf.kixtools.com)：在线 PDF 工具集，包含 132 个 PDF 工具、支持 18 种语言，覆盖 PDF 合并、拆分、压缩、旋转、加水印、提取页面、图片转 PDF、格式转换等常用操作，浏览器打开即可使用，无需安装软件
+
+#### 核两列
+* :white_check_mark: [核两列](https://he-liang-lie.zlpzlppzlpppzlppppzlpppp.chatgpt.site/)：团服核货与分袋工具，粘贴登记表和到货表，逐款查错码，整袋缺件就暂缓，可导出 Excel 和打印 A4 袋签，免费免登录，表格在本机处理，可另行付费定制
+
 #### Jiahui Liang - [GitHub](https://github.com/L-Chris)
 * :white_check_mark: [Torto 小龟阅读](https://tortotech.github.io/)：免费开源的跨平台电子书阅读器。专注模式让下一段移到同一位置，长段落可临时按句换行，读本地书无需注册 - [源码](https://github.com/TortoTech/torto)
 
@@ -79,6 +85,8 @@
 * :white_check_mark: [PactLock](https://sloan-yang.com/application/PactLock)：免费开源的应用锁。你在电脑上锁住游戏，朋友用手机就能同意或拒绝解锁。支持 Windows、macOS 和 Android，可以先试配对，不用真锁程序 - [开源仓库](https://github.com/Sloan-Yang/PactLock)
 
 #### Vanilla99 - [GitHub](https://github.com/Vanilla99)
+* :white_check_mark: [拼够](https://vanilla99.github.io/four-trays/)：拼豆和积木图纸生成器，按手头每种颜色的余量排出 48 × 48 图案，可打印四张分板，导出逐色用量和格子坐标
+* :white_check_mark: [住进图纸](https://vanilla99.github.io/cut/bed/)：小卧室家具试摆工具，填入床和书桌的尺寸，拖动椅子，对比桌子靠墙和靠窗时还能往后拉多远
 * :white_check_mark: [小事存根](https://vanilla99.github.io/little-receipt/)：插画小票生成器，给朋友、家人、搭档或自己写一句话，按下打印机的红按钮就能免费保存成图片
 * :white_check_mark: [上场](https://vanilla99.github.io/cut/awards/)：年会颁奖视频制作工具，导入 Excel 名单和照片，在电脑浏览器里生成横屏视频，姓名相同也能按照片文件名配对
 

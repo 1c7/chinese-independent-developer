@@ -18,6 +18,15 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 28 号添加
 
+#### xwdeshenghuo - [Github](https://github.com/xwdeshenghuo)
+* :white_check_mark: [数卡星球 Shuka Planet](https://shukaplanet.com)：AI 订阅第三方报价比价站，ChatGPT Plus/Claude/Gemini 等同规格报价按价格排序，免费价格 API 与 MCP 查询免登录可用；本站自营 Plus ¥128/月（2026-12-28 核价），自营条目有标识、不置顶 - [更多介绍](https://github.com/xwdeshenghuo/ai-subscription-price-compare)
+
+#### joinwell52 - [Github](https://github.com/joinwell52-AI)
+* :white_check_mark: [微信桥（Weixin Bridge）](https://github.com/joinwell52-AI/weixin-bridge)：开源 MCP 工具，电脑保持在线时，用个人微信继续已有的 Codex 桌面对话、查看任务进度、下载文件原件
+
+#### bearea - [GitHub](https://github.com/bearea)
+* :white_check_mark: [Glean](https://github.com/bearea/Glean)：自托管语音笔记，搜一句话就能回听原声，「每日回响」把后来的进展放回当天的待办旁 - [更多介绍](https://bearea.github.io/Glean/daily-echo-zh.html)
+
 #### 蓝天 BlueSky - [Github](https://github.com/359392475-blue-sky), [作品集](https://lowpower.me/)
 * :white_check_mark: [太长不看](https://lowpower.me/projects/too-long-to-read/)：Agent Skill（智能体技能），把长文章和文档整理成结论优先的一屏短消息，保留影响判断的条件、关键数字和风险，可用于 Codex、Claude - [源码](https://github.com/359392475-blue-sky/too-long-to-read)
 
