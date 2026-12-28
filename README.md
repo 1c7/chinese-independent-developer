@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 28 号添加
 
+#### DannysLiu - [GitHub](https://github.com/DannysLiu)
+* :white_check_mark: [TinyGIF](https://tinygif.app)：免费免登录的浏览器本地 GIF 压缩与表情缩放工具，基于 WebAssembly 运行、文件不上传服务器，一键适配 Discord（256 KB）、Slack（128 KB）、Twitch、Kick 和 Steam 动态表情体积限制，并支持视频/WebP/APNG 转 GIF 与 GIF 转 MP4
+
 #### SPACELUX - [Github](https://github.com/SPACELUX)
 * :white_check_mark: [手写猫](https://shouxiemao.com/)：文字转手写网站，传几页自己写的字，就能用本人笔迹写贺卡、错题本、教案和笔记，公式按手写的样子排，现在免费 - [更多介绍](https://shouxiemao.com/guanyu/)
 
