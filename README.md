@@ -35,6 +35,14 @@
 #### DannysLiu - [GitHub](https://github.com/DannysLiu)
 * :white_check_mark: [TinyGIF](https://tinygif.app)：免费免登录的浏览器本地 GIF 压缩与表情缩放工具，基于 WebAssembly 运行、文件不上传服务器，一键适配 Discord（256 KB）、Slack（128 KB）、Twitch、Kick 和 Steam 动态表情体积限制，并支持视频/WebP/APNG 转 GIF 与 GIF 转 MP4
 
+#### passmetheplay(深圳) - [GitHub](https://github.com/passmetheplay)
+* :white_check_mark: [小妙打字通网页版](https://typing.englishserver.cloud/)：小学生与零基础成人的免费拼音盲打练习站，292 关中文拼音与 26 键指法、ü/平翘舌易错专项、小学与中考英语单词打字默写及 60 秒测速，免注册无广告，数据存本地
+* :white_check_mark: [听写神器官网](https://tingxie.englishserver.cloud/)：同步 12 册小学语文与 8 册人教 PEP 英语词表的在线报听写工具，支持单字带组词防听混播报、自定义词表、本机错字本与无水印 A4 看拼音写词语田字格打印，网页端免费免登录
+* :white_check_mark: [儿童英语单词卡官网](https://wordcard.englishserver.cloud/)：3–8 岁英语启蒙在线闪卡，10 大生活主题 100 张 3D 毛绒词卡真人原声点读、30 词动态视频试播、听音选图与无水印 A4 3×3 裁剪闪卡打印，免注册无广告
+* :white_check_mark: [天天听英语官网](https://listen.englishserver.cloud/)：多端逐句英语精听与影子跟读指南及工具入口，支持模糊字幕盲听、单句循环、播客/外刊/本地音视频离线转字幕，采用透明买断制不自动续费
+* :white_check_mark: [小妙学习工具总站](https://xiaomiao.englishserver.cloud/)：免登录无水印的家庭学习小工具合集，含带拼音田字格/米字格字帖生成、小学 85 首必背古诗词挖空默写、舒尔特方格计时、86/98 五笔反查与汉字转声调拼音 - [开源字帖仓库](https://github.com/passmetheplay/pinyin-copybook)
+* :white_check_mark: [StarWord 星词](https://star.mateby.com/)：北斋风浮世绘插画雅思高频背词站，永久免费免登录开放 100 词（10 大星座）英美双音+例句朗读、词根助记、100 组易混词辨析表、无水印 A4 默写打印与本地 FSRS 间隔重复排程
+
 #### SPACELUX - [Github](https://github.com/SPACELUX)
 * :white_check_mark: [手写猫](https://shouxiemao.com/)：文字转手写网站，传几页自己写的字，就能用本人笔迹写贺卡、错题本、教案和笔记，公式按手写的样子排，现在免费 - [更多介绍](https://shouxiemao.com/guanyu/)
 
