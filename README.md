@@ -876,7 +876,7 @@
 * :white_check_mark: [PaneTool](https://panetool.com)：免费、MIT 开源的在线工具箱，收录 324 款图片、视频、音频、PDF、文本/数据和开发者工具，全部在浏览器本地处理，文件不会上传，无需注册，无水印。支持任意页面 `⌘V` 粘贴或拖放文件/文件夹即用，提供 5 套视觉主题和 AirPane 跨设备 P2P 互传，界面支持简体中文、英文和日文 - [源码](https://github.com/jyjyxt/pane-tool)
 
 #### Human Friendly AI - [网站](https://humanfriendlyai.com)
-* :white_check_mark: [Astra 聊天截图去马赛克](https://astra.fyi.md/)：聊天截图去马赛克工具，上传打了码的聊天截图，AI 根据字形长度和上下文推测被遮住的字，每处标出模型自己估的把握；是推测不是还原，猜不出也不代表打码安全。提交后可以关掉网页，好了发邮件；预览免费，看全文单次 $1.99
+* :white_check_mark: [Astra 聊天截图去马赛克](https://astra.fyi.md/)：聊天截图去马赛克工具，上传打了码的聊天截图，AI 根据字形、长度和上下文推测被遮住的字，每处标出模型自己估的把握；是推测不是还原，可能猜错，猜不出也不代表打码安全。每张 $9.99，先付款，没做出结果不收费；一般 20 到 45 分钟，好了发邮件
 
 #### Guang Ji - [GitHub](https://github.com/indielucas)
 * :white_check_mark: [MiniMax3](https://minimax3.ai/)：独立运营的 MiniMax H3 浏览器视频工作室，支持文生视频、首尾帧图生视频和 Omni-Reference 参考素材生视频，可选 768P 或 2K、4-15 秒时长与画幅比例，可开 32 kHz 立体声；只做单段渲染，不含多场景时间线剪辑；验证邮箱送 50 积分（5 秒 768P 需 50 积分），订阅 $15/月起或购买不过期积分包，渲染失败退还积分
