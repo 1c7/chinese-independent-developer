@@ -30,6 +30,14 @@
 
 ## 项目列表
 
+### 2026 年 12 月 29 号添加
+
+#### Kabe 团队
+* :white_check_mark: [Kabe](https://apps.apple.com/cn/app/id6763714399)：骚扰电话总换尾号？输入开头几位，一条规则最多拦下 10 万个号码，还能过滤诈骗短信，这两项永久免费、无广告（iPhone） - [更多介绍](https://kabe-app.com/index-zh.html)
+
+#### 贺洋 - [Github](https://github.com/a3152557994-ship-it)
+* :white_check_mark: [剪字 CutWord](https://wang-builds.github.io/cutword/sync.html#zh)：双语字幕校时工具，视频剪好后导入保留片段 CSV 和两轨原字幕，自动重排时间，跨剪口的半句话留给你核对，免费免登录 - [更多介绍](https://github.com/wang-builds/cutword)
+
 ### 2026 年 12 月 28 号添加
 
 #### will21133 - [GitHub](https://github.com/will21133)

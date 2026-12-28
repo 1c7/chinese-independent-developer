@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 29 号添加
 
+#### Quei
+* :white_check_mark: [QuoteMem](https://quotemem.github.io/QuoteMem/zh/)：本地记忆工具，让 Claude Code 和 Codex 共用记忆，每条都能查到原话，修改后保留旧版；需配置对话模型 API 密钥
+
 #### junejuneli - [Github](https://github.com/junejuneli)
 * :white_check_mark: [NewRouters](https://newrouters.com/zh)：面向开发者的图片、视频生成与 Gemini 协议语言模型 API，图片和视频通过 POST /v1/tasks 异步提交再按任务 ID 查询结果，免登录可查实时模型目录 /v1/models 与公开价目 /v1/public-model-pricing，按量计费 - [接入文档](https://newrouters.com/zh/docs)
 
