@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 28 号添加
 
+#### will21133 - [GitHub](https://github.com/will21133)
+* :white_check_mark: [Orbitdeck](https://github.com/will21133/orbitdeck)：把电脑画成星系的科幻终端，能回看最近 30 分钟是谁让电脑变卡，能看到 AI 编程助手正在做什么，Mac、Windows、Linux 都有安装包
+
 #### Qingdui
 * :white_check_mark: [清对表](https://qingdui-order-check.workspace-080544.chatgpt.site/)：帮网店卖家核对分笔回款，试算扣除退款和手续费后还差多少，可展开样例追查重复流水，免费下载无宏 Excel 样表
 
