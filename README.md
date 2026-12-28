@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 28 号添加
 
+#### Jiahui Liang - [GitHub](https://github.com/L-Chris)
+* :white_check_mark: [Torto 小龟阅读](https://tortotech.github.io/)：免费开源的跨平台电子书阅读器。专注模式让下一段移到同一位置，长段落可临时按句换行，读本地书无需注册 - [源码](https://github.com/TortoTech/torto)
+
 #### FrameQuill Studio
 * :white_check_mark: [CueDocket](https://payhip.com/b/1d7DJ)：离线双语字幕审校工具，按时码对照 SRT / WebVTT 原稿与返稿，提示疑似漏句、拆并句和数字变化，可导出带时码的客户报告；单人买断 5 美元，Codex 辅助开发 - [更多介绍与免费练习](https://payhip.com/FrameQuillStudio/blog/news/how-to-spot-missing-subtitles-when-two-srt-or-webvtt-files-have-the-same-cue-count)
 
