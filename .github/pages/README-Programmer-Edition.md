@@ -18,6 +18,15 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 28 号添加
 
+#### 蓝天 BlueSky - [Github](https://github.com/359392475-blue-sky), [作品集](https://lowpower.me/)
+* :white_check_mark: [太长不看](https://lowpower.me/projects/too-long-to-read/)：Agent Skill（智能体技能），把长文章和文档整理成结论优先的一屏短消息，保留影响判断的条件、关键数字和风险，可用于 Codex、Claude - [源码](https://github.com/359392475-blue-sky/too-long-to-read)
+
+#### tony-sha - [GitHub](https://github.com/tony-sha)
+* :white_check_mark: [Holm](https://tony-sha.github.io/holm/zh/)：给 Claude Code / Codex 用的 macOS & iOS 原生 SwiftUI 交互外壳（Rust 核心 + 本地 SQLite），Agent 干活时调一条 MCP 就能弹出可缩放原生面板，支持截图点击打点视觉验收、分层架构拓扑图、耗时瀑布流、带自定义想法的多方案拍板卡与代码 Diff，确认后结构化 JSON 直接回传终端，MIT 开源免登录零遥测 - [更多介绍](https://github.com/tony-sha/holm)
+
+#### DODO Code 团队
+* :clock8: [Bingo 个人版](https://dodocode.top/go/m-f2fb3766a6f8c79a)：基于 OpenMinis 自研的安卓和 iPhone 编程助手，接入 GPT-6.3 Astra 后，可用 @ 选文件改代码、补测试；配置 SSH 后可连回自己的开发电脑
+
 #### ll12136 - [GitHub](https://github.com/ll12136)
 * :white_check_mark: [QuotaSlate](https://quotaslate.neonhyssop256.chatgpt.site/?lang=zh&ref=directory)：Codex 用量核对工具，在浏览器本地对多份日志去重，找出用量最高的连续 5 分钟，免费导出不含对话、代码和路径的中英文核对单，可隐藏时间；另有多报告对比版，目前只接受询价（由 Codex 辅助开发） - [试用模拟日志](https://quotaslate.neonhyssop256.chatgpt.site/tool#zh)
 

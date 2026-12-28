@@ -32,6 +32,12 @@
 
 ### 2026 年 12 月 28 号添加
 
+#### FrameQuill Studio
+* :white_check_mark: [CueDocket](https://payhip.com/b/1d7DJ)：离线双语字幕审校工具，按时码对照 SRT / WebVTT 原稿与返稿，提示疑似漏句、拆并句和数字变化，可导出带时码的客户报告；单人买断 5 美元，Codex 辅助开发 - [更多介绍与免费练习](https://payhip.com/FrameQuillStudio/blog/news/how-to-spot-missing-subtitles-when-two-srt-or-webvtt-files-have-the-same-cue-count)
+
+#### jansonliut - [Github](https://github.com/jansonliut)
+* :white_check_mark: [齐片商品拍摄核对](https://qipian-studio.janson124.chatgpt.site/check)：商品图核对工具，按货号和拍摄角度检查文件名，即使总张数对得上，也能找出正面重复、背面漏拍的款，免费导出补拍清单，照片不用上传 - [更多介绍](https://github.com/jansonliut/sku-photo-check#four-files-one-missing-view)
+
 #### DannysLiu - [GitHub](https://github.com/DannysLiu)
 * :white_check_mark: [TinyGIF](https://tinygif.app)：免费免登录的浏览器本地 GIF 压缩与表情缩放工具，基于 WebAssembly 运行、文件不上传服务器，一键适配 Discord（256 KB）、Slack（128 KB）、Twitch、Kick 和 Steam 动态表情体积限制，并支持视频/WebP/APNG 转 GIF 与 GIF 转 MP4
 
@@ -1753,7 +1759,6 @@
 * :white_check_mark: [兔子桃桃](https://apps.apple.com/cn/app/id6826778348)：Apple Watch 录音 App，抬腕录音后在配对的 iPhone 上回听、分享，免费、无订阅；另有免费 Mac 配套预览版，通过 iCloud 接收录音并在本机离线转写，再交给常用 AI 回顾一天（Mac 版需 Apple 芯片、macOS 14+） - [帮助与 Mac 版下载](https://lowpower.me/watch-recorder/)
 * :white_check_mark: [打字记录](https://lowpower.me/projects/input-journal/)：Mac 本地输入日记，开启记录后把你在各应用里写下的话按天留在本机，只记得几个词也能跨日期找回原句，可按应用回看、挑选片段导出 Markdown（macOS 14+，Apple 芯片与 Intel 通用）
 * :white_check_mark: [蓝天工具箱](https://lowpower.me/tools/)：Mac 工具与服务页，集中介绍小米许愿棒、浩宇和内测中的印记，并附上松鼠截图 F6、气球待办
-* :white_check_mark: [太长不看](https://lowpower.me/projects/too-long-to-read/)：Agent Skill（智能体技能），把长文章和文档整理成结论优先的一屏短消息，保留影响判断的条件、关键数字和风险，可用于 Codex、Claude - [源码](https://github.com/359392475-blue-sky/too-long-to-read)
 * :white_check_mark: [LLM Wiki](https://llm.lowpower.me/)：LLM 知识库公开只读演示，支持知识搜索、每条事实的来源追溯和三维关系图，演示数据均为虚构 - [源码](https://github.com/359392475-blue-sky/llm-wiki-public)
 
 #### Monica Hall - [Github](https://github.com/monica-1988)
