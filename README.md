@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 29 号添加
 
+#### Titanicccc - [GitHub](https://github.com/Titanicccc)
+* :white_check_mark: [Face Harmony Lab](https://faceharmonylab.com/)：纯浏览器本地运行的 478 特征点面部比例与对称度分析工具（WebAssembly 驱动，偏航/俯仰/滚转 3D 姿态与镜头畸变校准），输出黄金比例、三庭五眼、对称性与可选 PSL 1-8 几何参考分，全站零真人照片上传（基础检测永久免费不限量、免登录）
+
 #### Muse AI Video Labs
 * :white_check_mark: [Muse AI Video](https://museaivideo.com/)：Meta Muse Video 发布指南，追踪模型更新、讲解原生音频提示词，并提供带已上线模型清单的 AI 视频草稿工具，免费公开上线
 
