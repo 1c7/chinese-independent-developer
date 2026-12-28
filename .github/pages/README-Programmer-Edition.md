@@ -18,6 +18,8 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 28 号添加
 
+#### CHILUN LAB - [GitHub](https://github.com/chilunlab)
+* :white_check_mark: [Chilun UI（齿轮组件库）](https://ui.chilunlab.com)：11,997 项浏览器实时交互的 React/Tailwind 前端资产与 AI 复刻提示词工作台（170 款 React+Motion 动效、842 款 Shadow DOM 纯 CSS 微动效、134 套品牌 DESIGN.md 规范、配色/图标/字体/底纹），配套零依赖 `npx chilun-ui` CLI 与 `chilun-ui-mcp` MCP 服务接入 Cursor/Claude/WorkBuddy；核心 120 款动效与全站基础资产永久 MIT 免费，50 款 Pro 扩展微件支持月付 ¥18/$5 或永久 ¥99/$29 - [源码](https://github.com/chilunlab/chilun-ui)
 #### TranscriptFeed - [GitHub](https://github.com/transcriptfeed)
 * :white_check_mark: [TranscriptFeed](https://transcriptfeed.com)：YouTube 字幕与视频数据 API，支持 REST 与 9 个只读工具的 Streamable HTTP MCP，返回 JSON、Markdown、SRT、纯文本与章节感知 RAG 分块；提供 90 天 100 积分免卡试用，正式包为永不过期按量积分（`$10/5K` 至 `$450/500K`，实时 `$0.90–$2.00/1K`、缓存 `0.5` 积分、确认错误与直连 RSS 为 `0` 积分） - [接口文档](https://transcriptfeed.com/docs)
 
