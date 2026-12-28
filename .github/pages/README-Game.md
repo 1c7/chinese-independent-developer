@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 28 号添加
 
+#### pingcheng - [Github](https://github.com/pingcheng)
+* :white_check_mark: [Wickhollow](https://wickhollow.pingchengtech.com/)：免费 3D 网页肉鸽割草游戏，点开就能玩；同时点亮四座火盆灼烧全场敌人，带上会打拳的兔子，看你能撑几夜，支持中英文
+
 #### xianliflc - [GitHub](https://github.com/xianliflc)
 * :white_check_mark: [移植游戏](https://xianliflc.github.io/java_port_games/)：老 Java 手机游戏的非官方移植版，浏览器里直接玩，免费免注册，含原版素材 - [更多介绍](https://github.com/xianliflc/java_port_games)
 

@@ -32,6 +32,22 @@
 
 ### 2026 年 12 月 28 号添加
 
+#### SPACELUX - [Github](https://github.com/SPACELUX)
+* :white_check_mark: [手写猫](https://shouxiemao.com/)：文字转手写网站，传几页自己写的字，就能用本人笔迹写贺卡、错题本、教案和笔记，公式按手写的样子排，现在免费 - [更多介绍](https://shouxiemao.com/guanyu/)
+
+#### yuqianz750-oss - [GitHub](https://github.com/yuqianz750-oss)
+* :white_check_mark: [回款找单](https://which-invoices.enzoz0911.chatgpt.site/zh)：回款匹配工具，客户合并付款没写单号时，粘贴 Excel 里的待收金额，查找合计相符的单据组合，退款和已知手续费也能一起算，网页免费
+
+#### 行间校验室 - [GitHub](https://github.com/qcllskz)
+* :white_check_mark: [找差单](https://www.xiaostarfire.cn/creators/linecheck-lab/products/order-diff/)：对照订单与收款流水，同一编号下 5＋15 元和 10＋10 元的笔数、合计都相同，也能标出拆分差；支持粘贴 Excel 单元格、导入 CSV 和导出明细，中文离线网页应用，一次购买 19.90 元
+
+#### 小店手记 - [Github](https://github.com/woshigodness)
+* :white_check_mark: [小店手记](https://xiaodian-shouji-stock.spectacularpage4096.chatgpt.site/)：给小店主的网页工具，收摊按可用余货估算次日备货，对比两档满减的保本单量，从 Excel 粘贴商品和价格就能排出每页 18 张的 A4 价签，免费免登录 - [更多介绍](https://xiaodian-shouji-stock.spectacularpage4096.chatgpt.site/kit)
+
+#### Open Books - [Github](https://github.com/kaixiangliuran)
+* :white_check_mark: [见微 Tracewise](https://tracewise.sanzhigou.cn/)：网页变化监测与库存补货提醒，跟踪公开网页和商品库存，发现变化后通过邮件通知，并保留变化记录；还支持 AI 摘要和邮件通知
+* :white_check_mark: [毛选研读](https://mx.sanzhigou.cn/#/)：在线阅读《毛泽东选集》，提供原文阅读、每日语录、主题导读和个人笔记，帮助读者循序研读经典
+
 #### Titanicccc - [GitHub](https://github.com/Titanicccc)
 * :white_check_mark: [Luvslip](https://luvslip.com)：免费免登录的 2027 情人节互动热敏小票生成器，10 秒从 5 种恋爱状态与 32 条自嘲吐槽里随机打印小票，分享一条链接即可让好友匿名盖章补刀（24 条预设或自写短句），一键导出无水印 9:16 竖图 PNG 发社交动态
 
@@ -2411,8 +2427,6 @@
 
 #### Open Books - [Github](https://github.com/kaixiangliuran)
 * :white_check_mark: [刊讯](https://books.sanzhigou.cn/)：技术期刊目录与更新订阅网站，聚合 RSS/Atom 更新，支持按日、周、月浏览新刊；登录后可关注期刊，在收件箱、日历和邮件摘要中跟踪更新
-* :white_check_mark: [见微 Tracewise](https://tracewise.sanzhigou.cn/)：网页变化监测与库存补货提醒，跟踪公开网页和商品库存，发现变化后通过邮件通知，并保留变化记录；还支持 AI 摘要和邮件通知
-* :white_check_mark: [毛选研读](https://mx.sanzhigou.cn/#/)：在线阅读《毛泽东选集》，提供原文阅读、每日语录、主题导读和个人笔记，帮助读者循序研读经典
 
 #### jasonxu610 - [GitHub](https://github.com/jasonxu610)
 * :white_check_mark: [AntShot](https://antshot.com/zh/)：Chrome / Edge 整页截图扩展，一键截整页，网页里自己滚动的表格、列表、看板也能整块截下来，截图只在本机处理不上传，免账号，免费版无水印 - [更多介绍](https://microsoftedge.microsoft.com/addons/detail/ijhjpbbanmcggdokkdkfjadgkngfligj)
