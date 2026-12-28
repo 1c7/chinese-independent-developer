@@ -13,6 +13,9 @@
 #### 小蚁搬搬队
 * :white_check_mark: [小蚁搬搬队](https://www.bilibili.com/video/BV1kX27zXEcN/)：微信益智小游戏，在五个槽位里安排蚂蚁搬走同色像素方块，闯过海岛十二关可寄出灯塔明信片。链接为玩法演示，在微信搜「小蚁搬搬队」即可游玩，含可选激励视频广告
 
+#### Levin - [GitHub](https://github.com/levindong2026)
+* :white_check_mark: [Rue Express](https://levindong2026.github.io/parle-french-pronunciation-data/rue-express/)：法语问路网页游戏，按法语提示送快递，先在路口选方向，再判断门在街道哪一侧。共 24 条路线，可查看英文提示，免费免注册 - [听法语指路示例](https://getparle.app/french-phrases/tournez-a-droite-puis-c-est-a-gauche/)
+
 ### 2026 年 12 月 27 号添加
 
 #### WalkeYu
