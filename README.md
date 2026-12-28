@@ -45,7 +45,7 @@
 * :white_check_mark: [短信接码号码（SMS Verification Number）](https://sms-verification-number.com/)：注册账号时自动在表单中填入临时手机号和短信验证码，号码需付费 - [Chrome Web Store](https://chromewebstore.google.com/detail/hideihfncekabkmpilfonfanhjbdjmhh)
 
 #### Yiyi Xu - [GitHub](https://github.com/jazzending)
-* :white_check_mark: [后会有信](https://onemoreletter.web.app/)：免费的中文互动书信网页，可以给久未联系的人写一封信，也可以用一句俏皮话表达不好开口的心意，带有昼夜两种视觉主题
+* :white_check_mark: [后会有信](https://onemoreletter.web.app/)：中文互动书信网页，可以免费给久未联系的人写一封信，也可以用一句俏皮话表达不好开口的心意，带有昼夜两种视觉主题
 
 #### yibing1996
 * :white_check_mark: [商家报价复核助手](https://zhuankuai.com/o/bread/u4iOQWlHN)：粘贴两张指定格式的报价表，查出小计没变但数量或单价变了的商品，分别下载顾客单和店内留底，固定样例免费，完整版 9.90 元买断
