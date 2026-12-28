@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 28 号添加
 
+#### StructLab - [GitHub](https://github.com/wc360020144)
+* :white_check_mark: [StructKit 本地效率工具箱](https://tools.structlab.cn/)：13 款免费在线工具（PDF 合并拆分/加水印、图片压缩、截图美化、长图九宫格、Excel 清洗脱敏、视频抽帧、3D 模型预览与格式互转），文件只在浏览器本地处理、零上传，不用注册打开即用
+
 #### Zevin - [GitHub](https://github.com/ZEVIN17)
 * :white_check_mark: [DoodleShift](https://zevin17.github.io/DoodleShift/zh.html)：网页涂鸦创作工具，随手画一个角色就能让它陪你专注、从自写菜单钓午饭、录制五秒换角动画，也可导出 Codex 宠物包；免费免登录，支持离线，MIT 开源 - [开源仓库](https://github.com/ZEVIN17/DoodleShift)
 
