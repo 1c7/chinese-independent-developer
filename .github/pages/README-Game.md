@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 28 号添加
 
+#### Charbo - [GitHub](https://github.com/Charbo23)
+* :white_check_mark: [火花](https://spark.charbos.com/?utm_source=1c7)：装在火柴盒里的网页小游戏，一盒一世界，划一根火柴打开一盒；现有弹珠台、玩具滑雪、圣诞木头人三盒，手机电脑都能玩，免费免登录，更多游戏持续开发中
+
 #### Levin - [GitHub](https://github.com/levindong2026)
 * :white_check_mark: [Rue Express](https://levindong2026.github.io/parle-french-pronunciation-data/rue-express/)：法语问路网页游戏，按法语提示送快递，先在路口选方向，再判断门在街道哪一侧。共 24 条路线，可查看英文提示，免费免注册 - [听法语指路示例](https://getparle.app/french-phrases/tournez-a-droite-puis-c-est-a-gauche/)
 

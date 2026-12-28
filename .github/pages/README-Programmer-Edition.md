@@ -18,6 +18,15 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 28 号添加
 
+#### kevinflynn0503 - [Github](https://github.com/kevinflynn0503)
+* :white_check_mark: [Align](https://align-site.pages.dev/)：Apple 芯片 Mac 上的编程助手工作台，用独立的 Git 工作树并行运行本机 Claude Code 和 Codex，合并前逐项查看改动 - [更多介绍](https://github.com/kevinflynn0503/align)
+
+#### jason-namehard - [GitHub](https://github.com/jason-namehard)
+* :white_check_mark: [TaskBaton](https://github.com/jason-namehard/TaskBaton)：让一个编程助手写代码，另一个在独立会话里审查，重试时分清每条回复属于哪一轮 - [五组回执实验](https://juejin.cn/post/7723987073485766656)
+
+#### 51909058-cpu - [Github](https://github.com/51909058-cpu)
+* :white_check_mark: [栖光工作室](https://github.com/51909058-cpu/ai-state-dock)：Windows 桌宠，把 Codex、Claude Code 等最多四个编程助手放进同一间小屋，谁在写代码、谁在等你确认一眼就能看到，也能投到 ESP32-P4 触屏 - [免安装试玩](https://51909058-cpu.github.io/ai-state-dock/?lang=zh#waiting)
+
 #### xwdeshenghuo - [Github](https://github.com/xwdeshenghuo)
 * :white_check_mark: [数卡星球 Shuka Planet](https://shukaplanet.com)：AI 订阅第三方报价比价站，ChatGPT Plus/Claude/Gemini 等同规格报价按价格排序，免费价格 API 与 MCP 查询免登录可用；本站自营 Plus ¥128/月（2026-12-28 核价），自营条目有标识、不置顶 - [更多介绍](https://github.com/xwdeshenghuo/ai-subscription-price-compare)
 

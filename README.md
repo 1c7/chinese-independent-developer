@@ -32,6 +32,22 @@
 
 ### 2026 年 12 月 28 号添加
 
+#### Zevin - [GitHub](https://github.com/ZEVIN17)
+* :white_check_mark: [DoodleShift](https://zevin17.github.io/DoodleShift/zh.html)：网页涂鸦创作工具，随手画一个角色就能让它陪你专注、从自写菜单钓午饭、录制五秒换角动画，也可导出 Codex 宠物包；免费免登录，支持离线，MIT 开源 - [开源仓库](https://github.com/ZEVIN17/DoodleShift)
+
+#### 七格纸
+* :white_check_mark: [齐图](https://github.com/arphyiii-hub/qitu-sku)：电商商品图核对工具，按货号找缺图、重名和尺寸异常，预览改名并导出 CSV，离线网页应用，图片在本机处理 - [在线试用](https://qitu-sku.arphyiii.workers.dev/)
+
+#### A-harshwinter - [Github](https://github.com/A-harshwinter)
+* :white_check_mark: [名单体检](https://mingdan-cleanlist.harshwinter.chatgpt.site/)：免费网页，粘贴 Excel 或 WPS 的一列编号，定位空白和重复项的原行号，按原顺序复制去重结果，最多 2 万行 - [试用 10 行样例](https://mingdan-cleanlist.harshwinter.chatgpt.site/#demo)
+* :white_check_mark: [两份名称清单核对](https://mbd.pub/o/bread/YZaZm5hrbA==)：比较两份写法不同的客户名单，提示相近名称和编号，逐行复核后导出 CSV，离线版 4.90 元
+* :white_check_mark: [按部门或客户拆表](https://mbd.pub/o/bread/YZaZm5hraw==)：粘贴带表头的数据，按指定列或固定行数拆成多个 XLSX 文件，按文本保留编号前导零，离线版 4.90 元
+* :white_check_mark: [批量生成 Word 文档](https://mbd.pub/o/bread/YZaZm5hsaQ==)：把名单里的时间、地点和称呼填入文字模板，每行生成一份可编辑 DOCX，离线版 4.90 元
+* :white_check_mark: [按清单批量改名](https://mbd.pub/o/bread/YZaZm5hrag==)：用新旧文件名对照表批量改名，打包下载副本和对照清单，原件保留，离线版 4.90 元
+
+#### Shuxing Yang - [Github](https://github.com/Eidolve)
+* :white_check_mark: [Tensor Geometry](https://eidolve.github.io/Tensor-Geometry/)：交互式数学导读，在 63 篇论文之间追踪定理的使用，点开每一步可跳到原文对应行，英文，免费免注册 - [更多介绍](https://github.com/Eidolve/Tensor-Geometry)
+
 #### AI星码 - [Github](https://github.com/qq8099)
 * :white_check_mark: [KixPDF](https://pdf.kixtools.com)：在线 PDF 工具集，包含 132 个 PDF 工具、支持 18 种语言，覆盖 PDF 合并、拆分、压缩、旋转、加水印、提取页面、图片转 PDF、格式转换等常用操作，浏览器打开即可使用，无需安装软件
 
