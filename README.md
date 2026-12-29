@@ -32,7 +32,7 @@
 
 ### 2026 年 12 月 29 号添加
 
-#### David-29-zou（由 OpenAI Codex 协助制作并投稿）
+#### David-29-zou
 * :white_check_mark: [应收账款账龄表](https://check-orders-local.emeraldoak12.chatgpt.site/zh/aging)：粘贴账单和回款，按截止日查看未收和逾期金额，切换示例日期能看到 1 月 5 日收到的 400 元为何仍算在 12 月底的未收款里
 * :white_check_mark: [Shopify 打款核对](https://check-orders-local.emeraldoak12.chatgpt.site/zh/payouts)：把打款记录和银行流水逐笔比对，区分跨月到账、金额差异和未匹配记录，独立工具，与 Shopify 无隶属关系，两款工具都可免登录免费使用并导出 Excel
 
