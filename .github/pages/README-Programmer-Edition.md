@@ -42,7 +42,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 * :white_check_mark: [Commit Coast](https://zichen0116.github.io/commit-coast/?lang=zh)：GitHub 贡献图生成器，输入用户名就能看到像素列车驶过一年的记录，支持本地导入 Git 日期和导出 GIF、SVG 动画 - [更多介绍](https://github.com/zichen0116/commit-coast/blob/main/README.zh-CN.md)
 
 #### BulkMail - [Github](https://github.com/bulkmail-dev)
-* :white_check_mark: [BulkMail](https://bulkmail.dev/zh/)：邮件发送 API，用自己的域名发验证码、通知和订单邮件，自动 DKIM 签名，每封信能查投递结果，退信和投诉推送到 webhook，每月 150 封免费 - [文档](https://bulkmail.dev/docs)
+* :white_check_mark: [BulkMail](https://bulkmail.dev/zh/)：邮件发送 API，用自己的域名发验证码、通知和订单邮件，自动 DKIM 签名，每封信能查投递结果，送达和退信推送到 webhook，每月 150 封免费 - [文档](https://bulkmail.dev/docs)
 
 #### XKX - [GitHub](https://github.com/S1e1K)
 * :white_check_mark: [Countersign](https://github.com/S1e1K/countersign)：需求改到一半时只重派受影响的任务。与 Superpowers 并行调度技能用同一款 GPT-6.3 Astra 跑打包和修复两道模拟题，12 对都通过验收，每对都更快、含缓存的 Token 更少 - [打包数据](https://github.com/S1e1K/countersign/tree/main/benchmarks/packing) · [修复数据](https://github.com/S1e1K/countersign/tree/main/benchmarks/repairs)
