@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 29 号添加
 
+#### 小场工具铺 - [Github](https://github.com/erizonpostia-del)
+* :white_check_mark: [今晚双打·单场版](https://tonight-doubles.poisedrabbit256.chatgpt.site)：双打轮换排场表。6 位球友共用一片场，打 6 轮，每人上场 4 次。输入 4 至 8 个代号就能排好搭档、对手和轮空，赛程可复制或打印。单场版免费，多场地版 12.90 元买断
+
 #### 星夥缘(南京) - [Github](https://github.com/xinhuoyuan)
 * :white_check_mark: [AI落地前线](https://www.gaoqiangq.cn)：南京独立开发者的作品站，236 个在线产品逐个点开可验，持续记录 AI 工具、Skills/MCP/Agent 与 FDE 落地实操，也承接建站、App/小程序与 SEO/GEO 服务
 
