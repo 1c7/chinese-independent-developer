@@ -32,8 +32,17 @@
 
 ### 2026 年 12 月 29 号添加
 
-#### AI CLUB - [GitHub](https://github.com/aiclub-center)
-* :white_check_mark: [AI CLUB 比价网](https://aiclub.center)：免费免登录的 AI 订阅与大模型 API 比价工具箱：每日追踪 163 国 App Store 官方低价、3,400+ API 中转站费率，附 100% 浏览器纯本地 API 测速、ChatGPT Session 解析与免鉴权公开 MCP 接口 - [开源仓库](https://github.com/aiclub-center/ai-subscription-prices)
+#### chendaleiQ - [GitHub](https://github.com/chendaleiQ)
+* :white_check_mark: [爆护指数](https://baohu.opentunnel.asia/)：钓鱼天气查询工具，可按鲫鱼、鲤鱼等 10 种淡水鱼比较未来 7 天的出钓时段，也能记录渔获和空军 - [更多介绍](https://baohu.opentunnel.asia/guide/crucian-carp)
+
+#### TuShenmei-xiannv - [GitHub](https://github.com/TuShenmei-xiannv)
+* :white_check_mark: [My Karmic Tail](https://mykarmictail.com/)：输入生日，在浏览器里逐步算出命运矩阵的三个数字，查看对应的塔罗牌和关系沟通练习。已知号码可直接查 26 种组合，英文网页，基础功能免费免注册
+
+#### asui(泉州)
+* :white_check_mark: [放松减压集](https://www.zr123.cn/fangsong.html)：只让人“停几分钟”的微信小程序，把深呼吸、白噪音混音、颈部舒展、眼球训练、烟花秀和「烧句话」六个功能装进几页里，不用注册、打开即用，图的就是给自己留几分钟喘口气
+
+#### Yang Pan - [GitHub](https://github.com/doublewater777)
+* :white_check_mark: [TurnImageInto](https://turnimageinto.com/)：8 个纯浏览器 HTML5 Canvas 本地运行的免费图片转换工具（透明 PNG 去白底、像素画、临摹网格、ASCII 字符画、剪影、DMC 十字绣图纸、PNG 改色），免登录、无水印、图片不上传服务器 - [更多介绍](https://dev.to/yang_pan/building-8-privacy-first-image-converters-in-pure-html5-canvas-zero-server-uploads-1fba)
 
 #### Clover - [GitHub](https://github.com/CloverMoonDream)
 * :clock8: [Campanula](https://dl.campanula.cloud)：记得住用户的个人 Agent。睡前在手机上聊的思路，第二天打开电脑不用讲第二遍；它记得你学到哪了、卡在哪了，学数学时能直接把函数图画出来。2027 年 1 月开放注册
@@ -404,6 +413,7 @@
 ### 2026 年 12 月 26 号添加
 
 #### LedgerLensLab - [GitHub](https://github.com/sen2450yang)
+* :white_check_mark: [换家寄 · 月结试算](https://sen2450yang.github.io/parcel-break-even/)：填两家的单价、月保底和固定费，一次找出 1 至 50,000 票之间所有持平和反转区间，免费免登录，可离线使用
 * :white_check_mark: [MatchSheet](https://sen2450yang.github.io/matchsheet-local/)：在浏览器里按编号核对两份 CSV，点开差异就能查回原表行号。自带两边合计都是 388.50 元却有 4 个编号对不上的样例。免注册、免费，可下载单文件离线用，另有付费批量版。用 OpenAI Codex 开发并投稿 - [更多介绍](https://github.com/sen2450yang/matchsheet-local)
 
 #### ringer520 - [GitHub](https://github.com/ringer520)
