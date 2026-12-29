@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 29 号添加
 
+#### chenchiwei - [Github](https://github.com/chenchiwei)
+* :white_check_mark: [Transpilot](https://transpilot.io/zh-cn)：会议双向语音翻译软件，你听到对方说你的语言，对方听到你说他的语言，只需你一方安装，不用机器人入会，适用 Zoom、Teams、腾讯会议、飞书等，支持 Mac 和 Windows，可免费试用，付费版按月订阅
+
 #### kithub - [Github](https://github.com/richardor)
 * :white_check_mark: [FreeKitHub](https://freekithub.com/zh/)：浏览器本地文件工具，支持把图片压到目标 KB 以内、无损或按目标大小压缩/合并/拆分 PDF、HEIC 转 JPG，免费无需注册，文件不上传服务器
 
