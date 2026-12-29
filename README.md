@@ -394,6 +394,7 @@
 
 #### zzr211 - [GitHub](https://github.com/zzr211)
 * :white_check_mark: [Hanstella: HSK Vocabulary (星汉词图)](https://words.iluming.tech/)：免费免注册的 HSK 3.0（1–9 级 11,000 词）中文词汇学习与文本难度分析工具，含 22,000 条 9 语种分级例句、33,000 条普通话发音与 FSRS 多维间隔重复记忆，支持离线学习与匿名同步码 - [中文文本 HSK 难度检测器](https://words.iluming.tech/tools/hsk-text-level-checker/)
+* :white_check_mark: [Luming HSK Mock (鹿鸣 HSK 模考)](https://mock.iluming.tech/)：对齐 2026 年 12 月新版 HSK 3.0（1–9 级）的独立在线全真模考与诊断平台，免费免注册可做全套诊断卷与 3 分钟 AI 水平体检，提供 13 语解析、AI 口语/写作批改，配套免费工具：[HSK 3.0 分数计算器](https://mock.iluming.tech/hsk-score-calculator/)、[2027 考期日历](https://mock.iluming.tech/hsk-test-dates-2027/)
 
 #### Yen-Chieh Chen - [GitHub](https://github.com/yenchieh)
 * :white_check_mark: [漫译 Manyi](https://manyi.ai)：日文漫画翻译工具，上传图片就能翻成简体或繁体中文，自动去字、嵌字，翻得不顺的地方可以直接在网页上改。试一页免注册，注册后每周免费 20 页，专业版每月 US$8
