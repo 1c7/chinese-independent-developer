@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 29 号添加
 
+#### yixiao - [Github](https://github.com/yixiao-lab)
+* :white_check_mark: [Remove Bg](https://remove-bg.cc/?utm_source=github&utm_medium=referral&utm_campaign=cutout_examples&utm_content=1c7-chinese-independent-developer)：在线抠图工具，把商品照导出为透明 PNG 或换成纯白底。免费导出最长边 500 像素，原图尺寸导出按张扣积分。
+
 #### AFeiii - [Github](https://github.com/bigzhihui)
 * :white_check_mark: [十三月 PDF](https://pdf.afeiii.com/zh/)：基于 BentoPDF 做的中文工具，可以在浏览器里从几份附件中挑出需要的页，按顺序合成一份 PDF - [更多介绍](https://afeiii.com/guides/merge-compress-pdf/)
 
