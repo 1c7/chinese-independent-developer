@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 29 号添加
 
+#### kithub - [Github](https://github.com/richardor)
+* :white_check_mark: [FreeKitHub](https://freekithub.com/zh/)：浏览器本地文件工具，支持把图片压到目标 KB 以内、无损或按目标大小压缩/合并/拆分 PDF、HEIC 转 JPG，免费无需注册，文件不上传服务器
+
 #### Alysia311
 * :white_check_mark: [纸桥试印台](https://zhuankuai.com/s/wei-xin-yong-hu-blpw/site-e26478d3)：长截图分页打印工具，免费把一张图分成最多 12 页 A4，打印前对照上一页末尾和下一页开头，可切换三种留白，另有付费电脑离线版可将多张长图各存成一份 PDF
 
