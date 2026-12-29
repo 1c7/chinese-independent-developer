@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 29 号添加
 
+#### 星夥缘(南京) - [Github](https://github.com/xinhuoyuan)
+* :white_check_mark: [AI落地前线](https://www.gaoqiangq.cn)：南京独立开发者的作品站，236 个在线产品逐个点开可验，持续记录 AI 工具、Skills/MCP/Agent 与 FDE 落地实操，也承接建站、App/小程序与 SEO/GEO 服务
+
 #### star - [GitHub](https://github.com/ihxperfect)
 * :white_check_mark: [轻压（QingYa）](https://qingya.cy91.win/)：Apple Watch 身体电量与隔夜恢复监控 App，本地回溯 60 天 Apple 健康记录建立个人参考线，可区分运动余热与午间小憩，内置 2 分钟呼吸引导，免注册、纯本地计算，基础功能永久免费，Pro 一次买断无订阅 - [App Store](https://apps.apple.com/cn/app/id6849596908)
 
