@@ -2093,7 +2093,7 @@
 * :white_check_mark: [批量 Word 通知单](https://xmbu.net/shop/resource/2127521255148544001)：给需要反复发通知或确认单的行政和运营用。把名单导成 UTF-8 CSV，选一份 DOCX 模板，每行生成一份可编辑 Word，并用生成清单把文件名对应回原始记录
 
 #### wqe1212(杭州) - [Github](https://github.com/wqe1212)
-* :white_check_mark: [造物 ZaoWu](https://github.com/wqe1212/zaowu)：开源本地桌面端 AI 视频与内容工作台（Windows x64 · Apache-2.0 · BYOK/Ollama），默认极简对话开工并可展开为明文 .sop.json 节点画布（支持人工审校驳回）、3D 机位预演与本机 FFmpeg 直出 1080P；当前 v0.0.04 早期公测捉虫中，诚邀体验与提 Issue 挑刺 - [早鸟测试与问题反馈区](https://github.com/wqe1212/zaowu/discussions/1)
+* :x: [造物 ZaoWu](https://github.com/wqe1212/zaowu)：开源本地桌面端 AI 视频与内容工作台（Windows x64 · Apache-2.0 · BYOK/Ollama），默认极简对话开工并可展开为明文 .sop.json 节点画布（支持人工审校驳回）、3D 机位预演与本机 FFmpeg 直出 1080P；当前 v0.0.04 早期公测捉虫中，诚邀体验与提 Issue 挑刺 - [早鸟测试与问题反馈区](https://github.com/wqe1212/zaowu/discussions/1)
 
 #### MakermingOne - [GitHub](https://github.com/MakermingOne)
 * :white_check_mark: [Santa Drawer](https://santadrawer.com/)：Secret Santa 礼物交换抽签工具，支持 2–100 人、单向或双向排除规则，并为每位参与者生成单独的分配链接；组织者可跟踪邀请发送状态、保存抽签备份。免费，无需账号或收集参与者邮箱

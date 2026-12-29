@@ -279,7 +279,7 @@
 * :white_check_mark: [Spike Evolved Codes](https://spikeevolvedcodes.com/)：Volleyball Spike Evolved 的 Roblox 兑换码整理页，对照创作者页面核对代码拼写，按日期对比奖励记录与代码变更并标注来源
 * :white_check_mark: [Play Loop Fence](https://playloopfence.com/)：浏览器里的闭环连线谜题，在 5×5、7×7、10×10 棋盘上把深色线索连成一个闭环，可发链接让朋友挑战同一道题，免费
 * :white_check_mark: [Heavenly Virtues Test](https://heavenlyvirtuesquiz.com/)：英文七美德测验，七个日常情境各选一个回答，约两分钟测出你偏向哪种美德；免费无需注册
-* :white_check_mark: [Minecraft Unblocked](https://minecraft-unblocked.com/)：免下载的 Minecraft 网页版入口，汇总可在线游玩的浏览器版本与网页多人服务器
+* :x: [Minecraft Unblocked](https://minecraft-unblocked.com/)：免下载的 Minecraft 网页版入口，汇总可在线游玩的浏览器版本与网页多人服务器
 * :white_check_mark: [Slotbound Guide](https://slotbound.online/)：Slotbound 攻略站，对比五个初始单位、印记与进阶路线，整理 Hard 模式构筑和版本改动，可按手头单位查询
 * :white_check_mark: [One More Lawn Guide](https://onemorelawn.online/)：One More Lawn 攻略站，讲怎么开局修剪草坪、六人联机和地图编辑器用法，整理 Steam 创意工坊上的自定义地图
 * :white_check_mark: [DPS: Desktop Pension Squad Wiki](https://dpswiki.com/)：DPS: Desktop Pension Squad 非官方 wiki，整理优先培养的英雄、Engraving 节点里程碑、卡关点、Steam 市场规则与成就条件
@@ -472,7 +472,7 @@
 ### 2026 年 10 月 17 号添加
 
 #### zard0433-source - [Github](https://github.com/zard0433-source)
-* :white_check_mark: [球场经理](https://courtsidegame.xyz/)：篮球球员抽卡收集与阵容养成的模拟游戏 — 网页版，非盈利个人项目（免费）
+* :x: [球场经理](https://courtsidegame.xyz/)：篮球球员抽卡收集与阵容养成的模拟游戏 — 网页版，非盈利个人项目（免费）
 
 ### 2026 年 10 月 16 号添加
 
@@ -574,7 +574,7 @@
 ### 2026 年 8 月 28 号添加
 
 #### ethanethan(上海) - [Github](https://github.com/lianyixin)
-* :white_check_mark: [梁圣变阻器](https://liang-slider.havenai.online/)：AI 豪杰互动玩具站，用滑动变阻器六档境界研判各路 AI 大佬的成神数值，可送神火、砸神位、参与网友投票，也能上传人像创建自己的豪杰 — 已开源，可一键部署
+* :x: [梁圣变阻器](https://liang-slider.havenai.online/)：AI 豪杰互动玩具站，用滑动变阻器六档境界研判各路 AI 大佬的成神数值，可送神火、砸神位、参与网友投票，也能上传人像创建自己的豪杰 — 已开源，可一键部署
 
 ### 2026 年 8 月 21 号添加
 
@@ -649,7 +649,7 @@
 
 #### xiaokaixuan(北京) - [Github](https://github.com/coderxiao24), [博客](https://xiaokaixuan.com/)
 
-* :white_check_mark: [幸运硬币](https://xiaokaixuan.com/xkx/coin-game/)：参考steam幸运硬币玩法的网页小游戏，打开免费即玩，无需注册，适合摸鱼
+* :x: [幸运硬币](https://xiaokaixuan.com/xkx/coin-game/)：参考steam幸运硬币玩法的网页小游戏，打开免费即玩，无需注册，适合摸鱼
 
 ### 2026 年 7 月 15 号添加
 
@@ -745,7 +745,7 @@
 
 ### 2026 年 2 月 4 号添加
 #### Shawn (北京) - [Github](https://github.com/ShawnHacks), [博客](https://indietion.com)
-* :white_check_mark: [Arcraiders.website](https://arcraiders.website)：ARC raiders 游戏工具网站，功能比较丰富全面 - [更多介绍](https://arcraiders.website/quests)
+* :x: [Arcraiders.website](https://arcraiders.website)：ARC raiders 游戏工具网站，功能比较丰富全面 - [更多介绍](https://arcraiders.website/quests)
 
 ### 2026 年 1 月 10 号添加
 
@@ -803,7 +803,7 @@
 
 ### 2025 年 11 月 18 号添加
 #### levan(深圳) - [Github](https://github.com/L-Evan)
-* :white_check_mark: [nokiasnakegame.org](https://nokiasnakegame.org)：贪吃蛇游戏站（Free）
+* :x: [nokiasnakegame.org](https://nokiasnakegame.org)：贪吃蛇游戏站（Free）
 
 ### 2025 年 11 月 17 号添加
 #### Chaowen(深圳) - [Github](https://github.com/tanchaowen84/ice-breaker-games)
@@ -929,7 +929,7 @@
 
 ### 2025 年 2 月 23 号添加
 #### rain (深圳) - [Github](https://github.com/wang1309/), [博客](https://wang1309.github.io/)
-* :white_check_mark: [mewtrix.com](https://mewtrix.com/)：全新的益智游戏体验。专注于让玩家能够轻松享受解谜的乐趣，支持多种语言，相比传统的消消乐或俄罗斯方块等经典益智游戏，Mewtrix 引入了创新性的玩法，让您的体验更加丰富有趣
+* :x: [mewtrix.com](https://mewtrix.com/)：全新的益智游戏体验。专注于让玩家能够轻松享受解谜的乐趣，支持多种语言，相比传统的消消乐或俄罗斯方块等经典益智游戏，Mewtrix 引入了创新性的玩法，让您的体验更加丰富有趣
 
 ### 2025 年 2 月 20 号添加
 #### 奥利弗(北京) - [Github](https://github.com/Oliverwqcwrw), [博客](https://www.aolifu.org/)
