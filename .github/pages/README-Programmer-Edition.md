@@ -1170,6 +1170,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 #### Moresyl - [Github](https://github.com/Moresyl)
 * :white_check_mark: [DSH Studio](https://github.com/Moresyl/dsh-studio)：本地优先的跨平台 DeepSeek Harness 桌面管理器，用图形界面完成安装、启动停止、健康检查、日志查看与进程清理，提供 Windows、macOS 和 Linux 安装包
+* :white_check_mark: [AstraDesk](https://github.com/Moresyl/AstraDesk)：Windows 桌面自动化工具，让 Codex、Claude Code 通过 MCP 在独立会话中操作应用，不占用主桌面的键鼠 - [更多介绍](https://github.com/Moresyl/AstraDesk/blob/main/docs/MCP.md)
 
 ### 2026 年 8 月 14 号添加
 
