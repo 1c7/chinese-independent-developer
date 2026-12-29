@@ -4,6 +4,10 @@
 
 ### 2026 年 12 月 29 号添加
 
+#### John Goo - [Email](mailto:john@wherele.com)
+* :white_check_mark: [Walk and Guess](https://walkandguess.com/?utm_source=1c7)：免费免登录的 3D 历史名城漫步猜地名游戏，覆盖 180+ 个国家的数百座城市并持续新增；看建筑与实时天气猜城市，猜中解锁自由 3D 漫步、城市文化卡片和限定 3D 服饰，支持简体中文
+* :white_check_mark: [Wherele](https://wherele.com/?utm_source=1c7)：免费免登录的听口音猜国家/城市地理游戏，收录 100+ 种世界语言与地方口音（支持简中等 10 种界面语言）；5 站环球旅行地图打点集金章，每题附原语言字幕与文化冷知识
+
 #### guo6x
 * :white_check_mark: [六楼不包邮](https://guo6x.itch.io/sixth-floor-express)：网页物理解谜，搭弹簧和传送带把冰箱送上六楼，通关后还能拆改街坊送的机器。可免费试送五单，正篇另售，AI 辅助制作
 
