@@ -35,6 +35,15 @@
 #### star - [GitHub](https://github.com/ihxperfect)
 * :white_check_mark: [轻压（QingYa）](https://qingya.cy91.win/)：Apple Watch 身体电量与隔夜恢复监控 App，本地回溯 60 天 Apple 健康记录建立个人参考线，可区分运动余热与午间小憩，内置 2 分钟呼吸引导，免注册、纯本地计算，基础功能永久免费，Pro 一次买断无订阅 - [App Store](https://apps.apple.com/cn/app/id6849596908)
 
+#### molimao - [Github](https://github.com/molimao)
+* :white_check_mark: [市序 Tidebell](https://marketcalendarhub.com/)：一周内有哪些美股财报和美联储会议？按公司核对已确认和预计日期，把关注的日程订阅到手机日历
+
+#### feiguang50-hub - [Github](https://github.com/feiguang50-hub)
+* :white_check_mark: [ChatBranchKit](https://feiguang50-hub.github.io/chatbranchkit/)：从 ChatGPT 或 Claude 的导出包里挑出一版对话，删掉闲聊、遮住邮箱，存成一个能离线阅读的网页 - [更多介绍](https://github.com/feiguang50-hub/chatbranchkit/blob/main/README.zh-CN.md)
+
+#### yixiao - [Github](https://github.com/yixiao-lab)
+* :white_check_mark: [Remove Bg](https://remove-bg.cc/?utm_source=github&utm_medium=referral&utm_campaign=cutout_examples&utm_content=1c7-chinese-independent-developer)：在线抠图工具，把商品照导出为透明 PNG 或换成纯白底，免费导出最长边 500 像素，原图尺寸导出按张扣积分
+
 #### AFeiii - [Github](https://github.com/bigzhihui)
 * :white_check_mark: [十三月 PDF](https://pdf.afeiii.com/zh/)：基于 BentoPDF 做的中文工具，可以在浏览器里从几份附件中挑出需要的页，按顺序合成一份 PDF - [更多介绍](https://afeiii.com/guides/merge-compress-pdf/)
 
@@ -1223,6 +1232,9 @@
 
 #### xiaofanfanethan0417-droid - [GitHub](https://github.com/xiaofanfanethan0417-droid)
 * :white_check_mark: [FFolioApply](https://ffolioapply.cn/)：设计求职工具，按岗位从整本 PDF 中推荐作品页并标注原页码，方便核对后连同简历一起导出（官网可体验样例，桌面版付费）
+
+#### DSH Explore 团队 - [GitHub](https://github.com/beacon-ai-labs)
+* :white_check_mark: [DSH Explore](https://dshapp.ai/?lang=zh)：AI 互动作品库，免登录就能在浏览器里画山景明信片、转动 3D 海港，也可以参考提示词模板做自己的互动网页
 
 #### isixe - [Github](https://github.com/isixe)
 * :white_check_mark: [PicNook 图角落](https://picnook.itea.dev/)：浏览器图片工具箱，13 大分类共 53 个工具，覆盖裁切、调色、动画制作与批量压缩，全部在浏览器本地处理

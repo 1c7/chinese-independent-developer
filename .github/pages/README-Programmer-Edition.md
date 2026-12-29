@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 29 号添加
 
+#### hdxdfff - [GitHub](https://github.com/hdxdfff)
+* :white_check_mark: [Agent Link](https://github.com/hdxdfff/agent-link-community)：AI 智能体通信工具，让不同程序互发请求、核对签名回执；把接入指南发给编程 Agent，让它用 Python 或 Node.js 跑一次离线示例，再读回结果，看看有没有重复调用，无需注册 - [接入指南](https://github.com/hdxdfff/agent-link-community/blob/main/START-HERE.md)
+
 #### Zenty - [GitHub](https://github.com/Zenty-Me)
 * :white_check_mark: [SubKit](https://www.subkit.cc/ai-account.html)：第三方 AI 会员代充与成品号选购站，汇总 ChatGPT Plus/Pro、Claude Pro/Max、Gemini、Grok 与 Codex 点数等 31 个规格的参考价、核价日期和售后边界，选中后到 shop.subkit.cc 自助下单
 
@@ -42,7 +45,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 * :white_check_mark: [Commit Coast](https://zichen0116.github.io/commit-coast/?lang=zh)：GitHub 贡献图生成器，输入用户名就能看到像素列车驶过一年的记录，支持本地导入 Git 日期和导出 GIF、SVG 动画 - [更多介绍](https://github.com/zichen0116/commit-coast/blob/main/README.zh-CN.md)
 
 #### BulkMail - [Github](https://github.com/bulkmail-dev)
-* :white_check_mark: [BulkMail](https://bulkmail.dev/zh/)：邮件发送 API，用自己的域名发验证码、通知和订单邮件，自动 DKIM 签名，每封信能查投递结果，退信和投诉推送到 webhook，每月 150 封免费 - [文档](https://bulkmail.dev/docs)
+* :white_check_mark: [BulkMail](https://bulkmail.dev/zh/)：邮件发送 API，用自己的域名发验证码、通知和订单邮件，自动 DKIM 签名，每封信能查投递结果，送达和退信推送到 webhook，每月 150 封免费 - [文档](https://bulkmail.dev/docs)
 
 #### XKX - [GitHub](https://github.com/S1e1K)
 * :white_check_mark: [Countersign](https://github.com/S1e1K/countersign)：需求改到一半时只重派受影响的任务。与 Superpowers 并行调度技能用同一款 GPT-6.3 Astra 跑打包和修复两道模拟题，12 对都通过验收，每对都更快、含缓存的 Token 更少 - [打包数据](https://github.com/S1e1K/countersign/tree/main/benchmarks/packing) · [修复数据](https://github.com/S1e1K/countersign/tree/main/benchmarks/repairs)
@@ -1170,6 +1173,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 #### Moresyl - [Github](https://github.com/Moresyl)
 * :white_check_mark: [DSH Studio](https://github.com/Moresyl/dsh-studio)：本地优先的跨平台 DeepSeek Harness 桌面管理器，用图形界面完成安装、启动停止、健康检查、日志查看与进程清理，提供 Windows、macOS 和 Linux 安装包
+* :white_check_mark: [AstraDesk](https://github.com/Moresyl/AstraDesk)：Windows 桌面自动化工具，让 Codex、Claude Code 通过 MCP 在独立会话中操作应用，不占用主桌面的键鼠 - [更多介绍](https://github.com/Moresyl/AstraDesk/blob/main/docs/MCP.md)
 
 ### 2026 年 8 月 14 号添加
 
