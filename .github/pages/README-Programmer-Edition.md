@@ -18,6 +18,10 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 29 号添加
 
+#### WayCheck Labs
+* :white_check_mark: [CountDock 盘点台](https://waycheck-labs.xiayi-3251.chatgpt.site/countdock?lang=zh&via=github)：uni-app 库存盘点组件，支持盲盘、撤销和差异 CSV 导出，可免费模拟扫码，组件付费；另有[扫码枪键盘测试](https://waycheck-labs.xiayi-3251.chatgpt.site/barcode-scanner-test?lang=zh&via=github)，可测前导零、回车与 Tab
+* :white_check_mark: [CartBeacon 商品页巡检](https://waycheck-labs.xiayi-3251.chatgpt.site/cartbeacon?lang=zh&via=github)：检查商品页在手机和桌面宽度下的购买按钮、跳转地址和标价，验证页面管理权后可申请一次免费巡检，也能先用[本地 HTML 检查器](https://waycheck-labs.xiayi-3251.chatgpt.site/buy-button-check?lang=zh&via=github)找出同名按钮指向不同商品的问题
+
 #### hdxdfff - [GitHub](https://github.com/hdxdfff)
 * :white_check_mark: [Agent Link](https://github.com/hdxdfff/agent-link-community)：AI 智能体通信工具，让不同程序互发请求、核对签名回执；把接入指南发给编程 Agent，让它用 Python 或 Node.js 跑一次离线示例，再读回结果，看看有没有重复调用，无需注册 - [接入指南](https://github.com/hdxdfff/agent-link-community/blob/main/START-HERE.md)
 
