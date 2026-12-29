@@ -32,6 +32,26 @@
 
 ### 2026 年 12 月 29 号添加
 
+#### David-29-zou（由 OpenAI Codex 协助制作并投稿）
+* :white_check_mark: [应收账款账龄表](https://check-orders-local.emeraldoak12.chatgpt.site/zh/aging)：粘贴账单和回款，按截止日查看未收和逾期金额，切换示例日期能看到 1 月 5 日收到的 400 元为何仍算在 12 月底的未收款里
+* :white_check_mark: [Shopify 打款核对](https://check-orders-local.emeraldoak12.chatgpt.site/zh/payouts)：把打款记录和银行流水逐笔比对，区分跨月到账、金额差异和未匹配记录，独立工具，与 Shopify 无隶属关系，两款工具都可免登录免费使用并导出 Excel
+
+#### 千夏 - [GitHub](https://github.com/Ezio50070)
+* :white_check_mark: [齐单](https://qidan-order-check.awarepeach8192.chatgpt.site/)：在浏览器里逐笔核对订单和收款流水，找出总额对得上却一单多收、一单少收的情况，导出带原表行号的 Excel
+* :white_check_mark: [千夏写信室](https://qianxia-letters.awarepeach8192.chatgpt.site/)：给老朋友写张插画明信片，第一句想不出来就点「再来一句」，改完可以免费存图
+
+#### sinclairr049310
+* :white_check_mark: [掌声到场](https://zhuankuai.com/o/bread/unpCadBs)：给公司行政和主持人用的 Windows 离线年会抽奖工具，按编号跨轮去重，支持临时加奖、单人缺席补抽和打印领奖签字单，12 人版免费试用，2,000 人完整版 19.90 元买断 - [操作演示](https://www.bilibili.com/video/BV1jT2uzpEcX/)
+
+#### se-planet
+* :white_check_mark: [FlClash 鸿蒙版](https://github.com/se-planet/FlClash-HarmonyOS)：面向 HarmonyOS 7 的开源代理客户端，支持按应用分流，订阅更新前可逐项比较规则，更新后可回退，独立移植，ARM64 安装包需用电脑自行签名，不提供节点或订阅
+
+#### WikG - [GitHub](https://github.com/WikG1018)
+* :white_check_mark: [FreeSeek 畅聊](https://wikg1018.github.io/FreeSeekApp/about/)：开源 AI 聊天客户端，导入 DeepSeek 旧对话后用自己的 API Key 接着聊，给故事里的旁白和不同角色分别配音，还支持可管理的记忆与手机 Agent，Android、Windows 和网页可用，软件本身免费，模型与语音服务按服务商规则计费 - [开源仓库与官方下载](https://github.com/WikG1018/FreeSeekApp)
+
+#### Yusen - [GitHub](https://github.com/yusen-dev)
+* :white_check_mark: [Tossa](https://yusen-dev.github.io/tossa-site/zh-hans/)：iPhone 相册整理工具，在手机上把短时间内拍的相似照片分组，可以放大比较合照里的表情，删除前还能逐张改选。无需注册，无广告，每天可免费删除 10 项，支持内购解锁，需 iOS 26 或更高版本，仅在美国、欧盟、英国、挪威和瑞士的 App Store 上架 - [用 10 张样图在线体验](https://yusen-dev.github.io/tossa-site/try/zh-hans/)
+
 #### jedzqer - [GitHub](https://github.com/jedzqer)
 * :white_check_mark: [轻叙 Qingxu](https://github.com/jedzqer/qingxu)：开源 AI 聊天客户端，Android 和 Windows 双端，把长回复排成文章，支持图文混排、时间线和 WebDAV 多端增量同步
 * :white_check_mark: [Manga Translator](https://github.com/jedzqer/manga-translator-android)：开源 Android 漫画翻译工具，本机 OCR 识别文字后由自选的 AI 服务翻译，支持整章翻译、悬浮窗翻译和一键嵌字

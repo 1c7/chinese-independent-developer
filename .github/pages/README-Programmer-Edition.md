@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 29 号添加
 
+#### shenbushou - [GitHub](https://github.com/shenbushou)
+* :white_check_mark: [桔子桥接 Juzi MCP Bridge](https://github.com/shenbushou/juzi_bridge)：付费 VS Code 插件，让支持 MCP 的网页 AI 在本机项目中查找函数引用、修改文件、运行测试，开发者在编辑器里查看改动和终端输出 - [免登录交互示例](https://shenbushou.github.io/juzi_bridge/)
+
 #### WayCheck Labs
 * :white_check_mark: [CountDock 盘点台](https://waycheck-labs.xiayi-3251.chatgpt.site/countdock?lang=zh&via=github)：uni-app 库存盘点组件，支持盲盘、撤销和差异 CSV 导出，可免费模拟扫码，组件付费；另有[扫码枪键盘测试](https://waycheck-labs.xiayi-3251.chatgpt.site/barcode-scanner-test?lang=zh&via=github)，可测前导零、回车与 Tab
 * :white_check_mark: [CartBeacon 商品页巡检](https://waycheck-labs.xiayi-3251.chatgpt.site/cartbeacon?lang=zh&via=github)：检查商品页在手机和桌面宽度下的购买按钮、跳转地址和标价，验证页面管理权后可申请一次免费巡检，也能先用[本地 HTML 检查器](https://waycheck-labs.xiayi-3251.chatgpt.site/buy-button-check?lang=zh&via=github)找出同名按钮指向不同商品的问题
