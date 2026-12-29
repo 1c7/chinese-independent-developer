@@ -1224,6 +1224,9 @@
 #### xiaofanfanethan0417-droid - [GitHub](https://github.com/xiaofanfanethan0417-droid)
 * :white_check_mark: [FFolioApply](https://ffolioapply.cn/)：设计求职工具，按岗位从整本 PDF 中推荐作品页并标注原页码，方便核对后连同简历一起导出（官网可体验样例，桌面版付费）
 
+#### DSH Explore 团队 - [GitHub](https://github.com/beacon-ai-labs)
+* :white_check_mark: [DSH Explore](https://dshapp.ai/?lang=zh)：AI 互动作品库，免登录就能在浏览器里画山景明信片、转动 3D 海港，也可以参考提示词模板做自己的互动网页
+
 #### isixe - [Github](https://github.com/isixe)
 * :white_check_mark: [PicNook 图角落](https://picnook.itea.dev/)：浏览器图片工具箱，13 大分类共 53 个工具，覆盖裁切、调色、动画制作与批量压缩，全部在浏览器本地处理
 * :white_check_mark: [VoiceNook 声角落](https://voicenook.itea.dev/)：浏览器音频工具箱，6 大分类共 22 个工具，覆盖剪辑、混缩、格式转换与变体生成，全部在浏览器本地处理
