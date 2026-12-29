@@ -423,7 +423,7 @@
 
 #### huanghe0932-rgb - [Github](https://github.com/huanghe0932-rgb)
 * :white_check_mark: [Superstorm 字幕](https://huanghe0932-rgb.github.io/superstorm-subtitle/)：在浏览器本地将起点对齐的中英文 LRC 和 SRT 合成双语字幕，去重、修剪重叠并导出 SRT - [更多介绍](https://github.com/huanghe0932-rgb/superstorm-subtitle)
-* :white_check_mark: [Superstorm PSD](https://huanghe0932-rgb.github.io/superstorm-psd/)：下载分层海报模板直接改字，或用 Windows 免安装版替换文案并导出 PSD 和 PNG - [更多介绍](https://github.com/huanghe0932-rgb/superstorm-psd)
+* :white_check_mark: [Superstorm PSD](https://huanghe0932-rgb.github.io/superstorm-psd/)：把 AI 图片自动拆分成可编辑的 PSD，可单独移动主体、修改识别出的中英文标题，图片在 Windows 本机处理 - [更多介绍](https://github.com/huanghe0932-rgb/superstorm-psd)
 
 #### dmx12138 - [GitHub](https://github.com/dmx12138)
 * :white_check_mark: [库存贴纸助手](https://sku-label-print.grey-bud-2177.chatgpt.site/)：库存标签排版工具，按表格里的件数生成条码和二维码，保留货号前导零。网页可免费试印 6 张样标，离线版支持导入自己的表格和检查重复货号，支付宝 SkillPay 一次买断 9.90 元（AI 辅助开发）
