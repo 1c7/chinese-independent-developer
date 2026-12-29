@@ -32,6 +32,15 @@
 
 ### 2026 年 12 月 29 号添加
 
+#### Alysia311
+* :white_check_mark: [纸桥试印台](https://zhuankuai.com/s/wei-xin-yong-hu-blpw/site-e26478d3)：长截图分页打印工具，免费把一张图分成最多 12 页 A4，打印前对照上一页末尾和下一页开头，可切换三种留白，另有付费电脑离线版可将多张长图各存成一份 PDF
+
+#### cedar-pier-lab
+* :white_check_mark: [表格核对工作台](https://tablecheck-lab.littlekiwi32.chatgpt.site/)：按订单号和 SKU 对照出库数量，定位差异原行，公式与练习免费，拆分 ¥1.99、核对 ¥9.90 买断，完整工具需可运行本地 Python 3.9+ 的 AI 客户端
+
+#### linxkon - [Github](https://github.com/linxkon)
+* :white_check_mark: [折时 FlipClock](https://flipclock.chucc.cn/)：免费开源的网页翻页时钟，可把自己的照片变成动态背景，支持落雪、晨雾和互动雨滴，免注册，照片本地保存 - [开源仓库](https://github.com/linxkon/Flipclock-C)
+
 #### David-29-zou
 * :white_check_mark: [应收账款账龄表](https://check-orders-local.emeraldoak12.chatgpt.site/zh/aging)：粘贴账单和回款，按截止日查看未收和逾期金额，切换示例日期能看到 1 月 5 日收到的 400 元为何仍算在 12 月底的未收款里
 * :white_check_mark: [Shopify 打款核对](https://check-orders-local.emeraldoak12.chatgpt.site/zh/payouts)：把打款记录和银行流水逐笔比对，区分跨月到账、金额差异和未匹配记录，独立工具，与 Shopify 无隶属关系，两款工具都可免登录免费使用并导出 Excel
@@ -63,7 +72,7 @@
 * :white_check_mark: [AI落地前线](https://www.gaoqiangq.cn)：南京独立开发者的作品站，236 个在线产品逐个点开可验，持续记录 AI 工具、Skills/MCP/Agent 与 FDE 落地实操，也承接建站、App/小程序与 SEO/GEO 服务
 
 #### star - [GitHub](https://github.com/ihxperfect)
-* :white_check_mark: [轻压（QingYa）](https://qingya.cy91.win/)：Apple Watch 身体电量与隔夜恢复监控 App，本地回溯 60 天 Apple 健康记录建立个人参考线，可区分运动余热与午间小憩，内置 2 分钟呼吸引导，免注册、纯本地计算，基础功能永久免费，Pro 一次买断无订阅（仅海外区 App Store 上架） - [App Store（美区）](https://apps.apple.com/us/app/id6849596908)
+* :white_check_mark: [轻压（QingYa）](https://qingya.cy91.win/)：Apple Watch 身体电量与隔夜恢复监控 App，本地回溯 60 天 Apple 健康记录建立个人参考线，可区分运动余热与午间小憩，内置 2 分钟呼吸引导，免注册、纯本地计算，基础功能永久免费，Pro 一次买断无订阅 - [App Store](https://apps.apple.com/cn/app/id6849596908)
 
 #### molimao - [Github](https://github.com/molimao)
 * :white_check_mark: [市序 Tidebell](https://marketcalendarhub.com/)：一周内有哪些美股财报和美联储会议？按公司核对已确认和预计日期，把关注的日程订阅到手机日历
@@ -2565,7 +2574,7 @@
 * :white_check_mark: [DemoReady](https://demoready.bitwonder.app/)：输入网页链接直接录制产品演示视频，支持 localhost 和线上网站，可选视频比例、设备 Mockup 与莫奈、葛饰北斋等艺术画作背景，实时预览最终画面后直接录制下载，全程在浏览器里完成，不用安装
 
 #### ZHANG LINGQING
-* :white_check_mark: [小陪班 PetWaits](https://petwaits.com/zh)：用一张自家猫狗的照片做一个会唱歌、会跳舞的桌宠，让它在 Mac 或 Windows 桌面上陪你工作。每只宠物一次付费
+* :white_check_mark: [小陪班 PetWaits](https://petwaits.com/zh)：用一张自家猫狗的照片做会动的桌宠，无需画图或编程，支持 macOS 14 及以上版本和 Windows 11 x64，定制按只一次付费 - [更多介绍](https://petwaits.com/desktop-pet-from-photo/zh-cn)
 
 #### Haoxiang Chen
 * :white_check_mark: [BeatMusic](https://beatmusic.ai/)：AI 音乐生成工具，输入一句想法或粘贴歌词，几分钟生成原创、免版税的完整歌曲，还支持 100+ 种声音风格的 AI 翻唱、50+ 种风格的 AI 混音和人声分离，不会乐器也能用

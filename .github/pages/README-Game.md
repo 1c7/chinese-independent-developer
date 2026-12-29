@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 29 号添加
 
+#### zzkws - [GitHub](https://github.com/zzkws)
+* :white_check_mark: [水滴·五国舰阵](https://github.com/zzkws/droplet-fleet)：免费电脑网页游戏，驾驶一枚水滴穿过 300 艘战舰组成的舰阵，再切到战机视角重看同一局，开发中有 AI 辅助 - [双机位实机回放](https://www.bilibili.com/video/BV16J2MzsE6L/)
+
 #### John Goo - [Email](mailto:john@wherele.com)
 * :white_check_mark: [Walk and Guess](https://walkandguess.com/?utm_source=1c7)：3D 历史名城漫步猜地名游戏，覆盖 180+ 个国家的数百座城市并持续新增；看建筑与实时天气猜城市，猜中解锁自由 3D 漫步、城市文化卡片和限定 3D 服饰，支持简体中文，免费免登录
 * :white_check_mark: [Wherele](https://wherele.com/?utm_source=1c7)：听口音猜国家/城市地理游戏，收录 100+ 种世界语言与地方口音（支持简中等 10 种界面语言）；5 站环球旅行地图打点集金章，每题附原语言字幕与文化冷知识，免费免登录
