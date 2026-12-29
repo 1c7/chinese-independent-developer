@@ -32,6 +32,10 @@
 
 ### 2026 年 12 月 29 号添加
 
+#### jedzqer - [GitHub](https://github.com/jedzqer)
+* :white_check_mark: [轻叙 Qingxu](https://github.com/jedzqer/qingxu)：开源 AI 聊天客户端，Android 和 Windows 双端，把长回复排成文章，支持图文混排、时间线和 WebDAV 多端增量同步
+* :white_check_mark: [Manga Translator](https://github.com/jedzqer/manga-translator-android)：开源 Android 漫画翻译工具，本机 OCR 识别文字后由自选的 AI 服务翻译，支持整章翻译、悬浮窗翻译和一键嵌字
+
 #### 小场工具铺 - [Github](https://github.com/erizonpostia-del)
 * :white_check_mark: [今晚双打·单场版](https://tonight-doubles.poisedrabbit256.chatgpt.site)：双打轮换排场表。6 位球友共用一片场，打 6 轮，每人上场 4 次。输入 4 至 8 个代号就能排好搭档、对手和轮空，赛程可复制或打印。单场版免费，多场地版 12.90 元买断
 
