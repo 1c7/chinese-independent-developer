@@ -32,6 +32,19 @@
 
 ### 2026 年 12 月 29 号添加
 
+#### AFeiii - [Github](https://github.com/bigzhihui)
+* :white_check_mark: [十三月 PDF](https://pdf.afeiii.com/zh/)：基于 BentoPDF 做的中文工具，可以在浏览器里从几份附件中挑出需要的页，按顺序合成一份 PDF - [更多介绍](https://afeiii.com/guides/merge-compress-pdf/)
+
+#### YIFAN - [Github](https://github.com/inspiration-fan)
+* :white_check_mark: [OpenKit](https://inspirationlab.pengyifan-kiko.chatgpt.site/zh/openkit)：iPhone 和 iPad 解压工具，可从 ZIP、RAR、7z 中筛出并单独提取一份 PDF，保留原有文件夹。网页可免费在本机查看 ZIP 目录，App 付费下载
+* :white_check_mark: [数安视频水印（SpectrumMark）](https://inspirationlab.pengyifan-kiko.chatgpt.site/zh/spectrummark)：iPhone 审片工具，同一条样片可一次导出最多 10 份带不同收件人姓名的副本。网页可免费估算所需空间，App 付费下载
+
+#### summershen09-bot
+* :white_check_mark: [箱算 · 外贸装箱与运费试算](https://xiangsuankit.summershen09.chatgpt.site/)：外贸装箱计算器，填一种商品的尺寸、重量和件数，比较三种纸箱搭配的包材费和运费。模拟订单中，两箱封箱高度从 314 毫米改到 315 毫米，能看到运费为何多了 8 元。免费免登录，另有 399 元离线定制，AI 辅助开发
+
+#### Soulmove - [Github](https://github.com/Soulmove)
+* :white_check_mark: [镜信（MirrorBrief）](https://www.mirrorinfo.xyz/t/go?s=github_cid&tab=tech_daily&c=cid_submit)：AI/芯片/航天/机器人每日突破速览，75+ 一手信源自动去重核验，支持一键导出双主题长图海报，整套运行于 Cloudflare 免费层，免费、免登录、无广告 - [更多介绍](https://github.com/Soulmove/daily-news-ai)
+
 #### chendaleiQ - [GitHub](https://github.com/chendaleiQ)
 * :white_check_mark: [爆护指数](https://baohu.opentunnel.asia/)：钓鱼天气查询工具，可按鲫鱼、鲤鱼等 10 种淡水鱼比较未来 7 天的出钓时段，也能记录渔获和空军 - [更多介绍](https://baohu.opentunnel.asia/guide/crucian-carp)
 
@@ -304,6 +317,7 @@
 * :white_check_mark: [图序 · 图纸交付核对台](https://cosmic-memoir-zh65.here.now/?via=indie)：发图前从 Excel 粘贴清单，按文件名核对漏图、重号和修订版次，导出改名副本 ZIP 与交付清册，免登录，图纸留在本机，每批 10 份免费
 
 #### Shengteng Hou - [GitHub](https://github.com/shengtenghou4-star)
+* :white_check_mark: [千城路线实验室](https://shengtenghou4-star.github.io/tour-1000/)：浏览器里的旅行商问题实验台，画出 1,000 个城市的闭环，逐步换边缩短路线，导入自己排的顺序检查有没有漏点 - [开源说明](https://github.com/shengtenghou4-star/tour-1000)
 * :white_check_mark: [复核排班台 PaymentIntegrity](https://shengtenghou4-star.github.io/payment-integrity/)：给定工时和复核名额，对比按风险排序与按预估净值选单的两份清单，可用内置合成样例或导入 ClaimForge 评分表，在浏览器本地计算并导出 CSV - [更多介绍](https://github.com/shengtenghou4-star/payment-integrity/blob/main/CLAIMFORGE.md)
 
 #### fuxiaoai - [GitHub](https://github.com/fuxiaoai)
