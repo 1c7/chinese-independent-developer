@@ -97,7 +97,7 @@
 
 #### amlun(北京) - [Github](https://github.com/amlun), [博客](https://www.amlun.com)
 * :white_check_mark: [心记](https://www.heartnoteapp.com)：记小事的，敷面膜、和朋友吃饭、练瑜伽，做一次点一下，次数就记上了，也能写日记，忘了当天记，过后还能补
-* :white_check_mark: [留这张](https://keepthis.amlun.com/zh/)：iPhone 上挑照片用的，相似的照片放一起看，不想留的先标出来，确认之前不会删（中国区 App Store 还没有，香港等地区可以下载）
+* :white_check_mark: [留这张](https://keepthis.amlun.com/zh/)：iPhone 上挑照片用的，相似的照片放一起看，不想留的先标出来，确认之前不会删 - [App Store](https://apps.apple.com/cn/app/id6847416857)
 * :white_check_mark: [墙上的 BMI](https://mybmi.amlun.com)：记体重的，称完记一下，BMI 会一起算出来，漏了一天可以补，也能看这一周或这个月怎么变的
 
 #### Hresh赫什 - [GitHub](https://github.com/Acorn2), [网站](https://hreshhao.com/)
