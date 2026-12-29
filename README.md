@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 29 号添加
 
+#### AI CLUB - [GitHub](https://github.com/aiclub-center)
+* :white_check_mark: [AI CLUB 比价网](https://aiclub.center)：免费免登录的 AI 订阅与大模型 API 比价工具箱：每日追踪 163 国 App Store 官方低价、3,400+ API 中转站费率，附 100% 浏览器纯本地 API 测速、ChatGPT Session 解析与免鉴权公开 MCP 接口 - [开源仓库](https://github.com/aiclub-center/ai-subscription-prices)
+
 #### Clover - [GitHub](https://github.com/CloverMoonDream)
 * :clock8: [Campanula](https://dl.campanula.cloud)：记得住用户的个人 Agent。睡前在手机上聊的思路，第二天打开电脑不用讲第二遍；它记得你学到哪了、卡在哪了，学数学时能直接把函数图画出来。2027 年 1 月开放注册
 
