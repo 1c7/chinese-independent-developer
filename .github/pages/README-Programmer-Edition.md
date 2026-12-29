@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 29 号添加
 
+#### SeedCueStudio
+* :white_check_mark: [Two Game Audio Checks](https://seedcuestudio.itch.io/two-game-audio-checks)：游戏音效试听工具，在浏览器里选 2–6 个短 WAV，按每秒 3、6 或 10 次试听单声重复与多声轮换，查看相邻两次播放最多重叠多少毫秒。免费、免登录，文件留在本地
+
 #### kyle641320 - [GitHub](https://github.com/kyle641320)
 * :white_check_mark: [TMF（True Memory Fragments）](https://github.com/kyle641320/true-memory-fragments)：开源的 AI 编程辅助工具，OpenClaw 插件能在写入前指出读过的依赖源码哪里变了，让助手先重读，再决定是否改稿。另提供本地 MCP 检索 - [中文演示](https://github.com/kyle641320/true-memory-fragments/blob/master/README.zh-CN.md)
 

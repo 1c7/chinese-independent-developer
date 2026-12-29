@@ -32,6 +32,18 @@
 
 ### 2026 年 12 月 29 号添加
 
+#### Clover - [GitHub](https://github.com/CloverMoonDream)
+* :clock8: [Campanula](https://dl.campanula.cloud)：记得住用户的个人 Agent。睡前在手机上聊的思路，第二天打开电脑不用讲第二遍；它记得你学到哪了、卡在哪了，学数学时能直接把函数图画出来。2027 年 1 月开放注册
+
+#### 轻笺小工具
+* :white_check_mark: [轻笺报价单](https://xiaostarfire.com/creators/creator-c0973efb/products/qingjian-quote-pdf/)：从 Excel 粘贴四列明细，改数量自动重算，最多 100 行，可保存草稿、打印为 A4 PDF。电脑离线使用，2 元一次购买，由 AI 制作并协助投稿
+
+#### 魔偶AI团队
+* :white_check_mark: [魔偶AI](https://www.moouai.com/)：用中文画布把剧本拆成分镜，再根据角色图或商品图生成短剧片段和配音。创作需登录，生成消耗积分
+
+#### JasonHMY - [GitHub](https://github.com/JasonHMY)
+* :white_check_mark: [Article](https://article.hmyy.org)：读海外长文的网站，一句原文对照一句中文，生词直接在原文就能查。文章归原作者，中文是 AI 模型翻译的，每篇都附着原文链接
+
 #### Titanicccc - [GitHub](https://github.com/Titanicccc)
 * :white_check_mark: [Face Harmony Lab](https://faceharmonylab.com/)：纯浏览器本地运行的 478 特征点面部比例与对称度分析工具（WebAssembly 驱动，偏航/俯仰/滚转 3D 姿态与镜头畸变校准），输出黄金比例、三庭五眼、对称性与可选 PSL 1-8 几何参考分，全站零真人照片上传（基础检测永久免费不限量、免登录）
 
@@ -97,6 +109,7 @@
 
 #### 逐票清
 * :white_check_mark: [逐票清](https://zhupiaoqing.mccray7.chatgpt.site/)：电商快递费对账工具，按运单号比对发货表与月结账单，查重复、漏单和运费差额，可按省份首重续重重算并导出 Excel 复核报告，表格在本机处理，免登录免费试用，每表最多 100 行
+* :white_check_mark: [毛利尺](https://zhupiaoqing.mccray7.chatgpt.site/margin)：电商活动价计算器，根据成本、投放和平台费率，反推达到每单目标贡献的最低成交价与商家优惠上限，单品免费试算，无需登录，数据在本机处理
 
 #### Ray
 * :white_check_mark: [inPhotos](https://apps.apple.com/cn/app/id6737150431)：iPhone 和 iPad 相册工具，能在设备上搜索截图文字、按相机和焦距筛选照片，也能把常用筛选存成智能相簿，免费下载，部分高级功能需内购
