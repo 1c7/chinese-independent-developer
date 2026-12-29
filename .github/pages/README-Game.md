@@ -2,6 +2,11 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 30 号添加
+
+#### 小简的软件铺 - [Github](https://github.com/ScalarCore), [软件工具墙](https://nerionx.com/#products)
+* :white_check_mark: [海鹦扫雷和 NerionX 小游戏](https://nerionx.com/games/)：从海图中央找出 22 枚水雷，声呐只能用一次。同页还有纸鹤湾、橘子小蛇、梅枝数独和狐岭五子棋，电脑和手机均可在 itch.io 免费游玩，无需注册
+
 ### 2026 年 12 月 29 号添加
 
 #### zzkws - [GitHub](https://github.com/zzkws)
