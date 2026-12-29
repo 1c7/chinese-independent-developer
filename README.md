@@ -32,8 +32,14 @@
 
 ### 2026 年 12 月 29 号添加
 
+#### molimao - [Github](https://github.com/molimao)
+* :white_check_mark: [市序 Tidebell](https://marketcalendarhub.com/)：一周内有哪些美股财报和美联储会议？按公司核对已确认和预计日期，把关注的日程订阅到手机日历
+
+#### feiguang50-hub - [Github](https://github.com/feiguang50-hub)
+* :white_check_mark: [ChatBranchKit](https://feiguang50-hub.github.io/chatbranchkit/)：从 ChatGPT 或 Claude 的导出包里挑出一版对话，删掉闲聊、遮住邮箱，存成一个能离线阅读的网页 - [更多介绍](https://github.com/feiguang50-hub/chatbranchkit/blob/main/README.zh-CN.md)
+
 #### yixiao - [Github](https://github.com/yixiao-lab)
-* :white_check_mark: [Remove Bg](https://remove-bg.cc/?utm_source=github&utm_medium=referral&utm_campaign=cutout_examples&utm_content=1c7-chinese-independent-developer)：在线抠图工具，把商品照导出为透明 PNG 或换成纯白底。免费导出最长边 500 像素，原图尺寸导出按张扣积分。
+* :white_check_mark: [Remove Bg](https://remove-bg.cc/?utm_source=github&utm_medium=referral&utm_campaign=cutout_examples&utm_content=1c7-chinese-independent-developer)：在线抠图工具，把商品照导出为透明 PNG 或换成纯白底，免费导出最长边 500 像素，原图尺寸导出按张扣积分
 
 #### AFeiii - [Github](https://github.com/bigzhihui)
 * :white_check_mark: [十三月 PDF](https://pdf.afeiii.com/zh/)：基于 BentoPDF 做的中文工具，可以在浏览器里从几份附件中挑出需要的页，按顺序合成一份 PDF - [更多介绍](https://afeiii.com/guides/merge-compress-pdf/)
