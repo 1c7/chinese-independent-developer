@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 29 号添加
 
+#### Zenty - [GitHub](https://github.com/Zenty-Me)
+* :white_check_mark: [SubKit](https://www.subkit.cc/ai-account.html)：第三方 AI 会员代充与成品号选购站，汇总 ChatGPT Plus/Pro、Claude Pro/Max、Gemini、Grok 与 Codex 点数等 31 个规格的参考价、核价日期和售后边界，选中后到 shop.subkit.cc 自助下单
+
 #### AI CLUB - [GitHub](https://github.com/aiclub-center)
 * :white_check_mark: [AI CLUB 比价网](https://aiclub.center)：免费免登录的 AI 订阅与大模型 API 比价工具箱：每日追踪 163 国 App Store 官方低价、3,400+ API 中转站费率，附 100% 浏览器纯本地 API 测速、ChatGPT Session 解析与免鉴权公开 MCP 接口 - [开源仓库](https://github.com/aiclub-center/ai-subscription-prices)
 
