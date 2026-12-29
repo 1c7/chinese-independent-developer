@@ -32,6 +32,18 @@
 
 ### 2026 年 12 月 30 号添加
 
+#### zollero - [Github](https://github.com/zollero)
+* :white_check_mark: [TabPico](https://tabpico.pages.dev/zh/)：免费 Chrome 标签页管理扩展，可按访问顺序切回刚看的标签，从桌面聊天或邮件打开的链接能先在小窗预览，再移回主窗口 - [更多介绍](https://tabpico.pages.dev/zh/how-to/switch-to-last-tab)
+
+#### 单单有据
+* :white_check_mark: [单单有据 · 快递账单差额核对工具](https://dandan-trial.timelybracelet64.chatgpt.site/offline)：按目的省份和固定首续重协议价，逐票复算国内仓的国内快递费，网页可免费试算三票，一票偏高 1.50 元，另一票偏低 0.50 元，合计只差 1 元，却有两票要复查，电脑离线版支持导入账单并导出 Excel，首发价 ¥1.99
+
+#### YikeToB(江门)
+* :white_check_mark: [ImgWell](https://imgwell.cn/)：免费图片与 PDF 批量工具站，支持压缩、加水印、改尺寸、PDF 转图片、PDF 去水印和九宫格切图，纯浏览器本地运行不上传，免注册无水印
+
+#### lyknjharod-oss - [Github](https://github.com/lyknjharod-oss)
+* :white_check_mark: [ForgeGFX](https://forgegfx.org/)：面向 Roblox 游戏创作者的 AI 缩略图与游戏图标生成工具，输入游戏链接、截图或文字描述即可生成 1920×1080 缩略图与 512×512 图标，标题图层可独立编辑并带底部玩家数安全区检查，免注册可免费试做 1 张，另提供免费尺寸裁切与 1000 万+ Roblox Image ID 搜索工具
+
 #### kithub - [Github](https://github.com/richardor)
 * :white_check_mark: [FreeKitHub](https://freekithub.com/zh/)：浏览器本地文件工具，支持把图片压到目标 KB 以内、无损或按目标大小压缩/合并/拆分 PDF、HEIC 转 JPG，免费无需注册，文件不上传服务器
 

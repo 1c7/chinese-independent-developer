@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 30 号添加
 
+#### Anthony-Pan - [GitHub](https://github.com/Anthony-Pan)
+* :white_check_mark: [PeelCSS](https://anthony-pan.github.io/peelcss/?lang=zh)：CSS 布局调试工具，自动删减 HTML 和 CSS，逐像素复测溢出、重叠或换行，导出单个复现文件，可离线使用，也提供 Playwright 命令行版 - [源码](https://github.com/Anthony-Pan/peelcss)
+
 #### zhengpeng - [GitHub](https://github.com/847850277)
 * :white_check_mark: [Postman GPUI](https://github.com/847850277/postman-gpui)：Rust + GPUI 跨平台原生接口客户端与单二进制 CLI/MCP，无 Electron 免登录，用纯文本 YAML 串联 HTTP 请求与 SQLite/MySQL/PostgreSQL 落库断言，支持本地调试、AI 辅助写 E2E 与 CI 回归 - [中文说明](https://github.com/847850277/postman-gpui/blob/main/README-zh.md)
 
