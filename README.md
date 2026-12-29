@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 29 号添加
 
+#### 星夥缘(南京) - [Github](https://github.com/xinhuoyuan)
+* :white_check_mark: [AI落地前线](https://www.gaoqiangq.cn)：南京独立开发者的作品站，236 个在线产品逐个点开可验，持续记录 AI 工具、Skills/MCP/Agent 与 FDE 落地实操，也承接建站、App/小程序与 SEO/GEO 服务
+
 #### molimao - [Github](https://github.com/molimao)
 * :white_check_mark: [市序 Tidebell](https://marketcalendarhub.com/)：一周内有哪些美股财报和美联储会议？按公司核对已确认和预计日期，把关注的日程订阅到手机日历
 
