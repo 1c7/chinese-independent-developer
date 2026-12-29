@@ -16,6 +16,11 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 30 号添加
+
+#### zhengpeng - [GitHub](https://github.com/847850277)
+* :white_check_mark: [Postman GPUI](https://github.com/847850277/postman-gpui)：Rust + GPUI 跨平台原生接口客户端与单二进制 CLI/MCP，无 Electron 免登录，用纯文本 YAML 串联 HTTP 请求与 SQLite/MySQL/PostgreSQL 落库断言，支持本地调试、AI 辅助写 E2E 与 CI 回归 - [中文说明](https://github.com/847850277/postman-gpui/blob/main/README-zh.md)
+
 ### 2026 年 12 月 29 号添加
 
 #### shenbushou - [GitHub](https://github.com/shenbushou)

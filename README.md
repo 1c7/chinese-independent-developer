@@ -30,13 +30,27 @@
 
 ## 项目列表
 
-### 2026 年 12 月 29 号添加
+### 2026 年 12 月 30 号添加
+
+#### kithub - [Github](https://github.com/richardor)
+* :white_check_mark: [FreeKitHub](https://freekithub.com/zh/)：浏览器本地文件工具，支持把图片压到目标 KB 以内、无损或按目标大小压缩/合并/拆分 PDF、HEIC 转 JPG，免费无需注册，文件不上传服务器
 
 #### chenchiwei - [Github](https://github.com/chenchiwei)
 * :white_check_mark: [Transpilot](https://transpilot.io/zh-cn)：会议双向语音翻译软件，你听到对方说你的语言，对方听到你说他的语言，只需你一方安装，不用机器人入会，适用 Zoom、Teams、腾讯会议、飞书等，支持 Mac 和 Windows，可免费试用，付费版按月订阅
 
-#### kithub - [Github](https://github.com/richardor)
-* :white_check_mark: [FreeKitHub](https://freekithub.com/zh/)：浏览器本地文件工具，支持把图片压到目标 KB 以内、无损或按目标大小压缩/合并/拆分 PDF、HEIC 转 JPG，免费无需注册，文件不上传服务器
+#### kiya0908 - [Github](https://github.com/kiya0908)
+* :white_check_mark: [Seatingchartly](https://seatingchartly.com)：免费在线座位表工具，粘贴名单后可排婚礼桌位或教室座位，支持自动排座和分开坐、坐一起规则，可导出无水印 PNG、PDF 或 CSV
+
+#### 陈陈
+* :white_check_mark: [送货单工作台](https://chenchen-tools.cuddlydecor1025.chatgpt.site/)：把 Excel 或 CSV 商品明细按单号分成可编辑的 Word 送货单，免登录，一次可免费打包导出最多 100 份，另可选订单对账脚本定制（¥299/项目）
+
+#### HangMine - [Github](https://github.com/HangMine)
+* :white_check_mark: [LayerLab 洞洞板生成器](https://layerlab.ki-ki.app/zh-cn/edit/)：3D 打印洞洞板时，输入宽高就能重新排孔，缩窄板子也能保留 40 mm 同排孔距，免费、免登录，直接在浏览器导出 STL
+
+#### zeykmz
+* :white_check_mark: [发前查](https://faqiancha.acutecargo256.chatgpt.site/)：发方案前，可按免费清单逐项排查 Word 页眉、Excel 隐藏工作表和 PPT 演讲者备注里的旧客户名，付费离线版支持批量检查自己的文件
+
+### 2026 年 12 月 29 号添加
 
 #### Alysia311
 * :white_check_mark: [纸桥试印台](https://zhuankuai.com/s/wei-xin-yong-hu-blpw/site-e26478d3)：长截图分页打印工具，免费把一张图分成最多 12 页 A4，打印前对照上一页末尾和下一页开头，可切换三种留白，另有付费电脑离线版可将多张长图各存成一份 PDF
