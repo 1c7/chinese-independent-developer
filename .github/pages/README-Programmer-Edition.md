@@ -18,6 +18,10 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 30 号添加
 
+#### firzen - [Github](https://github.com/firzen)
+* :white_check_mark: [PocketSSH](https://pocketssh.github.io/)：在 Mac 和安卓手机上按项目管理 SSH、数据库、操作笔记和动态验证码，用自己的 S3、R2 或 OneDrive 免费加密同步，存储费用另计
+* :white_check_mark: [StoneSVN](https://stonesvn.github.io/)：同一文件里混着修复和未完成的改动时，可先搁置选中的代码行，提交修复后再恢复，免费开源，支持 macOS、Windows 和 Linux
+
 #### 沐言 AI - [GitHub](https://github.com/muyanaicode)
 * :white_check_mark: [PostPilot](https://github.com/muyanaicode/postpilot)：开源（Apache-2.0）18 平台社媒内容发布浏览器扩展与 24/7 定时排期引擎，支持国内 7 + 海外 11 平台，内置 55 个 MCP 工具、CLI、A2A 与 Skill 四入口
 * :white_check_mark: [OPC Vault](https://github.com/muyanaicode/opc-vault)：本地优先、端到端加密的一人公司/小微企业主体与账套金库（Go + Vue 3 + PWA，支持开源自托管）

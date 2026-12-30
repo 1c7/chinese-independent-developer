@@ -32,6 +32,24 @@
 
 ### 2026 年 12 月 30 号添加
 
+#### Zhou - [Github](https://github.com/dandelion-promise520)
+* :white_check_mark: [2027 跨年专属名字烟花](https://dandelion-promise520.github.io/2027-new-year-fireworks/)：跨年烟花与互动情书生成器，输入对方名字在夜空粒子绽放，自带 2027 倒计时、Web Audio 合成音效、逃跑表白按钮与 1080×1440 纪念海报 PNG 导出，单文件纯前端免费开源无需注册 - [更多介绍](https://github.com/dandelion-promise520/2027-new-year-fireworks)
+* :white_check_mark: [2026 年度关键词海报生成器](https://dandelion-promise520.github.io/2026-annual-wrap-card/)：岁末年度总结海报工具，内置报纸头版号外、35mm 电影胶片、朱红日历撕页、2027 登机牌 4 套 Canvas 模板，支持本地传图与 3:4 / 9:16 高清 PNG 导出，照片零上传免费开源 - [更多介绍](https://github.com/dandelion-promise520/2026-annual-wrap-card)
+* :white_check_mark: [2027 年会抽奖大屏网页版](https://dandelion-promise520.github.io/2027-annual-lottery-web/)：免安装离线大屏抽奖工具，支持 Excel/WPS 名单粘贴自动去重、加密随机公示、现场弃奖补抽、3 套舞台主题与一键导出含公司 Logo 和名单的定制离线单文件 HTML，免费开源无广告 - [更多介绍](https://github.com/dandelion-promise520/2027-annual-lottery-web)
+* :white_check_mark: [Excel / WPS 公式交互速查台](https://dandelion-promise520.github.io/excel-formula-cheatsheet/)：职场高频表格公式工具，精选 28 条全版本兼容公式与填空式生成器，输入列号一键生成 VLOOKUP / SUMIFS / 身份证解析公式并复制，单文件离线可用免费开源 - [更多介绍](https://github.com/dandelion-promise520/excel-formula-cheatsheet)
+
+#### 注序
+* :white_check_mark: [注序](https://zhuxu-notecheck.stormyazure32.chatgpt.site/)：Word 脚注与尾注核对工具，单稿可在本机免费初查，内置示例展示改稿后「同前注」指向的变化，双稿离线版 ¥9.90 买断
+
+#### yukapero - [Github](https://github.com/yukapero-com)
+* :white_check_mark: [ChatStoryStudio](https://yukapero.com/zh-CN/chatstorystudio)：微信风格聊天记录视频与对话长图制作工具，支持手动编排、剧本批量导入和主题一键起手，内置微信风格等 20+ 种聊天界面与 210+ 种 6 语言情感配音（含 30+ 简体中文），纯浏览器本地渲染不上传素材，免费无次数限制导出 MP4、透明背景 WebM 及 2–8 张自动切分长图 - [使用指南](https://yukapero.com/zh-CN/chatstorystudio/use-cases)
+
+#### zollero - [GitHub](https://github.com/zollero)
+* :white_check_mark: [ReaderMarkdown](https://readermarkdown.pages.dev/)：Chrome Markdown 阅读与编辑工具，支持将文档、图片、Mermaid 图表和公式导出成单个离线 HTML 文件，也可导出 PDF，收件人无需安装插件即可阅读 HTML - [更多介绍](https://readermarkdown.pages.dev/guide/export)
+
+#### 数码工具使用资料店
+* :white_check_mark: [数字标签连续编号](https://excel-serial-rows.lihaopeng94.chatgpt.site/)：数字标签排号网页，从 0099 自动排到 0100 时保留开头的 0，免费排两批，每批最多 20 个号码，可免费下载 A4 标签 PDF
+
 #### Weenas - [Github](https://github.com/weenas)
 * :white_check_mark: [映湾投屏 CastBay](https://castbay.app)：免费开源 AirPlay/DLNA/MiPlay 接收端，把安卓电视变投屏大屏
 
@@ -284,8 +302,8 @@
 
 #### StructLab - [GitHub](https://github.com/wc360020144)
 * :white_check_mark: [StructKit 本地效率工具箱](https://tools.structlab.cn/)：13 款免费在线工具（PDF 合并拆分/加水印、图片压缩、截图美化、长图九宫格、Excel 清洗脱敏、视频抽帧、3D 模型预览与格式互转），文件只在浏览器本地处理、零上传，不用注册打开即用
-*  :white_check_mark: [AI Interior Studio 在线室内设计编辑器](https://design.structlab.cn/)：平面图/DXF 转 3D 户型，2D/3D 协同编辑家具材质灯光，导出效果图、平面图与立面图，浏览器打开即用
-*  :white_check_mark: [StructLab 技术工作室](https://structlab.cn/)：数字孪生大屏、3D 编辑器与本地效率工具的工作室官网，含在线室内设计编辑器与 StructKit 工具箱
+* :white_check_mark: [AI Interior Studio 在线室内设计编辑器](https://design.structlab.cn/)：平面图/DXF 转 3D 户型，2D/3D 协同编辑家具材质灯光，导出效果图、平面图与立面图，浏览器打开即用
+* :white_check_mark: [StructLab 技术工作室](https://structlab.cn/)：数字孪生大屏、3D 编辑器与本地效率工具的工作室官网，含在线室内设计编辑器与 StructKit 工具箱
 
 #### Zevin - [GitHub](https://github.com/ZEVIN17)
 * :white_check_mark: [DoodleShift](https://zevin17.github.io/DoodleShift/zh.html)：网页涂鸦创作工具，随手画一个角色就能让它陪你专注、从自写菜单钓午饭、录制五秒换角动画，也可导出 Codex 宠物包；免费免登录，支持离线，MIT 开源 - [开源仓库](https://github.com/ZEVIN17/DoodleShift)
@@ -703,7 +721,7 @@
 * :white_check_mark: [Tingo 听过](https://tancheng33.github.io/tingo/)：AI 会议纪要桌面应用，纪要里的时间戳点一下就能回听原话；录音和转写都在本机完成，不上传录音，支持 Windows x64 和 Apple 芯片 Mac，免费开源 - [GitHub 源码](https://github.com/tancheng33/tingo)
 
 #### qiaoke203 - [GitHub](https://github.com/qiaoke203)
-* :white_check_mark: [搜盘岛考勤表](https://soupandao.top/r/attendance-2027)：搜盘岛考勤表提供 2027 年全年 Excel 模板，按月打印、上下午分开记录。文件从夸克网盘免费领取，保存可能需登录，分享者可能获得推广收益
+* :white_check_mark: [搜盘岛考勤表](https://soupandao.top/r/attendance-2027)：2027 年全年 Excel 考勤表，按月打印，上午、下午分开记录。通过夸克网盘领取，保存时可能需要登录
 
 #### zdfgu113 - [GitHub](https://github.com/zdfgu113)
 * :white_check_mark: [Keelquota 账单核对试用](https://keelquota-pilot.thanhthiet51.chatgpt.site/?lang=zh)：免费对账练习，用两轮各 12 笔模拟账单对比手动核对和工具提示下的用时、漏查与误报，无需登录或上传公司资料
