@@ -32,6 +32,12 @@
 
 ### 2026 年 12 月 30 号添加
 
+#### APEXER 团队(杭州) - [Github](https://github.com/ApexerAI)
+* :white_check_mark: [APEXER 免费电商图视本地预检工具箱](https://apexerai.com/free-tools)：电商商品图与短视频上架前质检工具箱，内置白底 RGB 255 占比检查、7 平台安全裁切预览、1–10 图批量纯白补边 ZIP、超长详情图避字切图、透明 PNG 黑白底查毛边、XMP/ICC/EXIF 只读诊断与 9:16 短视频安全区预览等 7 款功能，纯浏览器本地运行零上传免登录 - [更多介绍](https://github.com/ApexerAI/ecommerce-image-video-preflight-checklist)
+
+#### MyThebs
+* :white_check_mark: [采购比价试算台](https://caigou-bijia.sunxiaochuan777.chatgpt.site/)：填两份报价看拆单运费上限，按出餐份数比较两家整箱到货总价，或调运费看三家供货的 7 种组合。网页免费免登录，报价在本地计算，另有 19.90 元 Excel 表和 29.90 元餐饮离线版可选
+
 #### zyonlab - [GitHub](https://github.com/zyonlab)
 * :white_check_mark: [Appidge](https://appidge.com/zh/)：Mac 分应用代理工具，让单个应用走你自己的代理、直连或禁止联网，看得到每条连接是哪个程序发起的，不是 VPN，不含节点，需 macOS 26 和 Apple 芯片，免费试用 7 天，之后 9.99 美元买断 - [更多介绍](https://github.com/zyonlab/appidge)
 
@@ -56,6 +62,8 @@
 * :white_check_mark: [ReaderMarkdown](https://readermarkdown.pages.dev/)：Chrome Markdown 阅读与编辑工具，支持将文档、图片、Mermaid 图表和公式导出成单个离线 HTML 文件，也可导出 PDF，收件人无需安装插件即可阅读 HTML - [更多介绍](https://readermarkdown.pages.dev/guide/export)
 
 #### 数码工具使用资料店
+* :white_check_mark: [双联送货单试印](https://excel-serial-rows.lihaopeng94.chatgpt.site/#slips)：双联送货单免费下固定3页A4试印PDF，0008至0010，顾客和店家各手写同号1联，离线版改店名和首号2.90元，未上架仅询价
+* :white_check_mark: [年会双联券试抽](https://excel-serial-rows.lihaopeng94.chatgpt.site/#tickets)：年会抽奖网页可免费试抽8个示例号，不重复，可看同号双联签到券，完整离线版支持1至500人，报价12元，未上架仅询价
 * :white_check_mark: [数字标签连续编号](https://excel-serial-rows.lihaopeng94.chatgpt.site/)：数字标签排号网页，从 0099 自动排到 0100 时保留开头的 0，免费排两批，每批最多 20 个号码，可免费下载 A4 标签 PDF
 
 #### Weenas - [Github](https://github.com/weenas)
