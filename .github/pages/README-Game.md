@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 30 号添加
 
+#### 符渊工作室 - [Github](https://github.com/RuofanYou)
+* :white_check_mark: [混沌秘境](https://www.bilibili.com/toy/hundunmijing/index.html)：发在B站的像素动作肉鸽《混沌秘境》，单人或最多4人配技能碎片刷地牢，游戏类Toy限成年用户
+
 #### 灵码行空 - [GitHub](https://github.com/ztyqqq808-lab)
 * :white_check_mark: [灵码奇境 JoyGameKit](https://www.joygamekit.com/games/)：网页游戏作品展厅，现有三款作品试玩入口，包括森林动作游戏《翠影回响》；试玩免费，源码授权另行询价 - [翠影回响试玩介绍](https://www.joygamekit.com/games/verdant-echoes/)
 
