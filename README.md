@@ -816,9 +816,6 @@
 #### 小龙 - [GitHub](https://github.com/haoxiaolong1102)
 * :white_check_mark: [合流](https://heliuai.com/?utm_source=cn_indie&utm_medium=referral&utm_campaign=heliu_1224)：为 AI 创作者按设备整理软件和开源 Skills，支持发布项目、邀请搭档，在共享工作室分工和验收作品 - [更多介绍](https://heliuai.com/about)
 
-#### HiferAI - [GitHub](https://github.com/HiferAI)
-* :white_check_mark: [HIFER 霍兰德职业兴趣工作表](https://fermatmind.hifer.ai/career/interest-worksheet/)：输入六项兴趣分数生成三字代码，对照两个职业的日常任务，制定一份试做计划。无需注册，可在本地导出文本或保存为 PDF
-
 #### 轻简工具实验室 - [GitHub](https://github.com/zll1159073975-beep)
 * :white_check_mark: [一图多版](https://qingjian-yitu-demo.fruitycanal64.chatgpt.site/)：免安装的离线图片批量处理工具，在浏览器本地多规格裁切与补边，支持 JPG、PNG、WebP 和 ZIP 打包导出，不上传图片。V0.1 桌面离线版一次购买 ¥29.90，AI 辅助开发
 
