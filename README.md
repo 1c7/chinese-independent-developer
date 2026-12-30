@@ -32,9 +32,12 @@
 
 ### 2026 年 12 月 30 号添加
 
+#### MetaMirror Tools - [Github](https://github.com/ldc861117)
+* :white_check_mark: [Amazon EU/UK VAT Invoice Auditor](https://amazon-vat.metamirror.club/?utm_source=github&utm_medium=directory&utm_campaign=1c7_chinese_indie_20261229)：Chrome 浏览器本地亚马逊欧英 VAT 税票审计与德国 E-Rechnung XML 核对插件，100% 本地运行不上传数据，一键导出审计底稿与发票 ZIP（v1.1.4） - [Chrome 商店](https://chromewebstore.google.com/detail/ligpmhcimochonjakjcbgohdoojckjgg?utm_source=github&utm_medium=directory&utm_campaign=1c7_chinese_indie_20261229)
+* :white_check_mark: [Coupang 韩国财税对账插件](https://coupang.metamirror.club/?utm_source=github&utm_medium=directory&utm_campaign=1c7_chinese_indie_20261229)：Chrome 浏览器本地 Coupang 采购凭证与分离配送 VAT 4 表对账插件，支持 2027-01-01 韩国一般课税/HomeTax 核对，零上传服务器（v1.3.2） - [Chrome 商店](https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb?utm_source=github&utm_medium=directory&utm_campaign=1c7_chinese_indie_20261229)
+
 #### ardour11121231 - [Github](https://github.com/ardour11121231)
 * :white_check_mark: [CloseTG Channels（中文 Telegram 频道搜索）](https://channels.closetg.cc)：免登录网页搜索 9.8 万中文 Telegram 频道与正文，收录 16 个主题页、`/llms.txt`、`.md/.json` 接口与零鉴权远程 MCP 端点（`POST /mcp`） - [更多介绍](https://github.com/ardour11121231/awesome-telegram-channels)
-
 #### WebCasa - [Github](https://github.com/web-casa)
 * :white_check_mark: [OpenPCManager（开放电脑管家）](https://openpcmanager.com)：开源、默认离线的 Windows 10/11 电脑管家，内置 102 条公开清理规则、只读空间地图、Defender 安全中心、统一恢复中心与 16 个只读本地 MCP 工具，免费无广告且不装第三方内核驱动 - [更多介绍](https://github.com/web-casa/openPCManager)
 
