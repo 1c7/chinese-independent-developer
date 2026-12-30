@@ -32,6 +32,18 @@
 
 ### 2026 年 12 月 31 号添加
 
+#### SenYu - [GitHub](https://github.com/mmclouds)
+* :white_check_mark: [Audio to MIDI](https://audiotomidi.online/zh)：在线扒谱工具，把哼唱、钢琴录音或歌曲转成 MIDI，可对照原声改音符，也能将人声和乐器分轨导出。单轨转换免费，免注册
+
+#### 见事团队 - [GitHub](https://github.com/pythonlei)
+* :white_check_mark: [见事 RemindScreen](https://remindscreen.com/)：iPhone 和 Android 锁屏待办应用，把购物清单、日程或倒数日排到自己的照片上，亮屏就能看，网页可免登录试排 - [在线演示](https://remindscreen.com/demo)
+
+#### Joyslog - [Github](https://github.com/Xiao-La), [博客](https://joyslog.top)
+* :white_check_mark: [Luthier](https://joyslog.top/luthier/)：外语原著阅读器，点一下生词就能在书页旁看到释义，标记的掌握程度在每本书里都通用，自带离线英语词典，免费开源，支持 Mac、iPad 和 iPhone（iPhone 和 iPad 版需自行签名安装） - [更多介绍](https://github.com/Xiao-La/Luthier)
+
+#### mofan6 - [GitHub](https://github.com/mofan6)
+* :white_check_mark: [MoPDF](https://github.com/mofan6/MoPDF)：Windows 开源 PDF 阅读器，基于 SumatraPDF 二次开发，支持跨页截图、连续批注和多页合并打印，提供免安装便携版 - [更多介绍](https://mofan6.github.io/MoPDF/)
+
 #### tancheng33 - [GitHub](https://github.com/tancheng33)
 * :white_check_mark: [入轨专注 RuGui Focus](https://tancheng33.github.io/gargantua-focus/)：iPhone 学习计时器，把 25 分钟倒计时放进流动的黑洞里，横放手机就变成桌钟，网页可免费试用，无广告，App 仅在中国大陆以外地区上架
 

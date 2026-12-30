@@ -16,6 +16,11 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 31 号添加
+
+#### iPwnXX - [GitHub](https://github.com/iPwnXX)
+* :white_check_mark: [Film2Doc](https://github.com/iPwnXX/Film2Doc)：开源 AI 拉片工具，把电影和剧集转成带时间码的 Markdown 文档，可离线搜画面、台词和声音，载入原片就能跳到对应镜头回看、取帧 - [在线体验](https://ipwnxx.github.io/Film2Doc/archive.html)
+
 ### 2026 年 12 月 30 号添加
 
 #### firzen - [Github](https://github.com/firzen)
