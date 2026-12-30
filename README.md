@@ -32,6 +32,15 @@
 
 ### 2026 年 12 月 30 号添加
 
+#### 沐言 AI - [GitHub](https://github.com/muyanaicode), [作品集](https://muyanaicode.github.io/)
+* :white_check_mark: [派宝 PaibaoWork](https://www.paibaowork.com)：外贸制造与 B2B 企业独立站 AI 增长与搜索可见度优化平台，内置 33 项免费外贸实用诊断工具，打开即用
+* :white_check_mark: [博越导航 VibeNavi](https://boyue.ai)：零依赖同心圆分类互联网工具导航站，收录 12 大类 356 个实用网站，开源免费打开即用 - [源码](https://github.com/muyanaicode/vibenavi)
+* :white_check_mark: [2026 内贸企业出海可行性自测表](https://2026-overseas-feasibility-assessmen.vercel.app)：面向内贸企业负责人的 30 题出海转型自测工具，10 分钟输出转型评估报告，免费无需注册 - [源码](https://github.com/iPythoning/2026-Overseas-Feasibility-Assessment)
+* :white_check_mark: [Domain Monitor Client](https://ipythoning.github.io/domain-monitor-client/)：纯浏览器端域名与 SSL 证书过期监控工具，直连 RDAP 与 crt.sh，零后端免注册开源免费 - [源码](https://github.com/iPythoning/domain-monitor-client)
+* :white_check_mark: [WeSlack](https://github.com/muyanaicode/WeSlack)：面向微信工作群的本地优先只读检索与 AI 桌面效率助手（Tauri 2.0 + Rust，macOS 开源客户端，数据不离本机）
+* :white_check_mark: [派宝云课堂](https://xn--pbt132b.com/course/)：外贸企业独立站建设与 AI 获客实战在线学习平台
+* :white_check_mark: [GoGlobal Infra](https://ipythoning.github.io/goglobal-infra/)：跨境出海基础设施实践指南与内容导航，免费公开查阅 - [源码](https://github.com/iPythoning/goglobal-infra)
+
 #### Khalil - [GitHub](https://github.com/Yudaotor)
 * :white_check_mark: [Lyrimuse](https://yudaotor.github.io/lyrimuse/zh/)：Mac桌面歌词软件，支持QQ音乐、网易云音乐、Apple Music、Spotify等30款播放器，有桌面歌词、菜单栏歌词、灵动岛歌词和触控栏歌词，支持翻译和读音，免费开源，macOS 14以上可用 - [源码与下载](https://github.com/Yudaotor/lyrimuse)
 
