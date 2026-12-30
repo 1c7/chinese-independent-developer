@@ -32,6 +32,12 @@
 
 ### 2026 年 12 月 31 号添加
 
+#### 白线头
+* :white_check_mark: [逐框](https://threadline-demo.deed.page/box-lab/)：图片标注检查器，填入一到两个矩形框的坐标，就能看到哪一边越界多少像素、两个框重叠多少，并复制检查结果。网页版免费免注册，无需上传图片。批量检查和导出清单的离线版为 29 元
+
+#### 亦殃在 - [GitHub](https://github.com/969246694)
+* :white_check_mark: [星轨封面](https://yiyangzai.cn/studio/cover/?from=indie)：粘贴一段介绍，切换横版分享图、项目封面和竖版海报，免费保存无水印 PNG。无需登录，文字留在本机。另可沿用文案试做官网，导出无署名山景网页的电脑离线版一次性 US$5.49 - [更多介绍](https://yiyangzai.cn/studio/)
+
 #### KKCHANNEL-kk - [Github](https://github.com/KKCHANNEL-kk)
 * :white_check_mark: [留影特快](https://www.kkagentos.cn/rail/)：让 1 到 9 张旧照片搭上一趟像素列车，到站生成纪念车票和竖屏短片。网页端与安卓试乘版免费，照片在本机处理 - [更多介绍](https://github.com/KKCHANNEL-kk/memoryrail)
 
