@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 30 号添加
 
+#### iCodeWoods - [GitHub](https://github.com/iCodeWoodsGames)
+* :white_check_mark: [回声森林 Echo Grove](https://icodewoodsgames.github.io/echo-grove/?ref=1c7)：给零基础中文用户的英语发音网页小游戏，听单词、选中间的音，学会分清 sheep 和 ship，再把走丢的小羊带回家；单音和例词是真人录音，听完可以录下自己的声音和示范对比，录音不上传；第一章六个单元音完整免费，无需注册、没有广告，手机电脑都能玩，后面的章节还没开放；插画、配乐和部分角色问候由 AI 生成，代码和文字由 AI 辅助编写
+
 #### 符渊工作室 - [Github](https://github.com/RuofanYou)
 * :white_check_mark: [混沌秘境](https://www.bilibili.com/toy/hundunmijing/index.html)：发在B站的像素动作肉鸽《混沌秘境》，单人或最多4人配技能碎片刷地牢，游戏类Toy限成年用户
 
