@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 30 号添加
 
+#### jimmy0256 - [Github](https://github.com/jimmy0256)
+* :white_check_mark: [LiveSwapAI](https://liveswapai.com/)：云端实时 AI 换脸工具，适合不露脸直播与视频通话。浏览器可免装预览换脸；桌面端提供虚拟摄像头（LiveSwapAI Camera），直连 OBS、Discord、Zoom、Teams、Google Meet等。注册送 60 秒免费试用。
+
 #### my1977 - [Github](https://github.com/my1977)
 * :white_check_mark: [发现有样](https://style.aidiscover.cn/)：AI 个人形象顾问，告诉小样想保留的发长和每天能花的打理时间，用自己的照片试发型、妆容和穿搭，选中喜欢的版本再微调。首次注册可免费体验
 
