@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 30 号添加
 
+#### Weenas - [Github](https://github.com/weenas)
+* :white_check_mark: [映湾投屏 CastBay](https://castbay.app)：免费开源 AirPlay/DLNA/MiPlay 接收端，把安卓电视变投屏大屏
+
 #### Khalil - [GitHub](https://github.com/Yudaotor)
 * :white_check_mark: [Lyrimuse](https://yudaotor.github.io/lyrimuse/zh/)：Mac桌面歌词软件，支持QQ音乐、网易云音乐、Apple Music、Spotify等30款播放器，有桌面歌词、菜单栏歌词、灵动岛歌词和触控栏歌词，支持翻译和读音，免费开源，macOS 14以上可用 - [源码与下载](https://github.com/Yudaotor/lyrimuse)
 
