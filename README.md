@@ -32,12 +32,35 @@
 
 ### 2026 年 12 月 30 号添加
 
+#### Khalil - [GitHub](https://github.com/Yudaotor)
+* :white_check_mark: [Lyrimuse](https://yudaotor.github.io/lyrimuse/zh/)：Mac桌面歌词软件，支持QQ音乐、网易云音乐、Apple Music、Spotify等30款播放器，有桌面歌词、菜单栏歌词、灵动岛歌词和触控栏歌词，支持翻译和读音，免费开源，macOS 14以上可用 - [源码与下载](https://github.com/Yudaotor/lyrimuse)
+
+#### 落落
+* :white_check_mark: [地图查询 MapChaxun](https://www.mapchaxun.cn/)：中文地理与时间查询工具，提供北京时间校准、经纬度查询、海拔查询、世界时间、时差计算等功能（免费）
+
+#### MaxHan7 - [Github](https://github.com/MaxHan7)
+* :white_check_mark: [AlbumPorter](https://maxhan7.github.io/albumporter/#zh)：在本机合并家人的 Google 相册 Takeout 备份，相同原件只存一份，同名相册按账号保留，每人可单独导出自己的照片和离线相册（Windows 版 Chrome 或 Edge，免费公测） - [更多介绍](https://github.com/MaxHan7/albumporter/blob/main/README.zh-CN.md)
+
+#### 灵码行空 - [GitHub](https://github.com/ztyqqq808-lab)
+* :white_check_mark: [灵码英语朗读宝](https://ld.joyfulyears.cn/)：成人英语跟读微信小程序，每天五句实用英语，支持原声示范、逐句录音、回听、发音评分与单词词色反馈；部分免费，完整练习可在微信搜索产品全名使用 - [官方网站评分实机图](https://ld.joyfulyears.cn/assets/readaloud-score-99.jpg)
+* :white_check_mark: [灵码英语听写宝](https://btx.joyfulyears.cn/)：英语听写微信小程序，按教材选词、自动报词，孩子纸笔听写后可拍照辅助批改，部分免费，进阶权益以小程序为准
+
+#### AP中转站运营者
+* :white_check_mark: [AP中转站](https://sub.ap-sub.com)：统一接入 GPT/Claude/Gemini/DeepSeek/GLM/Kimi/Qwen/MiniMax，兼容 OpenAI/Anthropic，支持 Claude Code/Codex/Cursor，按量计费的 API 中转服务
+
+#### 四时 Sishi 团队 - [Github](https://github.com/StoneUncle9)
+* :white_check_mark: [四时在线塔罗抽牌](https://www.isishi.com/explore/tarot-reading)：单张塔罗练习，无需登录即可从 78 张原创牌中随机抽一张正位牌，查看牌图、牌义和一条行动建议，适合写抽牌日记（免费）
+
+#### AllAIPrice - [Github](https://github.com/allaiprice)
+* :white_check_mark: [AllAIPrice](https://allaiprice.com/zh)：独立第三方全球 AI 订阅与 API 实时比价及鉴真网站，覆盖跨区官价、71 档编程套餐、32 项零股权初创云额度与 IQR 价格箱体去噪，零卖号零买榜，附开源本地零上传验真 CLI 与 20 工具免 Key MCP - [更多介绍](https://github.com/allaiprice)
+
 #### MetaMirror Tools - [Github](https://github.com/ldc861117)
 * :white_check_mark: [Amazon EU/UK VAT Invoice Auditor](https://amazon-vat.metamirror.club/?utm_source=github&utm_medium=directory&utm_campaign=1c7_chinese_indie_20261229)：Chrome 浏览器本地亚马逊欧英 VAT 税票审计与德国 E-Rechnung XML 核对插件，100% 本地运行不上传数据，一键导出审计底稿与发票 ZIP（v1.1.4） - [Chrome 商店](https://chromewebstore.google.com/detail/ligpmhcimochonjakjcbgohdoojckjgg?utm_source=github&utm_medium=directory&utm_campaign=1c7_chinese_indie_20261229)
 * :white_check_mark: [Coupang 韩国财税对账插件](https://coupang.metamirror.club/?utm_source=github&utm_medium=directory&utm_campaign=1c7_chinese_indie_20261229)：Chrome 浏览器本地 Coupang 采购凭证与分离配送 VAT 4 表对账插件，支持 2027-01-01 韩国一般课税/HomeTax 核对，零上传服务器（v1.3.2） - [Chrome 商店](https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb?utm_source=github&utm_medium=directory&utm_campaign=1c7_chinese_indie_20261229)
 
 #### ardour11121231 - [Github](https://github.com/ardour11121231)
 * :white_check_mark: [CloseTG Channels（中文 Telegram 频道搜索）](https://channels.closetg.cc)：免登录网页搜索 9.8 万中文 Telegram 频道与正文，收录 16 个主题页、`/llms.txt`、`.md/.json` 接口与零鉴权远程 MCP 端点（`POST /mcp`） - [更多介绍](https://github.com/ardour11121231/awesome-telegram-channels)
+
 #### WebCasa - [Github](https://github.com/web-casa)
 * :white_check_mark: [OpenPCManager（开放电脑管家）](https://openpcmanager.com)：开源、默认离线的 Windows 10/11 电脑管家，内置 102 条公开清理规则、只读空间地图、Defender 安全中心、统一恢复中心与 16 个只读本地 MCP 工具，免费无广告且不装第三方内核驱动 - [更多介绍](https://github.com/web-casa/openPCManager)
 

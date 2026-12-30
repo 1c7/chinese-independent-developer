@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 30 号添加
 
+#### AP中转站运营者
+* :white_check_mark: [AP中转站](https://sub.ap-sub.com)：统一接入 GPT/Claude/Gemini/DeepSeek/GLM/Kimi/Qwen/MiniMax，兼容 OpenAI/Anthropic，支持 Claude Code/Codex/Cursor，按量计费的 API 中转服务
+
 #### AskPull - [GitHub](https://github.com/askpull)
 * :white_check_mark: [AskPull](https://askpull.app/)：AI 回答数据接口和 MCP，把问题发到豆包、DeepSeek、元宝、千问、Kimi、文心、ChatGPT 等平台的网页和 App，返回用户看到的回答、引用来源和搜索词，还能统计品牌被提到的比例；报价免费，按有效回答付费，每条 $0.0016 起，采集失败不收费 - [更多介绍](https://github.com/askpull/askpull)
 

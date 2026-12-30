@@ -4,6 +4,12 @@
 
 ### 2026 年 12 月 30 号添加
 
+#### 灵码行空 - [GitHub](https://github.com/ztyqqq808-lab)
+* :white_check_mark: [灵码奇境 JoyGameKit](https://www.joygamekit.com/games/)：网页游戏作品展厅，现有三款作品试玩入口，包括森林动作游戏《翠影回响》；试玩免费，源码授权另行询价 - [翠影回响试玩介绍](https://www.joygamekit.com/games/verdant-echoes/)
+
+#### lanxingye - [GitHub](https://github.com/lanxingye)
+* :white_check_mark: [Sevoke Games](https://sevoke.com/)：浏览器小游戏门户，按竞速、益智、动作等分类发现合作游戏，页面提供中英文玩法、操作说明及设备适配信息，部分游戏由第三方提供并包含广告（免费）
+
 #### 小简的软件铺 - [Github](https://github.com/ScalarCore), [软件工具墙](https://nerionx.com/#products)
 * :white_check_mark: [海鹦扫雷和 NerionX 小游戏](https://nerionx.com/games/)：从海图中央找出 22 枚水雷，声呐只能用一次。同页还有纸鹤湾、橘子小蛇、梅枝数独和狐岭五子棋，电脑和手机均可在 itch.io 免费游玩，无需注册
 
