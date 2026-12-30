@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 31 号添加
 
+#### KKCHANNEL-kk - [Github](https://github.com/KKCHANNEL-kk)
+* :white_check_mark: [留影特快](https://www.kkagentos.cn/rail/)：让 1 到 9 张旧照片搭上一趟像素列车，到站生成纪念车票和竖屏短片。网页端与安卓试乘版免费，照片在本机处理 - [更多介绍](https://github.com/KKCHANNEL-kk/memoryrail)
+
 #### SenYu - [GitHub](https://github.com/mmclouds)
 * :white_check_mark: [Audio to MIDI](https://audiotomidi.online/zh)：在线扒谱工具，把哼唱、钢琴录音或歌曲转成 MIDI，可对照原声改音符，也能将人声和乐器分轨导出。单轨转换免费，免注册
 
