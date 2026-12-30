@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 30 号添加
 
+#### Weenas - [Github](https://github.com/weenas)
+* :white_check_mark: [映湾投屏 CastBay](https://castbay.app)：免费开源 AirPlay/DLNA/MiPlay 接收端，把安卓电视变投屏大屏
+
 #### 沐言 AI - [GitHub](https://github.com/muyanaicode), [作品集](https://muyanaicode.github.io/)
 * :white_check_mark: [派宝 PaibaoWork](https://www.paibaowork.com)：外贸制造与 B2B 企业独立站 AI 增长与搜索可见度优化平台，内置 33 项免费外贸实用诊断工具，打开即用
 * :white_check_mark: [博越导航 VibeNavi](https://boyue.ai)：零依赖同心圆分类互联网工具导航站，收录 12 大类 356 个实用网站，开源免费打开即用 - [源码](https://github.com/muyanaicode/vibenavi)
