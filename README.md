@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 30 号添加
 
+#### crx1314 - [Github](https://github.com/crx1314)
+* :white_check_mark: [SkyVox](https://github.com/crx1314/skyvox)：开源 AI 桌面智能体，说一句话就能看屏幕、点按钮、打字操控电脑；不用 ChatGPT 账号，支持 19 家国产大模型（智谱/DeepSeek/Kimi/通义等）和本地模型
+
 #### h975434105-design - [Github](https://github.com/h975434105-design)
 * :white_check_mark: [BranchPaper](https://branchpaper.com/)：把课程笔记、读书摘录和本地配图整理成带目录书签的 PDF，下载前可逐页预览 A4 或 Letter，单份免费、无需注册 - [更多介绍](https://github.com/h975434105-design/markdown-pdf-templates/tree/main/tile-cache)
 
