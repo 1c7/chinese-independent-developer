@@ -30,10 +30,15 @@
 
 ## 项目列表
 
-### 2026 年 12 月 30 号添加
+### 2026 年 12 月 31 号添加
+
+#### CraftLeaf & Stardust Studio - [GitHub](https://github.com/963239327)
+* :white_check_mark: [CleanPrint](https://addons.mozilla.org/zh-CN/firefox/addon/cleanprint-ai-chat-to-pdf/?utm_source=1c7&utm_medium=referral&utm_campaign=cleanprint)：把 DeepSeek、ChatGPT、Claude、Gemini 对话存成干净 PDF 的浏览器扩展，长代码自动换行不被截断，去掉侧栏和深色底、打印省墨，也能净化普通网页文章。内容在浏览器本地处理不上传，单个对话免费导出、不限次数；Firefox 版还可免费导出 Word，Pro（多篇合并成册、排版主题）$5.99 一次买断 - [Edge 版](https://microsoftedge.microsoft.com/addons/detail/niahhcohdbfbndndfabaffkojngfldag) - [开源代码](https://github.com/963239327/cleanprint-ai-chat-to-pdf)
 
 #### jimmy0256 - [Github](https://github.com/jimmy0256)
-* :white_check_mark: [LiveSwapAI](https://liveswapai.com/)：云端实时 AI 换脸工具，适合不露脸直播与视频通话。浏览器可免装预览换脸；桌面端提供虚拟摄像头（LiveSwapAI Camera），直连 OBS、Discord、Zoom、Teams、Google Meet等。注册送 60 秒免费试用。
+* :white_check_mark: [LiveSwapAI](https://liveswapai.com/)：云端实时 AI 换脸工具，适合不露脸直播与视频通话。浏览器可免装预览换脸；桌面端提供虚拟摄像头（LiveSwapAI Camera），直连 OBS、Discord、Zoom、Teams、Google Meet等。注册送 60 秒免费试用
+
+### 2026 年 12 月 30 号添加
 
 #### my1977 - [Github](https://github.com/my1977)
 * :white_check_mark: [发现有样](https://style.aidiscover.cn/)：AI 个人形象顾问，告诉小样想保留的发长和每天能花的打理时间，用自己的照片试发型、妆容和穿搭，选中喜欢的版本再微调。首次注册可免费体验
@@ -81,6 +86,7 @@
 
 #### zollero - [GitHub](https://github.com/zollero)
 * :white_check_mark: [ReaderMarkdown](https://readermarkdown.pages.dev/)：Chrome Markdown 阅读与编辑工具，支持将文档、图片、Mermaid 图表和公式导出成单个离线 HTML 文件，也可导出 PDF，收件人无需安装插件即可阅读 HTML - [更多介绍](https://readermarkdown.pages.dev/guide/export)
+* :white_check_mark: [TabPico](https://tabpico.pages.dev/zh/)：免费 Chrome 标签页管理扩展，可按访问顺序切回刚看的标签，从桌面聊天或邮件打开的链接能先在小窗预览，再移回主窗口 - [更多介绍](https://tabpico.pages.dev/zh/how-to/switch-to-last-tab)
 
 #### 数码工具使用资料店
 * :white_check_mark: [双联送货单试印](https://excel-serial-rows.lihaopeng94.chatgpt.site/#slips)：双联送货单免费下固定3页A4试印PDF，0008至0010，顾客和店家各手写同号1联，离线版改店名和首号2.90元，未上架仅询价
@@ -146,9 +152,6 @@
 
 #### Nuff5a1d - [GitHub](https://github.com/Nuff5a1d)
 * :clock8: [小满档期](https://kamisama.si/#projects)：给模特、主播和自由接单者做的排期对账微信小程序，用月历排档期、记工时，月底逐单核对约定报酬和待结尾款，目前可预约上线通知
-
-#### zollero - [Github](https://github.com/zollero)
-* :white_check_mark: [TabPico](https://tabpico.pages.dev/zh/)：免费 Chrome 标签页管理扩展，可按访问顺序切回刚看的标签，从桌面聊天或邮件打开的链接能先在小窗预览，再移回主窗口 - [更多介绍](https://tabpico.pages.dev/zh/how-to/switch-to-last-tab)
 
 #### 单单有据
 * :white_check_mark: [单单有据 · 快递账单差额核对工具](https://dandan-trial.timelybracelet64.chatgpt.site/offline)：按目的省份和固定首续重协议价，逐票复算国内仓的国内快递费，网页可免费试算三票，一票偏高 1.50 元，另一票偏低 0.50 元，合计只差 1 元，却有两票要复查，电脑离线版支持导入账单并导出 Excel，首发价 ¥1.99
