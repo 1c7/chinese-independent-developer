@@ -8,6 +8,7 @@
 * :white_check_mark: [游戏英语 GameEnglish](https://gameenglish.cn/)：英语场景练习网站。首页可免登录练四句，手机点词、电脑打字，逐句获得反馈。登录后可探索完整课程，部分课程与功能需会员
 
 #### iCodeWoods - [GitHub](https://github.com/iCodeWoodsGames)
+* :white_check_mark: [午夜浣熊 Midnight Raccoon](https://icodewoodsgames.github.io/go/midnight-raccoon-playgama.html?ref=1c7)：跨年夜潜行小游戏，你是一只溜进别人家偷蛋糕的浣熊，躲开手电筒、猫狗和会响的地板，被发现就站着不动假装台灯；烟花一响全屋的人都抬头看天，正好下手；现有 12 栋房子，手机电脑都能玩，单手就能操作；在 Playgama 上玩，免费、含广告、无需注册，游戏内有中文（Playgama 页面为英文）；画面由代码绘制，代码和文字由 AI 辅助编写
 * :white_check_mark: [三国：攻城略地 Three Kingdoms: Conquest Rush](https://icodewoodsgames.github.io/go/sanguo-conquest-rush-playgama.html?ref=1c7)：浏览器里玩的三国抢城小游戏，在 Playgama 上玩，国内可以打开；从自己的城拖到别人的城就出兵，一笔划过几座城还能合兵，一局两到四分钟；枪骑弓互相克制，可以生擒敌将收入麾下，15 场战役从黄巾军打到赤壁，另有自由征战和今日之战；免费、含广告、无需注册，请用电脑浏览器打开，游戏内有中文（Playgama 页面为英文）；武将头像由 AI 生成，代码和文字由 AI 辅助编写
 * :white_check_mark: [回声森林 Echo Grove](https://icodewoodsgames.github.io/echo-grove/?ref=1c7)：给零基础中文用户的英语发音网页小游戏，听单词、选中间的音，学会分清 sheep 和 ship，再把走丢的小羊带回家；单音和例词是真人录音，听完可以录下自己的声音和示范对比，录音不上传；第一章六个单元音完整免费，无需注册、没有广告，手机电脑都能玩，后面的章节还没开放；插画、配乐和部分角色问候由 AI 生成，代码和文字由 AI 辅助编写
 
