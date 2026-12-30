@@ -5,6 +5,7 @@
 ### 2026 年 12 月 30 号添加
 
 #### iCodeWoods - [GitHub](https://github.com/iCodeWoodsGames)
+* :white_check_mark: [三国：攻城略地 Three Kingdoms: Conquest Rush](https://icodewoodsgames.github.io/go/sanguo-conquest-rush-playgama.html?ref=1c7)：浏览器里玩的三国抢城小游戏，在 Playgama 上玩，国内可以打开；从自己的城拖到别人的城就出兵，一笔划过几座城还能合兵，一局两到四分钟；枪骑弓互相克制，可以生擒敌将收入麾下，15 场战役从黄巾军打到赤壁，另有自由征战和今日之战；免费、含广告、无需注册，请用电脑浏览器打开，游戏内有中文（Playgama 页面为英文）；武将头像由 AI 生成，代码和文字由 AI 辅助编写
 * :white_check_mark: [回声森林 Echo Grove](https://icodewoodsgames.github.io/echo-grove/?ref=1c7)：给零基础中文用户的英语发音网页小游戏，听单词、选中间的音，学会分清 sheep 和 ship，再把走丢的小羊带回家；单音和例词是真人录音，听完可以录下自己的声音和示范对比，录音不上传；第一章六个单元音完整免费，无需注册、没有广告，手机电脑都能玩，后面的章节还没开放；插画、配乐和部分角色问候由 AI 生成，代码和文字由 AI 辅助编写
 
 #### 符渊工作室 - [Github](https://github.com/RuofanYou)
@@ -18,9 +19,6 @@
 
 #### 小简的软件铺 - [Github](https://github.com/ScalarCore), [软件工具墙](https://nerionx.com/#products)
 * :white_check_mark: [海鹦扫雷和 NerionX 小游戏](https://nerionx.com/games/)：从海图中央找出 22 枚水雷，声呐只能用一次。同页还有纸鹤湾、橘子小蛇、梅枝数独和狐岭五子棋，电脑和手机均可在 itch.io 免费游玩，无需注册
-
-#### iCodeWoods - [GitHub](https://github.com/iCodeWoodsGames)
-* :white_check_mark: [三国：攻城略地 Three Kingdoms: Conquest Rush](https://icodewoodsgames.github.io/go/sanguo-conquest-rush-playgama.html?ref=1c7)：浏览器里玩的三国抢城小游戏，在 Playgama 上玩，国内可以打开；从自己的城拖到别人的城就出兵，一笔划过几座城还能合兵，一局两到四分钟；枪骑弓互相克制，可以生擒敌将收入麾下，15 场战役从黄巾军打到赤壁，另有自由征战和今日之战；免费、含广告、无需注册，请用电脑浏览器打开，游戏内有中文（Playgama 页面为英文）；武将头像由 AI 生成，代码和文字由 AI 辅助编写
 
 ### 2026 年 12 月 29 号添加
 
