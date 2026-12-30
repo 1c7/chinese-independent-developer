@@ -858,6 +858,9 @@
 
 ### 2026 年 12 月 23 号添加
 
+#### RunWhere 团队 - [GitHub](https://github.com/runwhere-org)
+* :white_check_mark: [RunWhere（润哪儿）](https://runwhere.org/)：32 国官方签证、居留与移民政策数据查询站，提供 22 国工签/欧盟蓝卡法定薪资门槛对比、32 国永居与入籍基线表、75 项 2026–2029 政策生效日历（支持 .ics 订阅）及 1,166 条一手政府来源指南，免费免登录 - [开源数据集](https://github.com/runwhere-org/global-immigration-index)
+
 #### RogueAI2077 - [GitHub](https://github.com/RogueAI2077)
 * :white_check_mark: [AI多多网](https://aiduoduo.cc)：ChatGPT、Claude、Gemini、Grok 订阅比价与费用测算网站，支持多地区官方价对照、年付回本与加购临界点计算、AI 使用教程与 IP 连通性检测，免登录直接使用；核心测算逻辑与本机 API/SSE 延迟检测 CLI 已开源 - [开源仓库](https://github.com/RogueAI2077/aiduoduo)
 
