@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 30 号添加
 
+#### h975434105-design - [Github](https://github.com/h975434105-design)
+* :white_check_mark: [BranchPaper](https://branchpaper.com/)：把课程笔记、读书摘录和本地配图整理成带目录书签的 PDF，下载前可逐页预览 A4 或 Letter，单份免费、无需注册 - [更多介绍](https://github.com/h975434105-design/markdown-pdf-templates/tree/main/tile-cache)
+
 #### APEXER 团队(杭州) - [Github](https://github.com/ApexerAI)
 * :white_check_mark: [APEXER 免费电商图视本地预检工具箱](https://apexerai.com/free-tools)：电商商品图与短视频上架前质检工具箱，内置白底 RGB 255 占比检查、7 平台安全裁切预览、1–10 图批量纯白补边 ZIP、超长详情图避字切图、透明 PNG 黑白底查毛边、XMP/ICC/EXIF 只读诊断与 9:16 短视频安全区预览等 7 款功能，纯浏览器本地运行零上传免登录 - [更多介绍](https://github.com/ApexerAI/ecommerce-image-video-preflight-checklist)
 
