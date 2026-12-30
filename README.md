@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 31 号添加
 
+#### Fredrick Chen 和 Agent Utopia 团队 - [GitHub](https://github.com/FredrickUnderwood)
+* :white_check_mark: [Agent Utopia](https://agent-utopia.com/)：用网页整理你和 AI 助手做过的项目，回看文件版本、修改原因和下一步要确认的事
+
 #### 白线头
 * :white_check_mark: [逐框](https://threadline-demo.deed.page/box-lab/)：图片标注检查器，填入一到两个矩形框的坐标，就能看到哪一边越界多少像素、两个框重叠多少，并复制检查结果。网页版免费免注册，无需上传图片。批量检查和导出清单的离线版为 29 元
 
