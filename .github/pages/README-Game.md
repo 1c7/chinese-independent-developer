@@ -2,10 +2,123 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 30 号添加
+
+#### 小简的软件铺 - [Github](https://github.com/ScalarCore), [软件工具墙](https://nerionx.com/#products)
+* :white_check_mark: [海鹦扫雷和 NerionX 小游戏](https://nerionx.com/games/)：从海图中央找出 22 枚水雷，声呐只能用一次。同页还有纸鹤湾、橘子小蛇、梅枝数独和狐岭五子棋，电脑和手机均可在 itch.io 免费游玩，无需注册
+
+### 2026 年 12 月 29 号添加
+
+#### zzkws - [GitHub](https://github.com/zzkws)
+* :white_check_mark: [水滴·五国舰阵](https://github.com/zzkws/droplet-fleet)：免费电脑网页游戏，驾驶一枚水滴穿过 300 艘战舰组成的舰阵，再切到战机视角重看同一局，开发中有 AI 辅助 - [双机位实机回放](https://www.bilibili.com/video/BV16J2MzsE6L/)
+
+#### John Goo - [Email](mailto:john@wherele.com)
+* :white_check_mark: [Walk and Guess](https://walkandguess.com/?utm_source=1c7)：3D 历史名城漫步猜地名游戏，覆盖 180+ 个国家的数百座城市并持续新增；看建筑与实时天气猜城市，猜中解锁自由 3D 漫步、城市文化卡片和限定 3D 服饰，支持简体中文，免费免登录
+* :white_check_mark: [Wherele](https://wherele.com/?utm_source=1c7)：听口音猜国家/城市地理游戏，收录 100+ 种世界语言与地方口音（支持简中等 10 种界面语言）；5 站环球旅行地图打点集金章，每题附原语言字幕与文化冷知识，免费免登录
+
+#### guo6x
+* :white_check_mark: [六楼不包邮](https://guo6x.itch.io/sixth-floor-express)：网页物理解谜，搭弹簧和传送带把冰箱送上六楼，通关后还能拆改街坊送的机器。可免费试送五单，正篇另售，AI 辅助制作
+
+### 2026 年 12 月 28 号添加
+
+#### Qingdui
+* :white_check_mark: [潮汐邮船](https://wakeward-mail.workspace-080544.chatgpt.site/)：24 关的航线解谜游戏，收走信件后小船就不能再停在原处，得借浮标和水流规划返航路线
+
+#### Neivewang
+* :white_check_mark: [有空马聚一起](https://youkongma-redblack.neive.chatgpt.site/)：多人聚会游戏小程序，用 6 位号码加入同一局，手机同步出牌、猜数和揭晓结果。网页可先玩一局红黑牌猜人挑战，还有 18 道聚会破冰题
+
+#### Charbo - [GitHub](https://github.com/Charbo23)
+* :white_check_mark: [火花](https://spark.charbos.com/?utm_source=1c7)：装在火柴盒里的网页小游戏，一盒一世界，划一根火柴打开一盒；现有弹珠台、玩具滑雪、圣诞木头人三盒，手机电脑都能玩，免费免登录，更多游戏持续开发中
+
+#### Levin - [GitHub](https://github.com/levindong2026)
+* :white_check_mark: [Rue Express](https://levindong2026.github.io/parle-french-pronunciation-data/rue-express/)：法语问路网页游戏，按法语提示送快递，先在路口选方向，再判断门在街道哪一侧。共 24 条路线，可查看英文提示，免费免注册 - [听法语指路示例](https://getparle.app/french-phrases/tournez-a-droite-puis-c-est-a-gauche/)
+
+#### pingcheng - [Github](https://github.com/pingcheng)
+* :white_check_mark: [Wickhollow](https://wickhollow.pingchengtech.com/)：免费 3D 网页肉鸽割草游戏，点开就能玩；同时点亮四座火盆灼烧全场敌人，带上会打拳的兔子，看你能撑几夜，支持中英文
+
+#### xianliflc - [GitHub](https://github.com/xianliflc)
+* :white_check_mark: [移植游戏](https://xianliflc.github.io/java_port_games/)：老 Java 手机游戏的非官方移植版，浏览器里直接玩，免费免注册，含原版素材 - [更多介绍](https://github.com/xianliflc/java_port_games)
+
+#### 小蚁搬搬队
+* :white_check_mark: [小蚁搬搬队](https://www.bilibili.com/video/BV1kX27zXEcN/)：微信益智小游戏，在五个槽位里安排蚂蚁搬走同色像素方块，闯过海岛十二关可寄出灯塔明信片。链接为玩法演示，在微信搜「小蚁搬搬队」即可游玩，含可选激励视频广告
+
+### 2026 年 12 月 27 号添加
+
+#### WalkeYu
+* :white_check_mark: [Channel 90](https://sitcomjobs.jimyu925.com/)：英文美剧问答游戏，根据职业线索猜 90 年代情景喜剧，两轮共 20 题，可只重做错题，另有三道看剧名猜职业的独立小测
+* :white_check_mark: [Tes Reaksi](https://lajurkota.jimyu925.com/tes-reaksi)：印尼语反应小游戏，看到箭头才按，遇到叉号别按，计满五次后看中位用时，抢按和按错分开统计
+
+
+#### Bill Chan(香港) - [Github](https://github.com/billpwchan)
+* :white_check_mark: [西游vs三国](https://xyvsg.billpwchan.art/?ref=li-xyvsg-202)：孙悟空打吕布，一个键盘坐两个人，浏览器点开就能打。水墨格斗，给小时候跟人抢过一个键盘的人。笔记本没小键盘也能挤：悟空用 WASD 加 F G H，吕布用方向键加逗号句号斜杠。旁边没人就去打每日擂台，三个对手，输一阵从头来
+
+#### sddzlsc - [Github](https://github.com/sddzlsc)
+* :white_check_mark: [NyelipGuide](https://nyelipguide.com)：非官方 NYELIP! 游戏攻略站，覆盖 4 条路线（TB Simatupang、Kopo、Tunjungan、Medan–Binjai）、操作、计分与 English guide；不托管游戏、不提供 APK，只链接 INSYNTIVE 官方入口 - [更多介绍](https://nyelipguide.com/tentang/)
+
+#### yzxzyz - [Github](https://github.com/yzxzyz)
+* :white_check_mark: [蓝色大肥鱼](https://whale.yzxzyz.top)：大家一起养的网页宠物，所有人照顾同一只鲸鱼娘，可以摸头、喂饭、留言，还能玩接白饭、钓鱼等小游戏，免费、免登录，支持中英文；粉丝自制的非商业同人，非 DeepSeek 官方，含 AI 生成内容，素材署名见网站底部
+
+#### limengfanqq - [GitHub](https://github.com/limengfanqq)
+* :white_check_mark: [叙场 Inkstage](https://limengfanqq.github.io/inkstage-demo/)：三篇可以自己选路的中文短故事，共十二个结局，读到一半也能换配色、调字号或回到上一个选择 - [更多介绍](https://github.com/limengfanqq/inkstage-demo#readme)
+
+### 2026 年 12 月 26 号添加
+
+#### LedgerLensLab - [GitHub](https://github.com/sen2450yang)
+* :white_check_mark: [夜市换班](https://sen2450yang.github.io/night-market-memory/)：在十二个摊位里找出熄灯后换掉的货品、猜卷帘后的物件、按顺序记住亮牌路线。三道单人挑战免费，手机浏览器可直接玩，无需注册。另有独立的付费团队活动版。用 OpenAI Codex 开发并投稿 - [更多介绍](https://github.com/sen2450yang/night-market-memory)
+
+#### bartender - [Github](https://github.com/thedogb)
+* :white_check_mark: [PlayRetroHub](https://playretrohub.com/)：在浏览器里免费游玩 14,000+ 款经典复古游戏（NES、SNES、GBA、Mega Drive、Game Boy、N64 等），无需下载或注册，支持存档与双人游玩
+
+#### 犀利豆 - [Github](https://github.com/diaozxin007)
+* :white_check_mark: [Bookillion](https://bookillion.app/)：英文文学问答游戏，每天 7 道题，每题 25 秒，按提示填写书名或角色名，答案越少见，火箭飞得越远，支持无限练习（免费）
+
+#### Utopia - [GitHub](https://github.com/yiqin-CodeWizard)
+* :white_check_mark: [Fire Talk with Me](https://firetalk.utopia-ft.com/)：灵感来自 David Lynch《Twin Peaks》（《双峰》）中的 Red Room。用一部手机轮流录音、模仿倒放，再听还原音猜原句。支持中英文，也能发链接挑战好友
+
+#### Shengteng Hou - [GitHub](https://github.com/shengtenghou4-star)
+* :white_check_mark: [万物工坊](https://shengtenghou4-star.github.io/matter-workshop/)：在像素世界里用 86 种材料做实验，挖开山坡让湖水改道，观察水、热和电如何传播 - [演示](https://shengtenghou4-star.github.io/stories/sandbox-zh.html)
+* :white_check_mark: [云岬飞行](https://shengtenghou4-cape-flight.static.hf.space/)：用键盘飞过海湾的五个光环并降落，也可以切换自动驾驶练习进场 - [源码和离线版](https://github.com/shengtenghou4-star/cape-flight)
+
+#### dustss - [GitHub](https://github.com/dustss)
+* :white_check_mark: [鹿途桌游](https://climbing.dusts.me/party/)：中文在线桌游平台，可以约好友开房联机，也可以一个人和电脑玩
+
+#### WordJump (Ryan) - [X](https://x.com/mon_YST)
+* :white_check_mark: [WordJump](https://wordjump.fun/)：免费每日词梯网页游戏，一次改一个字母、从起始词爬到目标词，尽量少步数，每道题有 par 可对比；每天两道新题，另有无限练习、词梯求解器和可打印题纸。英文界面，浏览器直接玩，免费免注册（在 AI 辅助下完成）
+
+#### EFANCY Studio - [GitHub](https://github.com/efancyllc)
+* :white_check_mark: [听牌对照室 Wait Shift](https://betterthanhtml.com/workshop/y4prnn2r)：日麻听牌练习，先猜两种打法哪边剩的和牌张数多，再看场上亮出的牌会不会让答案反转。内置四题，也能自填牌例、打印题目和答案。支持中英日三语，免费免注册
+
+### 2026 年 12 月 25 号添加
+
+#### EFANCY Studio - [GitHub](https://github.com/efancyllc)
+* :white_check_mark: [同桌默契大考验 One or Two?](https://betterthanhtml.com/workshop/a6o19428)：3–10 人围着一部手机猜家人的偏好，主角默选、其他人猜，倒数后一起伸一根或两根手指；英文配简体或繁体中文，有团圆饭和节日聚会两组题，免费免注册，游戏内另有可选的收费定制题卡（EFANCY Studio 制作，使用 Codex 开发和 Claude 辅助审阅）
+* :white_check_mark: [同桌默契大考验 One or Two? 婚宴打印版](https://betterthanhtml.com/workshop/x31ndln5)：婚宴同桌用的可打印题卡，一页纸三道题、3–10 位宾客围桌玩，一人默选其他人猜，倒数后一起伸一根或两根手指；英文配简体或繁体中文，提供 A4 与美式信纸 PDF 下载，也可直接在浏览器按屏幕玩（免费打印，另有 US$29 的婚宴定制题卡）
+
+#### 本山德彪 - [X](https://x.com/benshandebiao)
+* :white_check_mark: [小游戏厅](https://littlegamehall.com/zh/)：免费网页小游戏站，益智、街机、棋类都有，点开就玩，不用下载、不用注册，手机电脑都能玩；有排行榜，支持中英日韩等 5 种语言；做网页游戏的人也可以免费投稿上架，游戏页会写明作者并放上作者的链接
+
+#### Avrinkong - [GitHub](https://github.com/Avrinkong)
+* :white_check_mark: [进化卡包 Card Evolution Game](https://cardevolutiongame.com/)：免费在线宇宙进化题材挂机撕卡包卡牌游戏（支持[简体中文](https://cardevolutiongame.com/zh)），共 122 种原创物种、94 条合成配方、488 项变体图鉴与 6→18 格生态羁绊，含服务端校验每日挑战与纯文字无图模式；无氪金卡包、无需下载，攻略免登录公开查阅，实际游玩需联网并登录免费账号
+
+#### FrameSprite - [GitHub](https://github.com/famattalundeen-netizen)
+* :clock8: [怪物商店 Monster Mart](https://www.taptap.io/tw/app/34358141)：怪物守店策略手游，开局用 20 枚金币招店员、买遗物，开战后点按指挥全队集火，双击让店员各自选敌。开发中，链接为 TapTap 国际站资料页 - [开发记与开局实机图](https://www.bilibili.com/opus/1285438021841190937)
+* :clock8: [魔王城 Dark Lord’s Castle](https://www.bilibili.com/opus/1285438021841190937)：像素守城手游，开战前给六个哨岗挑守卫，开战后不能换人，但可以按住拖动魔焰，在半空拦下飞箭。开发中，链接为 B 站开发记 - [双游实机，下半屏为魔王城](https://www.bilibili.com/video/BV1HdS4zWEqd/)
+
+### 2026 年 12 月 24 号添加
+
+#### Marco - [GitHub](https://github.com/ACCSCI)
+* :white_check_mark: [VibeHub](https://gamesvibe.app)：AI 网页游戏与 Web 应用分发平台，所有作品浏览器点开即玩、免下载安装，支持联机房间、云存档、创意工坊 Mod 与 CLI/Agent 一键发布 - [开发文档](https://gamesvibe.app/docs)
+
+#### Lyra Wang - [Github](https://github.com/Lyrapower)
+* :white_check_mark: [蟒行记](https://lyrapower.github.io/Lyrapower/mangxingji/)：手机上练 Python 的小游戏，看一眼代码猜输出，327 张卡的答案都用真 Python 跑过；答错的过几张会再出现，免注册，可离线 - [源码](https://github.com/Lyrapower/mangxingji)
+
+#### leontloveless - [GitHub](https://github.com/leontloveless)
+* :white_check_mark: [Battle Cats Data](https://www.battlecatsdata.com/)：免费非官方猫咪大战争敌人数据库，支持查敌人的血量、攻击力、射程、属性、出现关卡及倍率换算，当前日版 v16.0 数据
+
 ### 2026 年 12 月 23 号添加
 
 #### gpt63games - [GitHub](https://github.com/gpt63games)
-* :white_check_mark: [GPT-6.3 游戏合集](https://gpt63games.pages.dev/)：83 款 AI 浏览器游戏精选，全部站内直接玩、免费无需注册，手机电脑都能打开
+* :white_check_mark: [GPT-6.3 游戏合集](https://gpt63games.pages.dev/)：精选 90 款用 GPT-6.3 做的浏览器游戏，全部站内自托管点开直接玩、免费无需注册，手机刷流 27 款
 
 #### Feivora - [GitHub](https://github.com/feivora)
 * :white_check_mark: [刚落地](https://esim.feivora.com/play/?ref=1c7)：每日猜目的地小游戏，看插座、时差和 10GB 流量价格，六次机会猜手机落在哪；每天一题，免费免登录；由旅行 eSIM 店 Feivora 制作，AI 协助开发
@@ -24,6 +137,7 @@
 #### iCodeWoods - [GitHub](https://github.com/iCodeWoodsGames)
 * :white_check_mark: [命运军团 Fate Legion](https://playgama.ai/play/bekt2bnfo3rbgc?ref=1c7)：浏览器里玩的单人肉鸽自走棋，在 Playgama 上玩，国内可以打开；不用匹配和注册，一局十几分钟；酒馆招募英雄、阵营羁绊、站位光环、Boss 战和无尽模式，像素奇幻画风，手机电脑都能玩；免费、含广告，游戏内中英等 5 种语言（Playgama 页面为英文）；像素画由 AI 辅助编写的代码绘制，代码和文字也由 AI 辅助编写
 * :white_check_mark: [迷你超市大亨 Mini Mart Rush](https://playgama.ai/play/anchsudu7kz6hz?ref=1c7)：浏览器里玩的超市经营游戏，在 Playgama 上玩，国内可以打开；亲手上货、收银，再雇收银员、理货员、厨师等员工把活自动化，从小摊扩建到 6 个部门的大商场，再去新城市重开；冬日集市限时活动进行中（到 1 月 6 日）；手机电脑都能玩，不用注册；免费、含广告，游戏内中英等 6 种语言（Playgama 页面为英文）；画面由 AI 辅助编写的代码绘制，代码和文字也由 AI 辅助编写
+* :white_check_mark: [回声档案 Echo Files](https://icodewoodsgames.github.io/echo-files/?ref=1c7)：靠听力破案的英语侦探网页游戏，国内可以打开；听证人的配音证词，抓住改变案情的那一个词（时间、否定词、改口），把录音钉到证据上结案；每句可重播、放慢，再用同一段声音听写、跟读、隔日回想；英文字幕，可开中英对照，手机电脑都能玩；第一章五个案件免费，无需注册、没有广告，进度只存在本机；第二至六章一次买断 2.99 美元，可用支付宝付款；画面和配音由 AI 生成，代码和文字由 AI 辅助编写
 
 ### 2026 年 12 月 20 号添加
 
@@ -173,7 +287,7 @@
 * :white_check_mark: [Spike Evolved Codes](https://spikeevolvedcodes.com/)：Volleyball Spike Evolved 的 Roblox 兑换码整理页，对照创作者页面核对代码拼写，按日期对比奖励记录与代码变更并标注来源
 * :white_check_mark: [Play Loop Fence](https://playloopfence.com/)：浏览器里的闭环连线谜题，在 5×5、7×7、10×10 棋盘上把深色线索连成一个闭环，可发链接让朋友挑战同一道题，免费
 * :white_check_mark: [Heavenly Virtues Test](https://heavenlyvirtuesquiz.com/)：英文七美德测验，七个日常情境各选一个回答，约两分钟测出你偏向哪种美德；免费无需注册
-* :white_check_mark: [Minecraft Unblocked](https://minecraft-unblocked.com/)：免下载的 Minecraft 网页版入口，汇总可在线游玩的浏览器版本与网页多人服务器
+* :x: [Minecraft Unblocked](https://minecraft-unblocked.com/)：免下载的 Minecraft 网页版入口，汇总可在线游玩的浏览器版本与网页多人服务器
 * :white_check_mark: [Slotbound Guide](https://slotbound.online/)：Slotbound 攻略站，对比五个初始单位、印记与进阶路线，整理 Hard 模式构筑和版本改动，可按手头单位查询
 * :white_check_mark: [One More Lawn Guide](https://onemorelawn.online/)：One More Lawn 攻略站，讲怎么开局修剪草坪、六人联机和地图编辑器用法，整理 Steam 创意工坊上的自定义地图
 * :white_check_mark: [DPS: Desktop Pension Squad Wiki](https://dpswiki.com/)：DPS: Desktop Pension Squad 非官方 wiki，整理优先培养的英雄、Engraving 节点里程碑、卡关点、Steam 市场规则与成就条件
@@ -327,7 +441,7 @@
 
 ### 2026 年 11 月 2 号添加
 #### Linky-AIinlink - [Github](https://github.com/Linky-AIinlink)
-* :white_check_mark: [Poker Practice Simulator](https://pokerpracticesimulator.com/)：免费的在线德州扑克练习工具，与电脑对手对局，实时查看胜率、补牌与底池赔率，支持中英文，无需注册 - [更多介绍](https://pokerpracticesimulator.com/zh/about)
+* :white_check_mark: [Poker Practice Simulator](https://pokerpracticesimulator.com/)：在线德州扑克练习工具，与电脑对手对局，实时查看胜率、补牌与底池赔率，支持中英文，无需注册，免费 - [更多介绍](https://pokerpracticesimulator.com/zh/about)
 
 ### 2026 年 10 月 25 号添加
 #### liujd0326 - [Github](https://github.com/liujd0326)
@@ -366,7 +480,7 @@
 ### 2026 年 10 月 17 号添加
 
 #### zard0433-source - [Github](https://github.com/zard0433-source)
-* :white_check_mark: [球场经理](https://courtsidegame.xyz/)：篮球球员抽卡收集与阵容养成的模拟游戏 — 网页版，非盈利个人项目（免费）
+* :x: [球场经理](https://courtsidegame.xyz/)：篮球球员抽卡收集与阵容养成的模拟游戏 — 网页版，非盈利个人项目（免费）
 
 ### 2026 年 10 月 16 号添加
 
@@ -376,7 +490,7 @@
 ### 2026 年 10 月 15 号添加
 
 #### Qizhen Ruan - [Github](https://github.com/ruanqizhen)
-* :white_check_mark: [怀旧游戏合集](https://games.qizhen.xyz)：7 款网页小游戏合集，含 Galaga 风格太空射击，浏览器即开即玩
+* :x: [怀旧游戏合集](https://games.qizhen.xyz)：7 款网页小游戏合集，含 Galaga 风格太空射击，浏览器即开即玩
 
 #### Masker99(深圳) - [Github](https://github.com/Masker99)
 * :white_check_mark: [Abuja Life Game](https://abujalifegame.com/)：Abuja Life 非官方攻略与工具站（免费），提供新手指南、游戏地点查询、出租车费用估算和预算计算器，并区分 Abuja Life 与 Lagos Life 里同名城市的两个版本，另附官方游戏入口，无需注册
@@ -468,7 +582,7 @@
 ### 2026 年 8 月 28 号添加
 
 #### ethanethan(上海) - [Github](https://github.com/lianyixin)
-* :white_check_mark: [梁圣变阻器](https://liang-slider.havenai.online/)：AI 豪杰互动玩具站，用滑动变阻器六档境界研判各路 AI 大佬的成神数值，可送神火、砸神位、参与网友投票，也能上传人像创建自己的豪杰 — 已开源，可一键部署
+* :x: [梁圣变阻器](https://liang-slider.havenai.online/)：AI 豪杰互动玩具站，用滑动变阻器六档境界研判各路 AI 大佬的成神数值，可送神火、砸神位、参与网友投票，也能上传人像创建自己的豪杰 — 已开源，可一键部署
 
 ### 2026 年 8 月 21 号添加
 
@@ -543,7 +657,7 @@
 
 #### xiaokaixuan(北京) - [Github](https://github.com/coderxiao24), [博客](https://xiaokaixuan.com/)
 
-* :white_check_mark: [幸运硬币](https://xiaokaixuan.com/xkx/coin-game/)：参考steam幸运硬币玩法的网页小游戏，打开免费即玩，无需注册，适合摸鱼
+* :x: [幸运硬币](https://xiaokaixuan.com/xkx/coin-game/)：参考steam幸运硬币玩法的网页小游戏，打开免费即玩，无需注册，适合摸鱼
 
 ### 2026 年 7 月 15 号添加
 
@@ -616,15 +730,12 @@
 ### 2026 年 5 月 11 号添加
 
 #### zengzizhao - [Github](https://github.com/zengzizhao)
-* :white_check_mark: [旧日代码：遗物整理师](https://store.steampowered.com/app/4643810)：没有画面（其实也有😄）的赛博废土 RPG。用带有视觉动效的“HD文字”和纯代码实时合成的 MIDI 配乐和 AI 本地模型生成的语音，还原 15 万字硬科幻小说的沉浸式探索与遗物修复体验。预计6 月放出 Demo。
+* :white_check_mark: [旧日代码：遗物整理师](https://store.steampowered.com/app/4643810)：没有画面（其实也有😄）的赛博废土 RPG。用带有视觉动效的“HD文字”和纯代码实时合成的 MIDI 配乐和 AI 本地模型生成的语音，还原 15 万字硬科幻小说的沉浸式探索与遗物修复体验。预计6 月放出 Demo
 
 ### 2026 年 4 月 28 号添加
 
 #### pandaupup (广州) - [Github](https://github.com/pandaupup)
 * :white_check_mark: [Spacebar Clicker Game](https://spacebarclickergame.org/)：在线空格键点击测试工具，通过限时点击统计CPS（每秒点击次数），用于测试手速与反应速度
-
-#### pandaupup(广州) - [Github](https://github.com/pandaupup)
-* :white_check_mark: [Focus Game](https://focus-game.org/)：包含多种专注力与认知测试的小工具集合，通过短时练习提升注意力、反应速度和大脑处理能力。
 
 ### 2026 年 4 月 25 号添加
 #### hwlvipone - [Github](https://github.com/hwlvipone)
@@ -633,7 +744,7 @@
 ### 2026 年 3 月 24 号添加
 
 #### Chaoc2624 - [Github](https://github.com/Chaoc2624)
-* :white_check_mark: [playcharades.fun](https://playcharades.fun)：线上你画我猜，500+个词汇涵盖11个分类。为儿童、成人或所有年龄段生成随机词汇。8种语言免费游戏。
+* :white_check_mark: [playcharades.fun](https://playcharades.fun)：线上你画我猜，500+个词汇涵盖11个分类。为儿童、成人或所有年龄段生成随机词汇。8种语言免费游戏
 
 ### 2026 年 3 月 13 号添加
 
@@ -642,7 +753,7 @@
 
 ### 2026 年 2 月 4 号添加
 #### Shawn (北京) - [Github](https://github.com/ShawnHacks), [博客](https://indietion.com)
-* :white_check_mark: [Arcraiders.website](https://arcraiders.website)：ARC raiders 游戏工具网站，功能比较丰富全面 - [更多介绍](https://arcraiders.website/quests)
+* :x: [Arcraiders.website](https://arcraiders.website)：ARC raiders 游戏工具网站，功能比较丰富全面 - [更多介绍](https://arcraiders.website/quests)
 
 ### 2026 年 1 月 10 号添加
 
@@ -655,7 +766,7 @@
 
 ### 2026 年 1 月 4 号添加
 #### Ivanvolt(武汉) - [博客](https://ivanvolt.com)，[Github](https://github.com/ivanvolt-labs)
-* :white_check_mark: [Square Face Generator](https://squarefacegenerator.co)：生成方脸头像
+* :x: [Square Face Generator](https://squarefacegenerator.co)：生成方脸头像
 * :white_check_mark: [UB Games](https://ubgames.co)：免费浏览器游戏
 * :white_check_mark: [Wenda Treatment](https://wendatreatment.com)：暗黑音乐之旅
 
@@ -664,21 +775,21 @@
 * :white_check_mark: [Anime Fighting Simulator Calculator](https://anime-fighting-simulator.com)：Roblox Anime Fighting Simulator游戏工具
 
 ### 2026 年 1 月 2 号添加
-* :white_check_mark: [PokePath-TD](https://play-pokepath-td.online/)：PokePath-TD一款海外爆火的宝可梦塔防游戏，在9 条不同的路线上抵御一波又一波的敌人，失败了也可以累积资源和升级宝可梦成员。
+* :white_check_mark: [PokePath-TD](https://play-pokepath-td.online/)：PokePath-TD一款海外爆火的宝可梦塔防游戏，在9 条不同的路线上抵御一波又一波的敌人，失败了也可以累积资源和升级宝可梦成员
 
 ### 2025 年 12 月 27 号添加
-* :white_check_mark: [Riddle School](https://riddle-school.online/)：Riddle School 是一款以校园为背景的解谜冒险游戏，采用简单直观的点击操作方式，适合各类玩家上手。游戏通过一系列环环相扣的谜题，引导玩家不断思考不同道具和场景之间的关系。解谜过程清晰，让人能够专注于推理本身。
+* :white_check_mark: [Riddle School](https://riddle-school.online/)：Riddle School 是一款以校园为背景的解谜冒险游戏，采用简单直观的点击操作方式，适合各类玩家上手。游戏通过一系列环环相扣的谜题，引导玩家不断思考不同道具和场景之间的关系。解谜过程清晰，让人能够专注于推理本身
 
 ### 2025 年 12 月 21 号添加
 #### shuiwuhen - [GitHub](https://github.com/290713469)
-* :white_check_mark: [Universal Tower Defense Calculator](https://universaltowerdefensecalculator.com)：Roblox 游戏 Universal Tower Defense 工具站
+* :x: [Universal Tower Defense Calculator](https://universaltowerdefensecalculator.com)：Roblox 游戏 Universal Tower Defense 工具站
 
 ### 2025 年 12 月 14 号添加
 #### seven(沈阳)
-* :white_check_mark: [Pips game](https://pipsgame.dev/): 每日逻辑谜题，你通过纯推理放置多米诺骨牌——无需猜测（Pips Game is a daily logic puzzle where you place dominoes using pure deduction — no guessing）
+* :x: [Pips game](https://pipsgame.dev/)：每日逻辑谜题，你通过纯推理放置多米诺骨牌——无需猜测（Pips Game is a daily logic puzzle where you place dominoes using pure deduction — no guessing）
 
 ### 2025 年 12 月 13 号添加
-* :white_check_mark: [Duck Duck Clicker](https://duckduckclicker.space/)：如果你喜欢轻松的点击游戏，你应该试试Duck Duck Clicker。你只需轻点一只可爱的大鸭子，就可以建立自己的鸭子帝国——超级上瘾，而且有趣得令人惊讶。
+* :x: [Duck Duck Clicker](https://duckduckclicker.space/)：如果你喜欢轻松的点击游戏，你应该试试Duck Duck Clicker。你只需轻点一只可爱的大鸭子，就可以建立自己的鸭子帝国——超级上瘾，而且有趣得令人惊讶
 
 ### 2025 年 12 月 11 号添加
 * :white_check_mark: [No Means Nothing Calculator](https://nomeansnothing.com)：Stream No Means Nothing 游戏工具网站
@@ -689,10 +800,10 @@
 
 ### 2025 年 11 月 26 号添加
 #### Light(上海) 
-* :white_check_mark: [Yes or No Wheel](https://yesornot.net/)：Spin the Yes or No Wheel - Get Your Free & Instant Decision - Struggling with a decision? Spin our free Yes or No Wheel for an instant, random answer! It's the simple, fun, and fast way to eliminate hesitation.
+* :white_check_mark: [Yes or No Wheel](https://yesornot.net/)：在线是非转盘，纠结时转一下立刻得到随机答案，免费
 
 #### Carys - [Github](https://github.com/Caron77ai)
-* :white_check_mark: [IdleOn Online](https://idleon.online/)：免费在线放置类 MMO RPG 游戏，打造角色、击败怪物，离线也能持续进展 - [更多介绍](https://idleon.online/)
+* :x: [IdleOn Online](https://idleon.online/)：免费在线放置类 MMO RPG 游戏，打造角色、击败怪物，离线也能持续进展 - [更多介绍](https://idleon.online/)
 
 ### 2025 年 11 月 19 号添加
 #### 肥萝卜(南昌) - [网站](https://wheelpage.com/)
@@ -700,7 +811,7 @@
 
 ### 2025 年 11 月 18 号添加
 #### levan(深圳) - [Github](https://github.com/L-Evan)
-* :white_check_mark: [nokiasnakegame.org](https://nokiasnakegame.org)：贪吃蛇游戏站（Free）
+* :x: [nokiasnakegame.org](https://nokiasnakegame.org)：贪吃蛇游戏站（Free）
 
 ### 2025 年 11 月 17 号添加
 #### Chaowen(深圳) - [Github](https://github.com/tanchaowen84/ice-breaker-games)
@@ -712,18 +823,18 @@
 
 ### 2025 年 11 月 5 号添加
 #### shuiwuhen - [Github](https://github.com/290713469)
-* :white_check_mark: [Dispatch Calculator](https://dispatchcalculator.com)：Steam 上 Dispatch 这个游戏的计算器助手，帮助玩家针对不同任务进行分配人员信息。
+* :white_check_mark: [Dispatch Calculator](https://dispatchcalculator.com)：Steam 上 Dispatch 这个游戏的计算器助手，帮助玩家针对不同任务进行分配人员信息
 
 ### 2025 年 10 月 30 号添加
 #### dvyutou - [Github](https://github.com/dvyutou)
-* :white_check_mark: [Scritchy Scratchy](https://scritchyscratchy.org)：Free Online Scratch Card Game | Play Now
-* :white_check_mark: [Blue White Flag](https://bluewhiteflag.org)：Play Blue Flag White Flag Games Online Free
+* :white_check_mark: [Scritchy Scratchy](https://scritchyscratchy.org)：免费在线刮刮乐游戏，打开即玩
+* :white_check_mark: [Blue White Flag](https://bluewhiteflag.org)：在线免费玩蓝白旗猜拳游戏
 
 #### 290713469 - [Github](https://github.com/290713469)
-* :white_check_mark: [Anime Last Stand Calculator](https://anime-last-stand.com)：Anime Last Stand 游戏计算器，帮助玩家快速做出组队策略。
+* :white_check_mark: [Anime Last Stand Calculator](https://anime-last-stand.com)：Anime Last Stand 游戏计算器，帮助玩家快速做出组队策略
 
 #### lucen
-* :white_check_mark: [Icebreaker Games](https://icebreaker-games.org/zh)：破冰游戏：搜索、筛选、按步骤直接开玩。
+* :white_check_mark: [Icebreaker Games](https://icebreaker-games.org/zh)：破冰游戏：搜索、筛选、按步骤直接开玩
 
 ### 2025 年 10 月 22 号添加
 #### 水无痕(杭州) 
@@ -748,36 +859,36 @@
 
 ### 2025 年 8 月 8 号添加
 #### ckfanzhe（深圳）
-* :white_check_mark: [Minecraft-Easyserver](https://github.com/ckfanzhe/minecraft-easyserver)：Minecraft 游戏的轻量级管理面板，可以通过面板快速下载搭建MC服务器、管理白名单&权限、管理世界&材质资源、日志与命令执行、服务器性能监控，一键搭建MC游戏服务器。
+* :white_check_mark: [Minecraft-Easyserver](https://github.com/ckfanzhe/minecraft-easyserver)：Minecraft 游戏的轻量级管理面板，可以通过面板快速下载搭建MC服务器、管理白名单&权限、管理世界&材质资源、日志与命令执行、服务器性能监控，一键搭建MC游戏服务器
 
 #### Nico(长沙) - [Github](https://github.com/yijianbo), [博客]( https://biofy.cn/nico)
-* :white_check_mark: [Wordless](https//wordless.online)：类似 Wordle 的在线猜单词 AI 游戏，6次机会猜出英文单词，既能练英语又能动脑子，完全停不下来！也提供了 [Chrome 插件版本](https://chromewebstore.google.com/detail/wordless-game/ejkdnnekbieingpiciajgpedhplafocp)
+* :white_check_mark: [Wordless](https://wordless.online)：类似 Wordle 的在线猜单词 AI 游戏，6次机会猜出英文单词，既能练英语又能动脑子，完全停不下来！也提供了 [Chrome 插件版本](https://chromewebstore.google.com/detail/wordless-game/ejkdnnekbieingpiciajgpedhplafocp)
 
 ### 2025 年 8 月 3 号添加
 #### Ethan Sunray
-* :white_check_mark: [Connections Hint](https://connectionshint.cc/)：收集了《纽约时报》Connections 游戏从上线至今每一期的答案和解谜提示，每日更新。
+* :white_check_mark: [Connections Hint](https://connectionshint.cc/)：收集了《纽约时报》Connections 游戏从上线至今每一期的答案和解谜提示，每日更新
 
 ### 2025 年 7 月 24 号添加
 #### Eagien(杭州)
-* :white_check_mark: [森林中的99个夜晚攻略](https://99nightsintheforest.online)：掌握《99个森林之夜》全攻略！提供生存策略、制作秘籍、怪物情报和专家技巧，助你成功度过全部99个夜晚。 - [更多介绍]()
+* :white_check_mark: [森林中的99个夜晚攻略](https://99nightsintheforest.online)：掌握《99个森林之夜》全攻略！提供生存策略、制作秘籍、怪物情报和专家技巧，助你成功度过全部99个夜晚
 
 ### 2025 年 7 月 14 号添加
 #### 刘三（上海）
-* :white_check_mark: [Grow a Garden Calculator](https://www.growagardencalculator.quest/)：实时计算 Roblox 游戏中水果价值、变异倍率、好友增益等，帮助你快速优化收益！ 
+* :x: [Grow a Garden Calculator](https://www.growagardencalculator.quest/)：实时计算 Roblox 游戏中水果价值、变异倍率、好友增益等，帮助你快速优化收益！
 
 ### 2025 年 7 月 10 号添加
 #### Jsonchao (深圳) - [Github](https://github.com/JsonChao), [博客](https://juejin.cn/user/4318537403878167)
-* :white_check_mark: [Sand Blast Block Puzzle](https://sand-blast-block-puzzle.com/)：《沙爆方块拼图》是一款创新的沙流物理拼图游戏，融合了经典方块拼图的策略性与沙流模拟的沉浸感。玩家需要在方格中放置三种不同形状的彩色方块，方块落下后会转化为沙流，玩家需巧妙布局，形成同色沙流的完整横线以清除并得分。游戏没有时间限制，适合任何年龄段的玩家，既能放松心情，又能锻炼思维。无需下载，支持离线游戏，随时随地畅玩。
+* :x: [Sand Blast Block Puzzle](https://sand-blast-block-puzzle.com/)：《沙爆方块拼图》是一款创新的沙流物理拼图游戏，融合了经典方块拼图的策略性与沙流模拟的沉浸感。玩家需要在方格中放置三种不同形状的彩色方块，方块落下后会转化为沙流，玩家需巧妙布局，形成同色沙流的完整横线以清除并得分。游戏没有时间限制，适合任何年龄段的玩家，既能放松心情，又能锻炼思维。无需下载，支持离线游戏，随时随地畅玩
 
 ### 2025 年 7 月 3 号添加
 #### Jsonchao (深圳) - [Github](https://github.com/JsonChao), [博客](https://juejin.cn/user/4318537403878167)
-* :white_check_mark: [growagarden-calculator](https://www.growagarden-calculator.net/)：页面精美、功能强大的 《Grow a Garden》 游戏交易 / 攻略工具，在疯狂圈粉 1600 万 + 玩家的 Roblox 神作《Grow a Garden》中，想靠“三秒算账”闯荡菜市？这就是 Grow a Garden Calculator 存在的意义：帮你秒算作物价值、预测突变收益，还附送一整套天气 / 交易 / 攻略工具，专治“不会算、不想算、算得慢”。
+* :white_check_mark: [growagarden-calculator](https://www.growagarden-calculator.net/)：页面精美、功能强大的 《Grow a Garden》 游戏交易 / 攻略工具，在疯狂圈粉 1600 万 + 玩家的 Roblox 神作《Grow a Garden》中，想靠“三秒算账”闯荡菜市？这就是 Grow a Garden Calculator 存在的意义：帮你秒算作物价值、预测突变收益，还附送一整套天气 / 交易 / 攻略工具，专治“不会算、不想算、算得慢”
 * :white_check_mark: [SZ Games](https://sz-games.online/)：提供超过 1000 款免费在线游戏的平台，涵盖动作、益智、赛车、模拟等多种类型。无需下载，直接在浏览器中畅玩，支持 PC、手机、平板等多平台设备
 
 ### 2025 年 7 月 1 号添加
 #### 一箭（杭州） 
-* :white_check_mark: [种植花园计算器](https://growagardencalculator.click/)：使用“种植花园价值计算器”来规划您的 Roblox 作物，应用金色和彩虹等突变，并在每次收获时增加您的 Sheckles。
-* :white_check_mark: [随机游戏生成器](https://randomgame.click): 不知道玩什么游戏？试试我们的随机游戏生成器，一键帮你发现有趣、免费的在线游戏，支持多平台，海量精选游戏等你来玩！
+* :white_check_mark: [种植花园计算器](https://growagardencalculator.click/)：使用“种植花园价值计算器”来规划您的 Roblox 作物，应用金色和彩虹等突变，并在每次收获时增加您的 Sheckles
+* :x: [随机游戏生成器](https://randomgame.click)：不知道玩什么游戏？试试我们的随机游戏生成器，一键帮你发现有趣、免费的在线游戏，支持多平台，海量精选游戏等你来玩！
 
 ### 2025 年 6 月 2 号添加
 #### wenyue(深圳) - [Github](https://github.com/chanmankong)
@@ -785,19 +896,19 @@
 
 ### 2025 年 5 月 26 号添加
 #### aipromptdirectory - [Github](https://github.com/aipromptdirectory)
-* :white_check_mark: [mergefellasAI](https://mergefellas.fun/)：merge fellas - Italian Brainrot Merge Game 2025
+* :white_check_mark: [mergefellasAI](https://mergefellas.fun/)：意大利脑腐梗合并消除游戏
 
 ### 2025 年 5 月 4 号添加
 #### wang1309(深圳) - [github](https://github.com/wang1309)
-* :white_check_mark: [Funny Shooter 2](https://www.funny-shooter2.org/)：enjoy unblocked shooting games for free! Dive into exciting gun games with funny shooting action. Perfect for shooter game fans!
+* :white_check_mark: [Funny Shooter 2](https://www.funny-shooter2.org/)：免费在线射击游戏，带搞笑射击动作，适合射击游戏爱好者
 
 ### 2025 年 4 月 21 号添加
 #### LudwigChan - [github](https://github.com/ludwig-chan)
-* :clock8: [sunrise](https://ludwig-chan.github.io/sunrise/): 集养成、经营、回合制、肉鸽、策略于一体的，以饥荒、星铁、牧场物语为原型的一个极简风格的 mud 游戏
+* :clock8: [sunrise](https://ludwig-chan.github.io/sunrise/)：集养成、经营、回合制、肉鸽、策略于一体的，以饥荒、星铁、牧场物语为原型的一个极简风格的 mud 游戏
 
 ### 2025 年 4 月 13 号添加
 #### Qiwei - [github](https://github.com/qiweiii)
-* :white_check_mark: [Flappy-minimal](https://flappy.buildin.fun/): 极简版 web flappy bird（100% AI 作品），纯娱乐项目，快来玩吧
+* :white_check_mark: [Flappy-minimal](https://flappy.buildin.fun/)：极简版 web flappy bird（100% AI 作品），纯娱乐项目，快来玩吧
 
 ### 2025 年 4 月 1 号添加
 #### zeikia(广州) - [Github](https://github.com/zeikia)
@@ -822,11 +933,11 @@
 
 ### 2025 年 2 月 28 号添加
 #### suwen(广州) - [Github](https://github.com/sprunkicorruptbox3)
-* :white_check_mark: [Sprunki Corruptbox 3](https://corrupt-box.net)：Sprunki Corruptbox系列游戏MOD网站，可以免费在线玩。
+* :white_check_mark: [Sprunki Corruptbox 3](https://corrupt-box.net)：Sprunki Corruptbox系列游戏MOD网站，可以免费在线玩
 
 ### 2025 年 2 月 23 号添加
 #### rain (深圳) - [Github](https://github.com/wang1309/), [博客](https://wang1309.github.io/)
-* :white_check_mark: [mewtrix.com](https://mewtrix.com/)：全新的益智游戏体验。专注于让玩家能够轻松享受解谜的乐趣，支持多种语言，相比传统的消消乐或俄罗斯方块等经典益智游戏，Mewtrix 引入了创新性的玩法，让您的体验更加丰富有趣。
+* :x: [mewtrix.com](https://mewtrix.com/)：全新的益智游戏体验。专注于让玩家能够轻松享受解谜的乐趣，支持多种语言，相比传统的消消乐或俄罗斯方块等经典益智游戏，Mewtrix 引入了创新性的玩法，让您的体验更加丰富有趣
 
 ### 2025 年 2 月 20 号添加
 #### 奥利弗(北京) - [Github](https://github.com/Oliverwqcwrw), [博客](https://www.aolifu.org/)
@@ -845,7 +956,7 @@
 * :white_check_mark: [情侣飞行棋小程序](https://www.inav.site/static/mp/chess.png)：情侣飞行棋 情侣升温小游戏 可自定义棋盘 让你们的感情更进一步的小tips～
 
 #### yangjuzi - [Github](https://github.com/yangjuzi)
-* :white_check_mark: [画什么](https://whattodraw.art)：从画圆开始，看看你画的圆可以得多少分
+* :x: [画什么](https://whattodraw.art)：从画圆开始，看看你画的圆可以得多少分
 
 ### 2024 年 12 月 12 号添加
 
@@ -860,7 +971,7 @@
 ### 2024 年 10 月 19 号添加
 
 #### xiaocui723(广东) - [Github](https://github.com/webgamehub/sprunked)
-* :white_check_mark: [Sprunked](https://sprunked.online/)：基于 Scratch 的在线音乐游戏（免费），为 Incredibox 引入创新的玩法和新角色，探索无限创造可能
+* :x: [Sprunked](https://sprunked.online/)：基于 Scratch 的在线音乐游戏（免费），为 Incredibox 引入创新的玩法和新角色，探索无限创造可能
 
 ### 2024 年 10 月 16 号添加
 
@@ -890,12 +1001,12 @@
 ### 2024年1月20号添加
 
 #### Fun(广州) - [Github](https://github.com/17fun)
-* :white_check_mark: [17fei.fun](https://17fei.fun): 情侣互动小游戏集合
+* :white_check_mark: [17fei.fun](https://17fei.fun)：情侣互动小游戏集合
 
 ### 2023年12月11号添加
 
 #### heygsc - [Github](https://github.com/heygsc)
-* :white_check_mark: [数数游戏](https://count-puzzle.pages.dev/)：数数游戏，简洁但不简单，交互细节人性化 (PC) 
+* :white_check_mark: [数数游戏](https://count-puzzle.pages.dev/)：数数游戏，简洁但不简单，交互细节人性化 (PC)
 
 ### 2023年9月25号添加
 
@@ -916,12 +1027,12 @@
 ### 2023年6月8号添加
 
 #### Jinke Du（上海）- [个人网站](https://kinnoukabokudo.com/)
-* :white_check_mark: [猜文字](https://apps.apple.com/app/id1606194420)：中文 Wordle，在 6 次机会中，通过笔画、笔顺猜出正确文字。
+* :white_check_mark: [猜文字](https://apps.apple.com/app/id1606194420)：中文 Wordle，在 6 次机会中，通过笔画、笔顺猜出正确文字
 
 ### 2023年4月12号添加
 
 #### mark420524 - [GitHub](https://github.com/mark420524)
-* :white_check_mark: [早晚猜](https://github.com/mark420524/guess): 猜成语微信小程序，看图猜成语
+* :white_check_mark: [早晚猜](https://github.com/mark420524/guess)：猜成语微信小程序，看图猜成语
 
 ### 2022年6月6号添加
 
