@@ -32,6 +32,22 @@
 
 ### 2026 年 12 月 31 号添加
 
+#### hxy-0214 - [GitHub](https://github.com/hxy-0214)
+* :white_check_mark: [排排章](https://pin-parade.able-civet-1129.chatgpt.site/?lang=zh)：输入痛包展示窗和徽章尺寸，比较三种排法，免费导出等大 A4 定位纸样
+* :white_check_mark: [麦回](https://crumb-desk.able-civet-1129.chatgpt.site/)：在虚构烘焙店里问可颂几点出炉，切换到店员接手回复，还能修改 40 条常见问答并当场试问。两款均由 AI 辅助开发
+
+#### kinglongxxx - [GitHub](https://github.com/kinglongxxx)
+* :white_check_mark: [FeedLatch 多仓盘点](https://feedlatch.pages.dev/zh?src=indiezh)：门店用两份 CSV 按货号和仓库对账，找出总数相抵的盘盈盘亏，区分漏盘和实盘为零，免费在浏览器导出中文复核清单，英文商用套件另购
+
+#### selfboot - [GitHub](https://github.com/selfboot)
+* :white_check_mark: [Tonebook](https://tonebookhair.com/)：给染发师用的 iPhone 和 iPad 配方册，按客户保存每碗用量和成品照片，回访时能单独缩放一碗配方，官网提供免费计算器和可打印配方卡（英文）
+
+#### KumoPoint
+* :white_check_mark: [KumoPoint](https://kumopoint.com)：打开网页，让 AI 在一台真的电脑上替你做网页、写文档、整理文件；可以用云电脑（约 0.14 元一小时起），也可以接自己的 Mac 或 Linux，手机上能接着看
+
+#### BlynkAI
+* :white_check_mark: [安心退休](https://retire.blynkai.app/zh/)：填入已有积蓄、退休后的生活费和养老金，就能算出每月还要存多少钱，也能对比早几年或晚几年退休的差别
+
 #### 砚台实验室
 * :white_check_mark: [今夜有名](https://jinyeyouming.ovoidoats7.chatgpt.site/)：年会抽奖演练工具，用 36 个虚构名字练习三人中奖、单席递补，免费打印领奖样表和开场清单，免登录
 
@@ -217,7 +233,7 @@
 * :white_check_mark: [Appidge](https://appidge.com/zh/)：Mac 分应用代理工具，让单个应用走你自己的代理、直连或禁止联网，看得到每条连接是哪个程序发起的，不是 VPN，不含节点，需 macOS 26 和 Apple 芯片，免费试用 7 天，之后 9.99 美元买断 - [更多介绍](https://github.com/zyonlab/appidge)
 
 #### 表格打样间
-* :white_check_mark: [图货报价单](https://tuhuo-quote.triplebead16.chatgpt.site/)：带图报价单工具，按货号批量配图，缺哪张就补哪张，可导出带图 Excel 或打印成 PDF。网页免登录试用 5 款商品，电脑离线版每批最多 300 行，当前版本 39 元买断
+* :white_check_mark: [图货报价单](https://tuhuo-quote.triplebead16.chatgpt.site/)：带图报价单工具，按货号批量配图，缺哪张就补哪张，可导出带图 Excel 或打印成 PDF。网页可看带水印的报价单效果图，电脑离线版每批最多 300 行，当前版本 39 元买断
 
 #### Liu - [Github](https://github.com/dandelion-promise520)
 * :white_check_mark: [证件防盗水印与身份证A4合成](https://dandelion-promise520.github.io/local-id-watermark/)：纯本地离线隐私工具，支持证件平铺防盗水印、身份证正反面 1:1 自动排版 A4 复印件 + 黑白复印滤镜、交互式马赛克涂抹打码与一键打印 PDF，可断网运行零上传免费开源 - [更多介绍](https://github.com/dandelion-promise520/local-id-watermark)

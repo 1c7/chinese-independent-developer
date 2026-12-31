@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 31 号添加
 
+#### seeyouwzy-sketch - [GitHub](https://github.com/seeyouwzy-sketch)
+* :white_check_mark: [Jarvis](https://github.com/seeyouwzy-sketch/Jarvis/releases/tag/v0.1.0)：跟随 Mac 版 Codex 会话的桌宠。鼠标移上去，可以请另一个 AI 检查最近的代码改动，或从多轮讨论中找出遗漏的前提，再把意见带回原会话。应用免费，需登录所选 CLI，首版支持 Apple 芯片、macOS 14 及以上 - [源码（MITNC-1.0）](https://github.com/seeyouwzy-sketch/Jarvis) · [67 秒演示](https://github.com/seeyouwzy-sketch/Jarvis/releases/download/v0.1.0/Jarvis-Demo-zh-CN.mp4)
+
 #### KanoKeine
 * :white_check_mark: [Rowseam CSV Check](https://github.com/KanoKeine/rowseam-csv-check)：零依赖的 Node.js 命令行工具，本地核对 CSV，按原始行号报告重复编号和类型错误，附 8 组导入测试文件及预期结果 - [在线跑测试](https://rowseam.kanokeine.chatgpt.site/zh/csv-import-test-files/)
 
