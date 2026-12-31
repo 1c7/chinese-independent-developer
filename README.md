@@ -2794,6 +2794,7 @@
 
 #### Ceelog - [GitHub](https://github.com/Ceelog)
 * :white_check_mark: [CleanBit](https://getcleanbit.app/zh/)：Mac App Store 沙盒磁盘清理工具，无需 root 也不装后台进程；每一项缓存、Xcode/node_modules 项目产物、AI 会话与应用残留都会先写明是什么和删了有什么影响，确认后才动手，待确认项一律移入废纸篓可放回。扫描和前 2 次清理免费，提供订阅与一次买断 - [Mac App Store](https://apps.apple.com/app/apple-store/id6829159531?pt=127116872&ct=github-list&mt=8)
+* :white_check_mark: [TikTokVDL](https://tiktokvdl.com/)：免费免注册的公开 TikTok 视频与 `/photo/` 图文幻灯片浏览器保存工具，粘贴分享链接即可解析 MP4（支持无水印源流）与幻灯片图片，无需安装 App 或浏览器扩展；提供英/阿/西/法/葡/日 6 种界面语言，站内含展示广告，仅支持公开可访问内容 - [使用指南](https://tiktokvdl.com/guides)
 
 #### ixiehao - [Github](https://github.com/ixiehao)
 * :white_check_mark: [Any2WebP](https://ixiehao.github.io/Any2WebP/zh/)：本地图片转换工具，把图片批量转为 WebP 或 GIF，也能把多张图片或短视频片段制成动图并逐帧对比；免费、MIT 开源 - [源码与下载](https://github.com/ixiehao/Any2WebP)
