@@ -2,6 +2,14 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 31 号添加
+
+#### Duck Loop Studio
+* :white_check_mark: [橡皮别掉！团队杯](https://desk-knockout-cup.deed.page/?lang=zh-CN&src=indiecn)：年会同屏对战小游戏。两人共用一台电脑，蓝队按 F、红队按 J，第一下定方向，第二下定力度，把对方的橡皮擦弹下桌。四队轮流打三场就能决出冠军。免费试玩使用固定队名，免登录，附可打印的[主持人手卡](https://desk-knockout-cup.deed.page/host.html?src=indiecn)
+
+#### Terrence - [GitHub](https://github.com/terrence1101-sudo)
+* :white_check_mark: [经纬纪元 · 五季挑战](https://github.com/terrence1101-sudo/meridian-epoch-community/blob/main/play/CHN-build.md)：策略游戏的免安装分支试玩，手头有 5 枚筹码，先决定是否派团和签约，展开结果，再看要不要花 46 预算办艺术节。共 15 种开局，开放的是试玩章节 - [更多介绍](https://github.com/terrence1101-sudo/meridian-epoch-community)
+
 ### 2026 年 12 月 30 号添加
 
 #### 1234-i

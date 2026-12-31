@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 31 号添加
 
+#### Xiaoyu Ye - [GitHub](https://github.com/Victor-Xiaoyu-Ye)
+* :white_check_mark: [Cantori 和鸣](https://github.com/Victor-Xiaoyu-Ye/Cantori)：多 Agent 协同评审桌面工具，把手头的 Codex、Claude Code、OpenCode、Gemini CLI 等编程 Agent 带着各自已有的会话放进同一场会议，支持独立评审、轮流讨论与导出会议记录。提供 macOS 和 Windows 版本，免费供非商业使用 - [更多介绍](https://victor-xiaoyu-ye.github.io/Cantori/)
+
 #### iPwnXX - [GitHub](https://github.com/iPwnXX)
 * :white_check_mark: [Film2Doc](https://github.com/iPwnXX/Film2Doc)：开源 AI 拉片工具，把电影和剧集转成带时间码的 Markdown 文档，可离线搜画面、台词和声音，载入原片就能跳到对应镜头回看、取帧 - [在线体验](https://ipwnxx.github.io/Film2Doc/archive.html)
 

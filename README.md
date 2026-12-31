@@ -32,6 +32,36 @@
 
 ### 2026 年 12 月 31 号添加
 
+#### MadebyNight - [GitHub](https://github.com/MadebyNight)
+* :white_check_mark: [TwinPeek](https://madebynight.github.io/twinpeek/)：视频对比工具，把原片和压缩版拖进浏览器，逐帧查看小字和画质变化，还能导出可离线拖动的对照网页，文件留在本机 - [源码（MITNC-1.1）](https://github.com/MadebyNight/twinpeek)
+
+#### nolanzhao
+* :white_check_mark: [拼读猫](https://pindumao.com/)：小学英语练习网站，选好教材单元就能自动报词，写完只重听错词，还能把自己的词单打印成三折默写纸
+
+#### AdamAIliu - [Github](https://github.com/AdamAIliu)
+* :white_check_mark: [开源商学院 Open Business School](https://adamailiu.github.io/ai-business-decisions/)：中英双语商业案例课，36 个虚构经营案例，配 9 张可编辑 Excel 经营表，免费、不用注册 - [更多介绍](https://github.com/AdamAIliu/ai-business-decisions)
+
+#### xiaofeng - [个人网站](https://besttime.us/)
+* :white_check_mark: [GR Pocket](https://grpocket.com/zh/)：免费查阅理光 GR 的机内 JPEG 配方与相机指南，可按机型和风格筛选并查看拍摄参数，配套 iPhone App 正在公测
+
+#### royalknight56 - [GitHub](https://github.com/royalknight56)
+* :white_check_mark: [锈点导航](https://rustpoint.com/nav/)：独立产品导航，收录 1200 多个网站、应用和浏览器扩展，可按用途搜索、看截图挑工具，支持 7 种界面语言
+
+#### skyxy13 - [GitHub](https://github.com/skyxy13)
+* :white_check_mark: [Paircheck](https://skyxy13.github.io/receipt-pair-check/#zh)：收款核对工具，从表格粘贴单据编号和金额，列出一笔收款能凑出的单据组合，也能检查两笔收款是否重复用到同一张单据。浏览器本地运行，免费免注册，另有付费的离线 CSV 脚本定制 - [更多介绍](https://github.com/skyxy13/receipt-pair-check)
+
+#### Terrence - [GitHub](https://github.com/terrence1101-sudo)
+* :white_check_mark: [镜头找片 ShotFinder](https://github.com/terrence1101-sudo/ShotFinder)：Mac 本地视频搜索工具，用一句字幕、画面描述、招牌上的字或一张截图找回镜头，双击从命中处播放。内置 24 秒示例，适用 Apple 芯片 Mac
+* :white_check_mark: [交接台 RelayShelf](https://github.com/terrence1101-sudo/RelayShelf)：Mac 项目交接工具，把进度文件与上次读过的版本逐项对照，直接找到改动和待决定的事。可用内置的虚构书店项目试用，支持 Apple 芯片和 Intel
+
+#### HiHangjia Team
+* :white_check_mark: [行家集](https://hihangjia.com/)：中英文人才与招聘平台，求职者无需登录就能浏览远程岗位、对照招聘原文，也可以发布技能名片，让招聘方主动联系
+
+#### jiangnan44 - [GitHub](https://github.com/jiangnan44)
+* :white_check_mark: [条幅助手](https://tiaofu-zhushou.evenray512.chatgpt.site/)：图文店横幅订单核对工具。从 Excel 或 WPS 粘贴两版订单，按布宽汇总米数，按行号找出落款、数量和撤单变化。网页免费核对，按客户批量导出确认图的离线版 19.90 元一次买断
+* :white_check_mark: [补图助手](https://butu-zhushou.evenray512.chatgpt.site/)：按货号核对商品图，在本机查缺主图、对照上次交付清单找出同名换图。网页免费核对，试导前 10 个货号的核对表。可打包新增和替换原图的离线版 39.90 元一次买断
+* :white_check_mark: [号码布助手](https://haomabu-zhushou.evenray512.chatgpt.site/)：运动会号码核对工具，从 Excel 或 WPS 粘贴大号码布和存衣贴两列编号，找出漏号、重号，也可标记只需大号的例外。网页免登录，免费查看全部差异，试导前 10 个号码。另有 19.90 元一次买断的电脑离线版
+
 #### Forinx
 * :white_check_mark: [MarkdownNote Desktop](https://github.com/forinx0z-hash/MarkdownNote-Releases/releases/tag/v1.0.0)：Windows 上阅读本地 Markdown 文件的免费工具，双击直接阅读，并支持切换编辑并保存回原文件，无需导入笔记仓库
 
