@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 31 号添加
 
+#### SHIANGFORD LABS - [Github](https://github.com/NEILXIANG)
+* :white_check_mark: [calcdream](https://calcdream.com/zh-hans)：免费在线计算器合集，197 个，涵盖美加税后工资、房贷、数学和健康，能展开看每一步怎么算，免注册，填的数不上传
+
 #### 星光智
 * :white_check_mark: [年会大屏计分与主持台](https://zhuankuai.com/o/bread/uJ7dN7mOi)：给年会主持人用的 Windows 离线计分台，误加分能撤销，两队单轮免费，9.90 元买断版可为 2 至 12 队分轮记分、向观众独立投屏并导出赛果 - [四队玩法和 24 秒演示](https://zhuankuai.com/s/wangge/feed/post/si-dui-nian-hui-you-xi-zen-me-pai-15-fen-zhong-wan-san-lun-fu-zhu-chi-ci-24-zhang-ci-ka-he-ji-fen-biao)
 
