@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 31 号添加
 
+#### KanoKeine
+* :white_check_mark: [Rowseam CSV Check](https://github.com/KanoKeine/rowseam-csv-check)：零依赖的 Node.js 命令行工具，本地核对 CSV，按原始行号报告重复编号和类型错误，附 8 组导入测试文件及预期结果 - [在线跑测试](https://rowseam.kanokeine.chatgpt.site/zh/csv-import-test-files/)
+
 #### RoamLoop - [GitHub](https://github.com/roamloop)
 * :white_check_mark: [Agent Storefront](https://roamloop.github.io/storefront/#zh)：购物 Agent 的本地 UCP/MCP 结账调试沙箱，支持导入商品 CSV、按精确规格试算运费与模拟税费并导出可复验 JSON 小票，也支持通过 `uvx agent-storefront mcp` 免安装接入客户端（不发起真实下单或扣款） - [开源仓库](https://github.com/roamloop/agent-storefront)
 

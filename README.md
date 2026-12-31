@@ -32,10 +32,23 @@
 
 ### 2026 年 12 月 31 号添加
 
+#### 砚台实验室
+* :white_check_mark: [今夜有名](https://jinyeyouming.ovoidoats7.chatgpt.site/)：年会抽奖演练工具，用 36 个虚构名字练习三人中奖、单席递补，免费打印领奖样表和开场清单，免登录
+
+#### isixe - [Github](https://github.com/isixe)
+* :white_check_mark: [InpaintX](https://inpaintx.itea.dev/)：开源的 AI 图片修复工具，支持蒙版绘制、区域识别、文本选区三种模式，专注于擦除图片里的水印和杂物 - [开源仓库](https://github.com/isixe/inpaintx)
+
+#### Miles
+* :white_check_mark: [SacShark 口袋鲨鱼](https://sacshark.com/zh)：能对话的电脑 AI 助手，可以整理文件、做表格、记会议，出门时也能用手机让家里的电脑干活。免费，需要自备 AI 账号或 Key，支持 Windows、Mac 和 Linux
+
+#### 叙白集 - [Github](https://github.com/yu2716531-oss)
+* :white_check_mark: [Excel 跨表匹配批量生成 Word（档案签免费限定体验）](https://xubaiji-excel-word-demo.realisle256.chatgpt.site)：用固定虚构 A/B 样例免费体验跨表编号核对、异常拦截和生成可编辑中文 Word、审计 CSV；中英双语界面，无需注册或上传资料，AI 辅助开发并经独立实测，正式版尚未上架 - [离线版与说明](https://github.com/yu2716531-oss/excel-to-word-demo)
+
 #### RoamLoop - [GitHub](https://github.com/roamloop)
 * :white_check_mark: [CreaseRay](https://roamloop.github.io/creaseray/#zh)：裸眼 3D 转角屏与折纸样张工具，拖入照片即可在浏览器生成 90° 转角破框与全景窗实时预览，支持导出可打印 A4 折纸 PDF 与离线单文件分享页，浏览器本地处理无需注册 - [开源仓库](https://github.com/roamloop/creaseray)
 
 #### menucciperch871-cmd
+* :white_check_mark: [开场十六秒](https://gala-title-studio.chicladle32.chatgpt.site/)：羊年年会片头工具，填入活动名和祝福语就能免费试播两种开场，兼容的浏览器可在本机导出带配乐的 16 秒横屏样片，也可单独保存片尾图。另有付费定制
 * :white_check_mark: [限重压图](https://fit-pixels-desk.chicladle32.chatgpt.site/)：批量图片压缩工具，给报名照或商品图设每张的 KB 上限，在本机一次处理最多 30 张，只打包达标图片并附 CSV 清单，可免费下载离线版
 * :white_check_mark: [门前客流](https://doorway-flow-lab.chicladle32.chatgpt.site/)：门店客流核对工具，导入匿名轨迹 CSV，拖动门宽、逐次回放，定位哪条轨迹漏算了一次进店，免费导出明细。附 4 段公开样片的核对结果，另有付费定制询价
 
