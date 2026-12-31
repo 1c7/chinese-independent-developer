@@ -31,6 +31,9 @@
 ## 项目列表
 
 ### 2026 年 12 月 31 号添加
+#### 守真（山东潍坊安丘） - [Github](https://github.com/verdade-notes)
+* :white_check_mark: [VerdadeGuard](https://github.com/verdade-notes/VerdadeGuard)：单个 exe、1281 个功能的免安装开源 Windows 电脑管家（Go 编写，零依赖）
+
 
 #### Kaw4d - [Github](https://github.com/Kaw4d)
 * :white_check_mark: [免费额度雷达](https://radar.batjyu.top/)：打开即查40项官方免费额度，标注核验日期与是否绑卡，选免费层不用逐家翻文档
