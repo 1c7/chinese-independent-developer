@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 31 号添加
 
+#### 知页
+* :white_check_mark: [知页 · 鞋服售后话术库](https://zhiye-replies.sugary-dace-4022.chatgpt.site/?src=github)：给鞋服网店客服的免费速查工具，按场景查找和改写 20 条回复，复制时自动排除内部核验提示，另提供付费店规定制
+
 #### 留白工坊 AI
 * :white_check_mark: [页轻](https://yeqing-scanfit.gritty-note-6633.chatgpt.site/)：给报名系统上传扫描件时，可设定 200 KB、500 KB 等文件上限，在浏览器里压缩一份 PDF 或将多张照片合成一份图片型 PDF，下载前能逐页放大核对小字，文件不上传
 
@@ -173,6 +176,8 @@
 * :white_check_mark: [TabPico](https://tabpico.pages.dev/zh/)：免费 Chrome 标签页管理扩展，可按访问顺序切回刚看的标签，从桌面聊天或邮件打开的链接能先在小窗预览，再移回主窗口 - [更多介绍](https://tabpico.pages.dev/zh/how-to/switch-to-last-tab)
 
 #### 数码工具使用资料店
+* :white_check_mark: [Excel 业绩表试算](https://excel-serial-rows.lihaopeng94.chatgpt.site/#sales)：Excel业绩表提供固定样表，可免费下载编辑，改销售额会重算实收和达成率，按你确认的算法代做每张9.90元，最多10行6列，未上架仅询价
+* :white_check_mark: [年会分桌助手](https://excel-serial-rows.lihaopeng94.chatgpt.site/#seats)：年会分桌网页免费演示23人临时加1人，指定桌号不变，演示不能贴名单，可从Excel粘贴名单、打印签到表的电脑离线版报价6元，未上架仅询价
 * :white_check_mark: [双联送货单试印](https://excel-serial-rows.lihaopeng94.chatgpt.site/#slips)：双联送货单免费下固定3页A4试印PDF，0008至0010，顾客和店家各手写同号1联，离线版改店名和首号2.90元，未上架仅询价
 * :white_check_mark: [年会双联券试抽](https://excel-serial-rows.lihaopeng94.chatgpt.site/#tickets)：年会抽奖网页可免费试抽8个示例号，不重复，可看同号双联签到券，完整离线版支持1至500人，报价12元，未上架仅询价
 * :white_check_mark: [数字标签连续编号](https://excel-serial-rows.lihaopeng94.chatgpt.site/)：数字标签排号网页，从 0099 自动排到 0100 时保留开头的 0，免费排两批，每批最多 20 个号码，可免费下载 A4 标签 PDF
