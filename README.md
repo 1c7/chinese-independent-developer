@@ -153,6 +153,9 @@
 #### jimmy0256 - [Github](https://github.com/jimmy0256)
 * :white_check_mark: [LiveSwapAI](https://liveswapai.com/)：云端实时 AI 换脸工具，适合不露脸直播与视频通话。浏览器可免装预览换脸；桌面端提供虚拟摄像头（LiveSwapAI Camera），直连 OBS、Discord、Zoom、Teams、Google Meet等。注册送 60 秒免费试用
 
+#### Yang-YTY123 - [Github](https://github.com/Yang-YTY123)
+* :white_check_mark: [AudioGrab](https://github.com/Yang-YTY123/audiograb-video-audio-extractor)：Windows 视频转 MP3 工具，批量从视频提取 192 kbps 音频，支持可选的多段剪辑与拼接，离线、免费开源（MIT） - [更多介绍](https://github.com/Yang-YTY123/audiograb-video-audio-extractor#readme)
+
 ### 2026 年 12 月 30 号添加
 
 #### my1977 - [Github](https://github.com/my1977)
