@@ -32,6 +32,10 @@
 
 ### 2026 年 12 月 31 号添加
 
+#### menucciperch871-cmd
+* :white_check_mark: [限重压图](https://fit-pixels-desk.chicladle32.chatgpt.site/)：批量图片压缩工具，给报名照或商品图设每张的 KB 上限，在本机一次处理最多 30 张，只打包达标图片并附 CSV 清单，可免费下载离线版
+* :white_check_mark: [门前客流](https://doorway-flow-lab.chicladle32.chatgpt.site/)：门店客流核对工具，导入匿名轨迹 CSV，拖动门宽、逐次回放，定位哪条轨迹漏算了一次进店，免费导出明细。附 4 段公开样片的核对结果，另有付费定制询价
+
 #### ET Orchard Tools
 * :white_check_mark: [Stream Week Atlas 直播周表](https://etorchard-csv.activecherry16.chatgpt.site/stream-week/?lang=zh-Hant)：主播按自己的时区填一周最多 14 场直播，按观众所在城市换算日期和时间，免费逐城导出无水印 PNG、复制 Discord 时间戳，批量出图另购（繁中及英文界面）
 * :white_check_mark: [Stocktake Review 盘点核对](https://etorchard-csv.activecherry16.chatgpt.site/stocktake/?lang=zh-Hans&example=yes)：比对盘点前后的两份 Shopify 库存 CSV 和实盘表，分开列出期间有变动的商品和数量差异，不回写库存，每表 1 万行及 10 MiB 内可免费核对，英文离线版另购
@@ -68,6 +72,7 @@
 * :white_check_mark: [calcdream](https://calcdream.com/zh-hans)：免费在线计算器合集，197 个，涵盖美加税后工资、房贷、数学和健康，能展开看每一步怎么算，免注册，填的数不上传
 
 #### 星光智
+* :white_check_mark: [ParcelBench 跨境运费试算器](https://zhuankuai.com/o/bread/u00kh7JZu)：给外贸团队核对计费重的离线工具，单箱版免费，多箱版可对比逐箱与整票计费并导出报价，19.90 元买断（英文界面，附中文操作指引）
 * :white_check_mark: [Excel 分表防错助手](https://zhuankuai.com/o/bread/u2JyoqXXC)：给各部门发名单前，在电脑上对照总表核查串组、漏行和不该发出的列
 * :white_check_mark: [翻面词卡与错词复练](https://zhuankuai.com/o/bread/uk1dFGP21)：粘贴自己的词表，翻面自测，下一轮只练刚才没记住的词
 * :white_check_mark: [工程收支与回款表](https://zhuankuai.com/o/bread/u4YbM8kx)：给项目经办人用的离线工具，按工地分别算到期未收，再汇总，避免超收掩盖欠款
@@ -221,7 +226,7 @@
 * :white_check_mark: [Excel 业绩表试算](https://excel-serial-rows.lihaopeng94.chatgpt.site/#sales)：Excel业绩表提供固定样表，可免费下载编辑，改销售额会重算实收和达成率，按你确认的算法代做每张9.90元，最多10行6列，未上架仅询价
 * :white_check_mark: [年会分桌助手](https://excel-serial-rows.lihaopeng94.chatgpt.site/#seats)：年会分桌网页免费演示23人临时加1人，指定桌号不变，演示不能贴名单，可从Excel粘贴名单、打印签到表的电脑离线版报价6元，未上架仅询价
 * :white_check_mark: [双联送货单试印](https://excel-serial-rows.lihaopeng94.chatgpt.site/#slips)：双联送货单免费下固定3页A4试印PDF，0008至0010，顾客和店家各手写同号1联，离线版改店名和首号2.90元，未上架仅询价
-* :white_check_mark: [年会双联券试抽](https://excel-serial-rows.lihaopeng94.chatgpt.site/#tickets)：年会抽奖网页可免费试抽8个示例号，不重复，可看同号双联签到券，完整离线版支持1至500人，报价12元，未上架仅询价
+* :white_check_mark: [年会双联券试抽](https://excel-serial-rows.lihaopeng94.chatgpt.site/#tickets)：年会签到抽奖工具，免费试抽8个示例号，电脑离线套装9.90元，分桌签到最多450人，451至500人需自备号码抽奖，未上架仅询价
 * :white_check_mark: [数字标签连续编号](https://excel-serial-rows.lihaopeng94.chatgpt.site/)：数字标签排号网页，从 0099 自动排到 0100 时保留开头的 0，免费排两批，每批最多 20 个号码，可免费下载 A4 标签 PDF
 
 #### Weenas - [Github](https://github.com/weenas)
