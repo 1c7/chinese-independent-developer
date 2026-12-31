@@ -4,6 +4,9 @@
 
 ### 2026 年 12 月 31 号添加
 
+#### superknight - [GitHub](https://github.com/superknight)
+* :white_check_mark: [一念解绳](https://github.com/user-attachments/assets/25e46630-4b1b-4225-bf39-731a6e699b51)：微信霓虹接线解谜小游戏，拖动插头消除交叉、点亮夜城，包含 1000 关与 10 种电路机制，支持好友排行。微信搜索「一念解绳」即可免费试玩
+
 #### Duck Loop Studio
 * :white_check_mark: [橡皮别掉！团队杯](https://desk-knockout-cup.deed.page/?lang=zh-CN&src=indiecn)：年会同屏对战小游戏。两人共用一台电脑，蓝队按 F、红队按 J，第一下定方向，第二下定力度，把对方的橡皮擦弹下桌。四队轮流打三场就能决出冠军。免费试玩使用固定队名，免登录，附可打印的[主持人手卡](https://desk-knockout-cup.deed.page/host.html?src=indiecn)
 

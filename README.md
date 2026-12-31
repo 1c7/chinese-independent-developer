@@ -32,6 +32,12 @@
 
 ### 2026 年 12 月 31 号添加
 
+#### 留白工坊 AI
+* :white_check_mark: [页轻](https://yeqing-scanfit.gritty-note-6633.chatgpt.site/)：给报名系统上传扫描件时，可设定 200 KB、500 KB 等文件上限，在浏览器里压缩一份 PDF 或将多张照片合成一份图片型 PDF，下载前能逐页放大核对小字，文件不上传
+
+#### CN-HJL
+* :white_check_mark: [FrameMint 离线截图美化工具](https://zhuankuai.com/o/bread/uyMg3Dg8O)：电脑浏览器离线打开，手动画实心色块遮住姓名和订单号，加水印后导出 PNG、JPG 或 WebP。示例图可免费试用，导入自己的图片需 ¥1.99 个人买断，支持支付宝
+
 #### Online Genogram Maker 项目组 - [GitHub](https://github.com/stone16)
 * :white_check_mark: [在线家系图生成器 Online Genogram Maker](https://onlinegenogrammaker.com/)：浏览器端临床家系图（Genogram）与生态图（Ecomap）绘制工具，支持标准 McGoldrick 符号、三代家庭结构、医疗与心理四象限标记和 CFAM 护理模板；免注册、数据默认留在本地浏览器，基础绘制与本地保存免费，另有 $9.90 起的无水印矢量 PDF/SVG/Word 作业包导出
 
