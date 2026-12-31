@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 31 号添加
 
+#### RoamLoop - [GitHub](https://github.com/roamloop)
+* :white_check_mark: [Agent Storefront](https://roamloop.github.io/storefront/#zh)：购物 Agent 的本地 UCP/MCP 结账调试沙箱，支持导入商品 CSV、按精确规格试算运费与模拟税费并导出可复验 JSON 小票，也支持通过 `uvx agent-storefront mcp` 免安装接入客户端（不发起真实下单或扣款） - [开源仓库](https://github.com/roamloop/agent-storefront)
+
 #### Shengteng Hou - [GitHub](https://github.com/shengtenghou4-star)
 * :white_check_mark: [Agent Context Diff](https://github.com/shengtenghou4-star/agent-context-diff)：同一份代码换到另一个 Git 工作树，Codex 怎么少读了一条规则？用两份启动记录对照，找出漏掉的指令文件和被截断的内容 - [复现实例](https://github.com/shengtenghou4-star/agent-context-diff#replay-the-worktree-demo)
 

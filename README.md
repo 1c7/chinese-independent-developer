@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 31 号添加
 
+#### RoamLoop - [GitHub](https://github.com/roamloop)
+* :white_check_mark: [CreaseRay](https://roamloop.github.io/creaseray/#zh)：裸眼 3D 转角屏与折纸样张工具，拖入照片即可在浏览器生成 90° 转角破框与全景窗实时预览，支持导出可打印 A4 折纸 PDF 与离线单文件分享页，浏览器本地处理无需注册 - [开源仓库](https://github.com/roamloop/creaseray)
+
 #### menucciperch871-cmd
 * :white_check_mark: [限重压图](https://fit-pixels-desk.chicladle32.chatgpt.site/)：批量图片压缩工具，给报名照或商品图设每张的 KB 上限，在本机一次处理最多 30 张，只打包达标图片并附 CSV 清单，可免费下载离线版
 * :white_check_mark: [门前客流](https://doorway-flow-lab.chicladle32.chatgpt.site/)：门店客流核对工具，导入匿名轨迹 CSV，拖动门宽、逐次回放，定位哪条轨迹漏算了一次进店，免费导出明细。附 4 段公开样片的核对结果，另有付费定制询价
