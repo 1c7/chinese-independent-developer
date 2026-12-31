@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 31 号添加
 
+#### Online Genogram Maker 项目组 - [GitHub](https://github.com/stone16)
+* :white_check_mark: [在线家系图生成器 Online Genogram Maker](https://onlinegenogrammaker.com/)：浏览器端临床家系图（Genogram）与生态图（Ecomap）绘制工具，支持标准 McGoldrick 符号、三代家庭结构、医疗与心理四象限标记和 CFAM 护理模板；免注册、数据默认留在本地浏览器，基础绘制与本地保存免费，另有 $9.90 起的无水印矢量 PDF/SVG/Word 作业包导出
+
 #### Eric - [Github](https://github.com/Eric-World-dev)
 * :white_check_mark: [WebSite Locker 小蓝锁](https://websitelocker.app)：全端本地离线的网站、短视频与应用拦截工具。Chrome / Edge 扩展，macOS 原生客户端拦截 9 款浏览器与本地 App，另有 Windows、Ubuntu、Android 客户端和 2.5 MB 纯 Go 的 OpenWrt 路由器端。核心功能永久免费，全部本地离线运行
 
