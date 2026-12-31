@@ -18,6 +18,12 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 31 号添加
 
+#### Shengteng Hou - [GitHub](https://github.com/shengtenghou4-star)
+* :white_check_mark: [Agent Context Diff](https://github.com/shengtenghou4-star/agent-context-diff)：同一份代码换到另一个 Git 工作树，Codex 怎么少读了一条规则？用两份启动记录对照，找出漏掉的指令文件和被截断的内容 - [复现实例](https://github.com/shengtenghou4-star/agent-context-diff#replay-the-worktree-demo)
+
+#### 晋元网络团队（郑州） - [GitHub](https://github.com/whatmryang)
+* :white_check_mark: [AibotOps Community](https://www.jyops.cn/products/aibotops.html)：开源 Linux 运维面板，收到飞书告警后可用 AI 解读 CPU、内存和根分区占用率，从对应主机卡片打开网页 SSH 终端排查。Docker Compose 自托管，社区版最多管理 3 台主机 - [开源仓库](https://github.com/whatmryang/AibotOps-Community)
+
 #### Anthony-Pan - [GitHub](https://github.com/Anthony-Pan)
 * :white_check_mark: [RouteGuard](https://github.com/Anthony-Pan/routeguard-macos)：Mac 菜单栏分流工具，让指定域名的 HTTPS 请求走自备的 WireGuard 隧道，关掉一组就断开该组的代理连接，其他组可继续用，支持离线预演 - [在线试用分流规则](https://anthony-pan.github.io/routeguard-macos/?lang=zh)
 

@@ -31,14 +31,19 @@
 ## 项目列表
 
 ### 2026 年 12 月 31 号添加
+
+#### ET Orchard Tools
+* :white_check_mark: [Stream Week Atlas 直播周表](https://etorchard-csv.activecherry16.chatgpt.site/stream-week/?lang=zh-Hant)：主播按自己的时区填一周最多 14 场直播，按观众所在城市换算日期和时间，免费逐城导出无水印 PNG、复制 Discord 时间戳，批量出图另购（繁中及英文界面）
+* :white_check_mark: [Stocktake Review 盘点核对](https://etorchard-csv.activecherry16.chatgpt.site/stocktake/?lang=zh-Hans&example=yes)：比对盘点前后的两份 Shopify 库存 CSV 和实盘表，分开列出期间有变动的商品和数量差异，不回写库存，每表 1 万行及 10 MiB 内可免费核对，英文离线版另购
+
 #### 守真（山东潍坊安丘） - [Github](https://github.com/verdade-notes)
 * :white_check_mark: [VerdadeGuard](https://github.com/verdade-notes/VerdadeGuard)：单个 exe、1281 个功能的免安装开源 Windows 电脑管家（Go 编写，零依赖）
 
+#### 试用工坊
+* :white_check_mark: [订单表合并](https://workbench-lab-7n4x.starsx174.chatgpt.site/merge?demo=1)：在浏览器本地合并最多 12 份 Excel 或 CSV，只去掉整行重复项。同一订单退款前后的不同金额都保留，可在导出的复核表中追溯到原文件和记录号。免费，无需注册
 
 #### Kaw4d - [Github](https://github.com/Kaw4d)
 * :white_check_mark: [免费额度雷达](https://radar.batjyu.top/)：打开即查40项官方免费额度，标注核验日期与是否绑卡，选免费层不用逐家翻文档
-
-### 2026 年 12 月 31 号添加
 
 #### 酷約科技（香港）有限公司
 * :white_check_mark: [五百羅漢](https://500arhats.com/zh-tw)：免費瀏覽器 3D 線上殿堂，收有 500 尊原創羅漢（500 張不重複的臉）與 8 座燈塔，免下載、免註冊打開網頁即可沿著長廊漫步參觀並尋找最像自己的一尊；電腦與手機皆支援鍵盤、滑鼠或觸控操作（需 WebGL 2）。若要購買羅漢卡才需帳號；殿中的燈是虛擬的，不代辦實體點燈
@@ -161,9 +166,6 @@
 #### jimmy0256 - [Github](https://github.com/jimmy0256)
 * :white_check_mark: [LiveSwapAI](https://liveswapai.com/)：云端实时 AI 换脸工具，适合不露脸直播与视频通话。浏览器可免装预览换脸；桌面端提供虚拟摄像头（LiveSwapAI Camera），直连 OBS、Discord、Zoom、Teams、Google Meet等。注册送 60 秒免费试用
 
-#### Yang-YTY123 - [Github](https://github.com/Yang-YTY123)
-* :white_check_mark: [AudioGrab](https://github.com/Yang-YTY123/audiograb-video-audio-extractor)：Windows 视频转 MP3 工具，批量从视频提取 192 kbps 音频，支持可选的多段剪辑与拼接，离线、免费开源（MIT） - [更多介绍](https://github.com/Yang-YTY123/audiograb-video-audio-extractor#readme)
-
 ### 2026 年 12 月 30 号添加
 
 #### my1977 - [Github](https://github.com/my1977)
@@ -215,6 +217,7 @@
 * :white_check_mark: [TabPico](https://tabpico.pages.dev/zh/)：免费 Chrome 标签页管理扩展，可按访问顺序切回刚看的标签，从桌面聊天或邮件打开的链接能先在小窗预览，再移回主窗口 - [更多介绍](https://tabpico.pages.dev/zh/how-to/switch-to-last-tab)
 
 #### 数码工具使用资料店
+* :white_check_mark: [两张券谁出钱](https://excel-serial-rows.lihaopeng94.chatgpt.site/#coupons)：Excel优惠分摊表，按账单明细核对商家和平台各承担多少，少填5元会提示，10行样表免费下载编辑，按列名代做每张9.90元，最多10行6列，未上架仅询价
 * :white_check_mark: [Excel 业绩表试算](https://excel-serial-rows.lihaopeng94.chatgpt.site/#sales)：Excel业绩表提供固定样表，可免费下载编辑，改销售额会重算实收和达成率，按你确认的算法代做每张9.90元，最多10行6列，未上架仅询价
 * :white_check_mark: [年会分桌助手](https://excel-serial-rows.lihaopeng94.chatgpt.site/#seats)：年会分桌网页免费演示23人临时加1人，指定桌号不变，演示不能贴名单，可从Excel粘贴名单、打印签到表的电脑离线版报价6元，未上架仅询价
 * :white_check_mark: [双联送货单试印](https://excel-serial-rows.lihaopeng94.chatgpt.site/#slips)：双联送货单免费下固定3页A4试印PDF，0008至0010，顾客和店家各手写同号1联，离线版改店名和首号2.90元，未上架仅询价
@@ -2142,6 +2145,7 @@
 * :white_check_mark: [EditImageText](https://editimagetext.org)：在线改掉截图、海报、菜单、商品图里的文字，保留原字体、光影与宽高比；Google 登录送 2 个免费积分，之后按需购买一次性积分包，无订阅
 
 #### Yang-YTY123 - [GitHub](https://github.com/Yang-YTY123)
+* :white_check_mark: [AudioGrab](https://github.com/Yang-YTY123/audiograb-video-audio-extractor)：Windows 视频转 MP3 工具，批量从视频提取 192 kbps 音频，支持可选的多段剪辑与拼接，离线、免费开源（MIT） - [更多介绍](https://github.com/Yang-YTY123/audiograb-video-audio-extractor#readme)
 * :white_check_mark: [Lidless](https://yang-yty123.github.io/screen-off-keep-awake/)：Windows 笔记本熄屏挂机小工具，真正关掉内屏背光（不是把亮度调到 0），电脑仍全速运行，整夜跑 AI 推理、编译、渲染不中断；按任意键秒亮且不锁屏，MIT 开源免费 - [源码](https://github.com/Yang-YTY123/screen-off-keep-awake)
 
 #### bytevirts - [Github](https://github.com/bytevirts)
@@ -2804,8 +2808,8 @@
 * :white_check_mark: [饭响](https://fanxiang.cc)：中文低粉创作者变现路线站，联盟项目库收录国内外 50 多个推广计划，每个按官方页写清佣金比例、分多久、提现门槛和收款方式，另有网盘拉新教程和变现问答，免费免注册
 
 #### Ceelog - [GitHub](https://github.com/Ceelog)
-* :white_check_mark: [CleanBit](https://getcleanbit.app/zh/)：Mac App Store 沙盒磁盘清理工具，无需 root 也不装后台进程；每一项缓存、Xcode/node_modules 项目产物、AI 会话与应用残留都会先写明是什么和删了有什么影响，确认后才动手，待确认项一律移入废纸篓可放回。扫描和前 2 次清理免费，提供订阅与一次买断 - [Mac App Store](https://apps.apple.com/app/apple-store/id6829159531?pt=127116872&ct=github-list&mt=8)
 * :white_check_mark: [TikTokVDL](https://tiktokvdl.com/)：免费免注册的公开 TikTok 视频与 `/photo/` 图文幻灯片浏览器保存工具，粘贴分享链接即可解析 MP4（支持无水印源流）与幻灯片图片，无需安装 App 或浏览器扩展；提供英/阿/西/法/葡/日 6 种界面语言，站内含展示广告，仅支持公开可访问内容 - [使用指南](https://tiktokvdl.com/guides)
+* :white_check_mark: [CleanBit](https://getcleanbit.app/zh/)：Mac App Store 沙盒磁盘清理工具，无需 root 也不装后台进程；每一项缓存、Xcode/node_modules 项目产物、AI 会话与应用残留都会先写明是什么和删了有什么影响，确认后才动手，待确认项一律移入废纸篓可放回。扫描和前 2 次清理免费，提供订阅与一次买断 - [Mac App Store](https://apps.apple.com/app/apple-store/id6829159531?pt=127116872&ct=github-list&mt=8)
 
 #### ixiehao - [Github](https://github.com/ixiehao)
 * :white_check_mark: [Any2WebP](https://ixiehao.github.io/Any2WebP/zh/)：本地图片转换工具，把图片批量转为 WebP 或 GIF，也能把多张图片或短视频片段制成动图并逐帧对比；免费、MIT 开源 - [源码与下载](https://github.com/ixiehao/Any2WebP)
