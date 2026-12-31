@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 31 号添加
 
+#### 星光智
+* :white_check_mark: [年会大屏计分与主持台](https://zhuankuai.com/o/bread/uJ7dN7mOi)：给年会主持人用的 Windows 离线计分台，误加分能撤销，两队单轮免费，9.90 元买断版可为 2 至 12 队分轮记分、向观众独立投屏并导出赛果 - [四队玩法和 24 秒演示](https://zhuankuai.com/s/wangge/feed/post/si-dui-nian-hui-you-xi-zen-me-pai-15-fen-zhong-wan-san-lun-fu-zhu-chi-ci-24-zhang-ci-ka-he-ji-fen-biao)
+
 #### 知页
 * :white_check_mark: [知页 · 鞋服售后话术库](https://zhiye-replies.sugary-dace-4022.chatgpt.site/?src=github)：给鞋服网店客服的免费速查工具，按场景查找和改写 20 条回复，复制时自动排除内部核验提示，另提供付费店规定制
 
@@ -954,7 +957,7 @@
 * :white_check_mark: [AllSwap Address Validator](https://allswap.io/tools/address-validator)：纯浏览器端多链加密地址与 Memo/Tag 格式校验工具，支持 EVM (EIP-55)、BTC、TRON、Solana、TON、XRP 等 12 条主网链的本地校验与跨链地址防碰撞检测，免登录零网络请求 - [开源代码](https://github.com/allswapio/multichain-memo-address-validator)
 
 #### qtxsnwwb - [GitHub](https://github.com/qtxsnwwb)
-* :white_check_mark: [山河岁时](https://shanhesuishi.pages.dev)：中国历史时间轴配历史地图，能一步步推演 143 场战役，还能走进长安、汴京等九座古都逛街；免费，不用注册 - [源码](https://github.com/qtxsnwwb/shanhesuishi)
+* :white_check_mark: [山河岁时](https://shanhesuishi.pages.dev)：中国历史时间轴配历史地图，能一步步推演 143 场战役，还能走进长安、汴京等七座古都和圆明园、颐和园逛一逛；免费，不用注册 - [源码](https://github.com/qtxsnwwb/shanhesuishi)
 
 #### Linky-AIinlink - [GitHub](https://github.com/Linky-AIinlink)
 * :white_check_mark: [Surprise Gifty](https://surprisegifty.com/)：在线惊喜礼物服务平台，可挑选鲜花、泰迪熊、巧克力、圣诞树等虚拟礼物，添加个性化文字和照片精美包装后生成私密链接发给对方
