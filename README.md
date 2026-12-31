@@ -35,6 +35,15 @@
 #### Eric - [Github](https://github.com/Eric-World-dev)
 * :white_check_mark: [WebSite Locker 小蓝锁](https://websitelocker.app)：全端本地离线的网站、短视频与应用拦截工具。Chrome / Edge 扩展，macOS 原生客户端拦截 9 款浏览器与本地 App，另有 Windows、Ubuntu、Android 客户端和 2.5 MB 纯 Go 的 OpenWrt 路由器端。核心功能永久免费，全部本地离线运行
 
+#### Max - [GitHub](https://github.com/NYCXAM)
+* :white_check_mark: [歇一会](https://little-lull.maxcai.dev/zh/)：Windows 和 Mac 桌面休息提醒，等你停下打字或暂停视频再弹出卡片，有 12 套桌面摆件，免费开源，分析在本机完成。开发使用了 AI 工具 - [源码](https://github.com/NYCXAM/little-lull)
+
+#### CatCasa 团队
+* :white_check_mark: [CatCasa](https://catcasa.io/)：欧洲和日本租房地图，按城市和月租预算找房，把两套房的押金、杂费和通勤费分开算，比较首月要准备多少钱、住一学期总共花多少
+
+#### TempInboxTool 开发团队
+* :white_check_mark: [TempInboxTool](https://tempinboxtool.com/zh/)：免注册生成一次性邮箱并在浏览器中收件，适合在支持临时邮箱的服务上使用，减少公开个人邮箱地址的次数。另有可延时的 10 分钟邮箱
+
 #### MadebyNight - [GitHub](https://github.com/MadebyNight)
 * :white_check_mark: [TwinPeek](https://madebynight.github.io/twinpeek/)：视频对比工具，把原片和压缩版拖进浏览器，逐帧查看小字和画质变化，还能导出可离线拖动的对照网页，文件留在本机 - [源码（MITNC-1.1）](https://github.com/MadebyNight/twinpeek)
 
@@ -586,6 +595,7 @@
 * :white_check_mark: [图序 · 图纸交付核对台](https://cosmic-memoir-zh65.here.now/?via=indie)：发图前从 Excel 粘贴清单，按文件名核对漏图、重号和修订版次，导出改名副本 ZIP 与交付清册，免登录，图纸留在本机，每批 10 份免费
 
 #### Shengteng Hou - [GitHub](https://github.com/shengtenghou4-star)
+* :white_check_mark: [代理权限演练 Agent Policy Lab](https://shengtenghou4-star.github.io/agent-policy-lab/)：在浏览器里试一遍 AI 助手的任务审批，看看哪些操作会获准、哪些要再问一次。修改规则后，旧批准自动失效 - [使用说明](https://github.com/shengtenghou4-star/agent-policy-lab)
 * :white_check_mark: [天气预报复盘 Forecast Check](https://shengtenghou4-star.github.io/forecast-check/)：导入气温预报和实测记录，按城市和提前天数比较误差，看预报通常偏热还是偏冷 - [开源说明](https://github.com/shengtenghou4-star/forecast-check)
 * :white_check_mark: [千城路线实验室](https://shengtenghou4-star.github.io/tour-1000/)：浏览器里的旅行商问题实验台，画出 1,000 个城市的闭环，逐步换边缩短路线，导入自己排的顺序检查有没有漏点 - [开源说明](https://github.com/shengtenghou4-star/tour-1000)
 * :white_check_mark: [复核排班台 PaymentIntegrity](https://shengtenghou4-star.github.io/payment-integrity/)：给定工时和复核名额，对比按风险排序与按预估净值选单的两份清单，可用内置合成样例或导入 ClaimForge 评分表，在浏览器本地计算并导出 CSV - [更多介绍](https://github.com/shengtenghou4-star/payment-integrity/blob/main/CLAIMFORGE.md)
