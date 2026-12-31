@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 31 号添加
 
+#### mituan - [GitHub](https://github.com/mituan-ai)
+* :white_check_mark: [mituan 投稿追踪](https://tracker.eonmaze.com/zh/)：查期刊投稿状态的 Edge / Chrome 插件，登录一次投稿系统后定时查询稿件状态，有变化就提醒，并记下每个阶段的日期。支持 ScholarOne、Editorial Manager、Elsevier、Springer Nature、MDPI、OpenReview 等 40 多家出版社和会议平台，免费、无需注册，查询都在本机浏览器里完成 - [更多介绍](https://github.com/mituan-ai/manuscript-tracker)
+
 #### Fredrick Chen 和 Agent Utopia 团队 - [GitHub](https://github.com/FredrickUnderwood)
 * :white_check_mark: [Agent Utopia](https://agent-utopia.com/)：用网页整理你和 AI 助手做过的项目，回看文件版本、修改原因和下一步要确认的事
 
