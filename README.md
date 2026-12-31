@@ -43,7 +43,7 @@
 * :white_check_mark: [麦回](https://crumb-desk.able-civet-1129.chatgpt.site/)：在虚构烘焙店里问可颂几点出炉，切换到店员接手回复，还能修改 40 条常见问答并当场试问。两款均由 AI 辅助开发
 
 #### kinglongxxx - [GitHub](https://github.com/kinglongxxx)
-* :white_check_mark: [FeedLatch 多仓盘点](https://feedlatch.pages.dev/zh?src=indiezh)：门店用两份 CSV 按货号和仓库对账，找出总数相抵的盘盈盘亏，区分漏盘和实盘为零，免费在浏览器导出中文复核清单，另有付费的中英文离线报告工具
+* :white_check_mark: [FeedLatch 多仓盘点](https://feedlatch.pages.dev/zh?src=indiezh)：门店库存管理用的网页对表工具，用两份 CSV 表格找出总数相抵的分仓盘盈盘亏，区分漏盘和实盘为零，免费导出中文复核清单，中英文离线报告另购
 
 #### selfboot - [GitHub](https://github.com/selfboot)
 * :white_check_mark: [Tonebook](https://tonebookhair.com/)：给染发师用的 iPhone 和 iPad 配方册，按客户保存每碗用量和成品照片，回访时能单独缩放一碗配方，官网提供免费计算器和可打印配方卡（英文）
