@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 31 号添加
 
+#### Eric - [Github](https://github.com/Eric-World-dev)
+* :white_check_mark: [WebSite Locker 小蓝锁](https://websitelocker.app)：全端本地离线的网站、短视频与应用拦截工具。Chrome / Edge 扩展，macOS 原生客户端拦截 9 款浏览器与本地 App，另有 Windows、Ubuntu、Android 客户端和 2.5 MB 纯 Go 的 OpenWrt 路由器端。核心功能永久免费，全部本地离线运行
+
 #### MadebyNight - [GitHub](https://github.com/MadebyNight)
 * :white_check_mark: [TwinPeek](https://madebynight.github.io/twinpeek/)：视频对比工具，把原片和压缩版拖进浏览器，逐帧查看小字和画质变化，还能导出可离线拖动的对照网页，文件留在本机 - [源码（MITNC-1.1）](https://github.com/MadebyNight/twinpeek)
 
