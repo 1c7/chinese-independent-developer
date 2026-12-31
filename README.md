@@ -470,7 +470,7 @@
 * :white_check_mark: [StarWord 星词](https://star.mateby.com/)：北斋风浮世绘插画雅思高频背词站，永久免费免登录开放 100 词（10 大星座）英美双音+例句朗读、词根助记、100 组易混词辨析表、无水印 A4 默写打印与本地 FSRS 间隔重复排程
 
 #### SPACELUX - [Github](https://github.com/SPACELUX)
-* :white_check_mark: [手写猫](https://shouxiemao.com/)：文字转手写网站，传几页自己写的字，就能用本人笔迹写贺卡、错题本、教案和笔记，公式按手写的样子排，现在免费 - [更多介绍](https://shouxiemao.com/guanyu/)
+* :white_check_mark: [手写猫](https://shouxiemao.com/)：文字转手写网站，传几页自己写的字，就能用本人笔迹写贺卡、错题本、教案和笔记，公式按手写的样子排，每周免费写 2 页 - [更多介绍](https://shouxiemao.com/guanyu/)
 
 #### yuqianz750-oss - [GitHub](https://github.com/yuqianz750-oss)
 * :white_check_mark: [回款找单](https://which-invoices.enzoz0911.chatgpt.site/zh)：回款匹配工具，客户合并付款没写单号时，粘贴 Excel 里的待收金额，查找合计相符的单据组合，退款和已知手续费也能一起算，网页免费
@@ -1297,11 +1297,11 @@
 * :white_check_mark: [分类淘](https://chabijia.com/app.html?from=1c7)：网购前查隐藏优惠券、返利和外卖红包的工具，支持淘宝/天猫、京东、拼多多；免注册，淘宝账号一键授权；新人免单限首单、有金额上限和指定品类，规则以活动页为准，返利比例与到账规则以 App 内页面明示为准
 
 #### 轻量办公工具箱 - [GitHub](https://github.com/q352814890-stack)
-* :white_check_mark: [图文店报价单](https://xiaostarfire.com/creators/lightdesk-tools/products/pdf/)：喷绘写真报价工具，最低计价面积可按张或整行起算，安装费可按件另计，在 Windows 上离线打印或存为 PDF，Codex 辅助开发，19.90 元一次购买
-* :white_check_mark: [Excel 订单合并与去重](https://xiaostarfire.com/creators/lightdesk-tools/products/excel/)：把最多 3 张同结构订单表合成一份核对报告，同号同额只算一次，同号不同额单列并标出原行号，Windows 离线使用，Codex 辅助开发，9.90 元一次购买
-* :white_check_mark: [商品图片批处理](https://xiaostarfire.com/creators/lightdesk-tools/products/squarephoto/)：商品主图制作工具，一批最多 30 张，可选白底留边或居中裁切，加店名水印后在 Windows 上离线打包成方形 JPG，Codex 辅助开发，9.90 元一次购买
-* :white_check_mark: [A4 商品价签排版](https://xiaostarfire.com/creators/lightdesk-tools/products/a4labels/)：从 Excel 或 WPS 粘贴商品清单，半张标签纸也能指定起印格，支持 3 种尺寸，每批最多 300 张，Windows 离线打印，Codex 辅助开发，9.90 元一次购买
-* :white_check_mark: [电商单品利润试算](https://xiaostarfire.com/creators/lightdesk-tools/products/itemmargin/)：单件订单定价工具，计入运费、投放、平台费和全额退货损耗，在 Windows 上离线比较两套方案的保本标价与投放上限，Codex 辅助开发，9.90 元一次购买
+* :white_check_mark: [图文店报价单](https://xiaostarfire.com/creators/lightdesk-tools/products/pdf/)：喷绘写真报价工具，最低计价面积可按张或整行起算，安装费可按件另计，在 Windows 上离线打印或存为 PDF，Codex 辅助开发，9 元一次购买
+* :white_check_mark: [Excel 订单合并与去重](https://xiaostarfire.com/creators/lightdesk-tools/products/excel/)：把最多 3 张同结构订单表合成一份核对报告，同号同额只算一次，同号不同额单列并标出原行号，Windows 离线使用，Codex 辅助开发，7 元一次购买
+* :white_check_mark: [商品图片批处理](https://xiaostarfire.com/creators/lightdesk-tools/products/squarephoto/)：商品主图制作工具，一批最多 30 张，可选白底留边或居中裁切，加店名水印后在 Windows 上离线打包成方形 JPG，Codex 辅助开发，5 元一次购买
+* :white_check_mark: [A4 商品价签排版](https://xiaostarfire.com/creators/lightdesk-tools/products/a4labels/)：从 Excel 或 WPS 粘贴商品清单，半张标签纸也能指定起印格，支持 3 种尺寸，每批最多 300 张，Windows 离线打印，Codex 辅助开发，5 元一次购买
+* :white_check_mark: [电商单品利润试算](https://xiaostarfire.com/creators/lightdesk-tools/products/itemmargin/)：单件订单定价工具，计入运费、投放、平台费和全额退货损耗，在 Windows 上离线比较两套方案的保本标价与投放上限，Codex 辅助开发，5 元一次购买
 
 #### 叶青 - [Github](https://github.com/timyefi)
 * :white_check_mark: [AI 投研家园](https://ai.researches.cn)：对话式投研 Agent，查数据、找 Skill、建 Skill；一站接入 520+ 个体系内 Skill、2.3 万+ 全球 Skill、70+ 个数据集与 1000 万+ 指标，支持 MCP 接入，已列入官方 MCP Registry
