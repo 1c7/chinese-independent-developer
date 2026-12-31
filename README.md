@@ -32,6 +32,12 @@
 
 ### 2026 年 12 月 31 号添加
 
+#### 小满研究所
+* :white_check_mark: [年会照片快闪](https://nianhui.surge.sh)：年会开场视频制作工具，填公司名、选 4 到 20 张照片，在电脑浏览器里自动出一条 23 秒或 29 秒的 1080P 快闪，照片不上传。可以免费试做，成片带水印；去水印版 9.90 元，还没开卖（AI 辅助开发）
+* :white_check_mark: [照片转拼豆图纸](https://xiaoman-bead.surge.sh)：拼豆图纸生成器，把宠物或人像照片转成带 MARD 色号的图纸，附镜像图和每种颜色要几颗豆，免费、免注册，照片只在浏览器里处理（AI 辅助开发）
+* :white_check_mark: [整机标题照妖镜](https://xiaoman-title.surge.sh)：电脑整机商品标题核对工具，粘贴标题就标出处理器、显卡、内存、硬盘哪一样没说清，并写好可以直接发给客服的问句，免费、免注册，偶尔会认错，以卖家文字回复为准（AI 辅助开发）
+* :white_check_mark: [朋友圈九宫格](https://xiaoman-nine.surge.sh)：拼图工具，放 3 张照片，出 9 张能连成一幅的图，免费、免注册（AI 辅助开发）
+
 #### hxy-0214 - [GitHub](https://github.com/hxy-0214)
 * :white_check_mark: [排排章](https://pin-parade.able-civet-1129.chatgpt.site/?lang=zh)：输入痛包展示窗和徽章尺寸，比较三种排法，免费导出等大 A4 定位纸样
 * :white_check_mark: [麦回](https://crumb-desk.able-civet-1129.chatgpt.site/)：在虚构烘焙店里问可颂几点出炉，切换到店员接手回复，还能修改 40 条常见问答并当场试问。两款均由 AI 辅助开发

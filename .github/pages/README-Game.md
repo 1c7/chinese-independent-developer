@@ -4,6 +4,10 @@
 
 ### 2026 年 12 月 31 号添加
 
+#### 小满研究所
+* :white_check_mark: [十年后的亲戚](https://xiaoman-relative.surge.sh)：除夕饭桌答题小游戏，10 道题看你十年后会变成哪种长辈，8 种结果，约两分钟，能存成海报（AI 辅助开发）
+* :white_check_mark: [忙就别回来了](https://xiaoman-chat.surge.sh)：聊天式互动故事，妈妈发来三条消息，怎么回，后面就怎么走，12 种结局（AI 辅助开发）
+
 #### slimwangyue - [GitHub](https://github.com/slimwangyue)
 * :white_check_mark: [冰块铺](https://slimwangyue.itch.io/ice-block-shop)：开冰铺的网页小游戏，收来冻着东西的冰块，自己下凿取出来卖掉，每晚交租，撑过八天算赢。裂缝按落点、角度和力道当场计算，同一块冰换个地方凿，碎法就不一样。免费，无需注册，约 16 MB 就能开始；打开后在设置里换中文，itch.io 在国内有时较慢。代码、文字、模型和音乐主要由 Claude Code 写成或生成，人物头像用 Qwen-Image-Edit-2511
 
