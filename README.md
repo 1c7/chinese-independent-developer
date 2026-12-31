@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 31 号添加
 
+#### Forinx
+* :white_check_mark: [MarkdownNote Desktop](https://github.com/forinx0z-hash/MarkdownNote-Releases/releases/tag/v1.0.0)：Windows 上阅读本地 Markdown 文件的免费工具，双击直接阅读，并支持切换编辑并保存回原文件，无需导入笔记仓库
+
 #### mituan - [GitHub](https://github.com/mituan-ai)
 * :white_check_mark: [mituan 投稿追踪](https://tracker.eonmaze.com/zh/)：查期刊投稿状态的 Edge / Chrome 插件，登录一次投稿系统后定时查询稿件状态，有变化就提醒，并记下每个阶段的日期。支持 ScholarOne、Editorial Manager、Elsevier、Springer Nature、MDPI、OpenReview 等 40 多家出版社和会议平台，免费、无需注册，查询都在本机浏览器里完成 - [更多介绍](https://github.com/mituan-ai/manuscript-tracker)
 
