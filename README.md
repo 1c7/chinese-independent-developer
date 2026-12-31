@@ -31,6 +31,9 @@
 ## 项目列表
 
 ### 2026 年 12 月 31 号添加
+#### 守真（山东潍坊安丘） - [Github](https://github.com/verdade-notes)
+* :white_check_mark: [VerdadeGuard](https://github.com/verdade-notes/VerdadeGuard)：单个 exe、1281 个功能的免安装开源 Windows 电脑管家（Go 编写，零依赖）
+
 
 #### 酷約科技（香港）有限公司
 * :white_check_mark: [五百羅漢](https://500arhats.com/zh-tw)：免費瀏覽器 3D 線上殿堂，收有 500 尊原創羅漢（500 張不重複的臉）與 8 座燈塔，免下載、免註冊打開網頁即可沿著長廊漫步參觀並尋找最像自己的一尊；電腦與手機皆支援鍵盤、滑鼠或觸控操作（需 WebGL 2）。若要購買羅漢卡才需帳號；殿中的燈是虛擬的，不代辦實體點燈
