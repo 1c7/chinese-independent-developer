@@ -32,6 +32,9 @@
 
 ### 2026 年 12 月 31 号添加
 
+#### Online Genogram Maker 项目组 - [GitHub](https://github.com/stone16)
+* :white_check_mark: [在线家系图生成器 Online Genogram Maker](https://onlinegenogrammaker.com/)：浏览器端临床家系图（Genogram）与生态图（Ecomap）绘制工具，支持标准 McGoldrick 符号、三代家庭结构、医疗与心理四象限标记和 CFAM 护理模板；免注册、数据默认留在本地浏览器，基础绘制与本地保存免费，另有 $9.90 起的无水印矢量 PDF/SVG/Word 作业包导出
+
 #### MadebyNight - [GitHub](https://github.com/MadebyNight)
 * :white_check_mark: [TwinPeek](https://madebynight.github.io/twinpeek/)：视频对比工具，把原片和压缩版拖进浏览器，逐帧查看小字和画质变化，还能导出可离线拖动的对照网页，文件留在本机 - [源码（MITNC-1.1）](https://github.com/MadebyNight/twinpeek)
 
