@@ -18,6 +18,12 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 31 号添加
 
+#### Anthony-Pan - [GitHub](https://github.com/Anthony-Pan)
+* :white_check_mark: [RouteGuard](https://github.com/Anthony-Pan/routeguard-macos)：Mac 菜单栏分流工具，让指定域名的 HTTPS 请求走自备的 WireGuard 隧道，关掉一组就断开该组的代理连接，其他组可继续用，支持离线预演 - [在线试用分流规则](https://anthony-pan.github.io/routeguard-macos/?lang=zh)
+
+#### will21133 - [GitHub](https://github.com/will21133), [网站](https://will21133.github.io/zh/)
+* :white_check_mark: [Slimsmith](https://github.com/will21133/slimsmith)：清理 Claude Code 和 Codex 占用的硬盘，旧聊天瘦身后能一字不差地还原，还能找出多余的项目副本，支持 Mac 和 Windows
+
 #### Xiaoyu Ye - [GitHub](https://github.com/Victor-Xiaoyu-Ye)
 * :white_check_mark: [Cantori 和鸣](https://github.com/Victor-Xiaoyu-Ye/Cantori)：多 Agent 协同评审桌面工具，把手头的 Codex、Claude Code、OpenCode、Gemini CLI 等编程 Agent 带着各自已有的会话放进同一场会议，支持独立评审、轮流讨论与导出会议记录。提供 macOS 和 Windows 版本，免费供非商业使用 - [更多介绍](https://victor-xiaoyu-ye.github.io/Cantori/)
 

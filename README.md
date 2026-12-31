@@ -32,10 +32,32 @@
 
 ### 2026 年 12 月 31 号添加
 
+#### 酷約科技（香港）有限公司
+* :white_check_mark: [五百羅漢](https://500arhats.com/zh-tw)：免費瀏覽器 3D 線上殿堂，收有 500 尊原創羅漢（500 張不重複的臉）與 8 座燈塔，免下載、免註冊打開網頁即可沿著長廊漫步參觀並尋找最像自己的一尊；電腦與手機皆支援鍵盤、滑鼠或觸控操作（需 WebGL 2）。若要購買羅漢卡才需帳號；殿中的燈是虛擬的，不代辦實體點燈
+
+#### SPACELUX - [Github](https://github.com/SPACELUX)
+* :white_check_mark: [面试龙](https://mianshilong.com/)：面向求职者的 AI 实时面试助手，免登录可听题、练追问、逐题复盘，云端转录与 AI 回答目前仅限受邀内测 - [更多介绍](https://mianshilong.com/about/)
+
+#### 侯小猴 - [Github](https://github.com/houxiaohou)
+* :white_check_mark: [KiwiPix](https://www.kiwipix.app/zh)：离线图片处理，全能 AI 修图工作台，支持 MCP 调用
+* :white_check_mark: [KiwiDoc](https://www.kiwidoc.app/zh)：PDF 编辑、压缩、格式转换与内容识别，100% 本地离线，支持 MCP 调用
+
+#### 肖智雄 - [GitHub](https://github.com/xiaozhixiong-lang)
+* :white_check_mark: [字幕巡检](https://zimu-xunjian-xiaoz-20261229.blossomingmouse32.chatgpt.site/)：在浏览器本地检查 SRT 字幕序号、时间码、空字幕和重叠，导出问题清单；无需上传字幕文件
+
+#### whm8016 - [Github](https://github.com/whm8016)
+* :white_check_mark: [TallyDiff 订单对账](https://tallydiff-lite.stirringquince16.chatgpt.site/?lang=zh&via=indiedev)：网店订单与收款核对工具，按单号合并分笔和退款，标出单边记录和金额差异。浏览器本地处理，CSV 每表 500 行免费，Excel 版 9 美元买断 - [更多介绍](https://tallydiff-lite.stirringquince16.chatgpt.site/excel-zh?via=indiedev)
+
+#### gy4jjtzd58-dot - [Github](https://github.com/gy4jjtzd58-dot)
+* :white_check_mark: [Week记](https://github.com/gy4jjtzd58-dot/weekji)：不用记得打开的备忘录，按 Win + D 回到 Windows 桌面就能看到本周安排，输入“连续三周每周五下午开组会”就能一次排好三次组会，免费、离线可用 - [Windows 便携版](https://github.com/gy4jjtzd58-dot/weekji/releases/latest)
+
 #### SHIANGFORD LABS - [Github](https://github.com/NEILXIANG)
 * :white_check_mark: [calcdream](https://calcdream.com/zh-hans)：免费在线计算器合集，197 个，涵盖美加税后工资、房贷、数学和健康，能展开看每一步怎么算，免注册，填的数不上传
 
 #### 星光智
+* :white_check_mark: [Excel 分表防错助手](https://zhuankuai.com/o/bread/u2JyoqXXC)：给各部门发名单前，在电脑上对照总表核查串组、漏行和不该发出的列
+* :white_check_mark: [翻面词卡与错词复练](https://zhuankuai.com/o/bread/uk1dFGP21)：粘贴自己的词表，翻面自测，下一轮只练刚才没记住的词
+* :white_check_mark: [工程收支与回款表](https://zhuankuai.com/o/bread/u4YbM8kx)：给项目经办人用的离线工具，按工地分别算到期未收，再汇总，避免超收掩盖欠款
 * :white_check_mark: [年会大屏计分与主持台](https://zhuankuai.com/o/bread/uJ7dN7mOi)：给年会主持人用的 Windows 离线计分台，误加分能撤销，两队单轮免费，9.90 元买断版可为 2 至 12 队分轮记分、向观众独立投屏并导出赛果 - [四队玩法和 24 秒演示](https://zhuankuai.com/s/wangge/feed/post/si-dui-nian-hui-you-xi-zen-me-pai-15-fen-zhong-wan-san-lun-fu-zhu-chi-ci-24-zhang-ci-ka-he-ji-fen-biao)
 
 #### 知页
@@ -583,6 +605,7 @@
 
 
 #### will21133 - [GitHub](https://github.com/will21133), [网站](https://will21133.github.io/zh/)
+* :white_check_mark: [Setsmith](https://will21133.github.io/zh/setsmith/)：定性比较分析（fsQCA）软件，从校准、真值表一直做到论文里的组态表，打开网页就能用，也有 Mac、Windows、Linux 安装包
 * :white_check_mark: [Plotsmith](https://will21133.github.io/zh/plotsmith/)：论文配图软件，粘贴 Excel 数据画误差棒和拟合曲线，按期刊尺寸导出矢量 PDF，中文不乱码
 * :white_check_mark: [Qualsmith](https://will21133.github.io/zh/qualsmith/)：访谈编码软件，给转录稿贴码、归主题、导出引文到 Word，可以算两位编码者的一致性，资料只存在本机
 * :white_check_mark: [Semsmith](https://will21133.github.io/zh/semsmith/)：结构方程模型软件，画路径图就能看到估计值和拟合指标，支持中介和多组比较，能读 SPSS 文件
