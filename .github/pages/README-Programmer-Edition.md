@@ -16,6 +16,11 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2027 年 1 月 2 号添加
+
+#### Emmet-Ray - [GitHub](https://github.com/Emmet-Ray)
+* :white_check_mark: [节奏训练](https://github.com/Emmet-Ray/a-rhythm-trainer)：面向音乐自学者的节奏训练工具，自由定义练习内容，哪里不会练哪里：击拍练习、听写练习、AI对话练习、单键节奏游戏 - [功能演示](https://github.com/Emmet-Ray/a-rhythm-trainer/blob/main/demo/README.md)
+
 ### 2027 年 1 月 1 号添加
 
 #### p1z2h3H - [GitHub](https://github.com/p1z2h3H)
