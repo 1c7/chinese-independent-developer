@@ -30,10 +30,22 @@
 
 ## 项目列表
 
-### 2027 年 1 月 1 号添加
+### 2027 年 1 月 2 号添加
+
+#### aurthur - [GitHub](https://github.com/aurthur)
+* :white_check_mark: [PhotoMemorial AI](https://photomemorial.ai/)：两年前在国内给墓园做过一个纪念逝者的产品，后来因为政策原因没做下去。最近发现海外也有不少类似的需求，就又把这个项目捡了起来。最开始只是想帮人补一张没来得及拍的合影，比如女儿结婚时，爸爸已经不在了。后来陆陆续续做了[老照片修复](https://photomemorial.ai/zh/restore-old-photos)、[AI 拥抱视频](https://photomemorial.ai/zh/ai-hug-video)、[声音克隆](https://photomemorial.ai/zh/memorial-voice-cloning)、[让照片说话](https://photomemorial.ai/zh/talking-photo)，最近还做了一个免费的 [3D 在线纪念花园](https://photomemorial.ai/zh/online-memorial-website)，方便不在一个城市的家人一起纪念亲人
+
+#### The Extra Move
+* :white_check_mark: [Pair Board 国际象棋双人题卡](https://chess-pair-board.netlify.app/zh/)：免费国际象棋制题工具，粘贴 FEN 或选用示例，一张 A4 纸印出两个视角，剪开后一人想进攻、一人找防守。免注册，局面在浏览器内处理，另售 9 美元中英双语教练包
 
 #### YANW-RGB - [GitHub](https://github.com/YANW-RGB)
 * :white_check_mark: [NuboTrip](https://nubotrip.com/?from=cn-indie-list)：免费免注册、飞行模式离线可用的出境通关与漫游避坑工具，输入护照与目的地一屏生成 11 本护照 × 14 国官方免费入境码、8 种矢量电源插头示意图、国际漫游 vs 本地 5G eSIM 省钱测算、全屏双语打车/忌口卡，以及欧盟 EU261（€250–€600）与美航 DOT 航班延误赔付核对 - [独立手机版](https://nubotrip.com/app-preview/app/)
+
+#### 半格工房
+* :white_check_mark: [上上上签](https://halfgrid.cc/year/)：新年祝福图生成器，选个心愿就能为朋友点亮花灯，保存或转发签图。生日可以留空，填了也只在本机换算生肖，不会印在图上
+* :white_check_mark: [爆款雷达](https://halfgrid.cc/radar/)：Temu 销量追踪工具，在 Chrome 侧栏按商品 ID 记录每天的销量，对比当天与此前六天的日均销量，挑出明天值得复查的商品。网页版支持手动录入和批量导入
+
+### 2027 年 1 月 1 号添加
 
 #### Ava Ward
 * :white_check_mark: [AI Skydive](https://aiskydive.org/)：AI 视频与图片生成器，支持从文字或照片生成短视频、编辑图片，并为社交内容选择模型、时长、分辨率和画幅
@@ -371,6 +383,9 @@
 * :white_check_mark: [文件编号一起挪](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=renum)：电脑离线批量改文件名。比如全选图纸，编号减 2，003 变 001。下载改名副本 ZIP，原件不动。免费，每次最多 200 个文件、共 50 MiB
 * :white_check_mark: [三个月合成一张表](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=quarter)：电脑 Excel 合并 1 至 3 月出货记录，每月 30 行、共 90 行免费。改分表就能更新总表。300 行版改两个表头 9.90 元仅询价
 * :white_check_mark: [PDF 照清单排](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=porder)：按文件名清单合并静态 PDF，提示漏选、多选和重复。电脑离线免费，2 至 30 份，最多 300 页、30 MiB。定制 1 条编号规则 9.90 元仅询价
+* :white_check_mark: [按货号从 Excel 取图](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=unsku)：电脑离线把 Excel 首张表的 JPG、PNG 浮动图按文字货号命名，打包成 ZIP。免费取 60 张，表格限 20 MiB。加固定前后缀 9.90 元仅询价
+* :white_check_mark: [扫运单找货架](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=binfind)：在电脑粘贴运单号和货架号，扫码或输入单号就能查货架，重复扫有提醒。离线免费查 500 条，不查物流。加一列箱号 6.90 元仅询价
+* :white_check_mark: [Word 表格转 Excel](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=docgrid)：电脑离线把一个 .docx 正文里的普通表格转到 Excel，每张表单独一个工作表。免费转 10 张表。相同表头合成一张 9.90 元仅询价
 
 #### Weenas - [Github](https://github.com/weenas)
 * :white_check_mark: [映湾投屏 CastBay](https://castbay.app)：免费开源 AirPlay/DLNA/MiPlay 接收端，把安卓电视变投屏大屏

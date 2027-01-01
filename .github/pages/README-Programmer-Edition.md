@@ -18,6 +18,12 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2027 年 1 月 2 号添加
 
+#### sqa2022 - [GitHub](https://github.com/sqa2022)
+* :white_check_mark: [Agent Autotune](https://sqa2022.github.io/agent-autotune/)：回放编程智能体的重试日志，调整次数上限，查看能省多少 token、会错过哪些本来能通过的用例 - [源码](https://github.com/sqa2022/agent-autotune)
+* :white_check_mark: [Self-Evolving Frontend](https://sqa2022.github.io/self-evolving-frontend/)：让 Codex 从你确认过的界面改动中记住样式偏好，下一页复用，指定页面保留例外 - [源码](https://github.com/sqa2022/self-evolving-frontend)
+* :white_check_mark: [ReproPair](https://github.com/sqa2022/repropair)：把 Playwright 失败记录缩成回归测试，每删一步都检查旧版仍能重现故障、修复版能通过
+* :white_check_mark: [KVAdmit](https://github.com/sqa2022/kvadmit)：用 Python 回放大模型请求，比较不同 KV 缓存策略的命中率、写入次数和预填充开销，无需 GPU
+
 #### Emmet-Ray - [GitHub](https://github.com/Emmet-Ray)
 * :white_check_mark: [节奏训练](https://github.com/Emmet-Ray/a-rhythm-trainer)：面向音乐自学者的节奏训练工具，自由定义练习内容，哪里不会练哪里：击拍练习、听写练习、AI对话练习、单键节奏游戏 - [功能演示](https://github.com/Emmet-Ray/a-rhythm-trainer/blob/main/demo/README.md)
 
