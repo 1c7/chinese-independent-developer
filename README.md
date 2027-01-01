@@ -32,6 +32,9 @@
 
 ### 2027 年 1 月 2 号添加
 
+#### Smallbatch Desk
+* :white_check_mark: [Folio 婚宴席卡排版工具](https://smallbatch-desk.netlify.app/place-cards/)：从表格粘贴姓名和桌号，免费生成对折席卡。每张 A4 纸排四席，单面打印、对折后两侧都能看到姓名。英文界面，免注册，另售 7 美元活动套装
+
 #### aurthur - [GitHub](https://github.com/aurthur)
 * :white_check_mark: [PhotoMemorial AI](https://photomemorial.ai/)：两年前在国内给墓园做过一个纪念逝者的产品，后来因为政策原因没做下去。最近发现海外也有不少类似的需求，就又把这个项目捡了起来。最开始只是想帮人补一张没来得及拍的合影，比如女儿结婚时，爸爸已经不在了。后来陆陆续续做了[老照片修复](https://photomemorial.ai/zh/restore-old-photos)、[AI 拥抱视频](https://photomemorial.ai/zh/ai-hug-video)、[声音克隆](https://photomemorial.ai/zh/memorial-voice-cloning)、[让照片说话](https://photomemorial.ai/zh/talking-photo)，最近还做了一个免费的 [3D 在线纪念花园](https://photomemorial.ai/zh/online-memorial-website)，方便不在一个城市的家人一起纪念亲人
 
@@ -386,6 +389,10 @@
 * :white_check_mark: [按货号从 Excel 取图](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=unsku)：电脑离线把 Excel 首张表的 JPG、PNG 浮动图按文字货号命名，打包成 ZIP。免费取 60 张，表格限 20 MiB。加固定前后缀 9.90 元仅询价
 * :white_check_mark: [扫运单找货架](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=binfind)：在电脑粘贴运单号和货架号，扫码或输入单号就能查货架，重复扫有提醒。离线免费查 500 条，不查物流。加一列箱号 6.90 元仅询价
 * :white_check_mark: [Word 表格转 Excel](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=docgrid)：电脑离线把一个 .docx 正文里的普通表格转到 Excel，每张表单独一个工作表。免费转 10 张表。相同表头合成一张 9.90 元仅询价
+* :white_check_mark: [分次退款查扣款](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=refund)：同一单分几次退款，钱在哪个月扣的？电脑离线贴入退款表和结算扣款表，逐笔核对，导出 Excel。每表免费核 100 条，改列顺序 6.90 元仅询价
+* :white_check_mark: [两店库存周转](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=stockpair)：两店同款货，合起来周转几次？电脑离线贴入每天的销量和收店库存，导出 CSV。免费算最多 31 天的数据，改店号 6.90 元仅询价
+* :white_check_mark: [下架商品查位置](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=linkspot)：下架商品还挂在哪？电脑离线对照商品表和位置表，导出 CSV，不连店铺。每表免费查 500 行，改状态词 6.90 元仅询价
+* :white_check_mark: [订单尺寸对照](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=dimref)：电脑离线粘贴同一单的项目、出处和原文，换算毫米和微米，标出冲突，导出 JSON。不识图。免费核 20 项、200 行，改项目名 9.90 元仅询价
 
 #### Weenas - [Github](https://github.com/weenas)
 * :white_check_mark: [映湾投屏 CastBay](https://castbay.app)：免费开源 AirPlay/DLNA/MiPlay 接收端，把安卓电视变投屏大屏
