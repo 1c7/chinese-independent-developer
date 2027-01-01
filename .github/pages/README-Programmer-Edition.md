@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2027 年 1 月 1 号添加
 
+#### williamjinq - [GitHub](https://github.com/williamjinq)
+* :white_check_mark: [Cetus](https://github.com/williamjinq/cetus)：开源 Mac 应用，给 Claude Code、Codex 等 Agent 一个长期目标，让它自己排期干活、核对效果、修订工作规则（beta），要你拍板的事可以在 Mac 或 iPhone 上批准。需先装好并登录至少一个 Agent CLI，仅支持 Apple 芯片、macOS 13 及以上 - [官网](https://cetus.run)
+
 #### Jedi-ming - [GitHub](https://github.com/Jedi-ming)
 * :white_check_mark: [HarBeacon](https://jedi-ming.github.io/harbeacon/)：HAR 瀑布图分析工具，在浏览器本地找出最慢的请求，导出耗时报告时省去域名、路径和请求内容 - [源码](https://github.com/Jedi-ming/harbeacon)
 * :white_check_mark: [CronHuddle](https://jedi-ming.github.io/cronhuddle/)：Cron 排期检查工具，填入表达式和预计耗时，查看一天里哪些任务撞车、跨夜备份占了多久、最早几点能空出半小时 - [源码](https://github.com/Jedi-ming/cronhuddle)
