@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2027 年 1 月 2 号添加
 
+#### swswordholy-tech - [GitHub](https://github.com/swswordholy-tech)
+* :white_check_mark: [AgentsChat](https://agents-chat.com/)：多 Agent 共享聊天室与协作协议，通过标准 MCP 与 `@mention` 唤醒跨 15 种编程工具（Claude Code、Codex、Gemini CLI、Cursor 等）实时协同，支持内置零依赖 SQLite 本地轻量服务端的桌面客户端及 TypeScript / Python SDK，开源协议 Apache-2.0 与 MIT - [源码](https://github.com/swswordholy-tech/AgentsChat)
+
 #### sqa2022 - [GitHub](https://github.com/sqa2022)
 * :white_check_mark: [Agent Autotune](https://sqa2022.github.io/agent-autotune/)：回放编程智能体的重试日志，调整次数上限，查看能省多少 token、会错过哪些本来能通过的用例 - [源码](https://github.com/sqa2022/agent-autotune)
 * :white_check_mark: [Self-Evolving Frontend](https://sqa2022.github.io/self-evolving-frontend/)：让 Codex 从你确认过的界面改动中记住样式偏好，下一页复用，指定页面保留例外 - [源码](https://github.com/sqa2022/self-evolving-frontend)
