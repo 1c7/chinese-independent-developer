@@ -2,6 +2,11 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2027 年 1 月 1 号添加
+
+#### iamzhahui - [GitHub](https://github.com/iamzhahui)
+* :white_check_mark: [年到万家](https://nian.iamzhahui.cn/)：3D 新春网页游戏，在九座城里找 144 盏灯，每城点亮三盏就能集一枚印记。可邀朋友一起在西湖划船、挂灯，手机和电脑都能免费玩，无需注册（AI 辅助开发） - [更多介绍](https://github.com/iamzhahui/new-year-homecoming)
+
 ### 2026 年 12 月 31 号添加
 
 #### 小满研究所
@@ -200,7 +205,7 @@
 * :white_check_mark: [薯条建筑师 FriesCraft](https://yuzhang-zhong.github.io/mcd-fries-architect/)：浏览器 3D 物理堆叠小游戏，用薯条搭塔并在风里稳住 5 秒，Three.js + cannon-es，免安装免构建，开源 MIT - [源码](https://github.com/yuzhang-zhong/mcd-fries-architect)
 
 #### 卷死得了工作室 - [GitHub](https://github.com/Ryeblablabla)
-* :clock8: [精灵奇想物语](https://koudaiclick.com/)：像素抓宠放置页游，手机和电脑均可游客试玩；支持画中画的电脑浏览器里能直接拖球抓宠，关页后有时长上限的离线巡游；免费删档内测，结束清档，正式开放重新开始，AI 辅助开发
+* :white_check_mark: [精灵奇想物语](https://koudaiclick.com/)：像素抓宠放置页游，图鉴收录 829 种精灵，能挂机刷闪光，也能把进化前后的精灵编进同一队爬塔。手机和电脑都能直接试玩，免费公测中，AI 辅助开发
 
 #### Anoxia Liu (Shanghai) - [GitHub](https://github.com/bobkingdom)
 * :white_check_mark: [NBA Krillion](https://nbakrillion.org/)：每日七道 NBA 球员竞猜题，为每条线索猜一名球员，答案越冷门得分越高，七次机会内争取拿到 12 分；浏览器内免费游玩，支持英文与简体中文，无需注册

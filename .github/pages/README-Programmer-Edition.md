@@ -16,6 +16,14 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2027 年 1 月 1 号添加
+
+#### Tianfang Han - [GitHub](https://github.com/tianfanghan)
+* :white_check_mark: [Tidegrid Mono](https://github.com/tianfanghan/tidegrid-mono)：开源编程字体，把 Monaspace 的 Texture Healing 引入 JetBrains Mono，让 m、w 借用相邻字符的留白，代码仍按列对齐。附可离线试排的 HTML，支持 VS Code 和 Cursor - [中文说明](https://github.com/tianfanghan/tidegrid-mono/blob/master/README.zh-CN.md)
+
+#### congzhangzh - [GitHub](https://github.com/congzhangzh)
+* :white_check_mark: [Soul](https://github.com/congzhangzh/soul-desktop)：轻量的 Wayland 桌面，含程序坞、菜单栏、窗口平铺、多个桌面和 12 套主题；约 4300 行 Python 加一个 C 文件，保存规则文件桌面立刻改变，打开的窗口不会关闭；目前 alpha 版，可在 Wayland 桌面中开一个窗口用 uvx soul-desktop run 试用
+
 ### 2026 年 12 月 31 号添加
 
 #### seeyouwzy-sketch - [GitHub](https://github.com/seeyouwzy-sketch)

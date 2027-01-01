@@ -30,6 +30,44 @@
 
 ## 项目列表
 
+### 2027 年 1 月 1 号添加
+
+#### jerryelvendequeso-cmyk - [GitHub](https://github.com/jerryelvendequeso-cmyk)
+* :white_check_mark: [AI Floor Plan Generator](https://aifloorplangenerator.org/)：在线 2D 户型图编辑器与 AI 2D/3D 渲染工具，无需注册即可用文字提示或 7 套预设生成可拖拽编辑的平面蓝图、摆放 23+ 种家具并免费导出 PNG/SVG，也支持按次购买积分生成 2K 高清 2D 彩平图与 3D 等轴测效果图（英文）
+
+#### liu-cn - [GitHub](https://github.com/liu-cn)
+* :white_check_mark: [ChatPine](https://chatpine.com/)：把帮助文档做成网站客服，访客要求转人工时，AI 暂停回复，客服在原对话里接着聊
+* :white_check_mark: [FormPine](https://formpine.com/)：粘贴一列问题就能生成报名表或询价单，填写人无需登录即可上传附件，制表人可导出 CSV
+
+#### 开张印社
+* :white_check_mark: [开张印社](https://kaizhang-press.skillfulmule8192.chatgpt.site/)：给小店用的菜单和价签排版工具。手机可免费做 4 款以内的价目图。Windows 版 39 元，从 Excel 或 WPS 粘贴清单就能导出菜单和分享图，还能用 A4 纸只补印改过价的那几款。开发和插画使用了 AI
+
+#### PosterMesh - [Github](https://github.com/PosterMesh)
+* :white_check_mark: [PosterMesh](https://postermesh.com/)：免费浏览器本地多页海报拆分打印工具，将 JPG/PNG 图片（最高 36 MP）按完整 A4 或 US Letter 纸张拆分成可直接打印的多页 PDF 海报，不上传图片、免注册、无水印
+
+#### Zhkey - [Github](https://github.com/Zhkey)
+* :white_check_mark: [对单簿](https://duidanbu.zhkey12.chatgpt.site/)：免费 Excel 对账工具，逐单找出合计相等时互相抵消的少收和多收，标记分批到账并追溯到原表行号，账单在浏览器本地处理 - [更多介绍](https://github.com/Zhkey/duidanbu)
+
+#### xbsura
+* :white_check_mark: [木刻 Carve](https://carve.ink/)：工作笔记本，把项目、心得和入职、晋升、调岗串成一条时间轴，可免注册浏览一段从 25 岁到 40 岁的模拟经历 - [体验木刻](https://app.carve.ink/demo)
+
+#### 形构 - [博客](https://blog.mjjmc.xyz/)
+* :white_check_mark: [回声音乐厅](https://xinggou.mjjmc.xyz/sites/echo?utm_source=github&utm_campaign=p2-echo)：在 108 个座位间切换钢琴独奏会的舞台视角，左右拖动比较同排视野，选好后生成纪念票。免注册，AI 辅助开发 - [更多介绍](https://portfolio.mjjmc.xyz/work?utm_source=github&utm_campaign=p2-echo)
+* :white_check_mark: [过片 Roll 36](https://xinggou.mjjmc.xyz/sites/roll?utm_source=github&utm_campaign=p2-roll)：互动胶片档案馆，翻看 9 张历史照片，选帧、换相纸，导出保留摄影师和馆藏编号的 JPEG 接触印样。免注册，AI 辅助开发 - [更多介绍](https://portfolio.mjjmc.xyz/work?utm_source=github&utm_campaign=p2-roll)
+* :white_check_mark: [鲸息](https://xinggou.mjjmc.xyz/sites/whale?utm_source=github&utm_campaign=p2-whale)：座头鲸线上展馆，转动三维标本，看尾鳍缺刻，再从四张真实照片中找出同一头鲸。免注册，AI 辅助开发 - [更多介绍](https://portfolio.mjjmc.xyz/work?utm_source=github&utm_campaign=p2-whale)
+
+#### not1103 - [GitHub](https://github.com/not1103)
+* :white_check_mark: [QueryLatch](https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester-zh?src=directory&t=readme)：给投放 Google Ads 的店主和营销人员用的否定关键词测试工具，粘贴最多 50 条搜索词，逐行比较广泛、词组和完全匹配会排除哪些搜索。繁中示例可直接试，自定义完整结果需留邮箱，不用连接广告账户
+
+#### 智核工坊 - [GitHub](https://github.com/superbigtomato)
+* :white_check_mark: [新主题本机草稿](https://p.xiuno.cn/plugins/zhg_topic_draft)：Xiuno 6.0 付费插件。写纯文字新帖前按页开启，误刷新后可在原浏览器用同一账号回到原版块，手动恢复已保存的标题和正文。只填空白框，草稿以明文保存在本机
+
+#### 100sayung(韩国) - [Github](https://github.com/100sayung)
+* :white_check_mark: [AI Price Today](https://aipricetoday.com/zh-cn/)：AI 订阅价格对比网站，查看 ChatGPT、Claude、Gemini 在 33 个国家和地区的官网与 App Store 价格，可计算多个订阅的每月合计，免费、免注册（AI 辅助开发）
+
+#### milddrunker - [GitHub](https://github.com/milddrunker)
+* :white_check_mark: [Recontact Ledger](https://recontact-ledger.friendlyden8.chatgpt.site/zh?src=directory)：AI 客服复联核查工具，在浏览器本地比对两份脱敏 CSV，找出结案后又转人工的工单，逐条确认后估算人工成本。中文试算、英文操作界面，每表 250 行内免费，离线版 49 美元买断，领取需同邮箱登录 ChatGPT
+
 ### 2026 年 12 月 31 号添加
 
 #### 小满研究所
@@ -37,6 +75,7 @@
 * :white_check_mark: [照片转拼豆图纸](https://xiaoman-bead.surge.sh)：拼豆图纸生成器，把宠物或人像照片转成带 MARD 色号的图纸，附镜像图和每种颜色要几颗豆，免费、免注册，照片只在浏览器里处理（AI 辅助开发）
 * :white_check_mark: [整机标题照妖镜](https://xiaoman-title.surge.sh)：电脑整机商品标题核对工具，粘贴标题就标出处理器、显卡、内存、硬盘哪一样没说清，并写好可以直接发给客服的问句，免费、免注册，偶尔会认错，以卖家文字回复为准（AI 辅助开发）
 * :white_check_mark: [朋友圈九宫格](https://xiaoman-nine.surge.sh)：拼图工具，放 3 张照片，出 9 张能连成一幅的图，免费、免注册（AI 辅助开发）
+* :white_check_mark: [写完作业喂小羊](https://xiaoman-sheep.surge.sh)：小学生作业打卡工具，写完一项得几把草，喂羊宝宝长大，星星换家长答应的心愿，进度只存在自己手机里，免费、免注册（AI 辅助开发）
 
 #### hxy-0214 - [GitHub](https://github.com/hxy-0214)
 * :white_check_mark: [排排章](https://pin-parade.able-civet-1129.chatgpt.site/?lang=zh)：输入痛包展示窗和徽章尺寸，比较三种排法，免费导出等大 A4 定位纸样
@@ -266,6 +305,12 @@
 * :white_check_mark: [双联送货单试印](https://excel-serial-rows.lihaopeng94.chatgpt.site/#slips)：双联送货单免费下固定3页A4试印PDF，0008至0010，顾客和店家各手写同号1联，离线版改店名和首号2.90元，未上架仅询价
 * :white_check_mark: [年会双联券试抽](https://excel-serial-rows.lihaopeng94.chatgpt.site/#tickets)：年会签到抽奖工具，免费试抽8个示例号，电脑离线套装9.90元，分桌签到最多450人，451至500人需自备号码抽奖，未上架仅询价
 * :white_check_mark: [数字标签连续编号](https://excel-serial-rows.lihaopeng94.chatgpt.site/)：数字标签排号网页，从 0099 自动排到 0100 时保留开头的 0，免费排两批，每批最多 20 个号码，可免费下载 A4 标签 PDF
+* :white_check_mark: [实况照片清点单](https://excel-serial-rows.lihaopeng94.chatgpt.site/#mov)：实况照片清点工具，按文件夹列出同名图片和MOV，分开列出只找到图片或视频的文件，Mac上用Chrome可免费离线清点，另售4.90元iCloud照片下载教程包
+* :white_check_mark: [订单查重](https://excel-serial-rows.lihaopeng94.chatgpt.site/#shop)：订单查重工具，三张示例表共5行，导出的Excel里有2行汇总、1行重复、2行待核，可追到文件名和原行号，电脑离线版免费，按列名做示例29元，仅询价
+* :white_check_mark: [供应商名称核对表](https://excel-serial-rows.lihaopeng94.chatgpt.site/#suppliers)：Excel供应商名称核对表，认过的简称才合并，没认的先标黄，8家供应商、16个简称和20笔明细可免费填，改四列的名称和顺序9.90元，仅询价
+* :white_check_mark: [六列变分组柱图](https://excel-serial-rows.lihaopeng94.chatgpt.site/#bars)：离线制图工具，粘贴从Excel或WPS复制的六列数据，最多12行，生成三排柱状图，可免费导出PNG。改列序和配色19.90元，未上架仅询价
+* :white_check_mark: [两级评审跟踪表](https://excel-serial-rows.lihaopeng94.chatgpt.site/#review)：Excel评审跟踪表，改到V3却只复核了V2，总表会提醒重看新版，互审和终审各可填12条，免费下载。改表头加逾期标记9.90元，未上架仅询价
+* :white_check_mark: [凭证差额速查](https://excel-serial-rows.lihaopeng94.chatgpt.site/#voucher)：Excel凭证差额表，借贷总额相同，也能按凭证号找出哪张借方多了200元，免费版30行。按列序定做最多300行9.90元，未上架仅询价
 
 #### Weenas - [Github](https://github.com/weenas)
 * :white_check_mark: [映湾投屏 CastBay](https://castbay.app)：免费开源 AirPlay/DLNA/MiPlay 接收端，把安卓电视变投屏大屏
@@ -289,7 +334,7 @@
 * :white_check_mark: [AlbumPorter](https://maxhan7.github.io/albumporter/#zh)：在本机合并家人的 Google 相册 Takeout 备份，相同原件只存一份，同名相册按账号保留，每人可单独导出自己的照片和离线相册（Windows 版 Chrome 或 Edge，免费公测） - [更多介绍](https://github.com/MaxHan7/albumporter/blob/main/README.zh-CN.md)
 
 #### 灵码行空 - [GitHub](https://github.com/ztyqqq808-lab)
-* :white_check_mark: [灵码英语朗读宝](https://ld.joyfulyears.cn/)：成人英语跟读微信小程序，每天五句实用英语，支持原声示范、逐句录音、回听、发音评分与单词词色反馈；部分免费，完整练习可在微信搜索产品全名使用 - [官方网站评分实机图](https://ld.joyfulyears.cn/assets/readaloud-score-99.jpg)
+* :white_check_mark: [灵码英语朗读宝](https://ld.joyfulyears.cn/)：成人英语听说微信小程序，随身听支持中英双语同步精听、短故事与有声书；每日五句，逐句跟读、录音回听、四维发音评分和词色反馈；部分免费 - [随身听指南](https://ld.joyfulyears.cn/guides/radio-listening/) - [官方网站评分实机图](https://ld.joyfulyears.cn/assets/readaloud-score-99.jpg)
 * :white_check_mark: [灵码英语听写宝](https://btx.joyfulyears.cn/)：英语听写微信小程序，按教材选词、自动报词，孩子纸笔听写后可拍照辅助批改，部分免费，进阶权益以小程序为准
 
 #### AP中转站运营者
@@ -720,9 +765,6 @@
 * :white_check_mark: [足球赛事工作台](https://www.xiaostarfire.cn/creators/sideline-lab/products/football-kit/)：足球比赛组织工具，2 至 32 队可排单循环，也能分组打杯赛，场边的比分文件可直接更新积分榜和赛果海报，含下方两款工具的互通版，电脑离线使用，一次购买 89.90 元
 * :white_check_mark: [赛报制图台](https://www.xiaostarfire.cn/creators/sideline-lab/products/match-cards/)：给校队和球友会做海报，填一次队名和队标就能换出赛前、赛果和最佳球员三种图，支持四种球类和四种画幅，电脑浏览器离线使用，一次购买 29.90 元
 * :white_check_mark: [足球计分屏](https://www.xiaostarfire.cn/creators/sideline-lab/products/match-clock/)：场边用键盘记进球，常规比分和点球分开记录，可切换大屏或 OBS 用的绿幕计分条，赛后导出时间轴，电脑浏览器离线使用，一次购买 39.90 元
-
-#### 对版
-* :white_check_mark: [对版 · 双面小卡试印台](https://duiban-print.plushpark1024.chatgpt.site)：A4 双面小卡对位工具，点选正面即可找到对应背图位置，末页没排满也保留空格，免登录免费打印黑白编号测试页 - [更多介绍](https://chanpinpai.com/products/duiban)
 
 #### leo77
 * :white_check_mark: [XPilot](https://xpilot.one/)：对照 X 的飙升榜和曝光榜，按作者、日期、点赞数生成搜索语句找回旧帖，另有 Chrome 侧栏插件
