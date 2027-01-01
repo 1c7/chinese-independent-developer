@@ -4,6 +4,9 @@
 
 ### 2027 年 1 月 1 号添加
 
+#### J.K. Studio - [微博](https://weibo.com/u/5405647094)
+* :white_check_mark: [爱豆请就位·练习生访谈](https://idoldebut.cc/zh-Hans/onair/)：扮演偶像练习生回答三道现场访谈题，体验四种结局，网页可免费试玩，微信小游戏《爱豆请就位》完整版还可排课训练、参加月评和争取出道 - [更多介绍](https://idoldebut.cc/zh-Hans/game/)
+
 #### XiaoLr - [褪白之庭](https://xiaolr.work/)
 * :white_check_mark: [方格指挥部](https://xiaolr.work/games/grid-war-neon-command/)：单人领土策略游戏，在迷雾中侦察、分兵和争夺据点，战后可回看关键回合，用同一张地图再试另一种打法。支持中文、英语和日语
 * :white_check_mark: [深渊时途](https://xiaolr.work/games/abyss-time/)：地城探索角色扮演游戏，创建旅人、与伙伴同行，在食水和照明耗尽前决定继续深入还是返回城镇。可导出存档接着玩

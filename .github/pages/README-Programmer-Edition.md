@@ -18,6 +18,11 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2027 年 1 月 1 号添加
 
+#### p1z2h3H - [GitHub](https://github.com/p1z2h3H)
+* :white_check_mark: [PromptParcel](https://p1z2h3h.github.io/promptparcel/?lang=zh)：代码分包工具，给大模型发代码前，按 token 预算把完整文件分成多份 Markdown，逐份预览哪些文件能放下 - [源码](https://github.com/p1z2h3H/promptparcel)
+* :white_check_mark: [Codex Token Timeline](https://p1z2h3h.github.io/codex-token-timeline/?lang=zh)：Codex 本地日志查看器，逐轮对照输入、缓存和输出，一键定位未缓存输入增加最多的两条相邻记录 - [源码](https://github.com/p1z2h3H/codex-token-timeline)
+* :white_check_mark: [PathReef](https://p1z2h3h.github.io/pathreef/?lang=zh)：跨平台文件名检查工具，Git 克隆成功却无法检出时，可直接检查 Git 树或 ZIP 目录，找出大小写冲突和 Windows 保留名 - [源码](https://github.com/p1z2h3H/pathreef)
+
 #### williamjinq - [GitHub](https://github.com/williamjinq)
 * :white_check_mark: [Cetus](https://github.com/williamjinq/cetus)：开源 Mac 应用，给 Claude Code、Codex 等 Agent 一个长期目标，让它自己排期干活、核对效果、修订工作规则（beta），要你拍板的事可以在 Mac 或 iPhone 上批准。需先装好并登录至少一个 Agent CLI，仅支持 Apple 芯片、macOS 13 及以上 - [官网](https://cetus.run)
 
@@ -2390,6 +2395,8 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ---
 #### Wang Shidong - [Github](https://github.com/wsdjeg)
 * :white_check_mark: [SpaceVim](https://spacevim.org/)：模块化、支持多种编程语言的 Vim 开发环境 - [更多介绍](https://github.com/SpaceVim/SpaceVim)
+* :white_check_mark: [chat.nvim](https://nvim.chat)：在 Neovim 里直接与 AI 对话的插件，支持工具调用、SSE 流式回复与定时任务 - [更多介绍](https://wsdjeg.net/integrate-ai-chat-into-neovim/)
+* :white_check_mark: [Nova](https://github.com/wsdjeg/Nova)：chat.nvim 的 Android 客户端，手机也能连上你自建的对话服务端 - [更多介绍](https://wsdjeg.net/introducing-nova/)
 
 #### Aquanlerou - [Github](https://github.com/aquanlerou), [博客](https://blog.eunji.cn)
 * :white_check_mark: [WeHalo](https://github.com/aquanlerou/WeHalo)：WeHalo 简约风 的微信小程序版博客 :sparkles:
