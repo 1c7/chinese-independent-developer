@@ -32,6 +32,10 @@
 
 ### 2027 年 1 月 1 号添加
 
+#### Ivan666jjj - [GitHub](https://github.com/Ivan666jjj)
+* :white_check_mark: [Happy Studio](https://happy-studio.pages.dev/)：桌面端 AI 音乐影像工作室，输入一句想法就能生成剧本、主题曲、角色定妆、分镜镜头与成片；支持 macOS 与 Windows，开源 MIT（需自备阿里云百炼 API Key）
+* :white_check_mark: [壮美岭南 · 南方风物图鉴](https://lingnan-atlas.pages.dev/)：一张地图看遍南方山海，覆盖广西 14 个地级市与南方 13 省区市 49 个目的地，带 AI 小导游、联网搜索和一键导出旅游攻略
+
 #### XiaoLr - [褪白之庭](https://xiaolr.work/)
 * :white_check_mark: [角色卡生成器](https://xiaolr.work/tools/character-card-generator/)：写小说时从 11 栏里选出需要的人物设定，导出 Word 或人物卡 PNG。模板免费，按关键词用 AI 生成每次消耗 1 积分
 * :white_check_mark: [小说人物提取](https://xiaolr.work/tools/novel-character-extractor/)：在浏览器本地读入 TXT 或 Markdown，按章节核对人名、别名和原句，挑选摘录整理成人物册或酒馆 V2 角色卡
