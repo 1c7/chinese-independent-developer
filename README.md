@@ -32,6 +32,9 @@
 
 ### 2027 年 1 月 1 号添加
 
+#### YANW-RGB - [GitHub](https://github.com/YANW-RGB)
+* :white_check_mark: [NuboTrip](https://nubotrip.com/?from=cn-indie-list)：免费免注册、飞行模式离线可用的出境通关与漫游避坑工具，输入护照与目的地一屏生成 11 本护照 × 14 国官方免费入境码、8 种矢量电源插头示意图、国际漫游 vs 本地 5G eSIM 省钱测算、全屏双语打车/忌口卡，以及欧盟 EU261（€250–€600）与美航 DOT 航班延误赔付核对 - [独立手机版](https://nubotrip.com/app-preview/app/)
+
 #### Ava Ward
 * :white_check_mark: [AI Skydive](https://aiskydive.org/)：AI 视频与图片生成器，支持从文字或照片生成短视频、编辑图片，并为社交内容选择模型、时长、分辨率和画幅
 
