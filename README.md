@@ -32,6 +32,9 @@
 
 ### 2027 年 1 月 1 号添加
 
+#### Ava Ward
+* :white_check_mark: [AI Skydive](https://aiskydive.org/)：AI 视频与图片生成器，支持从文字或照片生成短视频、编辑图片，并为社交内容选择模型、时长、分辨率和画幅
+
 #### 小满 - [GitHub](https://github.com/linggen)
 * :white_check_mark: [灵根 Linggen](https://linggen.dev/zh?from=cn-indie-list)：iPhone 和 Mac 上的 AI 私人助理，说过的事她记得，记忆存在你自己的设备上；能看账单、放你自己的音乐、陪你玩一个修仙故事，用自己的模型免费（iPhone 版仅中国大陆以外的 App Store 上架）
 
@@ -361,6 +364,10 @@
 * :white_check_mark: [各厂发货汇总](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=factory)：一张送货单一行，先查同厂重复单号，再按厂合计件数和金额。电脑离线网页免费，每次最多 300 单
 * :white_check_mark: [一行填一张表](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=eachform)：复制 2 至 6 列文字，每行生成一个 Excel 文件。电脑离线网页免费，最多 30 行。按空白样图另排一款 15 元仅询价
 * :white_check_mark: [问卷查错](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=survey)：查漏答和没用过却打分的行，列出原因。仅查匿名编号、是否用过、评分三列。电脑离线网页免费查 1000 行，改选项和分值范围 9.90 元仅询价
+* :white_check_mark: [货号配图](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=skuimg)：按照片文件名匹配货号，生成带缩略图的 Excel。缺图或同号多图留空。电脑离线免费配 50 行货号、60 张图，加两列 9.90 元仅询价
+* :white_check_mark: [文件编号一起挪](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=renum)：电脑离线批量改文件名。比如全选图纸，编号减 2，003 变 001。下载改名副本 ZIP，原件不动。免费，每次最多 200 个文件、共 50 MiB
+* :white_check_mark: [三个月合成一张表](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=quarter)：电脑 Excel 合并 1 至 3 月出货记录，每月 30 行、共 90 行免费。改分表就能更新总表。300 行版改两个表头 9.90 元仅询价
+* :white_check_mark: [PDF 照清单排](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=porder)：按文件名清单合并静态 PDF，提示漏选、多选和重复。电脑离线免费，2 至 30 份，最多 300 页、30 MiB。定制 1 条编号规则 9.90 元仅询价
 
 #### Weenas - [Github](https://github.com/weenas)
 * :white_check_mark: [映湾投屏 CastBay](https://castbay.app)：免费开源 AirPlay/DLNA/MiPlay 接收端，把安卓电视变投屏大屏
