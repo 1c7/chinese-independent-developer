@@ -32,6 +32,16 @@
 
 ### 2027 年 1 月 1 号添加
 
+#### XiaoLr - [褪白之庭](https://xiaolr.work/)
+* :white_check_mark: [角色卡生成器](https://xiaolr.work/tools/character-card-generator/)：写小说时从 11 栏里选出需要的人物设定，导出 Word 或人物卡 PNG。模板免费，按关键词用 AI 生成每次消耗 1 积分
+* :white_check_mark: [小说人物提取](https://xiaolr.work/tools/novel-character-extractor/)：在浏览器本地读入 TXT 或 Markdown，按章节核对人名、别名和原句，挑选摘录整理成人物册或酒馆 V2 角色卡
+
+#### Gregory Shek - [GitHub](https://github.com/searan9999-star)
+* :white_check_mark: [WhatsApp 外贸翻译助手](https://translate.maxentro.cloud)：外贸跟单时，在电脑 Chrome 或 Edge 的 WhatsApp 网页版看询盘中文对照、转写翻译客户语音，中文拟好回复后预览外语再发送（经第三方翻译，文字免注册试用 10 次，支付宝月付 20 元）
+
+#### poopsterbate（杭州） - [GitHub](https://github.com/poopsterbate)
+* :white_check_mark: [Rustype](https://github.com/poopsterbate/Rustype/releases/latest)：开源离线拼音输入法，支持简繁切换、中英混输和拼写纠错，打字时能直接查看声调和词义，适用于 Windows、macOS 和 Linux - [使用示例和源码](https://github.com/poopsterbate/Rustype)
+
 #### Tw93 - [Github](https://github.com/tw93), [Twitter](https://x.com/HiTw93), [博客](https://tw93.fun)
 * :white_check_mark: [Yado](https://yado.house/zh/)：在 Mac 上管理 iPhone 和 iPad 的原生工具，清理重复照片、大视频、旧截图和应用缓存，按月增量归档照片到 Mac 或移动硬盘，本地加密备份并可搜索导出聊天记录与备忘录；搭配国区 App Store 免费的 [iPhone 搭档](https://apps.apple.com/app/id6835864021) 支持离开自动锁屏、靠近解锁、蓝牙翻页笔和局域网加密传文件，免费试用后一次买断
 
@@ -119,6 +129,8 @@
 #### ET Orchard Tools
 * :white_check_mark: [Stream Week Atlas 直播周表](https://etorchard-csv.activecherry16.chatgpt.site/stream-week/?lang=zh-Hant)：主播按自己的时区填一周最多 14 场直播，按观众所在城市换算日期和时间，免费逐城导出无水印 PNG、复制 Discord 时间戳，批量出图另购（繁中及英文界面）
 * :white_check_mark: [Stocktake Review 盘点核对](https://etorchard-csv.activecherry16.chatgpt.site/stocktake/?lang=zh-Hans&example=yes)：比对盘点前后的两份 Shopify 库存 CSV 和实盘表，分开列出期间有变动的商品和数量差异，不回写库存，每表 1 万行及 10 MiB 内可免费核对，英文离线版另购
+* :white_check_mark: [CSV Merge & Review 订单比对](https://etorchard-csv.activecherry16.chatgpt.site/?example=yes&lang=zh-Hant)：合并多份 CSV 时按订单号找出改过数量或状态的记录，保留两版供核对，完全重复的行另列，可导出 Excel。繁中示例可直接试，每批 100 行内免费
+* :white_check_mark: [Barcode Tally 条码盘点表](https://etorchard-csv.activecherry16.chatgpt.site/barcode-count/tw/)：用 Shopify 商品 CSV 对照门店扫码记录，同一 SKU 的新旧条码合并计数，一码对应多款商品时先暂停导出。繁中版免费，按单店导出实盘表，不改店内库存
 
 #### 守真（山东潍坊安丘） - [Github](https://github.com/verdade-notes)
 * :white_check_mark: [VerdadeGuard](https://github.com/verdade-notes/VerdadeGuard)：单个 exe、1281 个功能的免安装开源 Windows 电脑管家（Go 编写，零依赖）
@@ -314,6 +326,10 @@
 * :white_check_mark: [六列变分组柱图](https://excel-serial-rows.lihaopeng94.chatgpt.site/#bars)：离线制图工具，粘贴从Excel或WPS复制的六列数据，最多12行，生成三排柱状图，可免费导出PNG。改列序和配色19.90元，未上架仅询价
 * :white_check_mark: [两级评审跟踪表](https://excel-serial-rows.lihaopeng94.chatgpt.site/#review)：Excel评审跟踪表，改到V3却只复核了V2，总表会提醒重看新版，互审和终审各可填12条，免费下载。改表头加逾期标记9.90元，未上架仅询价
 * :white_check_mark: [凭证差额速查](https://excel-serial-rows.lihaopeng94.chatgpt.site/#voucher)：Excel凭证差额表，借贷总额相同，也能按凭证号找出哪张借方多了200元，免费版30行。按列序定做最多300行9.90元，未上架仅询价
+* :white_check_mark: [照片按文件名排进 Word](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=captions)：把照片排进 Word，电脑 Chrome 离线免费，最多30张JPG或PNG，按文件名自动配题注，每页1张或2张，加项目名和日期9.90元仅询价
+* :white_check_mark: [一份出货数生成两份周报](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=week)：出货周报工具，填一次两周件数就能导出 Excel 和一页 PPT，3组用电脑 Chrome 离线免费，4或5组代做两份文件19.90元仅询价
+* :white_check_mark: [排班表转日历](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=roster)：把已排好的早晚夜休转成日历文件，跨午夜也能用，最多31天用电脑 Chrome 离线免费，改班名和时段9.90元仅询价
+* :white_check_mark: [一笔回款抵了哪几单](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=oldest)：约好先还旧单时，算每单还欠多少，不自动入账，单客户30单30笔回款用电脑 Chrome 离线免费，调表头顺序19.90元仅询价
 
 #### Weenas - [Github](https://github.com/weenas)
 * :white_check_mark: [映湾投屏 CastBay](https://castbay.app)：免费开源 AirPlay/DLNA/MiPlay 接收端，把安卓电视变投屏大屏
@@ -924,7 +940,7 @@
 * :white_check_mark: [瞎搜](https://xiasousou.pages.dev/)：免费中文 Telegram 搜索机器人，搜公开群组、频道、视频、音乐、新闻，支持内联搜索 @xiasousouBot
 
 #### dingzhengyuan5-design - [GitHub](https://github.com/dingzhengyuan5-design)
-* :white_check_mark: [改片对照](https://zhuankuai.com/o/bread/uz3GlRglg)：做了个给剪辑师用的离线小工具。比如旧稿第18秒的镜头挪到了新稿第12秒，不用再反复拖进度条找，可以把两版对应的时间点、截图和修改结果记在一起，下次打开保存的项目接着复验，也能导出图文回执、CSV 和 JSON。视频不上传，免费试玩，完整版 6.9 元买断（AI 辅助开发）
+* :white_check_mark: [改片对照](https://zhuankuai.com/o/bread/uz3GlRglg)：做了个给剪辑师用的离线小工具。比如旧稿第18秒的镜头挪到了新稿第12秒，不用再反复拖进度条找，可以把两版对应的时间点、截图和修改结果记在一起，下次打开保存的项目接着复验，也能导出图文回执、CSV 和 JSON。视频不上传，免费试玩，完整版 6.9 元买断（AI 辅助开发）；现在可以直接在浏览器里用内置样片试，看看修改前后不同时间点的对应截图和图文回执，不用下载或注册 - [免费体验新版](https://reviewpair-try.dingzhengyuan5.chatgpt.site)
 
 #### RogueAI2077 - [GitHub](https://github.com/RogueAI2077)
 * :white_check_mark: [IsIPOK](https://isipok.com)：多源交叉排查真假住宅 IP 与服务器信誉的在线工具，把多家 IP 归属库、BGP 上游机房占比、跨区广播声明、PTR 反向解析与 15 源公开黑名单摊在一页，支持一次对比 20 个 IP、全球测速与截图前一键隐藏 IP，不保存查询记录；零依赖 Node.js 命令行版已开源 - [开源 CLI](https://github.com/RogueAI2077/isipok)
@@ -1149,6 +1165,7 @@
 * :white_check_mark: [Photo Time Check](https://photo-time-check.reassuringpineapple64.chatgpt.site/google-takeout-json-zh)：Google 相册搬家检查工具，在浏览器本地配对照片与 JSON，标出同名冲突，对照 19 个城市的日期变化
 * :white_check_mark: [美国礼卡折扣计算器](https://bonus-card-calendar.reassuringpineapple64.chatgpt.site/gift-card-discount-zh)：买礼卡前算算实际几折，把没用完的余额、手续费和过期赠额算进去，还能看信用卡返现没到账时要多付多少
 * :white_check_mark: [供应商交期确认](https://invoice-row-check.reassuringpineapple64.chatgpt.site/)：外贸跟单工具，填两次回复的日期和含义，都是发货日或都是到货日时计算提前或推迟几天，一次说发货、一次说到货时生成中英文邮件让你问清楚，免费免注册 - [工具直达](https://invoice-row-check.reassuringpineapple64.chatgpt.site/po-date-check-zh)
+* :white_check_mark: [Last Bonus Day 赠券排期](https://efancyllc.github.io/last-bonus-day/)：赠券到期日历，勾选每周能去的日子，排除没空的日期，按剩余次数和最短间隔倒推最晚哪天要去第一次。中英双语，可导出日历文件 - [更多介绍](https://github.com/efancyllc/last-bonus-day)
 
 #### Morrowind-Free - [GitHub](https://github.com/Morrowind-Free)
 * :white_check_mark: [肺境 PulmoStudio](https://morrowind-free.github.io/PulmoStudio/)：Windows 肺部 CT 三维可视化工具，点选肺段候选区即可同步查看三个方向的 CT 切片，内置公开示例可免费体验，导入自备 DICOM 需付费授权，仅供个人研究，不用于诊断或手术规划 - [图解教程](https://github.com/Morrowind-Free/PulmoStudio/blob/main/lung-ct-guide.md)

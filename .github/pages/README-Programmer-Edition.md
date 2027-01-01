@@ -18,6 +18,15 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2027 年 1 月 1 号添加
 
+#### Jedi-ming - [GitHub](https://github.com/Jedi-ming)
+* :white_check_mark: [HarBeacon](https://jedi-ming.github.io/harbeacon/)：HAR 瀑布图分析工具，在浏览器本地找出最慢的请求，导出耗时报告时省去域名、路径和请求内容 - [源码](https://github.com/Jedi-ming/harbeacon)
+* :white_check_mark: [CronHuddle](https://jedi-ming.github.io/cronhuddle/)：Cron 排期检查工具，填入表达式和预计耗时，查看一天里哪些任务撞车、跨夜备份占了多久、最早几点能空出半小时 - [源码](https://github.com/Jedi-ming/cronhuddle)
+* :white_check_mark: [TermFlare](https://jedi-ming.github.io/termflare/)：终端演示图生成器，把命令和输出粘进去，下载能嵌进 README 的 SVG 动画，无需录屏或执行命令 - [源码](https://github.com/Jedi-ming/termflare)
+* :white_check_mark: [VibeGit](https://github.com/Jedi-ming/vibegit)：Git 工作区快照工具，交给 AI 改代码前保存尚未提交的改动和未跟踪文件，改坏后可以取回单个文件或回到检查点 - [本地演示](https://github.com/Jedi-ming/vibegit#try-the-demo)
+
+#### windsup516 - [GitHub](https://github.com/windsup516)
+* :white_check_mark: [TraceDiff](https://github.com/windsup516/TraceDiff)：本地运行对比工具，把两次执行的调用图、每步耗时和输入输出放在一起看，还能标出改过却没跑到的 Python 代码行。单文件 HTML 可离线查看，无需数据库 - [交互实测：64 条查询排名没变，为什么重建了 9,957 节？](https://windsup516.github.io/TraceDiff/field/)
+
 #### Tianfang Han - [GitHub](https://github.com/tianfanghan)
 * :white_check_mark: [Tidegrid Mono](https://github.com/tianfanghan/tidegrid-mono)：开源编程字体，把 Monaspace 的 Texture Healing 引入 JetBrains Mono，让 m、w 借用相邻字符的留白，代码仍按列对齐。附可离线试排的 HTML，支持 VS Code 和 Cursor - [中文说明](https://github.com/tianfanghan/tidegrid-mono/blob/master/README.zh-CN.md)
 
@@ -37,6 +46,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 #### Shengteng Hou - [GitHub](https://github.com/shengtenghou4-star)
 * :white_check_mark: [Agent Context Diff](https://github.com/shengtenghou4-star/agent-context-diff)：同一份代码换到另一个 Git 工作树，Codex 怎么少读了一条规则？用两份启动记录对照，找出漏掉的指令文件和被截断的内容 - [复现实例](https://github.com/shengtenghou4-star/agent-context-diff#replay-the-worktree-demo)
+* :white_check_mark: [Loop Watch](https://github.com/shengtenghou4-star/opencode-loop-watch)：OpenCode 插件。遇到代理反复重跑同一套测试，在会话里输入 `/loop-recover`，把最近的失败线索交还给代理 - [社区修复案例](https://github.com/shengtenghou4-star/opencode-loop-watch/pull/2)
 
 #### 晋元网络团队（郑州） - [GitHub](https://github.com/whatmryang)
 * :white_check_mark: [AibotOps Community](https://www.jyops.cn/products/aibotops.html)：开源 Linux 运维面板，收到飞书告警后可用 AI 解读 CPU、内存和根分区占用率，从对应主机卡片打开网页 SSH 终端排查。Docker Compose 自托管，社区版最多管理 3 台主机 - [开源仓库](https://github.com/whatmryang/AibotOps-Community)
@@ -1022,6 +1032,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 #### LinkAGI - [Github](https://github.com/16871233)
 * :white_check_mark: [LinkAGI](https://api.linktoagi.com/)：面向开发者的 AI API 聚合服务，提供 OpenAI、Anthropic 与 Gemini 风格的接口；控制台可创建独立 API Key、查看模型价格和调用日志，支持人民币按量计费 - [使用文档](https://docs.linktoagi.com/)
+* :white_check_mark: [LinkAGI 缓存费用计算器](https://16871233.github.io/linkagi-api-starter/cache-cost.html)：输入总量、读缓存比例和输出长度，按 LinkAGI 的 Pro 或 Pro+ 单价分别算出三笔费用。中英文网页，免登录，可离线，不用上传日志 - [源码与计价说明](https://github.com/16871233/linkagi-api-starter)
 
 ### 2026 年 10 月 8 号添加
 

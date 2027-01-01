@@ -4,6 +4,10 @@
 
 ### 2027 年 1 月 1 号添加
 
+#### XiaoLr - [褪白之庭](https://xiaolr.work/)
+* :white_check_mark: [方格指挥部](https://xiaolr.work/games/grid-war-neon-command/)：单人领土策略游戏，在迷雾中侦察、分兵和争夺据点，战后可回看关键回合，用同一张地图再试另一种打法。支持中文、英语和日语
+* :white_check_mark: [深渊时途](https://xiaolr.work/games/abyss-time/)：地城探索角色扮演游戏，创建旅人、与伙伴同行，在食水和照明耗尽前决定继续深入还是返回城镇。可导出存档接着玩
+
 #### iamzhahui - [GitHub](https://github.com/iamzhahui)
 * :white_check_mark: [年到万家](https://nian.iamzhahui.cn/)：3D 新春网页游戏，在九座城里找 144 盏灯，每城点亮三盏就能集一枚印记。可邀朋友一起在西湖划船、挂灯，手机和电脑都能免费玩，无需注册（AI 辅助开发） - [更多介绍](https://github.com/iamzhahui/new-year-homecoming)
 
