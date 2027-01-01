@@ -32,6 +32,9 @@
 
 ### 2027 年 1 月 1 号添加
 
+#### Tw93 - [Github](https://github.com/tw93), [Twitter](https://x.com/HiTw93), [博客](https://tw93.fun)
+* :white_check_mark: [Yado](https://yado.house/zh/)：在 Mac 上管理 iPhone 和 iPad 的原生工具，清理重复照片、大视频、旧截图和应用缓存，按月增量归档照片到 Mac 或移动硬盘，本地加密备份并可搜索导出聊天记录与备忘录；搭配国区 App Store 免费的 [iPhone 搭档](https://apps.apple.com/app/id6835864021) 支持离开自动锁屏、靠近解锁、蓝牙翻页笔和局域网加密传文件，免费试用后一次买断
+
 #### jerryelvendequeso-cmyk - [GitHub](https://github.com/jerryelvendequeso-cmyk)
 * :white_check_mark: [AI Floor Plan Generator](https://aifloorplangenerator.org/)：在线 2D 户型图编辑器与 AI 2D/3D 渲染工具，无需注册即可用文字提示或 7 套预设生成可拖拽编辑的平面蓝图、摆放 23+ 种家具并免费导出 PNG/SVG，也支持按次购买积分生成 2K 高清 2D 彩平图与 3D 等轴测效果图（英文）
 
