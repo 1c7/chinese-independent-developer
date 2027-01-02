@@ -106,7 +106,7 @@
 * :white_check_mark: [WiseTicks](https://www.wise-etf.com/)：纳指 100 和标普 500 基金对比工具，可查[场外 QDII 代销限额](https://www.wise-etf.com/today/qdii-limits)和数据日期，按[场内 ETF 溢价率](https://www.wise-etf.com/etf?sort=premium&direction=desc)排序，用同一笔预算[试算场内外买入成本](https://www.wise-etf.com/tools/cost)
 
 #### MV Buddy 团队
-* :white_check_mark: [MV Buddy 歌词视频工具](https://mvbuddy.com/zh-CN/)：给自己的 MP3 逐句标记歌词时间，或粘贴 LRC 整体校时，在浏览器本地免费导出 MP4 歌词视频和 SRT 字幕，无需注册（MP3 限 5 分钟、24 MB，另有按积分付费的 AI 创作台）
+* :white_check_mark: [MV Buddy 歌词视频工具](https://mvbuddy.com/zh-CN/)：给自己的 MP3 逐句打点，导出 MP4 歌词视频，也可粘贴 LRC 整体校时，标明末句结束时间后无需 MP3 就能[导出 SRT 字幕](https://mvbuddy.com/zh-CN/guides/lyric-video-maker)（浏览器本地免费处理，免注册，MP3 限 5 分钟、24 MB，另有按积分付费的 AI 创作台）
 
 #### 知否博客团队 - [Github](https://github.com/webjohnjiang), [博客](https://zhifouzhifou.cn/t/zhifou)
 * :white_check_mark: [知否博客](https://zhifouzhifou.cn)：中文长文博客平台，支持 Markdown 写作，文章自动沉淀为个人 AI 知识库并提供带出处问答，支持 MCP 接入、独立域名、一键导出与老博客搬家，原生提供 Sitemap、RSS、/llms.txt 和 JSON-LD - [更多介绍](https://zhifouzhifou.cn/about)
