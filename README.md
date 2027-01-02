@@ -32,6 +32,10 @@
 
 ### 2027 年 1 月 2 号添加
 
+#### Leo（上海）
+* :white_check_mark: [SmallEngineShops](https://smallengineshops.com/)：Find and compare trusted local small engine and lawn mower repair shops, including mobile mechanics, by location, ratings, services, and supported brands.
+* :white_check_mark: [LocalGeneratorPros](https://localgeneratorpros.com/)：Find and compare trusted local generator professionals for home generator installation, repair, and maintenance, including authorized dealers and licensed electricians.
+
 #### 了然团团（北京智迹未来科技有限公司）
 * :white_check_mark: [了然团团 · 电视尺寸对比](https://getliaoran.com/guide/电视/75-vs-85)：输入观看距离和电视墙净宽，拖动白线比较 75 寸和 85 寸，再用两款小米电视的实际机身宽度算出两侧余量。工具免费，部分商品链接可能带来佣金
 
