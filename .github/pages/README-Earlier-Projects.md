@@ -6,6 +6,74 @@
 
 ---
 
+### 2026 年 11 月 1 号添加
+
+#### Jeff Song - [About](https://trustbible.org/en/about/)
+* :white_check_mark: [TrustBible Bible Word Counter](https://trustbible.org/zh-cn/bible-word-counter/)：KJV 与和合本全文词频统计，输出命中经文、旧约/新约分部计数并支持 CSV 导出；中英双语界面，无需注册，按字面字符匹配、不做神学解释
+
+#### xuantingjiang39 - [Github](https://github.com/xuantingjiang39)
+* :white_check_mark: [旅伴 TripMate](https://111.230.133.155/)：家庭出游 AI 行程工具，按目的地、预算和同行需求整理可编辑的每日安排、交通与费用，网页和 Windows 可导出 PDF；支持网页、Windows 和安卓（Beta），游客预览第 1 天，AI 生成使用额度 - [介绍与下载](https://github.com/xuantingjiang39/TripMate)
+
+#### clarkloveProduct - [Github](https://github.com/clarkloveProduct)
+* :white_check_mark: [听笺](https://tingjian.art/)：粘贴中英文文章或导入公众号链接，自动提炼 AI 文字要点，点击后生成语音，先听重点再听原文，支持倍速播放、七天账号记录和跨设备续听
+
+#### tumingke0 - [Github](https://github.com/tumingke0)
+* :white_check_mark: [DisconfirmAI](https://disconfirmai.com/zh)：AI 投资研究与阅读平台，下结论前先找可能推翻自己判断的证据。每天整理公开来源的 AI 与投资资讯，每条附原文链接；可以对着财报和数据做研究，让雷达按你写下的条件定时扫描变化，也能写下自己的投资体系，另有 AI 100 榜单和产业地图。阅读和投资体系永久免费，注册送 400 积分，不提供买卖建议
+
+#### z4none - [Github](https://github.com/z4none)
+* :white_check_mark: [Kyna Player](https://kyna.fynxlab.com/)：Windows 视频播放器，支持 GPU 播放、DLSS 画质增强和 AI 字幕工具
+
+#### kian - [Github](https://github.com/BossChow)
+* :white_check_mark: [Logo Animation AI](https://logoanimationai.com/)：上传静态 Logo，选择动效模板或用文字描述效果，生成用于品牌展示、视频片头和社交媒体的 Logo 动画，无需掌握剪辑或关键帧
+
+#### szj2ys - [Github](https://github.com/szj2ys)
+* :white_check_mark: [Pic2SVG](https://pic2svg.com/)：上传普通图片（JPG/PNG 等），转成可编辑的 SVG 路径，浏览器本地运行、文件不上传，2 MB 以内免费无需注册，另附 SVG 结构检查器 - [SVG checker](https://pic2svg.com/svg-cut-file-checker/)
+* :white_check_mark: [Big Walk Guide](https://thebigwalk.world/en/protocols)：Big Walk 非官方中英攻略，浏览器内信号码规划器、坐标查询与谜题 walkthrough，免费无需注册
+* :white_check_mark: [imgmov Image Prep](https://imgmov.com/resize-image-for-ai-video)：浏览器内图片预处理工具，为 AI 视频首帧裁剪或补边到指定比例，本地导出 JPEG / PNG，免费、无需注册
+
+#### Li Wen - [Github](https://github.com/wenliabc2007)
+* :white_check_mark: [Roam Radio](https://roamradios.com/)：全球网络电台目录与播放器，按国家、音乐流派、语言或在 3D 地球上找台，浏览器直接收听，每个电台有独立详情页，免费无需注册
+
+#### 湾区AI日历(广东) - [Github](https://github.com/tgchtggn29-bit)
+* :white_check_mark: [湾区 AI 日历](https://wqai.ltd/)：粤港澳大湾区 AI 活动与赛事日历，把深圳、广州、中国香港、东莞、珠海的 AI 大会、行业沙龙和黑客松按城市和日期排好，每天核对一次，每场都带主办方与官方报名入口，可一键订阅到手机日历
+
+#### LinMoQC - [Github](https://github.com/LinMoQC)
+* :white_check_mark: [Magic Resume](https://www.magic-resume.cn/)：开源 AI 简历工作台，支持实时预览、按目标岗位获取建议，逐条采纳或跳过 AI 修改；提供中英文、可自定义模板及 PDF/JSON 导出，云端版提供免费和付费计划 - [源码](https://github.com/Magic-Resume/Magic-Resume)
+
+#### Linky - [Github](https://github.com/Linky-AIinlink)
+* :white_check_mark: [ReferralCodes Canada](https://referralcodescanada.com/)：加拿大推荐码与注册奖励目录，查找、比较并分享各种服务的推荐码，了解奖励详情、资格要求和分享规则，帮助用户在加拿大获取更多优惠
+
+### 2026 年 10 月 31 号添加
+
+#### 18841144913 - [Github](https://github.com/18841144913)
+* :white_check_mark: [KanaCraft 卡娜日语 / 卡娜英语](https://kanacraft.cn/library)：面向中文用户的日语与英语自学网站，日语从零基础五十音与听写入门，覆盖 JLPT N5–N1 词汇和教材词书，英语用打字、听写、卡片与连连看背单词并带语法知识库，覆盖四六级、考研与雅思托福词库；基础功能免费、会员可选 — 浏览器即可用，适配手机、平板与电脑 - [卡娜英语](https://english.kanacraft.cn/)
+
+#### ceasarXuu - [Github](https://github.com/ceasarXuu)
+* :white_check_mark: [豆门](https://doumen.work/)：面向拼豆爱好者的图纸识别与制作 App，导入现成图纸或照片后核对网格与颜色，编辑导出并记录制作进度；免费、无需注册，支持 iOS / iPadOS 与 Android - [原创图纸与入门教程](https://doumen.work/blog/beginner-guide/)
+
+#### Jun Dong - [Github](https://github.com/dj05305)
+* :white_check_mark: [ChanScout](https://chanscout.com/)：中文 Telegram 公开资源目录，收录可核验的频道、群组与机器人，支持分类浏览与持续核验，免费使用
+
+#### isixe - [Github](https://github.com/isixe)
+* :white_check_mark: [BGX](https://bgx.itea.dev/)：AI 抠图工具，内置 U2Net / ISNet / BRIA RMBG 等 9 个模型，全部在浏览器本地推理、图片不上传，可导出透明 PNG、白底 JPG 或 WebP，另有 Windows 桌面版可离线使用，免费无需注册 - [开源仓库](https://github.com/isixe/bgx)
+* :white_check_mark: [bg2x](https://bg2x.itea.dev/)：AI 图片无损放大工具，Real-ESRGAN / Swin2SR / Real-CUGAN 共 10 个模型本地推理，最高 4 倍放大、GPU 加速、批量导出 ZIP，图片不上传、首次下载模型后可离线，免费开源 - [开源仓库](https://github.com/isixe/bg2x)
+
+### 2026 年 10 月 30 号添加
+
+#### yehyakin - [Github](https://github.com/yehyakin)
+* :white_check_mark: [IPZOR](https://ipzor.com/)：IP 地址查询与网络检测工具，查公网 IP、大致地区、ASN 和运营网络，还能对比网站出口、DNS、WebRTC 检测结果，每条数据都标明来源，免费无需注册
+* :white_check_mark: [HKDone 香港办事指南](https://hkdone.com/)：给内地短期访港用户的办事指南，整理 33 项香港银行开户、电话卡、支付和交通服务的办理条件、所需材料和步骤，没有香港身份证也能提前准备
+* :white_check_mark: [VAQIRA · 独立产品收入榜](https://vaqira.com/)：独立开发者真实收入排行榜，每个数字都附创始人公开的原文出处，不估算、不换算，每天更新，数据按 CC BY 4.0 开放下载 - [收录规则](https://vaqira.com/method/)
+
+#### pydaxing - [Github](https://github.com/pydaxing)
+* :white_check_mark: [食愿小灶](https://github.com/pydaxing/shiyuan#readme)：面向两个人或一家人的家庭餐食协作微信小程序，一起选菜、安排每餐、调整备菜用量、整理采购清单；微信搜索「食愿小灶」使用 - [更多介绍与小程序码](https://github.com/pydaxing/shiyuan#readme)
+
+#### KorlynShae - [Github](https://github.com/KorlynShae)
+* :x: [Asteriadne](https://korlyn.xyz)：实用网站与在线工具导航，每个网站都实际打开核实过并配有中文介绍和截图，按主题分类浏览，免费无需注册
+
+#### wlmosv - [Github](https://github.com/wlmosv-png)
+* :white_check_mark: [WPAForge](https://wlmosv.dpdns.org/wpaforge/)：Android 上的 Wi-Fi 网络审计工具，在手机本地逐条试出你自己路由器的 WPA/WPA2 口令，每条候选都真实发起一次关联、以 4-Way Handshake 是否完成为判据而非靠猜，附带 WPS 拆半攻击与离线 .cap/.hc22000 校验 - [开源仓库](https://github.com/wlmosv-png/wpaforge)
+
 ### 2026 年 10 月 29 号添加
 
 #### Paul - [Github](https://github.com/paulfan2200-debug)
