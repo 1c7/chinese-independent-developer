@@ -32,6 +32,9 @@
 
 ### 2027 年 1 月 2 号添加
 
+#### Yuzhang - [Github](https://github.com/yuzhang-zhong)
+* :white_check_mark: [高性价比安全指南](https://yuzhang-zhong.github.io/how-to-stay-safe/?lang=zh)：担心账户被盗、转账被骗，又不知道先做哪件，就从这里挑：110 条建议，每条写明要花几分钟、能防住什么、证据有多扎实，21 条评为「极高」，能在线搜索和按证据筛选，不用注册，开源 MIT - [开源仓库](https://github.com/yuzhang-zhong/everyday-AIsafety-advisor)
+
 #### 了然团团（北京智迹未来科技有限公司）
 * :white_check_mark: [了然团团 · 电视尺寸对比](https://getliaoran.com/guide/电视/75-vs-85)：输入观看距离和电视墙净宽，拖动白线比较 75 寸和 85 寸，再用两款小米电视的实际机身宽度算出两侧余量。工具免费，部分商品链接可能带来佣金
 
