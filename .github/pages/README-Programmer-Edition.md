@@ -18,6 +18,9 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2027 年 1 月 2 号添加
 
+#### genesis-sheet-lab
+* :white_check_mark: [SKU Check](https://github.com/genesis-sheet-lab/genesis-sku-check)：用 Python 在本机检查 CSV 的缺失货号、重复记录和同号冲突，保留前导零并列出原表记录号
+
 #### StochEdge - [GitHub](https://github.com/StochEdge)
 * :white_check_mark: [StochEdge](https://www.stochedge.com/)：面向开发者的闭源大模型 API 网关，覆盖 Claude 5.6/5.5/Fable、GPT-6 与 Gemini 4，原生兼容 Anthropic `/v1/messages`、OpenAI `/v1/responses` 与 `/v1/chat/completions`、Gemini `/v1beta` 三协议，Claude / GPT 主力 0 注入不换模型，支持 0.025×–0.1× 低价 Prompt 缓存读与人民币支付宝按量计费 - [实时价目](https://www.stochedge.com/models)
 * :white_check_mark: [gpt-relay-audit](https://github.com/StochEdge/gpt-relay-audit)：开源 GPT `/v1/responses` 协议审计 CLI，一键校验第三方 API 中转是否存在伪 Responses 转发、推理思考控制失效、工具调用异常或缓存缺失，支持离线自测 - [审计说明](https://docs.stochedge.com/audits/gpt-pseudo-degradation)

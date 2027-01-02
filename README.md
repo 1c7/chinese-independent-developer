@@ -32,6 +32,39 @@
 
 ### 2027 年 1 月 2 号添加
 
+#### CloudZou - [Github](https://github.com/CloudZou)
+* :white_check_mark: [SaraCloud Tools](https://tools.saracloud.app/zh)：给人不在美国的创业者用的美国 LLC 工具站，按顺序讲清注册、EIN、开户、收款和每年报税。可在浏览器里生成 Form 5472 报税文件，并查 185 个国家和地区能用哪些收款平台，免费、无需注册，另有 9.99 美元的美国地址类型检测
+
+#### Axis Desk
+* :white_check_mark: [Axis Desk 双人镜头连续性检查器](https://github.com/pzydjthrq-bit/axis-desk)：给拍摄和剪辑用的离线预演工具。拖动机位或切换画面翻转，看看切镜后两人是否互换左右。下载仓库里的 index.html 即可打开，内置 8 个例子，支持中文和英文，免费，无需上传原片
+
+#### Simon
+* :white_check_mark: [CaptionPull](https://captionpull.com)：YouTube 视频转文字稿工具，粘贴链接几秒拿到带时间戳的全文，可复制或下载 TXT、SRT、VTT，每天 3 条免费、不用注册
+
+#### Arron
+* :white_check_mark: [食谱日记本](https://apps.apple.com/cn/app/id6805721067)：支持 iOS 和微信小程序。把小红书、抖音、哔哩哔哩（B站）、快手、Instagram 和 TikTok 的做饭视频整理成食材用量和图文步骤，还能把拿手菜做成菜单，发给家人在线点菜。还能按冰箱现有食材匹配已存菜谱，一键汇总采购清单
+
+#### AI Make Money
+* :white_check_mark: [接单报价计算器](https://aimakemoney.io/zh/tools/freelance-rate-calculator#project-quote)：给按项目收费的自由职业者算改稿费。填入原价、平台抽成和工时，就能看到多改一轮后每小时还剩多少钱，以及维持目标时薪要补收多少。支持人民币，可免费下载给客户的报价单，无需注册
+
+#### 落落
+* :white_check_mark: [CoordMap](https://www.coordmap.com/)：面向全球用户的英文地理与时间查询工具，支持经纬度查询、坐标转换、海拔查询、世界时钟、日出日落查询，免费无需注册
+
+#### chowtind - [GitHub](https://github.com/chowtind)
+* :white_check_mark: [YesToolbox](https://yestoolbox.com/zh-cn/)：免费在线小工具合集，可以做证件照并排成相纸、给照片里的人脸打码、合并和签名 PDF、检测二手电脑的键盘和屏幕坏点，还有线上掷筊，共 70 多个。PDF 和照片在浏览器里处理，不上传，免注册，支持简繁中文等 34 种语言
+
+#### Chloe Bennett
+* :white_check_mark: [Image to Video AI](https://image-to-video-ai.net/)：上传一张照片、写一句动作描述，就能生成短视频的在线 AI 工具
+
+#### zollero - [GitHub](https://github.com/zollero)
+* :white_check_mark: [TypeMosaic](https://typemosaic.com/zh-hans/chinese-typing-test/)：免费中文打字练习，支持拼音、注音和仓颉，选字上屏后才计分。老师可以把同一篇限时练习做成链接或二维码发给全班，学生无需注册 - [更多介绍](https://typemosaic.com/zh-hans/chinese-typing-for-teachers/)
+
+#### 张超（AppGreat） - [GitHub](https://github.com/eximpression)
+* :white_check_mark: [Ever Play - HiFi 高清网盘音乐播放器](https://apps.apple.com/cn/app/ever-play-hifi-%E9%AB%98%E6%B8%85%E7%BD%91%E7%9B%98%E9%9F%B3%E4%B9%90%E6%92%AD%E6%94%BE%E5%99%A8/id1202642773)：在 iPhone / iPad 上播放自己的 FLAC、DSD 等无损音乐，可连接本地文件、网盘、SMB/WebDAV、Navidrome 和飞牛音乐曲库，支持离线下载、CarPlay 和外接 DAC 输出设置。免费下载，含 App 内购买；需要 iOS / iPadOS 15 或更高版本 - [官网](https://appgreat.com/Fancy/)
+
+#### 清单工坊
+* :white_check_mark: [只改这里](https://only-here-review.delightfulcacao129.chatgpt.site/)：图片改稿核对工具，圈出修改范围，对比原稿、改稿和返修稿，提醒已确认的区域再次变动，导出带坐标的返修说明。同尺寸图片，浏览器本地处理，免费免登录
+
 #### Smallbatch Desk
 * :white_check_mark: [Folio 婚宴席卡排版工具](https://smallbatch-desk.netlify.app/place-cards/)：从表格粘贴姓名和桌号，免费生成对折席卡。每张 A4 纸排四席，单面打印、对折后两侧都能看到姓名。英文界面，免注册，另售 7 美元活动套装
 

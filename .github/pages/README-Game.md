@@ -4,6 +4,12 @@
 
 ### 2027 年 1 月 2 号添加
 
+#### Ethan
+* :white_check_mark: [DubNightLive](https://dubnightlive.me/)：免费、独立的浏览器配音游戏，和朋友共享一个麦克风，为短动画配音、改写台词并导出 MP4
+
+#### Lolopip - [GitHub](https://github.com/Mot699)
+* :white_check_mark: [Lolopip](https://www.lolopip.com/)：给 2–3 岁孩子的认知小游戏，在 Kindle 自带浏览器里打开，大人念题、孩子点图，不用越狱。中英双语，免费、无广告、免注册。目前只在电脑模拟里测过，没在真机上测过
+
 #### Ivan Loh - [GitHub](https://github.com/IvanLohCK)
 * :white_check_mark: [HealthPets](https://apps.apple.com/hk/app/healthpets/id6833379830)：iPhone 宠物养成游戏，授权读取「健康」中的步数后，走路就能让宠物长大，还能沿 10 条插画小径收集 40 件宝藏。英文界面，免费游玩，有可选内购和激励广告。仅在中国大陆以外的 App Store 上架，包括新加坡、马来西亚及港澳台地区。宠物插画和动画帧由 AI 生成
 
