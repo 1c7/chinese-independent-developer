@@ -32,6 +32,9 @@
 
 ### 2027 年 1 月 2 号添加
 
+#### 了然团团（北京智迹未来科技有限公司）
+* :white_check_mark: [了然团团 · 电视尺寸对比](https://getliaoran.com/guide/电视/75-vs-85)：输入观看距离和电视墙净宽，拖动白线比较 75 寸和 85 寸，再用两款小米电视的实际机身宽度算出两侧余量。工具免费，部分商品链接可能带来佣金
+
 #### CloudZou - [Github](https://github.com/CloudZou)
 * :white_check_mark: [SaraCloud Tools](https://tools.saracloud.app/zh)：给人不在美国的创业者用的美国 LLC 工具站，按顺序讲清注册、EIN、开户、收款和每年报税。可在浏览器里生成 Form 5472 报税文件，并查 185 个国家和地区能用哪些收款平台，免费、无需注册，另有 9.99 美元的美国地址类型检测
 
